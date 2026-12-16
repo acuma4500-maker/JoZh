@@ -9,16 +9,16 @@ import { startRouter } from './router.js';
 import { h, clear, createScope, debounce, fill } from './utils/helpers.js';
 import { icons, logoSvg } from './utils/icons.js';
 import { toast } from './utils/ui.js';
-import { startPresence, stopPresence } from './services/presence.js';
+import { startPresence, stopPresence, presenceText, dotClass } from './services/presence.js';
 import { startUsage } from './services/usage.js';
 import { subscribeRecent, subscribeReceipts, markReceipt, primeReceipts, subscribeUnread, resetReceipts } from './services/realtime.js';
-import { startNotifications, announce, systemNotify, allowed } from './services/notifications.js';
+import { startNotifications, announce, systemNotify, allowed, quiet } from './services/notifications.js';
+import { startLoveWatcher } from './components/love-overlay.js';
 import { subscribeInvites, isInviteLive, acceptInvite, cleanupOldGames } from './services/games.js';
-import { col, listen } from './services/firestore.js';
+import { col, listen, saveProfile } from './services/firestore.js';
 import { renderLogin } from './pages/login.js';
 import { on } from './features.js';
 import { gameById } from './games/registry.js';
-import { lastSeenText } from './utils/dates.js';
 
 const root = document.getElementById('app');
 const DEFAULT_PREFS = { theme: 'system', reduceMotion: false, notif: { message: true, game: true, memory: true, task: true }, system: false, lockAfter: 2 };
@@ -35,6 +35,14 @@ export function applyPrefs(prefs) {
   return p;
 }
 function cachedPrefs(uid) { try { return JSON.parse(localStorage.getItem(`bk.prefs.${uid}`) || 'null'); } catch { return null; } }
+/** Tercihlerin bir kısmını değiştirir; cihazda ve profilde (Firestore) saklar. */
+export async function updatePrefs(patch) {
+  const cur = getState().prefs;
+  const next = { ...cur, ...patch };
+  for (const k of ['notif', 'chat', 'home']) if (patch[k]) next[k] = { ...(cur[k] || {}), ...patch[k] };
+  setPrefs(next);
+  await saveProfile({ prefs: getState().prefs });
+}
 export function setPrefs(prefs) {
   const p = applyPrefs(prefs);
   setState({ prefs: p });
@@ -170,8 +178,8 @@ function startApp() {
 
   const renderPartner = () => {
     const p = getState().presence[partnerUid];
-    partnerDot.className = `dot ${p?.online ? 'dot--on' : 'dot--off'}`;
-    partnerSub.textContent = p?.online ? 'Çevrim içi' : lastSeenText(p?.lastSeen).replace('Son görülme ', '');
+    partnerDot.className = `dot ${dotClass(p)}`;
+    partnerSub.textContent = presenceText(p).replace(/^Son görülme /, '').replace(/^\S+ /u, (m) => (/\p{Extended_Pictographic}/u.test(m) ? '' : m));
   };
   scope.add(subscribe(renderPartner, ['presence']));
   scope.interval(renderPartner, 30000);
@@ -212,15 +220,19 @@ function startApp() {
     const latest = fromPartner.at(-1);
     if (latest) markReceipt(uid, 'deliveredAt', latest.ts); // karşı cihaza gerçekten ulaştı (çift tik)
     if (!firstMessages && latest && latest.ts > lastNotifiedTs && !latest.deleted && getState().route !== '/chat' && allowed('message')) {
-      toast(`💬 ${userName(partnerUid)}: ${latest.text.slice(0, 80)}`, { duration: 4000, action: { label: 'Aç', onClick: () => { location.hash = '#/chat'; } } });
-      systemNotify(`${userName(partnerUid)} sana yazdı`, latest.text.slice(0, 120), '#/chat');
+      if (!quiet()) toast(`💬 ${userName(partnerUid)}: ${latest.text.slice(0, 80)}`, { duration: 4000, action: { label: 'Aç', onClick: () => { location.hash = '#/chat'; } } });
+      systemNotify(`${userName(partnerUid)} sana yazdı`, latest.text.slice(0, 120), '#/chat', 'message');
     }
     if (latest) lastNotifiedTs = Math.max(lastNotifiedTs, latest.ts);
     firstMessages = false;
   }));
 
   // Bildirimler
-  if (on('notifications')) scope.add(startNotifications(uid, (n) => { if (n.type !== 'game_invite') announce(n); }));
+  // (oyun davetleri ve sevgi mesajları kendi gösterimine sahiptir)
+  if (on('notifications')) scope.add(startNotifications(uid, (n) => { if (n.type !== 'game_invite' && n.type !== 'love') announce(n); }));
+
+  // Hızlı sevgi: karşı taraftan gelen ve henüz görülmemiş sevgi mesajları animasyonla gösterilir
+  scope.add(startLoveWatcher(uid, partnerUid));
 
   // Oyun davetleri
   const announced = new Set();
@@ -239,7 +251,7 @@ function startApp() {
       announced.add(key);
       if (firstInvites && inv.status !== 'pending') continue;
       const g = gameById(inv.game);
-      if (inv.to === uid && isInviteLive(inv) && allowed('game_invite')) {
+      if (inv.to === uid && isInviteLive(inv) && allowed('game_invite') && !quiet()) {
         inviteToasts.get(inv.id)?.();
         inviteToasts.set(inv.id, toast(`🎮 ${userName(inv.from)} seni ${g?.name || 'oyuna'} davet ediyor`, {
           duration: 12000,
@@ -267,8 +279,8 @@ function startApp() {
       lastSeen = key;
       if (prev === null || key === prev || !r?.videoId || r.by !== partnerUid || getState().route === '/watch') return;
       const newVideo = !prev.startsWith(`${r.videoId}|`);
-      if (r.state === 'playing' || newVideo) {
-        toast(`🎬 ${userName(partnerUid)} birlikte izlemek istiyor`, { duration: 9000, action: { label: 'Aç', onClick: () => { location.hash = '#/watch'; } } });
+      if ((r.state === 'playing' || newVideo) && allowed('watch')) {
+        if (!quiet()) toast(`🎬 ${userName(partnerUid)} birlikte izlemek istiyor`, { duration: 9000, action: { label: 'Aç', onClick: () => { location.hash = '#/watch'; } } });
         systemNotify('Birlikte izleyelim 🎬', `${userName(partnerUid)} bir video açtı`, '#/watch');
       }
     }, () => {}));

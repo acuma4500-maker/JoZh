@@ -31,3 +31,49 @@ export function sortMessages(list) {
   const t = (m) => (typeof m.ts === 'number' ? m.ts : Infinity);
   return [...list].sort((a, b) => (t(a) - t(b)) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
 }
+
+/** Türkçe duyarlı küçük harfe çevirme (İ/ı doğru). */
+export const trLower = (s) => String(s || '').toLocaleLowerCase('tr-TR');
+
+/**
+ * Sohbet içinde kelime arama. Silinen ve "benden silinen" mesajlar atlanır.
+ * Dönüş: en yeniden eskiye eşleşen mesajlar (en fazla max).
+ */
+export function searchMessages(list, term, hidden = {}, max = 100) {
+  const q = trLower(term).trim();
+  if (q.length < 2) return [];
+  return list.filter((m) => !m.deleted && !hidden[m.id] && typeof m.text === 'string' && trLower(m.text).includes(q))
+    .sort((a, b) => (b.ts || 0) - (a.ts || 0)).slice(0, max);
+}
+
+/** Metni arama terimine göre parçalara böler: [{ t, hit }] (vurgulamak için). */
+export function highlightParts(text, term) {
+  const s = String(text || '');
+  const q = trLower(term).trim();
+  if (!q) return [{ t: s, hit: false }];
+  const low = trLower(s);
+  const out = [];
+  let i = 0;
+  // toLocaleLowerCase uzunluğu değiştirebilir (ör. İ → i̇); o durumda vurgulama yapılmaz
+  if (low.length !== s.length) return [{ t: s, hit: false }];
+  for (;;) {
+    const j = low.indexOf(q, i);
+    if (j < 0) { if (i < s.length) out.push({ t: s.slice(i), hit: false }); break; }
+    if (j > i) out.push({ t: s.slice(i, j), hit: false });
+    out.push({ t: s.slice(j, j + q.length), hit: true });
+    i = j + q.length;
+  }
+  return out;
+}
+
+/** Tepkileri emojiye göre gruplar: [{ emoji, count, mine }], çoktan aza. */
+export function reactionSummary(reactions, myUid) {
+  const map = new Map();
+  for (const [u, e] of Object.entries(reactions || {})) {
+    if (typeof e !== 'string' || !e) continue;
+    const r = map.get(e) || { emoji: e, count: 0, mine: false };
+    r.count += 1; if (u === myUid) r.mine = true;
+    map.set(e, r);
+  }
+  return [...map.values()].sort((a, b) => b.count - a.count);
+}

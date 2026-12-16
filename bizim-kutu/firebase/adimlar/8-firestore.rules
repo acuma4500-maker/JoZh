@@ -1,5 +1,5 @@
 rules_version = '2';
-// Bizim Kutu — Cloud Firestore güvenlik kuralları — ADIM 8 (tümü: … + Oyunlar + Özel kasa)
+// Bizim Kutu — Cloud Firestore güvenlik kuralları
 // Varsayılan: her şey kapalı. Yalnızca iki UID, yalnızca couples/main altında, yalnızca şema-uyumlu veri.
 // Genel joker (/{document=**}) izin kuralı YOKTUR; böylece özel kurallar etkisiz kalmaz.
 service cloud.firestore {
@@ -167,6 +167,17 @@ service cloud.firestore {
         allow delete: if false;
       }
 
+      // ---------------- Profiller ----------------
+      match /profiles/{uid} {
+        allow read: if isCouple();
+        allow create, update: if isCouple() && uid == me()
+          && d().keys().hasOnly(['nickname', 'prefs', 'updatedAt'])
+          && (!('nickname' in d()) || (d().nickname is string && d().nickname.size() <= 24))
+          && (!('prefs' in d()) || (d().prefs is map && d().prefs.keys().hasOnly(['theme', 'reduceMotion', 'notif', 'system', 'lockAfter', 'chat', 'home', 'hidePreview'])))
+          && d().updatedAt == request.time;
+        allow delete: if false;
+      }
+
       // ---------------- Özel kasa ----------------
       // Sunucuda YALNIZCA şifreli veri bulunur; okuma/yazma için kasa PIN'i doğrulanmış olmalı (vaultOk).
       match /vault/{docId} {
@@ -198,24 +209,13 @@ service cloud.firestore {
         allow create: if isCouple()
           && exactKeys(['type', 'to', 'from', 'title', 'body', 'link', 'read', 'createdAt'])
           && d().from == me() && d().to == partner()
-          && d().type in ['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done']
+          && d().type in ['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done', 'love']
           && str('title', 1, 80) && str('body', 0, 200) && str('link', 0, 100)
           && d().read == false && d().createdAt == request.time;
         allow update: if isCouple() && resource.data.to == me()
           && d().diff(resource.data).affectedKeys().hasOnly(['read']) && d().read is bool;
         allow delete: if isCouple() && resource.data.to == me();
       }
-      // ---------------- Profiller ----------------
-      match /profiles/{uid} {
-        allow read: if isCouple();
-        allow create, update: if isCouple() && uid == me()
-          && d().keys().hasOnly(['nickname', 'prefs', 'updatedAt'])
-          && (!('nickname' in d()) || (d().nickname is string && d().nickname.size() <= 24))
-          && (!('prefs' in d()) || (d().prefs is map && d().prefs.keys().hasOnly(['theme', 'reduceMotion', 'notif', 'system', 'lockAfter'])))
-          && d().updatedAt == request.time;
-        allow delete: if false;
-      }
-
     }
   }
 }

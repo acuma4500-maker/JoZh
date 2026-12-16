@@ -4,7 +4,8 @@ import { ALLOWED_UIDS, START_DATE, APP_VERSION, userName, userEmoji } from '../c
 import { h, clear, fill, add } from '../utils/helpers.js';
 import { icons } from '../utils/icons.js';
 import { toast, confirmDialog, openModal, errorMessage, field } from '../utils/ui.js';
-import { lastSeenText, formatLongDate } from '../utils/dates.js';
+import { formatLongDate } from '../utils/dates.js';
+import { presenceText, dotClass, setPresenceFlags } from '../services/presence.js';
 import { LIMITS, validateText } from '../utils/validation.js';
 import { saveProfile } from '../services/firestore.js';
 import { setPrefs, logout } from '../app.js';
@@ -18,10 +19,10 @@ export default async function profile(page, { scope }) {
       const p = s.presence[u];
       const prof = s.profiles[u] || {};
       return h('article', { class: `card profile-card${u === uid ? ' is-me' : ''}` },
-        h('div', { class: 'profile-card__avatar', 'aria-hidden': 'true' }, userEmoji(u), h('span', { class: `dot ${p?.online ? 'dot--on' : 'dot--off'}` })),
+        h('div', { class: 'profile-card__avatar', 'aria-hidden': 'true' }, userEmoji(u), h('span', { class: `dot ${dotClass(p)}` })),
         h('h3', {}, userName(u), u === uid ? h('span', { class: 'pill' }, 'sen') : null),
         prof.nickname ? h('p', { class: 'profile-card__nick' }, `“${prof.nickname}”`) : null,
-        h('p', { class: 'muted small' }, p?.online ? '🟢 Çevrim içi' : `⚪ ${lastSeenText(p?.lastSeen)}`),
+        h('p', { class: 'muted small' }, p?.online ? presenceText(p) : `⚪ ${presenceText(p)}`),
         h('dl', { class: 'kv' },
           h('dt', {}, 'Kullanıcı kimliği'), h('dd', { class: 'mono' }, u),
           h('dt', {}, 'Birliktelik başlangıcı'), h('dd', {}, formatLongDate(new Date(START_DATE.year, START_DATE.month - 1, START_DATE.day)))));
@@ -57,8 +58,15 @@ export default async function profile(page, { scope }) {
     return h('label', { class: 'switch-row' }, h('span', {}, h('span', { class: 'switch-row__label' }, label), hint ? h('small', { class: 'muted' }, hint) : null), h('span', { class: 'switch' }, input, h('span', { class: 'switch__track', 'aria-hidden': 'true' })));
   };
 
-  const notifRows = [['message', '💬 Yeni mesajlar'], ['game', '🎮 Oyun davetleri'], ['memory', '📖 Yeni anılar'], ['task', '✅ Görevler']]
+  const notifRows = [['message', '💬 Yeni mesajlar'], ['love', '💗 Sevgi mesajları (özlem, öpücük, sarılma…)'], ['game', '🎮 Oyun davetleri ve kabulleri'], ['memory', '📖 Yeni anılar'], ['task', '✅ Yeni ve tamamlanan görevler'], ['watch', '🎬 Birlikte izleme daveti']]
     .map(([k, l]) => toggle(l, prefs().notif?.[k] !== false, (v) => persist({ notif: { [k]: v } })));
+  const hidePreview = toggle('Bildirimde içeriği gizle', !!prefs().hidePreview, (v) => persist({ hidePreview: v }), 'Kilit ekranında yalnızca "Bizim Kutu\'dan yeni mesajın var" yazar.');
+
+  // Çevrim içi durum
+  const myP = () => getState().presence[uid] || {};
+  const flag = (k) => async (v, input) => { try { await setPresenceFlags(uid, { [k]: v }); } catch (e) { input.checked = !v; toast(errorMessage(e), { type: 'error' }); } };
+  const dndToggle = toggle('❤️ Rahatsız etmeyin', !!myP().dnd, flag('dnd'), 'Durumun "Rahatsız etmeyin" görünür; açılır bildirimler gösterilmez (rozetler güncellenir).');
+  const hideToggle = toggle('Aktivitemi gizle', !!myP().hide, flag('hide'), 'Yalnızca çevrim içi / uzakta görünürsün; yazıyor, oyunda, izliyor bilgisi paylaşılmaz.');
   const systemToggle = toggle('Tarayıcı bildirimleri', !!prefs().system, async (v, input) => {
     if (v) {
       if (!('Notification' in window)) { input.checked = false; return toast('Bu tarayıcı bildirimleri desteklemiyor. iPhone\'da önce "Ana Ekrana Ekle" ile uygulamayı yükleyin.', { type: 'error', duration: 6000 }); }
@@ -66,7 +74,7 @@ export default async function profile(page, { scope }) {
       if (perm !== 'granted') { input.checked = false; return toast('Bildirim izni verilmedi.', { type: 'error' }); }
     }
     persist({ system: v });
-  }, 'Uygulama açıkken arka plandaki sekmede bildirim gösterir.');
+  }, 'Uygulama açıkken arka plandaki sekmede bildirim gösterir. iPhone\'da önce Safari → Paylaş → "Ana Ekrana Ekle" ile kurulum gerekir (iOS 16.4+).');
 
   // Otomatik kilit
   const lockSel = h('select', { class: 'input', onchange: (e) => persist({ lockAfter: Number(e.target.value) }) },
@@ -80,8 +88,9 @@ export default async function profile(page, { scope }) {
     h('section', { class: 'card settings' },
       h('h3', {}, 'Görünüm'), h('div', { class: 'field' }, h('span', { class: 'field__label' }, 'Tema'), themeGroup),
       toggle('Animasyonları azalt', !!prefs().reduceMotion, (v) => persist({ reduceMotion: v }), 'Cihazın "hareketi azalt" ayarına zaten uyulur.')),
-    h('section', { class: 'card settings' }, h('h3', {}, 'Bildirimler'), ...notifRows, systemToggle,
-      h('p', { class: 'muted small' }, 'Not: Tarayıcı tamamen kapalıyken gelen push bildirimleri için Firebase Cloud Messaging + sunucu tarafı gönderici (Cloud Functions, Blaze planı) gerekir; bu sürümde yoktur.')),
+    h('section', { class: 'card settings' }, h('h3', {}, 'Durumum'), dndToggle, hideToggle),
+    h('section', { class: 'card settings' }, h('h3', {}, 'Bildirimler'), ...notifRows, systemToggle, hidePreview,
+      h('p', { class: 'muted small' }, 'Not: Uygulama tamamen kapalıyken gelen (push) bildirimler henüz yok. Bunun için bir sunucu gerekir: Firebase Cloud Functions (ücretli Blaze planı) ya da hostingde PHP. Uygulama açıkken veya arka planda bir sekmede açıkken bildirimler çalışır.')),
     h('section', { class: 'card settings' }, h('h3', {}, 'Oturum güvenliği'),
       h('dl', { class: 'kv' },
         h('dt', {}, 'Giriş yöntemi'), h('dd', {}, '4 haneli PIN (Firebase sunucusunda doğrulanır, sitede yazmaz)'),

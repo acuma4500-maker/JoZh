@@ -139,7 +139,7 @@ try {
   });
 
   await step('Sohbet: mesaj silme iki tarafta da "silindi" olur; boş mesaj gönderilemez', async () => {
-    await cuma.page.locator('.msg--me .msg__bubble').last().click();
+    await cuma.page.locator('.msg--me .msg__bubble').last().click({ button: 'right' });
     await cuma.page.getByRole('button', { name: 'Herkesten sil' }).click();
     await cuma.page.getByRole('button', { name: 'Sil', exact: true }).click();
     await ilayda.page.locator('.msg--deleted', { hasText: 'Bu mesaj silindi' }).waitFor({ timeout: 10000 });

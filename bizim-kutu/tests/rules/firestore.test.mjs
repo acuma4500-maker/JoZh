@@ -122,6 +122,8 @@ test('soru-cevap: herkes yalnızca kendi cevabını yazar', async () => {
 
 test('profil: yalnızca kendi profilim ve izinli alanlar', async () => {
   await assertSucceeds(setDoc(doc(fs(A), p('profiles', A)), { nickname: 'Ayıcık', prefs: { theme: 'dark' }, updatedAt: serverTimestamp() }));
+  await assertSucceeds(setDoc(doc(fs(A), p('profiles', A)), { prefs: { theme: 'dark', chat: { wall: 'hearts', bubble: 'blue' }, home: { order: ['love'], hidden: [] }, hidePreview: true }, updatedAt: serverTimestamp() }));
+  await assertFails(setDoc(doc(fs(A), p('profiles', A)), { prefs: { pin: '1234' }, updatedAt: serverTimestamp() }));
   await assertFails(setDoc(doc(fs(A), p('profiles', B)), { nickname: 'x', updatedAt: serverTimestamp() }));
   await assertFails(setDoc(doc(fs(A), p('profiles', A)), { nickname: 'x', role: 'admin', updatedAt: serverTimestamp() }));
   await assertFails(setDoc(doc(fs(A), p('profiles', A)), { nickname: 'x'.repeat(25), updatedAt: serverTimestamp() }));

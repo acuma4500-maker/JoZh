@@ -47,8 +47,8 @@ test('ISO tarih yardımcıları', () => {
 
 test('son görülme ve göreli zaman', () => {
   const now = new Date(2026, 10, 21, 18, 0).getTime();
-  assert.equal(lastSeenText(new Date(2026, 10, 21, 14, 5).getTime(), now), 'Son görülme bugün 14:05');
-  assert.equal(lastSeenText(new Date(2026, 10, 20, 9, 30).getTime(), now), 'Son görülme dün 09:30');
+  assert.equal(lastSeenText(new Date(2026, 10, 21, 14, 5).getTime(), now), 'Son görülme bugün 14.05\'te');
+  assert.equal(lastSeenText(new Date(2026, 10, 20, 9, 30).getTime(), now), 'Son görülme dün 09.30\'da');
   assert.equal(lastSeenText(0, now), 'Henüz görülmedi');
   assert.equal(relativeTime(now - 10 * 60000, now), '10 dk önce');
 });

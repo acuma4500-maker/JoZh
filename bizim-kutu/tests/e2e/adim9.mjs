@@ -19,9 +19,11 @@ let failures = 0;
 const live = {};
 
 async function step(name, fn) {
+  // Hata ayıklama için yalnızca bazı adımlar: ONLY="PIN ile giri|Hızlı sevgi"
+  if (process.env.ONLY && !new RegExp(process.env.ONLY).test(name)) return;
   const t0 = Date.now();
   try { await fn(); results.push(`✅ ${name} (${Date.now() - t0} ms)`); }
-  catch (e) { failures++; if (SHOTS) for (const [n, pg] of Object.entries(live)) await pg.screenshot({ path: `${SHOTS}/fail-${failures}-${n}.png` }).catch(() => {}); results.push(`❌ ${name}\n     ${String(e.message).split('\n').slice(0, 4).join('\n     ')}`); }
+  catch (e) { failures++; if (SHOTS) for (const [n, pg] of Object.entries(live)) await pg.screenshot({ path: `${SHOTS}/fail-${failures}-${n}.png` }).catch(() => {}); results.push(`❌ ${name}\n     ${String(e.message).split('\n').slice(0, Number(process.env.ERRLINES || 4)).join('\n     ')}`); }
   console.log(results.at(-1));
 }
 
@@ -154,7 +156,7 @@ try {
   });
 
   await step('Sohbet: mesaj silme iki tarafta da "silindi" olur; boş mesaj gönderilemez', async () => {
-    await cuma.page.locator('.msg--me .msg__bubble').last().click();
+    await cuma.page.locator('.msg--me .msg__bubble').last().click({ button: 'right' });
     await cuma.page.getByRole('button', { name: 'Herkesten sil' }).click();
     await cuma.page.getByRole('button', { name: 'Sil', exact: true }).click();
     await ilayda.page.locator('.msg--deleted', { hasText: 'Bu mesaj silindi' }).waitFor({ timeout: 10000 });
@@ -204,6 +206,109 @@ try {
     const active = await cuma.page.locator('.tab.is-active .tab__label').allInnerTexts();
     assert.deepEqual(active, ['Ana Sayfa'], 'yalnızca Ana Sayfa seçili olmalı');
     await shot(cuma.page, 'home-layout');
+  });
+
+  const menuOn = async (page, sel, text) => {
+    await page.locator(`${sel} .msg__bubble`, { hasText: text }).last().click({ button: 'right' });
+    await page.locator('.modal-backdrop:not(.modal-backdrop--out) .action-list').waitFor({ timeout: 5000 });
+  };
+
+  await step('Sohbet 2.0: yanıtla, tepki ve düzenleme iki tarafta senkron', async () => {
+    await go(cuma.page, '#/chat'); await go(ilayda.page, '#/chat');
+    await cuma.page.locator('.composer__input').fill('Bugün film izleyelim mi?');
+    await cuma.page.click('.composer__send');
+    await ilayda.page.locator('.msg--them .msg__text', { hasText: 'Bugün film izleyelim mi?' }).waitFor({ timeout: 10000 });
+    // İlayda yanıtlıyor
+    await menuOn(ilayda.page, '.msg--them', 'Bugün film izleyelim mi?');
+    await ilayda.page.getByRole('button', { name: 'Yanıtla' }).click();
+    await ilayda.page.locator('.composer-ctx', { hasText: 'yanıtlanıyor' }).waitFor();
+    await ilayda.page.locator('.composer__input').fill('Olur 🍿');
+    await ilayda.page.click('.composer__send');
+    await cuma.page.locator('.msg--them', { hasText: 'Olur 🍿' }).locator('.msg__quote', { hasText: 'Bugün film izleyelim mi?' }).waitFor({ timeout: 10000 });
+    // İlayda tepki veriyor → Cuma görüyor
+    await menuOn(ilayda.page, '.msg--them', 'Bugün film izleyelim mi?');
+    await ilayda.page.getByRole('button', { name: '❤️ tepkisi' }).click();
+    await cuma.page.locator('.msg--me', { hasText: 'Bugün film izleyelim mi?' }).locator('.react-chip', { hasText: '❤️' }).waitFor({ timeout: 10000 });
+    // Cuma düzenliyor → İlayda "düzenlendi" görüyor
+    await menuOn(cuma.page, '.msg--me', 'Bugün film izleyelim mi?');
+    await cuma.page.getByRole('button', { name: 'Düzenle' }).click();
+    assert.equal(await cuma.page.locator('.composer__input').inputValue(), 'Bugün film izleyelim mi?');
+    await cuma.page.locator('.composer__input').fill('Bugün dizi izleyelim mi?');
+    await cuma.page.click('.composer__send');
+    await ilayda.page.locator('.msg--them', { hasText: 'Bugün dizi izleyelim mi?' }).locator('.msg__edited').waitFor({ timeout: 10000 });
+    assert.equal(await cuma.page.locator('.composer__input').inputValue(), '', 'düzenleme sonrası yazı alanı boş');
+  });
+
+  await step('Sohbet 2.0: sabitle, ara, favori, benden sil, taslak', async () => {
+    await menuOn(cuma.page, '.msg--me', 'Bugün dizi izleyelim mi?');
+    await cuma.page.getByRole('button', { name: 'Sabitle' }).click();
+    await ilayda.page.locator('.pinbar:not([hidden])', { hasText: 'Bugün dizi izleyelim mi?' }).waitFor({ timeout: 10000 });
+    // arama
+    await ilayda.page.getByRole('button', { name: 'Sohbette ara' }).click();
+    await ilayda.page.getByLabel('Aranacak kelime').fill('dizi');
+    await ilayda.page.locator('.search-hit mark', { hasText: 'dizi' }).first().waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.search-hit').first().click();
+    await ilayda.page.locator('.msg--flash').waitFor({ timeout: 5000 });
+    // favori (yalnızca bende)
+    await menuOn(ilayda.page, '.msg--them', 'Bugün dizi izleyelim mi?');
+    await ilayda.page.getByRole('button', { name: 'Favorilere ekle' }).click();
+    await ilayda.page.locator('.msg--them', { hasText: 'Bugün dizi izleyelim mi?' }).locator('.msg__fav').waitFor({ timeout: 8000 });
+    assert.equal(await cuma.page.locator('.msg__fav').count(), 0, 'favori karşı tarafta görünmez');
+    // benden sil: yalnızca İlayda'dan kalkar
+    await menuOn(ilayda.page, '.msg--me', 'Olur 🍿');
+    await ilayda.page.getByRole('button', { name: 'Benden sil' }).click();
+    await ilayda.page.getByRole('button', { name: 'Benden sil', exact: true }).last().click();
+    await ilayda.page.locator('.msg--me .msg__text', { hasText: 'Olur 🍿' }).waitFor({ state: 'detached', timeout: 8000 });
+    await cuma.page.locator('.msg--them .msg__text', { hasText: 'Olur 🍿' }).waitFor({ timeout: 3000 });
+    // taslak: sayfadan çıkıp dönünce yazı yerinde
+    await ilayda.page.locator('.composer__input').fill('yarım kalan taslak');
+    await go(ilayda.page, '#/home'); await ilayda.page.locator('.home-grid').waitFor();
+    await go(ilayda.page, '#/chat');
+    await ilayda.page.waitForFunction(() => document.querySelector('.composer__input')?.value === 'yarım kalan taslak', null, { timeout: 5000 });
+    await ilayda.page.locator('.composer__input').fill('');
+    // sabitlemeyi kaldır
+    await cuma.page.getByRole('button', { name: 'Sabitlemeyi kaldır' }).click();
+    await ilayda.page.locator('.pinbar').waitFor({ state: 'hidden', timeout: 8000 });
+  });
+
+  await step('Hızlı sevgi: buton → karşı tarafta animasyon; bekleme süresi; geçmiş', async () => {
+    await go(cuma.page, '#/home'); await go(ilayda.page, '#/home');
+    await cuma.page.locator('.love-btn', { hasText: 'Seni özledim' }).click();
+    await ilayda.page.locator('.love-overlay .love-card__text', { hasText: 'Seni özledim' }).waitFor({ timeout: 10000 });
+    await ilayda.page.getByRole('button', { name: 'Teşekkürler ❤️' }).click();
+    await ilayda.page.locator('.love-overlay').waitFor({ state: 'detached', timeout: 5000 });
+    await cuma.page.waitForTimeout(1300);
+    await cuma.page.locator('.love-btn', { hasText: 'Aklımdasın' }).click();
+    await cuma.page.locator('.toast', { hasText: 'Biraz bekle' }).waitFor({ timeout: 5000 });
+    await ilayda.page.getByRole('button', { name: '🕒 Geçmiş' }).click();
+    await ilayda.page.locator('.love-history__item', { hasText: 'Seni özledim' }).waitFor({ timeout: 8000 });
+    await ilayda.page.keyboard.press('Escape');
+  });
+
+  await step('Ana sayfa: yıl/ay/gün sayacı; kartları gizle ve sırala (kişiye özel)', async () => {
+    await cuma.page.locator('.ymd').waitFor();
+    await cuma.page.locator('.hero__note', { hasText: '00.00' }).waitFor();
+    await cuma.page.getByRole('button', { name: '✏️ Ana sayfayı düzenle' }).click();
+    await cuma.page.locator('.card-editor__row', { hasText: 'Günlük sevgi mesajı' }).locator('input').uncheck();
+    await cuma.page.getByRole('button', { name: 'Kaydet' }).click();
+    await cuma.page.locator('[data-card="dailyLove"]').waitFor({ state: 'detached', timeout: 5000 });
+    assert.ok(await ilayda.page.locator('[data-card="dailyLove"]').count() === 1, 'İlayda\'nın ana sayfası değişmez');
+    await cuma.page.getByRole('button', { name: '✏️ Ana sayfayı düzenle' }).click();
+    await cuma.page.getByRole('button', { name: 'Sıfırla' }).click();
+    await cuma.page.getByRole('button', { name: 'Sıfırla' }).last().click();
+    await cuma.page.getByRole('button', { name: 'Kaydet' }).click();
+    await cuma.page.locator('[data-card="dailyLove"]').waitFor({ timeout: 5000 });
+  });
+
+  await step('Çevrim içi: rahatsız etmeyin ve oyun aktivitesi karşı tarafta görünür', async () => {
+    await go(ilayda.page, '#/profile');
+    const dnd = ilayda.page.locator('.switch-row', { hasText: 'Rahatsız etmeyin' });
+    await dnd.locator('.switch').click();
+    await ilayda.page.waitForFunction(() => [...document.querySelectorAll('.switch-row')].find((r) => r.textContent.includes('Rahatsız etmeyin'))?.querySelector('input').checked === true);
+    await cuma.page.locator('.presence-card', { hasText: 'İlayda' }).locator('small', { hasText: 'Rahatsız etmeyin' }).waitFor({ timeout: 10000 });
+    await dnd.locator('.switch').click();
+    await cuma.page.locator('.presence-card', { hasText: 'İlayda' }).locator('small', { hasText: 'Çevrim içi' }).waitFor({ timeout: 10000 });
+    await go(ilayda.page, '#/home');
   });
 
   await step('9. Anı defteri: ekleme (Cuma) → İlayda görür → düzenleme (İlayda) → Cuma görür', async () => {
@@ -294,7 +399,7 @@ try {
     await ilayda.page.locator('.task .card__title', { hasText: 'Sinema bileti al' }).waitFor({ timeout: 10000 });
     await ilayda.page.locator('.task', { hasText: 'Sinema bileti al' }).locator('.pill', { hasText: 'Yüksek' }).waitFor();
     await go(ilayda.page, '#/home');
-    await ilayda.page.locator('.home-card', { hasText: 'Yaklaşan görev' }).locator('.home-card__text', { hasText: 'Sinema bileti al' }).waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.home-card', { hasText: 'Yaklaşan yapılacaklar' }).locator('.home-card__text', { hasText: 'Sinema bileti al' }).waitFor({ timeout: 10000 });
     // tamamla → geri al
     await cuma.page.locator('.task', { hasText: 'Sinema bileti al' }).locator('.task-check').click();
     await cuma.page.getByRole('tab', { name: /Tamamlananlar/ }).click();

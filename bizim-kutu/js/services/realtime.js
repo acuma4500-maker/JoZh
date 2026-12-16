@@ -2,7 +2,7 @@
 import { rtdb } from '../firebase-config.js';
 import {
   ref, push, set, update, onValue, onChildAdded, onChildChanged, onChildRemoved, get,
-  rtdbQuery, orderByKey, orderByChild, startAt, limitToLast, endBefore, rtdbServerTimestamp, onDisconnect
+  rtdbQuery, orderByKey, orderByChild, startAt, limitToLast, limitToFirst, endBefore, rtdbServerTimestamp, onDisconnect
 } from '../vendor/firebase.js';
 import { LIMITS, cleanText } from '../utils/validation.js';
 
@@ -74,26 +74,81 @@ export async function messageExists(id) {
  * Mesaj gönderir. Anahtar hemen döner; `done` sunucu onayında çözülür.
  * Gönderilene kadar mesaj cihazdaki giden kutusunda durur; başarısız olursa orada "gönderilemedi" olarak kalır.
  */
-export function sendMessage(uid, text) {
+export function sendMessage(uid, text, replyTo = null) {
   const clean = cleanText(text, LIMITS.message);
   if (!clean) throw new Error('Boş mesaj gönderilemez.');
   const r = push(messagesRef());
-  outboxPut(uid, { id: r.key, text: clean, at: Date.now() });
-  const done = set(r, { uid, text: clean, ts: rtdbServerTimestamp() })
+  const reply = replyTo ? quoteOf(replyTo) : null;
+  outboxPut(uid, { id: r.key, text: clean, at: Date.now(), ...(reply ? { replyTo: reply } : {}) });
+  const data = { uid, text: clean, ts: rtdbServerTimestamp() };
+  if (reply) data.replyTo = reply;
+  const done = set(r, data)
     .then(() => { outboxRemove(uid, r.key); })
-    .catch((e) => { outboxPut(uid, { id: r.key, text: clean, at: Date.now(), failed: true }); throw e; });
-  return { id: r.key, text: clean, done };
+    .catch((e) => { outboxPut(uid, { id: r.key, text: clean, at: Date.now(), failed: true, ...(reply ? { replyTo: reply } : {}) }); throw e; });
+  return { id: r.key, text: clean, replyTo: reply, done };
 }
+
+/** Yanıtlanan mesajın kısa alıntısı (mesajın kendisi değişse de alıntı sabit kalır). */
+export const quoteOf = (m) => ({ id: String(m.id).slice(0, 40), uid: m.uid, text: String(m.text || '').slice(0, 140) });
 
 /** Gönderilemeyen mesajı yeniden gönderir (yeni anahtarla; eskisi giden kutusundan kalkar). */
 export function resendMessage(uid, item) {
   outboxRemove(uid, item.id);
-  return sendMessage(uid, item.text);
+  return sendMessage(uid, item.text, item.replyTo || null);
 }
 
-/** Mesajı herkes için siler (yalnızca gönderen; kurallar da bunu zorlar). */
+/** Mesajı herkes için siler (yalnızca gönderen; kurallar da bunu zorlar). Tepkiler de kalkar. */
 export function deleteMessage(id) {
-  return update(ref(rtdb, `chat/messages/${id}`), { text: '', deleted: true });
+  return update(ref(rtdb, `chat/messages/${id}`), { text: '', deleted: true, reactions: null, editedAt: null });
+}
+
+/** Kendi mesajını düzenler ("Düzenlendi" ibaresi için sunucu zamanı yazılır). */
+export function editMessage(id, text) {
+  const clean = cleanText(text, LIMITS.message);
+  if (!clean) throw new Error('Boş mesaj kaydedilemez.');
+  return update(ref(rtdb, `chat/messages/${id}`), { text: clean, editedAt: rtdbServerTimestamp() });
+}
+
+/** Mesaja emoji tepkisi (kişi başına bir tepki; null kaldırır). */
+export function reactMessage(id, uid, emoji) {
+  return set(ref(rtdb, `chat/messages/${id}/reactions/${uid}`), emoji || null);
+}
+
+// --- Sabitlenen mesaj (ortak) ---
+export function pinMessage(uid, m) {
+  return set(ref(rtdb, 'chat/pinned'), m ? { id: m.id, by: uid, at: rtdbServerTimestamp() } : null);
+}
+export function subscribePinned(cb) {
+  return onValue(ref(rtdb, 'chat/pinned'), (s) => cb(s.val()), () => cb(null));
+}
+
+// --- Kişiye özel: favoriler ve "benden sil" (yalnızca sahibi okuyabilir) ---
+export function subscribeMine(uid, cb) {
+  return onValue(ref(rtdb, `chatMe/${uid}`), (s) => { const v = s.val() || {}; cb({ favorites: v.favorites || {}, hidden: v.hidden || {} }); }, () => cb({ favorites: {}, hidden: {} }));
+}
+export const setFavorite = (uid, id, on) => set(ref(rtdb, `chatMe/${uid}/favorites/${id}`), on ? rtdbServerTimestamp() : null);
+export const hideForMe = (uid, id) => set(ref(rtdb, `chatMe/${uid}/hidden/${id}`), true);
+
+/** Tek mesaj. */
+export async function getMessage(id) {
+  const s = await get(ref(rtdb, `chat/messages/${id}`));
+  return s.exists() ? toMsg(s) : null;
+}
+
+/** Belirli bir andan bugüne kadarki mesajlar (tarihe git / arama sonucuna git). */
+export async function loadSince(ts, max = 2000) {
+  const snap = await get(rtdbQuery(messagesRef(), orderByChild('ts'), startAt(ts), limitToFirst(max)));
+  const out = [];
+  snap.forEach((c) => { out.push(toMsg(c)); });
+  return { list: out, capped: out.length >= max };
+}
+
+/** Arama için tüm mesajlar (son 5000). */
+export async function loadAllMessages(max = 5000) {
+  const snap = await get(rtdbQuery(messagesRef(), orderByKey(), limitToLast(max)));
+  const out = [];
+  snap.forEach((c) => { out.push(toMsg(c)); });
+  return out;
 }
 
 // --- Yazıyor göstergesi ---

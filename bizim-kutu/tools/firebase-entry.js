@@ -11,7 +11,7 @@ export {
 } from 'firebase/firestore';
 export {
   getDatabase, ref, child, push, set, update, remove, onValue, onChildAdded, onChildChanged,
-  onChildRemoved, off, get, query as rtdbQuery, orderByKey, orderByChild, limitToLast, endBefore,
+  onChildRemoved, off, get, query as rtdbQuery, orderByKey, orderByChild, limitToLast, limitToFirst, endBefore, endAt,
   equalTo, startAt, serverTimestamp as rtdbServerTimestamp, onDisconnect, runTransaction as rtdbTransaction,
   goOffline, goOnline, connectDatabaseEmulator
 } from 'firebase/database';

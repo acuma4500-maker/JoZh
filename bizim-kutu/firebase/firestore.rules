@@ -173,7 +173,7 @@ service cloud.firestore {
         allow create, update: if isCouple() && uid == me()
           && d().keys().hasOnly(['nickname', 'prefs', 'updatedAt'])
           && (!('nickname' in d()) || (d().nickname is string && d().nickname.size() <= 24))
-          && (!('prefs' in d()) || (d().prefs is map && d().prefs.keys().hasOnly(['theme', 'reduceMotion', 'notif', 'system', 'lockAfter'])))
+          && (!('prefs' in d()) || (d().prefs is map && d().prefs.keys().hasOnly(['theme', 'reduceMotion', 'notif', 'system', 'lockAfter', 'chat', 'home', 'hidePreview'])))
           && d().updatedAt == request.time;
         allow delete: if false;
       }
@@ -209,7 +209,7 @@ service cloud.firestore {
         allow create: if isCouple()
           && exactKeys(['type', 'to', 'from', 'title', 'body', 'link', 'read', 'createdAt'])
           && d().from == me() && d().to == partner()
-          && d().type in ['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done']
+          && d().type in ['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done', 'love']
           && str('title', 1, 80) && str('body', 0, 200) && str('link', 0, 100)
           && d().read == false && d().createdAt == request.time;
         allow update: if isCouple() && resource.data.to == me()

@@ -198,3 +198,68 @@ test('istatistik: herkes yalnızca kendi süresini artırabilir', async () => {
   await assertFails(get(ref(db(X), 'stats')), 'yanlış PIN\'li cihaz okuyamaz');
   await assertFails(set(ref(db(X), `stats/time/${A}/chat`), 200));
 });
+
+test('sohbet 2.0: düzenleme (düzenlendi zamanı zorunlu), yanıt, tepki', async () => {
+  await set(ref(db(A), 'chat/messages/m1'), { uid: A, text: 'merhaba', ts: serverTimestamp() });
+  // düzenleme: yalnızca sahibi ve editedAt = sunucu zamanı ile
+  await assertFails(update(ref(db(A), 'chat/messages/m1'), { text: 'sessizce değişti' }));
+  await assertFails(update(ref(db(B), 'chat/messages/m1'), { text: 'başkası', editedAt: serverTimestamp() }));
+  await assertSucceeds(update(ref(db(A), 'chat/messages/m1'), { text: 'merhaba aşkım', editedAt: serverTimestamp() }));
+  // yanıt alıntısı oluşturulurken eklenir, sonradan değiştirilemez
+  await assertSucceeds(set(ref(db(B), 'chat/messages/m2'), { uid: B, text: 'selam', ts: serverTimestamp(), replyTo: { id: 'm1', uid: A, text: 'merhaba aşkım' } }));
+  await assertFails(update(ref(db(B), 'chat/messages/m2/replyTo'), { text: 'uydurma alıntı' }));
+  await assertFails(set(ref(db(B), 'chat/messages/m3'), { uid: B, text: 'x', ts: serverTimestamp(), replyTo: { id: 'm1', uid: 'baskasi', text: 'x' } }));
+  // tepki: herkes yalnızca kendi tepkisini yazar
+  await assertSucceeds(set(ref(db(B), `chat/messages/m1/reactions/${B}`), '❤️'));
+  await assertFails(set(ref(db(B), `chat/messages/m1/reactions/${A}`), '😂'));
+  await assertFails(set(ref(db(A), `chat/messages/m1/reactions/${B}`), '😂'), 'mesaj sahibi bile karşı tarafın tepkisini yazamaz');
+  await assertFails(set(ref(db(B), `chat/messages/yok/reactions/${B}`), '❤️'), 'olmayan mesaja tepki yok');
+  await assertFails(set(ref(db(X), `chat/messages/m1/reactions/${X}`), '❤️'));
+  await assertSucceeds(set(ref(db(B), `chat/messages/m1/reactions/${B}`), null));
+  // silinen mesaj düzenlenemez, tepki alamaz
+  await assertSucceeds(update(ref(db(A), 'chat/messages/m1'), { text: '', deleted: true, reactions: null, editedAt: null }));
+  await assertFails(update(ref(db(A), 'chat/messages/m1'), { text: 'geri geldi', editedAt: serverTimestamp() }));
+  await assertFails(set(ref(db(B), `chat/messages/m1/reactions/${B}`), '❤️'));
+});
+
+test('sohbet 2.0: sabitleme ortak, favoriler ve "benden sil" kişiye özel ve gizli', async () => {
+  await set(ref(db(A), 'chat/messages/m1'), { uid: A, text: 'merhaba', ts: serverTimestamp() });
+  await assertSucceeds(set(ref(db(B), 'chat/pinned'), { id: 'm1', by: B, at: serverTimestamp() }));
+  await assertFails(set(ref(db(B), 'chat/pinned'), { id: 'm1', by: A, at: serverTimestamp() }));
+  await assertFails(set(ref(db(B), 'chat/pinned'), { id: 'yok', by: B, at: serverTimestamp() }));
+  await assertFails(set(ref(db(X), 'chat/pinned'), null));
+  await assertSucceeds(set(ref(db(A), 'chat/pinned'), null));
+  await assertSucceeds(set(ref(db(A), `chatMe/${A}/favorites/m1`), serverTimestamp()));
+  await assertSucceeds(set(ref(db(A), `chatMe/${A}/hidden/m1`), true));
+  await assertFails(set(ref(db(A), `chatMe/${B}/hidden/m1`), true));
+  await assertFails(get(ref(db(B), `chatMe/${A}`)), 'partner favorilerimi göremez');
+  await assertSucceeds(get(ref(db(A), `chatMe/${A}`)));
+  await assertFails(set(ref(db(A), `chatMe/${A}/favorites/yok`), serverTimestamp()));
+});
+
+test('çevrim içi: bağlantı durumu, rahatsız etmeyin, aktiviteyi gizle', async () => {
+  await assertSucceeds(set(ref(db(A), `presence/${A}/connections/c1`), { state: 'active', act: 'game', at: serverTimestamp() }));
+  await assertSucceeds(set(ref(db(A), `presence/${A}/connections/c2`), true));
+  await assertSucceeds(set(ref(db(A), `presence/${A}/connections/c4`), { state: 'away', act: '', at: serverTimestamp() }));
+  await assertFails(set(ref(db(A), `presence/${A}/connections/c3`), { state: 'uyuyor', at: serverTimestamp() }));
+  await assertFails(set(ref(db(A), `presence/${A}/connections/c3`), { state: 'away', act: '<script>', at: serverTimestamp() }));
+  await assertSucceeds(update(ref(db(A), `presence/${A}`), { dnd: true, hide: true }));
+  await assertFails(update(ref(db(B), `presence/${A}`), { dnd: null }));
+});
+
+test('hızlı sevgi: 10 sn bekleme kuralla zorunlu, gönderen sahte olamaz, geçmiş değiştirilemez', async () => {
+  const love = (who, id) => update(ref(db(who), 'love'), { [`events/${id}`]: { from: who, emoji: '❤️', text: 'Seni seviyorum', at: serverTimestamp() }, [`last/${who}`]: serverTimestamp() });
+  await assertSucceeds(love(A, 'e1'));
+  await assertFails(love(A, 'e2'), 'hemen ikinci gönderim reddedilir');
+  await assertSucceeds(love(B, 'e3'), 'karşı tarafın süresi ayrı');
+  await assertFails(set(ref(db(A), 'love/events/e4'), { from: A, emoji: '❤️', text: 'x', at: serverTimestamp() }), 'bekleme kaydı olmadan gönderilemez');
+  await assertFails(update(ref(db(A), 'love'), { 'events/e5': { from: B, emoji: '❤️', text: 'sahte', at: serverTimestamp() }, [`last/${A}`]: serverTimestamp() }));
+  await assertFails(set(ref(db(A), 'love/events/e1'), null), 'geçmiş silinemez');
+  await seed(`love/last/${A}`, Date.now() - 11000);
+  await assertSucceeds(love(A, 'e6'));
+  await assertSucceeds(set(ref(db(A), `love/custom/${A}/c1`), { emoji: '🌹', text: 'Gülüm' }));
+  await assertFails(set(ref(db(A), `love/custom/${B}/c1`), { emoji: '🌹', text: 'Gülüm' }));
+  await assertSucceeds(set(ref(db(B), `love/seen/${B}`), Date.now()));
+  await assertFails(set(ref(db(B), `love/seen/${B}`), 5));
+  await assertFails(get(ref(db(X), 'love/events')));
+});

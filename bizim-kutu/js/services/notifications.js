@@ -8,13 +8,16 @@ import { cleanText, LIMITS } from '../utils/validation.js';
 import { toast } from '../utils/ui.js';
 import { on } from '../features.js';
 
-const PREF_OF = { message: 'message', game_invite: 'game', game_accept: 'game', memory: 'memory', task: 'task', task_done: 'task' };
-export const NOTIF_EMOJI = { message: '💬', game_invite: '🎮', game_accept: '🎉', memory: '📖', task: '📝', task_done: '✅' };
+const PREF_OF = { message: 'message', game_invite: 'game', game_accept: 'game', memory: 'memory', task: 'task', task_done: 'task', love: 'love', watch: 'watch' };
+export const NOTIF_EMOJI = { message: '💬', game_invite: '🎮', game_accept: '🎉', memory: '📖', task: '📝', task_done: '✅', love: '💗' };
 
 export function allowed(type) {
   const p = getState().prefs?.notif || {};
-  return p[PREF_OF[type]] !== false;
+  return p[PREF_OF[type] || type] !== false;
 }
+
+/** Rahatsız etmeyin açıkken ekranda açılır bildirim gösterilmez (rozetler ve bildirim listesi güncellenir). */
+export const quiet = () => !!getState().presence?.[getState().uid]?.dnd;
 
 /** Bildirim belgesi kimliği: aynı olay (ör. aynı görevin tamamlanması) için tek bildirim. */
 export const notifId = (type, key) => `${type}_${String(key)}`.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 120);
@@ -120,10 +123,13 @@ export async function clearNotifications() {
 export const deleteNotification = (id) => deleteDoc(docRef('notifications', id));
 
 /** Sekme arka plandayken tarayıcı bildirimi (izin verildiyse). Push altyapısı gerektirmez. */
-export function systemNotify(title, body, link) {
+export function systemNotify(title, body, link, kind = '') {
   try {
-    if (!getState().prefs.system || !('Notification' in window) || Notification.permission !== 'granted') return;
-    if (document.visibilityState === 'visible') return;
+    const s = getState();
+    if (!s.prefs.system || !('Notification' in window) || Notification.permission !== 'granted') return;
+    if (document.visibilityState === 'visible' || quiet()) return;
+    // İçeriği gizle: kilit ekranında yalnızca genel bir metin görünür
+    if (s.prefs.hidePreview) { title = 'Bizim Kutu'; body = kind === 'message' ? 'Bizim Kutu\'dan yeni mesajın var 💌' : 'Bizim Kutu\'dan yeni bir bildirimin var'; }
     const n = new Notification(title, { body, icon: 'assets/icons/icon-192.png', tag: link || 'bizim-kutu', badge: 'assets/icons/icon-192.png' });
     n.onclick = () => { window.focus(); if (link) location.hash = link; n.close(); };
   } catch {}
@@ -131,6 +137,6 @@ export function systemNotify(title, body, link) {
 
 export function announce(n) {
   const emoji = NOTIF_EMOJI[n.type] || '🔔';
-  toast(`${emoji} ${n.title}`, { duration: 4500, action: n.link ? { label: 'Aç', onClick: () => { location.hash = n.link; } } : undefined });
-  systemNotify(n.title, n.body, n.link);
+  if (!quiet()) toast(`${emoji} ${n.title}`, { duration: 4500, action: n.link ? { label: 'Aç', onClick: () => { location.hash = n.link; } } : undefined });
+  systemNotify(n.title, n.body, n.link, n.type);
 }

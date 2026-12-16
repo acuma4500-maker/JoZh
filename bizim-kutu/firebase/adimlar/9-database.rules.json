@@ -8,11 +8,29 @@
         ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && (auth != null && root.child('pinTry').child(auth.uid).child('person').val() === $uid && ($uid === 'pt0Kmbc9rqdJekFyvA1wLItUnxw1' || $uid === 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1'))",
         "connections": {
           "$cid": {
-            ".validate": "newData.isBoolean()"
+            ".validate": "newData.isBoolean() || newData.hasChildren(['state', 'at'])",
+            "state": {
+              ".validate": "newData.val() === 'active' || newData.val() === 'away'"
+            },
+            "act": {
+              ".validate": "newData.isString() && (newData.val() === '' || newData.val().matches(/^(chat|game|youtube|movie)$/))"
+            },
+            "at": {
+              ".validate": "newData.val() === now"
+            },
+            "$other": {
+              ".validate": false
+            }
           }
         },
         "lastSeen": {
           ".validate": "newData.isNumber() && newData.val() <= now + 60000"
+        },
+        "dnd": {
+          ".validate": "newData.val() === true"
+        },
+        "hide": {
+          ".validate": "newData.val() === true"
         },
         "$other": {
           ".validate": false
@@ -43,18 +61,42 @@
         ],
         "$mid": {
           ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && ((!data.exists() && newData.child('uid').val() === root.child('pinTry').child(auth.uid).child('person').val()) || (data.exists() && newData.exists() && data.child('uid').val() === root.child('pinTry').child(auth.uid).child('person').val()))",
-          ".validate": "newData.hasChildren(['uid', 'text', 'ts'])",
+          ".validate": "newData.hasChildren(['uid', 'text', 'ts']) && (data.child('deleted').val() !== true || (newData.child('deleted').val() === true && newData.child('text').val() === ''))",
           "uid": {
             ".validate": "newData.val() === root.child('pinTry').child(auth.uid).child('person').val() && (!data.exists() || data.val() === newData.val())"
           },
           "text": {
-            ".validate": "newData.isString() && newData.val().length <= 2000 && (newData.val().length > 0 || newData.parent().child('deleted').val() === true)"
+            ".validate": "newData.isString() && newData.val().length <= 2000 && (newData.val().length > 0 || newData.parent().child('deleted').val() === true) && (!data.exists() || data.val() === newData.val() || newData.parent().child('deleted').val() === true || (newData.parent().child('editedAt').val() === now && data.parent().child('deleted').val() !== true))"
           },
           "ts": {
             ".validate": "(!data.exists() && newData.val() === now) || (data.exists() && newData.val() === data.val())"
           },
           "deleted": {
             ".validate": "newData.val() === true"
+          },
+          "editedAt": {
+            ".validate": "newData.isNumber() && (newData.val() === now || newData.val() === data.val())"
+          },
+          "replyTo": {
+            ".validate": "newData.hasChildren(['id', 'uid', 'text'])",
+            "id": {
+              ".validate": "newData.isString() && newData.val().length <= 40 && (!data.exists() || data.val() === newData.val())"
+            },
+            "uid": {
+              ".validate": "(newData.val() === 'pt0Kmbc9rqdJekFyvA1wLItUnxw1' || newData.val() === 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1') && (!data.exists() || data.val() === newData.val())"
+            },
+            "text": {
+              ".validate": "newData.isString() && newData.val().length <= 140 && (!data.exists() || data.val() === newData.val())"
+            },
+            "$other": {
+              ".validate": false
+            }
+          },
+          "reactions": {
+            "$p": {
+              ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val() && root.child('chat').child('messages').child($mid).child('ts').exists() && root.child('chat').child('messages').child($mid).child('deleted').val() !== true",
+              ".validate": "$p === root.child('pinTry').child(auth.uid).child('person').val() && newData.isString() && newData.val().length >= 1 && newData.val().length <= 16"
+            }
           },
           "$other": {
             ".validate": false
@@ -73,6 +115,22 @@
           "$other": {
             ".validate": false
           }
+        }
+      },
+      "pinned": {
+        ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
+        ".validate": "newData.hasChildren(['id', 'by', 'at']) && root.child('chat').child('messages').child(newData.child('id').val()).child('ts').exists()",
+        "id": {
+          ".validate": "newData.isString() && newData.val().length <= 40"
+        },
+        "by": {
+          ".validate": "newData.val() === root.child('pinTry').child(auth.uid).child('person').val()"
+        },
+        "at": {
+          ".validate": "newData.val() === now"
+        },
+        "$other": {
+          ".validate": false
         }
       }
     },
@@ -332,6 +390,81 @@
           "$day": {
             ".validate": "$day.matches(/^[0-9]{4}-[0-9]{2}-[0-9]{2}$/) && newData.isNumber() && newData.val() >= (data.exists() ? data.val() : 0) && newData.val() <= (data.exists() ? data.val() : 0) + 3600"
           }
+        }
+      }
+    },
+    "chatMe": {
+      "$p": {
+        ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val()",
+        ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val()",
+        "favorites": {
+          "$mid": {
+            ".validate": "newData.isNumber() && newData.val() === now && root.child('chat').child('messages').child($mid).exists()"
+          }
+        },
+        "hidden": {
+          "$mid": {
+            ".validate": "newData.val() === true"
+          }
+        },
+        "$other": {
+          ".validate": false
+        }
+      }
+    },
+    "love": {
+      ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
+      "events": {
+        ".indexOn": [
+          "at"
+        ],
+        "$id": {
+          ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && !data.exists()",
+          ".validate": "newData.hasChildren(['from', 'emoji', 'text', 'at']) && newData.parent().parent().child('last').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === now",
+          "from": {
+            ".validate": "newData.val() === root.child('pinTry').child(auth.uid).child('person').val()"
+          },
+          "emoji": {
+            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 16"
+          },
+          "text": {
+            ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 60"
+          },
+          "at": {
+            ".validate": "newData.val() === now"
+          },
+          "$other": {
+            ".validate": false
+          }
+        }
+      },
+      "last": {
+        "$p": {
+          ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val()",
+          ".validate": "newData.val() === now && (!data.exists() || now - data.val() >= 10000)"
+        }
+      },
+      "custom": {
+        "$p": {
+          ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val()",
+          "$id": {
+            ".validate": "newData.hasChildren(['emoji', 'text'])",
+            "emoji": {
+              ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 16"
+            },
+            "text": {
+              ".validate": "newData.isString() && newData.val().length >= 1 && newData.val().length <= 60"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      },
+      "seen": {
+        "$p": {
+          ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val()",
+          ".validate": "newData.isNumber() && newData.val() <= now + 60000 && (!data.exists() || newData.val() >= data.val())"
         }
       }
     }

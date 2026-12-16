@@ -101,13 +101,89 @@ export function relativeTime(ts, now = Date.now()) {
   return formatLongDate(new Date(ms));
 }
 
-export function lastSeenText(ts, now = Date.now()) {
+/** "14.30" gibi saatten sonra gelen bulunma eki: 14.30'da, 22.15'te, 09.40'ta, 18.00'de. */
+export function timeSuffix(hour, minute) {
+  const UNIT = ['da', 'de', 'de', 'te', 'te', 'te', 'da', 'de', 'de', 'da']; // sıfır, bir, iki, üç, dört, beş, altı, yedi, sekiz, dokuz
+  const TENS = { 1: 'da', 2: 'de', 3: 'da', 4: 'ta', 5: 'de' };              // on, yirmi, otuz, kırk, elli
+  const n = minute || hour;
+  if (n % 10) return UNIT[n % 10];
+  if (n === 0) return 'da';
+  return TENS[Math.floor(n / 10)];
+}
+const clock = (d) => `${pad2(d.getHours())}.${pad2(d.getMinutes())}'${timeSuffix(d.getHours(), d.getMinutes())}`;
+
+/** Son görülme: "Az önce", "5 dakika önce", "1 saat önce", "Bugün 14.30'da", "Dün 22.15'te", "3 Aralık 09.40'ta". */
+export function seenAgo(ts, now = Date.now()) {
   const ms = toMillis(ts);
-  if (!ms) return 'Henüz görülmedi';
+  if (!ms) return '';
+  const diff = Math.max(0, now - ms);
+  if (diff < 60000) return 'Az önce';
+  if (diff < 3600000) return `${Math.floor(diff / 60000)} dakika önce`;
+  if (diff < 3 * 3600000) return `${Math.floor(diff / 3600000)} saat önce`;
+  const d = new Date(ms);
   const label = dayLabel(ms, new Date(now));
-  if (label === 'Bugün') return `Son görülme bugün ${formatTime(ms)}`;
-  if (label === 'Dün') return `Son görülme dün ${formatTime(ms)}`;
-  return `Son görülme ${label} ${formatTime(ms)}`;
+  if (label === 'Bugün' || label === 'Dün') return `${label} ${clock(d)}`;
+  return `${d.getDate()} ${MONTHS[d.getMonth()]} ${clock(d)}`;
+}
+
+export function lastSeenText(ts, now = Date.now()) {
+  const t = seenAgo(ts, now);
+  if (!t) return 'Henüz görülmedi';
+  return `Son görülme ${t.charAt(0).toLocaleLowerCase('tr-TR')}${t.slice(1)}`;
+}
+
+/**
+ * Takvime göre doğru birliktelik süresi: yıl, ay (gerçek ay uzunlukları), gün, saat, dakika, saniye.
+ * Başlangıç saati bilinmediği için başlangıç gününün 00:00'ı (cihazın yerel saati) kabul edilir.
+ */
+export function relationDuration(now = new Date(), start = START_DATE) {
+  const s = new Date(start.year, start.month - 1, start.day, 0, 0, 0, 0);
+  if (now < s) {
+    let ms = s - now;
+    const days = Math.floor(ms / DAY); ms -= days * DAY;
+    return { future: true, years: 0, months: 0, days, hours: Math.floor(ms / 3600000), minutes: Math.floor((ms % 3600000) / 60000), seconds: Math.floor((ms % 60000) / 1000), totalDays: 0 };
+  }
+  // Tamamlanan takvim ayları; ay günü yoksa (31 → Şubat) ayın son günü esas alınır
+  let total = (now.getFullYear() - start.year) * 12 + (now.getMonth() + 1 - start.month);
+  const anchorOf = (k) => {
+    const y = start.year + Math.floor((start.month - 1 + k) / 12), m = (start.month - 1 + k) % 12;
+    return dayNumber(y, m + 1, Math.min(start.day, new Date(y, m + 1, 0).getDate()));
+  };
+  const todayN = dayNumber(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  if (anchorOf(total) > todayN) total -= 1;
+  const years = Math.floor(total / 12), months = total % 12;
+  const days = todayN - anchorOf(total);
+  const midnight = new Date(now.getFullYear(), now.getMonth(), now.getDate());
+  const ms = now - midnight;
+  return {
+    future: false, years, months, days,
+    hours: Math.floor(ms / 3600000), minutes: Math.floor((ms % 3600000) / 60000), seconds: Math.floor((ms % 60000) / 1000),
+    totalDays: dayNumber(now.getFullYear(), now.getMonth() + 1, now.getDate()) - dayNumber(start.year, start.month, start.day),
+  };
+}
+
+/** Sıradaki yıl dönümü (yıl dönümü günü bugünse bugünü verir). */
+export function nextAnniversary(now = new Date(), start = START_DATE) {
+  const today = dayNumber(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  let y = Math.max(now.getFullYear(), start.year + 1);
+  // 29 Şubat başlangıçlarında artık olmayan yıllarda 28 Şubat kullanılır
+  const dateOf = (yy) => { const last = new Date(yy, start.month, 0).getDate(); return new Date(yy, start.month - 1, Math.min(start.day, last)); };
+  let d = dateOf(y);
+  if (dayNumber(d.getFullYear(), d.getMonth() + 1, d.getDate()) < today) d = dateOf(++y);
+  return { date: d, years: y - start.year, daysLeft: dayNumber(d.getFullYear(), d.getMonth() + 1, d.getDate()) - today };
+}
+
+/** Sıradaki aylık dönüm (ör. her ayın 22'si). */
+export function nextMonthiversary(now = new Date(), start = START_DATE) {
+  const today = dayNumber(now.getFullYear(), now.getMonth() + 1, now.getDate());
+  const startN = dayNumber(start.year, start.month, start.day);
+  let y = now.getFullYear(), m = now.getMonth();
+  const dateOf = () => new Date(y, m, Math.min(start.day, new Date(y, m + 1, 0).getDate()));
+  let d = dateOf();
+  const n = () => dayNumber(d.getFullYear(), d.getMonth() + 1, d.getDate());
+  while (n() < today || n() <= startN) { m += 1; if (m > 11) { m = 0; y += 1; } d = dateOf(); }
+  const months = (d.getFullYear() - start.year) * 12 + (d.getMonth() + 1 - start.month);
+  return { date: d, months, daysLeft: n() - today };
 }
 
 /** Son tarih için kısa açıklama: "Bugün", "3 gün kaldı", "2 gün geçti". */
