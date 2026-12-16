@@ -5,7 +5,7 @@ import { h, clear, fill, add } from '../utils/helpers.js';
 import { icons } from '../utils/icons.js';
 import { toast, confirmDialog, errorMessage, emptyState, setLoading } from '../utils/ui.js';
 import { gameById } from '../games/registry.js';
-import { loadGame, subscribeSession, act as rawAct, joinSession, addScore } from '../services/games.js';
+import { loadGame, subscribeSession, act as rawAct, joinSession, recordResult } from '../services/games.js';
 
 export default async function play(page, { params, scope }) {
   const sid = params.id;
@@ -27,16 +27,17 @@ export default async function play(page, { params, scope }) {
     toast,
     /** Atomik hamle. Oyun bu işlemle bittiyse skor bir kez (işlemi yapan cihazca) yazılır. */
     async act(fn) {
-      let finished = null;
+      let finished = null, round = 1;
       try {
         const r = await rawAct(sid, (s) => {
           const was = s.status;
           if (was !== 'active') return undefined;
+          round = s.round || 1;
           const out = fn(s, s.state);
-          finished = out && out.status === 'finished' ? out.result || null : null;
+          finished = out && out.status === 'finished' ? out.result || {} : null;
           return out;
         });
-        if (r.committed && finished && finished.winner && meta?.scored !== false) addScore(session.game, finished.winner);
+        if (r.committed && finished) recordResult(sid, round, session.game, finished.winner, meta?.scored !== false).catch((e) => console.warn('sonuç', e?.code || e));
         return r.committed;
       } catch (e) { toast(errorMessage(e), { type: 'error' }); return false; }
     },
@@ -46,6 +47,8 @@ export default async function play(page, { params, scope }) {
     session = s;
     if (!s) { fill(stage, emptyState({ emoji: '🕹️', title: 'Oyun bulunamadı', text: 'Bu oyun bitmiş ya da silinmiş olabilir.' })); overlay.hidden = true; return; }
     if (!s.players?.[uid]) { fill(stage, emptyState({ emoji: '🙈', title: 'Bu oyuna erişimin yok' })); return; }
+    // Oturum oluşur oluşmaz (ve bağlantı kopup geri gelince) "oyundayım" bilgisini yaz
+    if (!s.here?.[uid] && !joining && !scope.disposed) join();
     if (!mounting) {
       // Oyun modülü yalnızca bir kez yüklenir/bağlanır (yükleme sırasında gelen güncellemeler beklenir).
       mounting = (async () => {
@@ -66,9 +69,19 @@ export default async function play(page, { params, scope }) {
     drawOverlay();
   }, (e) => fill(stage, emptyState({ emoji: '🥺', title: 'Oyuna bağlanılamadı', text: errorMessage(e) }))));
 
-  // Oyunda olduğumu bildir (bağlantı koparsa sunucu siler)
-  let leave = null;
-  joinSession(sid, uid).then((fn) => { if (scope.disposed) fn(); else leave = fn; }).catch(() => {});
+  // Oyunda olduğumu bildir (bağlantı koparsa sunucu siler). Oturum henüz oluşmadıysa
+  // yazma reddedilir; oturum göründüğünde abonelik yeniden dener.
+  let leave = null, joining = false;
+  function join() {
+    joining = true;
+    joinSession(sid, uid)
+      .then((fn) => { joining = false; if (scope.disposed) fn(); else leave = fn; })
+      .catch(() => {
+        joining = false;
+        // Oturum bu arada oluştuysa kısa bir süre sonra yeniden dene
+        scope.timeout(() => { if (session?.players?.[uid] && !session.here?.[uid] && !joining) join(); }, 800);
+      });
+  }
   scope.add(() => leave?.());
 
   function drawHead() {

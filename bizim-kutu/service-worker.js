@@ -26,8 +26,11 @@ const SHELL = [
 ];
 
 self.addEventListener('install', (event) => {
-  // Yeni sürüm beklemeden devreye girer (uygulama sayfayı bir kez yeniler).
-  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' })))).then(() => self.skipWaiting()));
+  // İlk kurulumda hemen devreye girer. Güncellemede ise yeni sürüm BEKLER: uygulama kullanıcıya
+  // "Güncelle" sorar (giriş ekranındaysa doğrudan uygular) ve SKIP_WAITING gönderir.
+  // Böylece açık sayfa eski ve yeni dosyaları karıştırmaz.
+  event.waitUntil(caches.open(CACHE).then((c) => c.addAll(SHELL.map((u) => new Request(u, { cache: 'reload' }))))
+    .then(() => { if (!self.registration.active) return self.skipWaiting(); }));
 });
 
 self.addEventListener('activate', (event) => {
@@ -48,27 +51,43 @@ self.addEventListener('fetch', (event) => {
   const url = new URL(req.url);
   if (url.origin !== self.location.origin) return; // Firebase vb.: doğrudan ağ
 
-  // Sayfa gezintisi: önce ağ (güncel index), çevrim dışıysa önbellek
+  // Sayfa gezintisi: bu sürümün index'i (aynı sürümün JS/CSS dosyalarıyla tutarlı).
+  // Yeni sürüm ayrı önbelleğe kurulur ve kullanıcı onayıyla devreye girer; ağdaki index eski önbelleğe yazılmaz.
   if (req.mode === 'navigate') {
     event.respondWith((async () => {
+      const cache = await caches.open(CACHE);
+      const cached = await cache.match('./index.html');
+      if (cached) return cached;
       try {
         const fresh = await fetch(req);
-        const cache = await caches.open(CACHE);
-        cache.put('./index.html', fresh.clone());
+        if (fresh.ok && fresh.type === 'basic') cache.put('./index.html', fresh.clone());
         return fresh;
       } catch {
-        return (await caches.match('./index.html')) || Response.error();
+        return offlinePage();
       }
     })());
     return;
   }
 
-  // Statik dosyalar: önce önbellek, yoksa ağ (ve önbelleğe ekle)
+  // Statik dosyalar: önce BU sürümün önbelleği, yoksa ağ (yalnızca başarılı yanıtlar önbelleğe girer)
   event.respondWith((async () => {
-    const cached = await caches.match(req, { ignoreSearch: true });
+    const cache = await caches.open(CACHE);
+    const cached = await cache.match(req, { ignoreSearch: true });
     if (cached) return cached;
-    const res = await fetch(req);
-    if (res.ok && res.type === 'basic') (await caches.open(CACHE)).put(req, res.clone());
-    return res;
+    try {
+      const res = await fetch(req);
+      if (res.ok && res.type === 'basic') cache.put(req, res.clone());
+      return res;
+    } catch {
+      return new Response('', { status: 504, statusText: 'Çevrim dışı' });
+    }
   })());
 });
+
+function offlinePage() {
+  return new Response(`<!doctype html><html lang="tr"><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Bizim Kutu</title><body style="font-family:system-ui;display:grid;place-items:center;min-height:100vh;margin:0;background:#fff5f7;color:#5a2a3a;text-align:center;padding:16px">
+<div><div style="font-size:48px">📦</div><h1 style="font-size:20px">İnternet bağlantısı yok</h1><p>Bağlantı gelince sayfayı yenile.</p>
+<button onclick="location.reload()" style="padding:10px 18px;border-radius:12px;border:0;background:#c2185b;color:#fff;font-size:16px">Yenile</button></div></body></html>`,
+  { status: 503, headers: { 'Content-Type': 'text/html; charset=utf-8' } });
+}

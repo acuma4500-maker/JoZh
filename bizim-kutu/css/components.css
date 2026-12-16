@@ -601,3 +601,10 @@ button.star:hover { transform: scale(1.15); }
 .stats-games li { display: grid; gap: 1px; padding: 8px 10px; border-radius: var(--r-md); background: var(--surface-2); border: 1px solid var(--border); }
 .emoji-input-row { display: flex; align-items: center; gap: 8px; }
 .emoji-input-row .input { flex: 1; min-width: 0; font-size: 1.4rem; letter-spacing: 2px; }
+/* Sohbet: okunmamış ayırıcı, gönderilemeyen mesaj */
+.unread-sep { display: flex; align-items: center; gap: 10px; margin: 10px 4px; color: var(--primary-ink); font-size: .78rem; font-weight: 800; }
+.unread-sep::before, .unread-sep::after { content: ''; flex: 1; height: 1px; background: var(--primary); opacity: .5; }
+.tick--failed { display: inline-grid; place-items: center; width: 16px; height: 16px; border-radius: 50%; background: var(--danger); color: #fff; font-size: .7rem; font-weight: 900; line-height: 1; }
+.msg__retry { display: flex; align-items: center; justify-content: flex-end; gap: 6px; margin-top: 4px; font-size: .78rem; color: var(--danger); font-weight: 700; }
+.msg--them .msg__retry { justify-content: flex-start; }
+.msg:has(.msg__retry) { flex-direction: column; align-items: flex-end; }

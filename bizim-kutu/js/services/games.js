@@ -2,10 +2,11 @@
 //   games/invitations/{id}  — davetler (bekliyor → kabul/ret/iptal)
 //   games/sessions/{id}     — oyun oturumu (davet kimliğiyle aynı); durum, sıra, oyuncular
 //   games/scores/{oyun}/{uid|draw} — toplam galibiyetler
+//   games/history/{oturum}_{tur}   — oyun sonucu özeti (bir kez yazılır; skorun bir kez artmasını sağlar)
 // Hamleler RTDB işlemleriyle (transaction) yazılır; aynı anda yapılan hamleler çakışmaz.
 import { rtdb } from '../firebase-config.js';
 import {
-  ref, push, set, update, remove, onValue, get, rtdbQuery, orderByChild, limitToLast,
+  ref, push, set, update, remove, onValue, get, rtdbQuery, orderByChild, limitToLast, endBefore,
   rtdbServerTimestamp, rtdbTransaction, onDisconnect
 } from '../vendor/firebase.js';
 import { getState, serverNow } from '../state.js';
@@ -27,7 +28,7 @@ export async function sendInvite(gameId) {
   const r = push(ref(rtdb, 'games/invitations'));
   await set(r, { from: uid, to: partnerUid, game: gameId, status: 'pending', createdAt: rtdbServerTimestamp() });
   const g = gameById(gameId);
-  notify('game_invite', { title: `${userName(uid)} seni ${g.name} oynamaya çağırıyor`, body: 'Oyun merkezinden kabul edebilirsin.', link: '#/games' });
+  notify('game_invite', { title: `${userName(uid)} seni ${g.name} oynamaya çağırıyor`, body: 'Oyun merkezinden kabul edebilirsin.', link: '#/games', key: r.key });
   return r.key;
 }
 
@@ -42,6 +43,12 @@ export function subscribeInvites(cb) {
 
 export const isInviteLive = (inv, now = serverNow()) => inv.status === 'pending' && typeof inv.createdAt === 'number' && now - inv.createdAt < INVITE_TTL;
 
+/**
+ * Daveti kabul eder. İki aşama, ikisi de atomik:
+ *  1) Davet durumu "bekliyor → kabul" (yalnızca bir cihaz başarır; süresi dolmuşsa olmaz)
+ *  2) Oturum yalnızca henüz yoksa oluşturulur (var olan oturumun üzerine asla yazılmaz)
+ * Aynı davet iki cihazdan aynı anda kabul edilse bile tek oturum oluşur.
+ */
 export async function acceptInvite(inv) {
   const { uid } = getState();
   if (inv.to !== uid) throw new Error('Bu davet sana ait değil.');
@@ -49,35 +56,74 @@ export async function acceptInvite(inv) {
   const mod = await loadGame(inv.game);
   const players = [inv.from, inv.to];
   const state = await mod.create({ players, host: inv.from, prev: null });
-  await update(ref(rtdb), {
-    [`games/sessions/${inv.id}`]: {
-      game: inv.game, players: { [inv.from]: true, [inv.to]: true }, host: inv.from,
-      status: 'active', round: 1, state, createdAt: rtdbServerTimestamp(), updatedAt: rtdbServerTimestamp()
-    },
-    [`games/invitations/${inv.id}/status`]: 'accepted',
-    [`games/invitations/${inv.id}/respondedAt`]: rtdbServerTimestamp(),
-  });
+  let reason = '';
+  const res = await rtdbTransaction(ref(rtdb, `games/invitations/${inv.id}`), (cur) => {
+    if (cur === null) return cur; // yerel önbellek boş: sunucu verisiyle yeniden denenir
+    if (cur.to !== uid) { reason = 'Bu davet sana ait değil.'; return undefined; }
+    if (cur.status !== 'pending') { reason = cur.status; return undefined; }
+    if (serverNow() - (cur.createdAt || 0) >= INVITE_TTL) { reason = 'Davetin süresi dolmuş.'; return undefined; }
+    return { ...cur, status: 'accepted', respondedAt: rtdbServerTimestamp() };
+  }, { applyLocally: false });
+  if (!res.committed) {
+    if (reason === 'accepted') return inv.id; // başka cihazımdan zaten kabul edildi: aynı oyuna katıl
+    throw new Error(reason === 'cancelled' ? 'Davet geri çekildi.' : reason === 'declined' ? 'Bu daveti reddettin.' : reason || 'Davet artık geçerli değil.');
+  }
+  await rtdbTransaction(sessionRef(inv.id), (cur) => (cur === null ? {
+    game: inv.game, players: { [inv.from]: true, [inv.to]: true }, host: inv.from,
+    status: 'active', round: 1, state, createdAt: rtdbServerTimestamp(), updatedAt: rtdbServerTimestamp()
+  } : undefined), { applyLocally: false });
   const g = gameById(inv.game);
-  notify('game_accept', { title: `${userName(uid)} ${g.name} davetini kabul etti`, body: 'Oyun başladı!', link: `#/play/${inv.id}` });
+  notify('game_accept', { title: `${userName(uid)} ${g.name} davetini kabul etti`, body: 'Oyun başladı!', link: `#/play/${inv.id}`, key: inv.id });
   return inv.id;
 }
 
-export const declineInvite = (inv) => update(ref(rtdb, `games/invitations/${inv.id}`), { status: 'declined', respondedAt: rtdbServerTimestamp() });
-export const cancelInvite = (inv) => update(ref(rtdb, `games/invitations/${inv.id}`), { status: 'cancelled', respondedAt: rtdbServerTimestamp() });
+/** Bekleyen daveti atomik olarak reddeder/geri çeker (kabul edilmiş davet değişmez). */
+async function closeInvite(inv, status) {
+  const res = await rtdbTransaction(ref(rtdb, `games/invitations/${inv.id}`), (cur) => {
+    if (cur === null) return cur;
+    if (cur.status !== 'pending') return undefined;
+    return { ...cur, status, respondedAt: rtdbServerTimestamp() };
+  }, { applyLocally: false });
+  if (!res.committed && res.snapshot.val()?.status === 'accepted') throw new Error('Davet zaten kabul edildi.');
+}
+export const declineInvite = (inv) => closeInvite(inv, 'declined');
+export const cancelInvite = (inv) => closeInvite(inv, 'cancelled');
 
-/** 1 günden eski, kendi gönderdiğim davetleri ve 7 günden eski bitmiş oturumları temizler. */
+/**
+ * Temizlik: 1 günden eski kendi davetlerim ve 7 günden eski BİTMİŞ oyun oturumları.
+ * Oyun sonuçları games/history'de özet olarak kalır (skorlar silinmez).
+ */
 export async function cleanupOldGames() {
   const { uid } = getState();
+  const now = serverNow();
+  const jobs = [];
   try {
     const snap = await get(rtdbQuery(ref(rtdb, 'games/invitations'), orderByChild('createdAt'), limitToLast(100)));
-    const now = serverNow();
-    const jobs = [];
     snap.forEach((c) => {
       const v = c.val();
       if (v.from === uid && now - (v.createdAt || 0) > 86400000) jobs.push(remove(c.ref));
     });
-    await Promise.allSettled(jobs);
   } catch {}
+  try {
+    const snap = await get(rtdbQuery(ref(rtdb, 'games/sessions'), orderByChild('createdAt'), endBefore(now - 7 * 86400000), limitToLast(50)));
+    snap.forEach((c) => {
+      const v = c.val();
+      if (v?.players?.[uid] && v.status !== 'active') jobs.push(remove(c.ref));
+    });
+  } catch {}
+  await Promise.allSettled(jobs);
+}
+
+/**
+ * Oyun sonucunu TAM BİR KEZ işler: games/history/{oturum}_{tur} kaydı yalnızca yoksa oluşturulur;
+ * bunu başaran cihaz skoru artırır. Aynı sonuç iki kez gelirse skor iki kez artmaz.
+ */
+export async function recordResult(sid, round, gameId, winner, scored = true) {
+  const id = `${sid}_${round || 1}`;
+  const res = await rtdbTransaction(ref(rtdb, `games/history/${id}`), (cur) => (cur === null
+    ? { game: gameId, winner: winner || 'none', at: rtdbServerTimestamp() } : undefined), { applyLocally: false });
+  if (res.committed && scored && winner) await addScore(gameId, winner);
+  return res.committed;
 }
 
 // --- Oturum ---
@@ -111,8 +157,11 @@ export async function joinSession(sid, uid) {
   return async () => { try { await onDisconnect(r).cancel(); await remove(r); } catch {} };
 }
 
-export function addScore(gameId, key) {
-  return rtdbTransaction(ref(rtdb, `games/scores/${gameId}/${key}`), (v) => (typeof v === 'number' ? v + 1 : 1)).catch((e) => console.warn('skor', e));
+export async function addScore(gameId, key) {
+  for (let i = 0; i < 3; i++) {
+    try { await rtdbTransaction(ref(rtdb, `games/scores/${gameId}/${key}`), (v) => (typeof v === 'number' ? v + 1 : 1)); return; }
+    catch (e) { console.warn('skor', e?.code || e); await new Promise((r) => setTimeout(r, 1500 * (i + 1))); }
+  }
 }
 
 export function subscribeScores(gameId, cb) {

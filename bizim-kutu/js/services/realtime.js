@@ -2,7 +2,7 @@
 import { rtdb } from '../firebase-config.js';
 import {
   ref, push, set, update, onValue, onChildAdded, onChildChanged, onChildRemoved, get,
-  rtdbQuery, orderByKey, limitToLast, endBefore, rtdbServerTimestamp, onDisconnect
+  rtdbQuery, orderByKey, orderByChild, startAt, limitToLast, endBefore, rtdbServerTimestamp, onDisconnect
 } from '../vendor/firebase.js';
 import { LIMITS, cleanText } from '../utils/validation.js';
 
@@ -36,13 +36,59 @@ export function subscribeRecent(cb, n = 30) {
   }, (e) => console.warn('recent messages', e));
 }
 
-/** Mesaj gönderir. Anahtar hemen döner; `done` sunucu onayında çözülür. */
+/**
+ * Okunmamış mesajlar: readAt'ten sonraki TÜM partner mesajlarını sayar (son 30 ile sınırlı değil).
+ * readAt değişince sorgu yeniden kurulur. Dönüş: { update(readAt), stop() }
+ */
+export function subscribeUnread(myUid, cb) {
+  let unsub = null, current = -1;
+  const start = (readAt) => {
+    if (readAt === current) return;
+    current = readAt;
+    unsub?.();
+    const q = rtdbQuery(messagesRef(), orderByChild('ts'), startAt((readAt || 0) + 1));
+    unsub = onValue(q, (snap) => {
+      let n = 0;
+      snap.forEach((c) => { const m = c.val(); if (m && m.uid !== myUid && !m.deleted && typeof m.ts === 'number') n += 1; });
+      cb(n);
+    }, (e) => console.warn('unread', e));
+  };
+  return { update: start, stop: () => { unsub?.(); unsub = null; } };
+}
+
+// --- Giden kutusu: gönderilmemiş mesajlar cihazda saklanır (sayfa kapansa bile kaybolmaz) ---
+const outboxKey = (uid) => `bk.outbox.${uid}`;
+export function readOutbox(uid) {
+  try { const v = JSON.parse(localStorage.getItem(outboxKey(uid)) || '[]'); return Array.isArray(v) ? v.filter((x) => x && x.id && typeof x.text === 'string') : []; } catch { return []; }
+}
+function writeOutbox(uid, list) { try { localStorage.setItem(outboxKey(uid), JSON.stringify(list.slice(-50))); } catch {} }
+function outboxPut(uid, item) { writeOutbox(uid, [...readOutbox(uid).filter((x) => x.id !== item.id), item]); }
+export function outboxRemove(uid, id) { writeOutbox(uid, readOutbox(uid).filter((x) => x.id !== id)); }
+
+/** Mesaj sunucuda var mı? (giden kutusundaki mesaj daha önce ulaşmış olabilir) */
+export async function messageExists(id) {
+  try { return (await get(ref(rtdb, `chat/messages/${id}`))).exists(); } catch { return false; }
+}
+
+/**
+ * Mesaj gönderir. Anahtar hemen döner; `done` sunucu onayında çözülür.
+ * Gönderilene kadar mesaj cihazdaki giden kutusunda durur; başarısız olursa orada "gönderilemedi" olarak kalır.
+ */
 export function sendMessage(uid, text) {
   const clean = cleanText(text, LIMITS.message);
   if (!clean) throw new Error('Boş mesaj gönderilemez.');
   const r = push(messagesRef());
-  const done = set(r, { uid, text: clean, ts: rtdbServerTimestamp() });
+  outboxPut(uid, { id: r.key, text: clean, at: Date.now() });
+  const done = set(r, { uid, text: clean, ts: rtdbServerTimestamp() })
+    .then(() => { outboxRemove(uid, r.key); })
+    .catch((e) => { outboxPut(uid, { id: r.key, text: clean, at: Date.now(), failed: true }); throw e; });
   return { id: r.key, text: clean, done };
+}
+
+/** Gönderilemeyen mesajı yeniden gönderir (yeni anahtarla; eskisi giden kutusundan kalkar). */
+export function resendMessage(uid, item) {
+  outboxRemove(uid, item.id);
+  return sendMessage(uid, item.text);
 }
 
 /** Mesajı herkes için siler (yalnızca gönderen; kurallar da bunu zorlar). */
@@ -70,18 +116,48 @@ export function subscribeTyping(partnerUid, cb) {
 }
 
 // --- İletildi / görüldü ---
+// İstenen değer (want) yalnızca sunucu yazımı başarılı olunca "yazıldı" (lastWritten) sayılır;
+// başarısız yazım birkaç saniye sonra yeniden denenir.
 const lastWritten = { readAt: 0, deliveredAt: 0 };
+const want = { readAt: 0, deliveredAt: 0 };
+let flushing = false, again = false, retryTimer = 0, receiptUid = null;
 /** Monoton artan şekilde okuma/iletme zamanını yazar. */
 export function markReceipt(uid, kind, ts) {
-  if (!ts || ts <= lastWritten[kind]) return;
-  lastWritten[kind] = ts;
-  const patch = { [kind]: ts };
-  if (kind === 'readAt' && ts > lastWritten.deliveredAt) { lastWritten.deliveredAt = ts; patch.deliveredAt = ts; }
-  update(ref(rtdb, `chat/readReceipts/${uid}`), patch).catch((e) => console.warn('receipt', e));
+  if (!ts || ts <= want[kind]) return;
+  want[kind] = ts;
+  if (kind === 'readAt' && ts > want.deliveredAt) want.deliveredAt = ts; // okunan, iletilmiştir
+  receiptUid = uid;
+  flushReceipts();
+}
+async function flushReceipts() {
+  if (!receiptUid) return;
+  if (flushing) { again = true; return; }
+  const patch = {};
+  for (const k of ['readAt', 'deliveredAt']) if (want[k] > lastWritten[k]) patch[k] = want[k];
+  if (!Object.keys(patch).length) return;
+  flushing = true;
+  try {
+    await update(ref(rtdb, `chat/readReceipts/${receiptUid}`), patch);
+    for (const [k, v] of Object.entries(patch)) lastWritten[k] = Math.max(lastWritten[k], v);
+  } catch (e) {
+    console.warn('receipt', e?.code || e);
+    clearTimeout(retryTimer);
+    retryTimer = setTimeout(flushReceipts, 5000);
+  } finally {
+    flushing = false;
+    if (again) { again = false; flushReceipts(); }
+  }
 }
 export function primeReceipts(own) {
   lastWritten.readAt = Math.max(lastWritten.readAt, own?.readAt || 0);
   lastWritten.deliveredAt = Math.max(lastWritten.deliveredAt, own?.deliveredAt || 0);
+  want.readAt = Math.max(want.readAt, lastWritten.readAt);
+  want.deliveredAt = Math.max(want.deliveredAt, lastWritten.deliveredAt);
+}
+/** Çıkışta (başka kullanıcıyla giriş yapılırsa) önceki değerler taşınmasın. */
+export function resetReceipts() {
+  for (const o of [lastWritten, want]) { o.readAt = 0; o.deliveredAt = 0; }
+  clearTimeout(retryTimer); receiptUid = null;
 }
 export function subscribeReceipts(cb) {
   return onValue(ref(rtdb, 'chat/readReceipts'), (s) => cb(s.val() || {}), (e) => console.warn('receipts', e));

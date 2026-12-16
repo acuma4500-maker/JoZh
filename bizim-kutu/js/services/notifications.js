@@ -1,7 +1,7 @@
 // Uygulama içi bildirim merkezi (Firestore: couples/main/notifications).
 // Mesaj bildirimleri ayrıca sohbetin okundu bilgisinden türetilir (her mesaj için belge yazılmaz).
-import { col, docRef, listen, query, where, orderBy, limit, serverTimestamp } from './firestore.js';
-import { addDoc, updateDoc, writeBatch, deleteDoc } from '../vendor/firebase.js';
+import { col, docRef, listen, query, where, orderBy, limit, startAfter, serverTimestamp } from './firestore.js';
+import { addDoc, setDoc, updateDoc, writeBatch, deleteDoc, getDocs } from '../vendor/firebase.js';
 import { db } from '../firebase-config.js';
 import { getState, setState } from '../state.js';
 import { cleanText, LIMITS } from '../utils/validation.js';
@@ -16,66 +16,105 @@ export function allowed(type) {
   return p[PREF_OF[type]] !== false;
 }
 
-/** Partnere bildirim gönderir. Başarısız olsa bile ana işlemi engellemez. */
-export async function notify(type, { title, body = '', link = '' }) {
+/** Bildirim belgesi kimliği: aynı olay (ör. aynı görevin tamamlanması) için tek bildirim. */
+export const notifId = (type, key) => `${type}_${String(key)}`.replace(/[^A-Za-z0-9_-]/g, '').slice(0, 120);
+
+/**
+ * Partnere bildirim gönderir. Başarısız olsa bile ana işlemi engellemez.
+ * `key` verilirse belge kimliği sabittir: aynı olay ikinci kez bildirilemez (kurallar yalnızca oluşturmaya izin verir).
+ */
+export async function notify(type, { title, body = '', link = '', key = '' }) {
   const { uid, partnerUid } = getState();
   if (!uid || !partnerUid || !on('notifications')) return; // bildirimler bölümü açılınca devreye girer
+  const data = {
+    type, to: partnerUid, from: uid,
+    title: cleanText(title, LIMITS.notifTitle, { multiline: false }),
+    body: cleanText(body, LIMITS.notifBody, { multiline: false }),
+    link: String(link).slice(0, 100), read: false, createdAt: serverTimestamp()
+  };
   try {
-    await addDoc(col('notifications'), {
-      type, to: partnerUid, from: uid,
-      title: cleanText(title, LIMITS.notifTitle, { multiline: false }),
-      body: cleanText(body, LIMITS.notifBody, { multiline: false }),
-      link: String(link).slice(0, 100), read: false, createdAt: serverTimestamp()
-    });
-  } catch (e) { console.warn('bildirim gönderilemedi', e); }
+    if (key) await setDoc(docRef('notifications', notifId(type, key)), data);
+    else await addDoc(col('notifications'), data);
+  } catch (e) { console.warn('bildirim gönderilemedi', e?.code || e); } // aynı olay zaten bildirildiyse kurallar reddeder
 }
 
 let seen = null;
+export const NOTIF_PAGE = 50;
+const ms = (n) => n.createdAt?.toMillis?.() || Date.now();
+
+/**
+ * Bildirimleri canlı dinler: en yeni NOTIF_PAGE kayıt, sunucuda tarihe göre sıralı.
+ * (Bu sorgu "to + createdAt" bileşik dizinini ister; dizin henüz yoksa eski tek alanlı sorguya düşülür.)
+ */
 export function startNotifications(uid, onNew) {
   seen = null;
-  // Tek alanlı sorgu (Firestore'da ek dizin gerekmez); sıralama cihazda yapılır.
-  const q = query(col('notifications'), where('to', '==', uid), limit(300));
-  let cleaned = false;
-  return listen(q, (all) => {
-    const ms = (n) => n.createdAt?.toMillis?.() || Date.now();
-    const sorted = all.sort((a, b) => ms(b) - ms(a));
-    if (!cleaned) { cleaned = true; cleanupOld(sorted); }
-    const items = sorted.slice(0, 60);
+  let unsub = null, stopped = false, cleaned = false;
+  const handle = (items) => {
+    const sorted = items.sort((a, b) => ms(b) - ms(a)).slice(0, NOTIF_PAGE);
+    if (!cleaned) { cleaned = true; cleanupOld(uid); }
     const first = seen === null;
     seen ||= new Set();
-    for (const n of items) {
+    for (const n of sorted) {
       if (!seen.has(n.id)) {
         seen.add(n.id);
         if (!first && !n.read && allowed(n.type)) onNew?.(n);
       }
     }
-    setState({ notifications: items });
-  }, () => {});
+    setState({ notifications: sorted });
+  };
+  const fallback = () => {
+    if (stopped) return;
+    console.warn('Bildirim dizini yok: firestore.indexes.json içindeki dizini Firebase\'e ekleyin (FIREBASE_SETUP.md).');
+    unsub = listen(query(col('notifications'), where('to', '==', uid), limit(300)), handle, () => {});
+  };
+  unsub = listen(query(col('notifications'), where('to', '==', uid), orderBy('createdAt', 'desc'), limit(NOTIF_PAGE)), handle,
+    (e) => { if (e?.code === 'failed-precondition') fallback(); });
+  return () => { stopped = true; unsub?.(); };
 }
 
-/** Okunmuş ve 14 günden eski bildirimleri temizler (birikmesin). */
-async function cleanupOld(items) {
+/** Daha eski bildirimler (sayfalama). */
+export async function loadOlderNotifications(uid, before, n = NOTIF_PAGE) {
+  const snap = await getDocs(query(col('notifications'), where('to', '==', uid), orderBy('createdAt', 'desc'), startAfter(before), limit(n)));
+  return snap.docs.map((d) => ({ id: d.id, ...d.data({ serverTimestamps: 'estimate' }) }));
+}
+
+/** Sorgunun TÜM sonuçlarını 400'lük gruplar hâlinde siler/günceller (yalnızca ekrandakiler değil). */
+async function batchAll(q, apply, filter = () => true) {
+  let total = 0;
+  for (let i = 0; i < 20; i++) {
+    const snap = await getDocs(query(q, limit(400)));
+    const docs = snap.docs.filter((d) => filter(d.data()));
+    if (!docs.length) break;
+    const batch = writeBatch(db);
+    docs.forEach((d) => apply(batch, d.ref));
+    await batch.commit();
+    total += docs.length;
+    if (snap.size < 400 || docs.length < snap.size) break;
+  }
+  return total;
+}
+
+/** Okunmuş ve 14 günden eski bildirimleri temizler (yalnızca ekrandakiler değil, tümü). */
+async function cleanupOld(uid) {
   const cutoff = Date.now() - 14 * 86400000;
-  const old = items.filter((n) => n.read && (n.createdAt?.toMillis?.() || Date.now()) < cutoff).slice(0, 400);
-  if (!old.length) return;
-  try { const batch = writeBatch(db); old.forEach((n) => batch.delete(docRef('notifications', n.id))); await batch.commit(); } catch (e) { console.warn('bildirim temizliği', e); }
+  try {
+    await batchAll(query(col('notifications'), where('to', '==', uid), where('read', '==', true)),
+      (b, r) => b.delete(r), (n) => (n.createdAt?.toMillis?.() || Date.now()) < cutoff);
+  } catch (e) { console.warn('bildirim temizliği', e?.code || e); }
 }
 
 export const markNotificationRead = (id) => updateDoc(docRef('notifications', id), { read: true });
 
+/** Bütün okunmamış bildirimleri okundu yapar (ekranda yüklü olmayanlar dahil). */
 export async function markAllRead() {
-  const unread = getState().notifications.filter((n) => !n.read);
-  if (!unread.length) return;
-  const batch = writeBatch(db);
-  unread.forEach((n) => batch.update(docRef('notifications', n.id), { read: true }));
-  await batch.commit();
+  const { uid } = getState();
+  return batchAll(query(col('notifications'), where('to', '==', uid), where('read', '==', false)), (b, r) => b.update(r, { read: true }));
 }
 
+/** Bana gelen bütün bildirimleri siler. */
 export async function clearNotifications() {
-  const items = getState().notifications;
-  const batch = writeBatch(db);
-  items.forEach((n) => batch.delete(docRef('notifications', n.id)));
-  await batch.commit();
+  const { uid } = getState();
+  return batchAll(query(col('notifications'), where('to', '==', uid)), (b, r) => b.delete(r));
 }
 
 export const deleteNotification = (id) => deleteDoc(docRef('notifications', id));

@@ -83,7 +83,7 @@ export default async function memories(page, { scope }) {
       const data = { title: t.value, date: date.value, description: d.value, emoji };
       try {
         if (m) { await updateItem('memories', m.id, data); toast('Anı güncellendi 💗'); }
-        else { await createItem('memories', data); toast('Anı deftere eklendi 📖'); notify('memory', { title: `Yeni anı: ${data.title}`, body: formatISODate(data.date), link: '#/memories' }); }
+        else { const created = await createItem('memories', data); toast('Anı deftere eklendi 📖'); notify('memory', { title: `Yeni anı: ${data.title}`, body: formatISODate(data.date), link: '#/memories', key: created.id }); }
         modal.close();
       } catch (e2) { err.textContent = errorMessage(e2); setLoading(save, false); }
     } },

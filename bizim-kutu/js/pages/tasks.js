@@ -77,7 +77,7 @@ export default async function tasks(page, { scope }) {
     try {
       const done = !t.done;
       await updateItem('tasks', t.id, done ? { done: true, doneBy: uid, doneAt: serverTimestamp() } : { done: false, doneBy: '', doneAt: null });
-      if (done) { toast('Harika! Görev tamamlandı ✅'); notify('task_done', { title: `Görev tamamlandı: ${t.title}`, body: `${userName(uid)} işaretledi`, link: '#/tasks' }); }
+      if (done) { toast('Harika! Görev tamamlandı ✅'); notify('task_done', { title: `Görev tamamlandı: ${t.title}`, body: `${userName(uid)} işaretledi`, link: '#/tasks', key: t.id }); }
     } catch (e) { toast(errorMessage(e), { type: 'error' }); }
   }
   async function remove(t) {
@@ -103,8 +103,8 @@ export default async function tasks(page, { scope }) {
       try {
         if (t) await updateItem('tasks', t.id, data);
         else {
-          await createItem('tasks', { ...data, done: false, doneBy: '', doneAt: null });
-          notify('task', { title: `Yeni görev: ${data.title}`, body: data.dueDate ? `Son tarih: ${formatISODate(data.dueDate)}` : '', link: '#/tasks' });
+          const created = await createItem('tasks', { ...data, done: false, doneBy: '', doneAt: null });
+          notify('task', { title: `Yeni görev: ${data.title}`, body: data.dueDate ? `Son tarih: ${formatISODate(data.dueDate)}` : '', link: '#/tasks', key: created.id });
         }
         toast(t ? 'Görev güncellendi' : 'Görev eklendi 📝');
         modal.close();

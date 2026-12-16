@@ -6,7 +6,8 @@ import { icons } from '../utils/icons.js';
 import { toast, confirmDialog, emptyState, openModal, emojiPicker, errorMessage } from '../utils/ui.js';
 import { dayKey, dayLabel, formatTime, lastSeenText } from '../utils/dates.js';
 import { LIMITS } from '../utils/validation.js';
-import { subscribeMessages, loadOlderMessages, sendMessage, deleteMessage, setTyping, subscribeTyping, markReceipt, messageStatus, TYPING_STALE_MS } from '../services/realtime.js';
+import { subscribeMessages, loadOlderMessages, sendMessage, resendMessage, readOutbox, outboxRemove, messageExists, deleteMessage, setTyping, subscribeTyping, markReceipt, messageStatus, TYPING_STALE_MS } from '../services/realtime.js';
+import { sortMessages } from '../utils/chat-logic.js';
 
 const PAGE = 40;
 
@@ -15,7 +16,12 @@ export default async function chat(page, { scope }) {
   const msgs = new Map();      // id → mesaj
   const nodes = new Map();     // id → DOM
   const pending = new Set();   // sunucu onayı bekleyenler
+  const failed = new Map();    // id → { id, text } gönderilemeyenler (giden kutusu)
   let oldestKey = null, hasMore = true, loadingOlder = false, initial = true;
+  // Sohbet açıldığındaki "son okuduğum" an: okunmamış ayırıcısı ve ilk konum buna göre
+  const readAtOnOpen = getState().receipts?.[uid]?.readAt || 0;
+  const unreadOnOpen = getState().unreadMessages || 0;
+  const firstPage = Math.min(200, Math.max(PAGE, unreadOnOpen + 10));
 
   // ---- Üst bilgi ----
   const statusLine = h('small', { class: 'chat-head__status' });
@@ -50,10 +56,12 @@ export default async function chat(page, { scope }) {
     newPill.hidden = true;
   }
 
+  const stateOf = (m) => (m.failed ? 'failed' : pending.has(m.id) ? 'pending' : messageStatus(m, getState().receipts[partnerUid]));
   function statusIcon(m) {
     if (m.uid !== uid) return null;
-    const st = pending.has(m.id) ? 'pending' : messageStatus(m, getState().receipts[partnerUid]);
-    const label = { pending: 'Gönderiliyor', sent: 'İletildi', delivered: 'Cihazına ulaştı', read: 'Görüldü' }[st];
+    const st = stateOf(m);
+    if (st === 'failed') return h('span', { class: 'tick tick--failed', title: 'Gönderilemedi', 'aria-label': 'Gönderilemedi' }, '!');
+    const label = { pending: 'Gönderiliyor', sent: 'Sunucuya ulaştı', delivered: 'Cihazına ulaştı', read: 'Görüldü' }[st];
     return h('span', { class: `tick tick--${st}`, title: label, 'aria-label': label, svg: st === 'pending' ? icons.clock : st === 'sent' ? icons.check : icons.checks });
   }
 
@@ -63,8 +71,12 @@ export default async function chat(page, { scope }) {
       h('div', { class: 'msg__bubble', tabindex: mine && !m.deleted ? '0' : undefined, role: mine && !m.deleted ? 'button' : undefined, 'aria-label': mine && !m.deleted ? 'Mesaj seçenekleri' : undefined },
         h('span', { class: 'sr-only' }, `${userName(m.uid)}: `),
         h('span', { class: 'msg__text' }, m.deleted ? 'Bu mesaj silindi' : m.text),
-        h('span', { class: 'msg__meta' }, h('time', {}, typeof m.ts === 'number' ? formatTime(m.ts) : ''), m.deleted ? null : statusIcon(m))));
-    if (mine && !m.deleted) {
+        h('span', { class: 'msg__meta' }, h('time', {}, typeof m.ts === 'number' ? formatTime(m.ts) : ''), m.deleted ? null : statusIcon(m))),
+      m.failed ? h('div', { class: 'msg__retry' },
+        h('span', {}, 'Gönderilemedi'),
+        h('button', { class: 'chip chip--primary', type: 'button', onclick: () => retry(m) }, '↻ Tekrar gönder'),
+        h('button', { class: 'chip', type: 'button', onclick: () => discard(m) }, 'Sil')) : null);
+    if (mine && !m.deleted && !m.failed) {
       const b = el.firstChild;
       b.addEventListener('click', () => msgMenu(m));
       b.addEventListener('keydown', (e) => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); msgMenu(m); } });
@@ -72,14 +84,21 @@ export default async function chat(page, { scope }) {
     return el;
   }
 
+  let unreadSep = null;
   function render() {
-    const sorted = [...msgs.values()].sort((a, b) => (a.id < b.id ? -1 : 1));
+    // Sunucu zamanına (ts) göre sıralı; henüz zamanı olmayanlar (gönderiliyor/gönderilemedi) en sonda
+    const sorted = sortMessages([...msgs.values(), ...[...failed.values()].filter((f) => !msgs.has(f.id))]);
     const frag = document.createDocumentFragment();
     let lastDay = null, lastUid = null;
+    unreadSep = null;
     for (const m of sorted) {
       const ts = typeof m.ts === 'number' ? m.ts : Date.now();
       const k = dayKey(ts);
       if (k !== lastDay) { add(frag, h('div', { class: 'day-sep' }, h('span', {}, dayLabel(ts)))); lastDay = k; lastUid = null; }
+      if (!unreadSep && readAtOnOpen >= 0 && m.uid === partnerUid && typeof m.ts === 'number' && m.ts > readAtOnOpen && !m.deleted && unreadOnOpen > 0) {
+        unreadSep = h('div', { class: 'unread-sep', role: 'separator' }, h('span', {}, `${unreadOnOpen} okunmamış mesaj`));
+        add(frag, unreadSep); lastUid = null;
+      }
       let n = nodes.get(m.id);
       if (!n || n.dataset.v !== version(m)) { n = bubble(m); n.dataset.v = version(m); nodes.set(m.id, n); }
       n.classList.toggle('msg--cont', lastUid === m.uid);
@@ -88,11 +107,18 @@ export default async function chat(page, { scope }) {
     }
     fill(list, frag);
     empty.hidden = sorted.length > 0;
-    olderBtn.hidden = !hasMore || sorted.length < PAGE;
-    oldestKey = sorted[0]?.id || null;
+    olderBtn.hidden = !hasMore || msgs.size < PAGE;
+    // sayfalama anahtar sırasıyla yapılır: yüklü sunucu mesajlarının en küçük anahtarı
+    oldestKey = null;
+    for (const id of msgs.keys()) if (!oldestKey || id < oldestKey) oldestKey = id;
   }
-  const version = (m) => `${m.text}|${m.deleted ? 1 : 0}|${typeof m.ts === 'number' ? m.ts : 'p'}|${m.uid === uid ? (pending.has(m.id) ? 'pending' : messageStatus(m, getState().receipts[partnerUid])) : ''}`;
-  const renderSoon = (() => { let raf = 0; return () => { if (!raf) raf = requestAnimationFrame(() => { raf = 0; const stick = nearBottom(); render(); if (stick || initial) scrollBottom(false); }); }; })();
+  const version = (m) => `${m.text}|${m.deleted ? 1 : 0}|${typeof m.ts === 'number' ? m.ts : 'p'}|${m.uid === uid ? stateOf(m) : ''}`;
+  // İlk açılışta: okunmamış varsa ayırıcıya, yoksa en alta git. Sonrasında yalnızca zaten en alttaysa aşağı kay.
+  const renderSoon = (() => { let raf = 0; return () => { if (!raf) raf = requestAnimationFrame(() => {
+    raf = 0; const stick = nearBottom(); render();
+    if (initial && unreadSep) { unreadSep.scrollIntoView({ block: 'start' }); scroller.scrollTop -= 8; }
+    else if (stick || initial) scrollBottom(false);
+  }); }; })();
 
   function markRead() {
     if (document.visibilityState !== 'visible' || !nearBottom()) return;
@@ -115,8 +141,8 @@ export default async function chat(page, { scope }) {
     onChange: (m) => { msgs.set(m.id, m); renderSoon(); },
     onRemove: (id) => { msgs.delete(id); nodes.delete(id); renderSoon(); },
     onError: (e) => toast(errorMessage(e), { type: 'error' }),
-  }, PAGE));
-  scope.timeout(() => { initial = false; markRead(); }, 600);
+  }, firstPage));
+  scope.timeout(() => { initial = false; stuck = nearBottom(); markRead(); }, 600);
   scope.add(subscribe(() => renderSoon(), ['receipts']));
   scope.on(scroller, 'scroll', () => {
     if (nearBottom()) { newPill.hidden = true; markReadSoon(); }
@@ -146,6 +172,32 @@ export default async function chat(page, { scope }) {
     } catch (e) { toast(errorMessage(e), { type: 'error' }); }
     finally { loadingOlder = false; olderBtn.textContent = 'Daha eski mesajlar'; }
   }
+
+  // ---- Gönderilemeyenler ----
+  function markFailed(id, text) { pending.delete(id); failed.set(id, { id, uid, text, failed: true }); nodes.delete(id); renderSoon(); }
+  function retry(m) {
+    failed.delete(m.id); nodes.delete(m.id);
+    try {
+      const { id, done } = resendMessage(uid, m);
+      track(id, m.text, done);
+    } catch (e) { toast(e.message, { type: 'error' }); }
+    renderSoon();
+  }
+  function discard(m) { failed.delete(m.id); nodes.delete(m.id); outboxRemove(uid, m.id); renderSoon(); }
+  function track(id, text, done) {
+    pending.add(id);
+    done.then(() => { pending.delete(id); nodes.delete(id); renderSoon(); })
+      .catch((err) => { msgs.delete(id); markFailed(id, text); toast(`Mesaj gönderilemedi: ${errorMessage(err)}`, { type: 'error' }); });
+  }
+  // Önceki oturumdan kalan (sayfa kapanmadan gönderilemeyen) mesajlar: sunucuda yoksa "gönderilemedi" olarak göster
+  (async () => {
+    for (const item of readOutbox(uid)) {
+      if (await messageExists(item.id)) { outboxRemove(uid, item.id); continue; }
+      if (scope.disposed) return;
+      failed.set(item.id, { id: item.id, uid, text: item.text, failed: true });
+    }
+    if (failed.size) renderSoon();
+  })();
 
   async function msgMenu(m) {
     const modal = openModal({
@@ -192,18 +244,23 @@ export default async function chat(page, { scope }) {
     const text = input.value;
     if (!text.trim()) return;
     if (text.length > LIMITS.message) { toast(`Mesaj en fazla ${LIMITS.message} karakter olabilir.`, { type: 'error' }); return; }
+    // Aynı metne çift dokunuş/Enter ile iki kez gönderilmesin
+    const now = Date.now();
+    if (text === lastSent.text && now - lastSent.at < 1500) return;
+    lastSent = { text, at: now };
     try {
       const { id, done } = sendMessage(uid, text);
-      pending.add(id);
-      done.then(() => { pending.delete(id); nodes.delete(id); renderSoon(); })
-        .catch((err) => { pending.delete(id); msgs.delete(id); nodes.delete(id); renderSoon(); toast(errorMessage(err), { type: 'error' }); });
+      track(id, text, done);
       input.value = ''; autosize(); sendBtn.disabled = true; emojiPanel.hidden = true;
       stopTyping.cancel(); setTyping(uid, false);
       input.focus();
     } catch (err) { toast(err.message, { type: 'error' }); }
   } }, emojiBtn, input, sendBtn);
 
+  let lastSent = { text: '', at: 0 };
   scope.add(() => { stopTyping.cancel(); setTyping(uid, false); });
+  // Uygulama arka plana alınınca "yazıyor" göstergesi kalksın
+  scope.on(document, 'visibilitychange', () => { if (document.visibilityState === 'hidden') { stopTyping.cancel(); setTyping(uid, false); } });
   page.classList.add('chat-page');
   add(page, head, h('div', { class: 'chat-body' }, scroller, empty, newPill), emojiPanel, form);
   empty.hidden = true;

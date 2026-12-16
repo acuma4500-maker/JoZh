@@ -122,6 +122,21 @@ try {
     await cuma.page.locator('.chat-head__status.is-typing').waitFor({ timeout: 8000 });
   });
 
+  await step('Sohbet: okunmamış mesaj ayırıcısı ve sohbet ilk okunmamış mesajda açılıyor', async () => {
+    await go(ilayda.page, '#/home');
+    await ilayda.page.waitForTimeout(400);
+    for (const t of ['Okunmamış bir', 'Okunmamış iki']) {
+      await cuma.page.fill('.composer__input', t);
+      await cuma.page.click('.composer__send');
+      await cuma.page.locator('.msg--me .msg__text', { hasText: t }).waitFor({ timeout: 8000 });
+    }
+    await cuma.page.waitForTimeout(600);
+    await go(ilayda.page, '#/chat');
+    await ilayda.page.locator('.unread-sep', { hasText: '2 okunmamış mesaj' }).waitFor({ timeout: 10000 });
+    const after = await ilayda.page.locator('.unread-sep ~ .msg .msg__text').allInnerTexts();
+    assert.deepEqual(after.slice(0, 2), ['Okunmamış bir', 'Okunmamış iki']);
+  });
+
   await step('6. Görüldü bilgisi: İlayda okuyunca Cuma\'da çift pembe tik', async () => {
     await cuma.page.locator('.msg--me .tick--read').last().waitFor({ timeout: 10000 });
     await ilayda.page.fill('.composer__input', 'Sana da günaydın 💕');
@@ -506,6 +521,11 @@ try {
     await ilayda.page.locator('.turn-banner.is-mine').waitFor({ timeout: 10000 }); // rövanşta İlayda başlar
     await go(cuma.page, '#/games');
     await cuma.page.locator('.game-card', { hasText: 'XOX' }).locator('.game-card__score', { hasText: 'Cuma 1' }).waitFor({ timeout: 10000 });
+    // Sonuç tam bir kez işlenir: oyun geçmişinde tek özet kaydı, skor yalnızca 1
+    const rest = async (p) => (await fetch(`http://127.0.0.1:9000/${p}.json?ns=jozh-love-default-rtdb`, { headers: { Authorization: 'Bearer owner' } })).json();
+    const hist = Object.values((await rest('games/history')) || {}).filter((x) => x.game === 'xox');
+    assert.equal(hist.length, 1, 'XOX için tek geçmiş kaydı');
+    assert.equal((await rest('games/scores/xox'))?.pt0Kmbc9rqdJekFyvA1wLItUnxw1, 1, 'skor bir kez artmalı');
   });
 
   async function startGame(name) {
@@ -566,7 +586,14 @@ try {
     const fb = JSON.stringify(await (await fetch('http://127.0.0.1:9000/games/sessions.json?ns=jozh-love-default-rtdb', { headers: { Authorization: 'Bearer owner' } })).json());
     assert.ok(!/Aslan Kral/i.test(fb), 'gizli kelime veritabanında düz metin olmamalı');
     await ilayda.page.locator('.answer-form input').fill('aslan kral');
-    await ilayda.page.locator('.answer-form button').click();
+    await ilayda.page.locator('.answer-form button').click({ timeout: 8000 }).catch(async (e) => {
+      const info = await ilayda.page.evaluate(() => {
+        const b = document.querySelector('.answer-form button'); const r = b.getBoundingClientRect();
+        const top = document.elementFromPoint(r.x + r.width / 2, r.y + r.height / 2);
+        return { rect: [r.x, r.y, r.width, r.height], vh: innerHeight, top: top?.outerHTML.slice(0, 200), disabled: b.disabled, toasts: document.getElementById('toasts')?.innerText };
+      });
+      throw new Error('tahmin butonu tıklanamadı: ' + JSON.stringify(info) + ' ' + String(e.message).split('\n').slice(-4).join(' | '));
+    });
     await ilayda.page.locator('.notice', { hasText: 'Bildi' }).waitFor({ timeout: 10000 });
     await cuma.page.locator('.notice', { hasText: 'Aslan Kral' }).waitFor({ timeout: 10000 });
   });

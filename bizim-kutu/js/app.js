@@ -11,7 +11,7 @@ import { icons, logoSvg } from './utils/icons.js';
 import { toast } from './utils/ui.js';
 import { startPresence, stopPresence } from './services/presence.js';
 import { startUsage } from './services/usage.js';
-import { subscribeRecent, subscribeReceipts, markReceipt, primeReceipts, unreadCount } from './services/realtime.js';
+import { subscribeRecent, subscribeReceipts, markReceipt, primeReceipts, subscribeUnread, resetReceipts } from './services/realtime.js';
 import { startNotifications, announce, systemNotify, allowed } from './services/notifications.js';
 import { subscribeInvites, isInviteLive, acceptInvite, cleanupOldGames } from './services/games.js';
 import { col, listen } from './services/firestore.js';
@@ -198,33 +198,41 @@ function startApp() {
   // Sohbet: okundu bilgileri + son mesajlar
   let firstMessages = true;
   let lastNotifiedTs = 0;
-  if (on('chat')) scope.add(subscribeReceipts((receipts) => { primeReceipts(receipts[uid]); setState({ receipts }); recountUnread(); }));
+  // Okunmamış sayısı: son okuma zamanından sonraki TÜM partner mesajları (son 30 ile sınırlı değil)
+  const unread = on('chat') ? subscribeUnread(uid, (n) => setState({ unreadMessages: n })) : null;
+  if (unread) scope.add(() => unread.stop());
+  if (on('chat')) scope.add(subscribeReceipts((receipts) => {
+    primeReceipts(receipts[uid]); setState({ receipts });
+    unread.update(receipts[uid]?.readAt || 0);
+  }));
+  scope.add(() => resetReceipts());
   if (on('chat')) scope.add(subscribeRecent((list) => {
     setState({ recentMessages: list });
     const fromPartner = list.filter((m) => m.uid === partnerUid && typeof m.ts === 'number');
     const latest = fromPartner.at(-1);
-    if (latest) markReceipt(uid, 'deliveredAt', latest.ts); // karşı cihaza ulaştı (çift tik)
+    if (latest) markReceipt(uid, 'deliveredAt', latest.ts); // karşı cihaza gerçekten ulaştı (çift tik)
     if (!firstMessages && latest && latest.ts > lastNotifiedTs && !latest.deleted && getState().route !== '/chat' && allowed('message')) {
       toast(`💬 ${userName(partnerUid)}: ${latest.text.slice(0, 80)}`, { duration: 4000, action: { label: 'Aç', onClick: () => { location.hash = '#/chat'; } } });
       systemNotify(`${userName(partnerUid)} sana yazdı`, latest.text.slice(0, 120), '#/chat');
     }
     if (latest) lastNotifiedTs = Math.max(lastNotifiedTs, latest.ts);
     firstMessages = false;
-    recountUnread();
   }));
-  function recountUnread() {
-    const s = getState();
-    setState({ unreadMessages: unreadCount(s.recentMessages, uid, s.receipts[uid]?.readAt || 0) });
-  }
 
   // Bildirimler
   if (on('notifications')) scope.add(startNotifications(uid, (n) => { if (n.type !== 'game_invite') announce(n); }));
 
   // Oyun davetleri
   const announced = new Set();
+  const inviteToasts = new Map(); // davet id → toast kapatıcı
   let firstInvites = true;
   if (on('games')) scope.add(subscribeInvites((list) => {
     setState({ invites: list });
+    // Kabul edilen/reddedilen/geri çekilen/süresi dolan davetin bildirimi ekranda kalmasın
+    for (const [id, close] of inviteToasts) {
+      const inv = list.find((i) => i.id === id);
+      if (!inv || !isInviteLive(inv)) { close?.(); inviteToasts.delete(id); }
+    }
     for (const inv of list) {
       const key = `${inv.id}:${inv.status}`;
       if (announced.has(key)) continue;
@@ -232,10 +240,11 @@ function startApp() {
       if (firstInvites && inv.status !== 'pending') continue;
       const g = gameById(inv.game);
       if (inv.to === uid && isInviteLive(inv) && allowed('game_invite')) {
-        toast(`🎮 ${userName(inv.from)} seni ${g?.name || 'oyuna'} davet ediyor`, {
+        inviteToasts.get(inv.id)?.();
+        inviteToasts.set(inv.id, toast(`🎮 ${userName(inv.from)} seni ${g?.name || 'oyuna'} davet ediyor`, {
           duration: 12000,
           action: { label: 'Kabul et', onClick: async () => { try { location.hash = `#/play/${await acceptInvite(inv)}`; } catch (e) { toast(e.message, { type: 'error' }); } } }
-        });
+        }));
         systemNotify('Oyun daveti 🎮', `${userName(inv.from)} seni ${g?.name || 'bir oyuna'} davet ediyor`, '#/games');
       }
       if (!firstInvites && inv.from === uid && inv.status === 'accepted') {
@@ -290,13 +299,31 @@ if ('serviceWorker' in navigator && location.protocol !== 'file:') {
   window.addEventListener('load', async () => {
     try {
       const reg = await navigator.serviceWorker.register('service-worker.js', { scope: './' });
-      // Yeni sürüm otomatik devreye girer; daha önce bir sürüm çalışıyorsa sayfa bir kez yenilenir.
-      // (İlk kurulumda yenileme yapılmaz.)
-      const hadController = !!navigator.serviceWorker.controller;
-      let reloaded = false;
-      navigator.serviceWorker.addEventListener('controllerchange', () => { if (hadController && !reloaded) { reloaded = true; location.reload(); } });
+      // Güncelleme akışı: yeni sürüm indirilip "bekleyen" duruma geçince kullanıcıya sorulur.
+      // Giriş ekranındaysa (yarım kalan iş yok) doğrudan uygulanır. Onaydan sonra sayfa bir kez yenilenir.
+      let reloaded = false, asked = false;
+      navigator.serviceWorker.addEventListener('controllerchange', () => { if (wantUpdate && !reloaded) { reloaded = true; location.reload(); } });
+      let wantUpdate = false;
+      const apply = (w) => { wantUpdate = true; w.postMessage({ type: 'SKIP_WAITING' }); };
+      const offer = (w) => {
+        if (!w || !navigator.serviceWorker.controller) return;
+        if (!getState().uid || /^#\/(login)?$/.test(location.hash || '#/')) return apply(w);
+        if (asked) return;
+        asked = true;
+        toast('✨ Bizim Kutu\'nun yeni sürümü hazır', { duration: 0, action: { label: 'Güncelle', onClick: () => apply(w) } });
+      };
+      if (reg.waiting) offer(reg.waiting);
+      reg.addEventListener('updatefound', () => {
+        const w = reg.installing;
+        w?.addEventListener('statechange', () => { if (w.state === 'installed') offer(w); });
+      });
       reg.update().catch(() => {});
       setInterval(() => reg.update().catch(() => {}), 60 * 60 * 1000);
+      document.addEventListener('visibilitychange', () => {
+        if (document.visibilityState !== 'visible') return;
+        if (reg.waiting) { asked = false; offer(reg.waiting); } // kapanmış bildirimi yeniden göster
+        reg.update().catch(() => {});
+      });
     } catch (e) { console.warn('SW kaydı başarısız', e); }
   });
 }

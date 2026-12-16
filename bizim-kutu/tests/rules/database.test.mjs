@@ -67,6 +67,22 @@ test('oyun daveti: gönderen ben olmalıyım, yalnızca alıcı kabul eder', asy
   await assertFails(update(ref(db(B), 'games/invitations/i1'), { status: 'pending' }));
 });
 
+test('oyun daveti: süresi dolmuş davet kabul edilemez, reddedilebilir', async () => {
+  await seed('games/invitations/old', { from: A, to: B, game: 'xox', status: 'pending', createdAt: Date.now() - 10 * 60 * 1000 });
+  await assertFails(update(ref(db(B), 'games/invitations/old'), { status: 'accepted', respondedAt: serverTimestamp() }));
+  await assertSucceeds(update(ref(db(B), 'games/invitations/old'), { status: 'declined', respondedAt: serverTimestamp() }));
+  await assertFails(update(ref(db(B), 'games/invitations/old'), { status: 'accepted', respondedAt: serverTimestamp() }));
+});
+
+test('oyun geçmişi: sonuç kaydı bir kez yazılır, değiştirilemez', async () => {
+  await assertSucceeds(set(ref(db(A), 'games/history/s1_1'), { game: 'xox', winner: A, at: serverTimestamp() }));
+  await assertFails(set(ref(db(B), 'games/history/s1_1'), { game: 'xox', winner: B, at: serverTimestamp() }));
+  await assertFails(remove(ref(db(A), 'games/history/s1_1')));
+  await assertFails(set(ref(db(A), 'games/history/s1_2'), { game: 'xox', winner: 'birisi', at: serverTimestamp() }));
+  await assertFails(set(ref(db(X), 'games/history/s1_3'), { game: 'xox', winner: A, at: serverTimestamp() }));
+  await assertSucceeds(set(ref(db(B), 'games/history/s1_2'), { game: 'xox', winner: 'draw', at: serverTimestamp() }));
+});
+
 const board = () => Object.fromEntries(Array.from({ length: 9 }, (_, i) => [`c${i}`, '-']));
 const xoxSession = () => ({ game: 'xox', players: { [A]: true, [B]: true }, host: A, status: 'active', round: 1, createdAt: serverTimestamp(), updatedAt: serverTimestamp(),
   state: { board: board(), marks: { [A]: 'X', [B]: 'O' }, turn: A, starter: A, moves: 0, winner: '', line: '', tally: { [A]: 0, [B]: 0, draw: 0 } } });

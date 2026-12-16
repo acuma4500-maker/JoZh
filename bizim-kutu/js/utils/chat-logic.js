@@ -25,3 +25,9 @@ export function withDaySeparators(messages, dayKeyFn) {
   }
   return out;
 }
+
+/** Mesajları sunucu zamanına göre sıralar; zamanı olmayanlar (gönderiliyor) en sona, eşitlikte anahtar sırası. */
+export function sortMessages(list) {
+  const t = (m) => (typeof m.ts === 'number' ? m.ts : Infinity);
+  return [...list].sort((a, b) => (t(a) - t(b)) || (a.id < b.id ? -1 : a.id > b.id ? 1 : 0));
+}
