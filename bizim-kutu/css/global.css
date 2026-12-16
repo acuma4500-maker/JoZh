@@ -4,7 +4,7 @@
 html { touch-action: pan-x pan-y; height: 100%; overflow: hidden; overscroll-behavior: none; -webkit-text-size-adjust: 100%; text-size-adjust: 100%; -webkit-tap-highlight-color: transparent; }
 body {
   margin: 0; height: 100%; overflow: hidden; position: fixed; inset: 0; width: 100%;
-  font-family: var(--font-body); font-size: 16px; line-height: 1.5; color: var(--text);
+  font-family: var(--font-body); font-size: 1rem; line-height: 1.5; color: var(--text);
   background-color: var(--background);
   background-image:
     radial-gradient(60vmax 50vmax at 100% -10%, var(--blush-1), transparent 60%),

@@ -14,4 +14,7 @@ export const BUILD = 'dev'; // tools/make-zip.sh dağıtımda bunu sürüm karma
 export const isAllowedUid = (uid) => typeof uid === 'string' && ALLOWED_UIDS.includes(uid);
 export const partnerOf = (uid) => ALLOWED_UIDS.find((u) => u !== uid) || null;
 export const userName = (uid) => USERS[uid]?.name || 'Bilinmeyen';
-export const userEmoji = (uid) => USERS[uid]?.emoji || '💗';
+// Kişinin seçtiği profil emojisi (profiles/{uid}.prefs.avatar) varsa o gösterilir.
+const emojiOverride = {};
+export const setUserEmoji = (uid, e) => { if (e) emojiOverride[uid] = e; else delete emojiOverride[uid]; };
+export const userEmoji = (uid) => emojiOverride[uid] || USERS[uid]?.emoji || '💗';

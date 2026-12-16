@@ -1,4 +1,20 @@
-# Firebase Kurulumu (Aşama 2 güncellemesi)
+# Firebase Kurulumu (Aşama 4–6 güncellemesi)
+
+**Tüm kurallar tek dosyada:** `FIREBASE_KURALLAR.md`. Adım adım ne yapıştırılacağını oradan takip edin. Kısa özet:
+
+1. **Realtime Database → Kurallar:** dosyadaki 1. bölümü (JSON) tamamen yapıştır → **Yayınla**.
+2. **Firestore Database → Kurallar:** 2. bölümü tamamen yapıştır → **Yayınla**.
+3. **Dizinler:** yalnızca `notifications` (`to` artan, `createdAt` azalan) dizini gerekir; Aşama 1'de eklendiyse bir şey yapmayın.
+4. **Sonra** `public_html` içeriğini ZIP'tekilerle değiştirin. Önce kurallar, sonra dosyalar; tersi olursa yeni bölümler kısa süre "izin yok" hatası verir.
+
+- **Ücretli plan gerekmez:** Spark (ücretsiz) planı yeterli. Firebase Storage, Cloud Functions veya başka ücretli servis eklenmedi.
+- **Mevcut veriler silinmez:** mesajlar, anılar, skorlar, film kayıtları, kasa notları yerinde kalır. PIN'ler değişmez; PIN'ler hiçbir dosyada yoktur.
+- **Otomatik sunucu yedeği** (zamanlanmış Firestore dışa aktarma) Blaze planı ve Cloud Storage ister, yani ücretli olabilir. Bu yüzden eklenmedi; yedek uygulamadaki **Ortak Alan → Yedekleme** sayfasından elle alınır.
+- **Push bildirimi** (uygulama kapalıyken) hâlâ yok; aşağıdaki 5. maddeye bakın.
+
+---
+
+# Önceki: Aşama 2 güncellemesi
 
 Bu aşamada **ücretli plan veya yeni servis gerekmez** (Spark planı yeterli). Firebase Storage eklenmedi. Mevcut veriler silinmez; PIN'ler değişmez.
 

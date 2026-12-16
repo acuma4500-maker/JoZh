@@ -19,7 +19,19 @@ const routes = [
   { path: '/watch', feature: 'watch', title: 'Birlikte İzle', load: () => import('./pages/watch.js') },
   { path: '/notifications', feature: 'notifications', title: 'Bildirimler', load: () => import('./pages/notifications.js') },
   { path: '/profile', title: 'Profil', load: () => import('./pages/profile.js') },
-  { path: '/more', title: 'Kutumuz', load: () => import('./pages/more.js') },
+  { path: '/more', title: 'Ortak Alan', load: () => import('./pages/more.js') },
+  { path: '/calendar', title: 'Takvim', load: () => import('./pages/calendar.js'), back: '#/more' },
+  { path: '/plans', title: 'Buluşmalar', load: () => import('./pages/plans.js'), back: '#/more' },
+  { path: '/mood', title: 'Ruh Hali', load: () => import('./pages/mood.js'), back: '#/more' },
+  { path: '/letters', title: 'Mektuplar', load: () => import('./pages/letters.js'), back: '#/more' },
+  { path: '/about', title: 'Birbirimizi Tanıyalım', load: () => import('./pages/about.js'), back: '#/more' },
+  { path: '/timeline', title: 'Zaman Çizelgesi', load: () => import('./pages/timeline.js'), back: '#/more' },
+  { path: '/goals', title: 'Hayallerimiz', load: () => import('./pages/goals.js'), back: '#/more' },
+  { path: '/savings', title: 'Birikim & Bütçe', load: () => import('./pages/savings.js'), back: '#/more' },
+  { path: '/questions', title: 'Soru-Cevap', load: () => import('./pages/questions.js'), back: '#/more' },
+  { path: '/activities', title: 'Romantik Aktiviteler', load: () => import('./pages/activities.js'), back: '#/more' },
+  { path: '/trash', title: 'Çöp Kutusu', load: () => import('./pages/trash.js'), back: '#/more' },
+  { path: '/backup', title: 'Yedekleme', load: () => import('./pages/backup.js'), back: '#/more' },
 ];
 
 function match(hash) {

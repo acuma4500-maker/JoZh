@@ -3,9 +3,13 @@ import { getState, subscribe, serverNow } from '../state.js';
 import { userName, userEmoji } from '../constants.js';
 import { h, clear, fill, add } from '../utils/helpers.js';
 import { icons } from '../utils/icons.js';
-import { toast, confirmDialog, errorMessage, emptyState, setLoading } from '../utils/ui.js';
+import { toast, confirmDialog, errorMessage, emptyState, setLoading, openModal } from '../utils/ui.js';
 import { gameById } from '../games/registry.js';
 import { loadGame, subscribeSession, act as rawAct, joinSession, recordResult } from '../services/games.js';
+import { rtdb } from '../firebase-config.js';
+import { ref, set, rtdbServerTimestamp } from '../vendor/firebase.js';
+
+export const GAME_REACTIONS = ['😂', '😍', '😮', '😡', '👏', '💋'];
 
 export default async function play(page, { params, scope }) {
   const sid = params.id;
@@ -15,7 +19,22 @@ export default async function play(page, { params, scope }) {
   const stage = h('div', { class: 'play-stage' });
   const overlay = h('div', { class: 'play-overlay', hidden: true });
   page.classList.add('play-page');
-  add(page, headEl, h('div', { class: 'play-wrap' }, stage, overlay));
+  const floats = h('div', { class: 'play-floats', 'aria-live': 'polite' });
+  const reactBar = h('div', { class: 'play-reacts', role: 'group', 'aria-label': 'Oyun içi tepki' },
+    GAME_REACTIONS.map((e) => h('button', { class: 'play-reacts__btn', type: 'button', 'aria-label': `Tepki: ${e}`, onclick: () => sendReact(e) }, e)));
+  add(page, headEl, h('div', { class: 'play-wrap' }, stage, overlay, floats), reactBar);
+  let lastReactAt = 0, lastSent = 0;
+  function sendReact(e) {
+    if (Date.now() - lastSent < 800) return;
+    lastSent = Date.now();
+    showFloat(e, uid);
+    set(ref(rtdb, `games/sessions/${sid}/react/${uid}`), { e, at: rtdbServerTimestamp() }).catch(() => {});
+  }
+  function showFloat(e, who) {
+    const el = h('div', { class: 'reaction-float', style: { left: `${20 + Math.floor(Math.random() * 60)}%` } }, e, h('small', {}, userName(who)));
+    add(floats, el);
+    scope.timeout(() => el.remove(), 2800);
+  }
   add(stage, h('div', { class: 'page-loading' }, h('span', { class: 'heart-loader' }, '❤')));
 
   /** Oyunlara verilen API. */
@@ -45,8 +64,12 @@ export default async function play(page, { params, scope }) {
 
   scope.add(subscribeSession(sid, async (s) => {
     session = s;
+    reactBar.hidden = !s;
     if (!s) { fill(stage, emptyState({ emoji: '🕹️', title: 'Oyun bulunamadı', text: 'Bu oyun bitmiş ya da silinmiş olabilir.' })); overlay.hidden = true; return; }
     if (!s.players?.[uid]) { fill(stage, emptyState({ emoji: '🙈', title: 'Bu oyuna erişimin yok' })); return; }
+    const pr = s.react?.[partnerUid];
+    if (pr?.at && pr.at !== lastReactAt) { if (lastReactAt && serverNow() - pr.at < 10000) showFloat(pr.e, partnerUid); lastReactAt = pr.at; }
+    if (!lastReactAt) lastReactAt = -1;
     // Oturum oluşur oluşmaz (ve bağlantı kopup geri gelince) "oyundayım" bilgisini yaz
     if (!s.here?.[uid] && !joining && !scope.disposed) join();
     if (!mounting) {
@@ -95,7 +118,9 @@ export default async function play(page, { params, scope }) {
           h('span', { 'aria-hidden': 'true' }, userEmoji(u)), userName(u) + (u === uid ? ' (sen)' : ''),
           typeof tally[u] === 'number' ? h('b', { class: 'player-chip__score' }, tally[u]) : null,
           h('span', { class: `dot ${here[u] ? 'dot--on' : 'dot--off'}`, title: here[u] ? 'Oyunda' : 'Oyunda değil' })))),
-      session.status === 'active' ? h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: endGame }, 'Oyunu bitir') : null);
+      h('div', { class: 'row' },
+        g?.howTo ? h('button', { class: 'btn btn--ghost btn--sm', type: 'button', 'aria-label': 'Nasıl oynanır?', onclick: () => openModal({ title: `${g.emoji} Nasıl oynanır?`, content: h('ol', { class: 'bullets' }, g.howTo.map((t) => h('li', {}, t))) }) }, '❓') : null,
+        session.status === 'active' ? h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: endGame }, 'Oyunu bitir') : null));
   }
 
   async function endGame() {

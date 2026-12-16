@@ -58,7 +58,7 @@
 
 /* Koyu tema: sistem tercihi (kullanıcı açık tema seçmediyse) */
 @media (prefers-color-scheme: dark) {
-  :root:not([data-theme="light"]) {
+  :root:not([data-theme]) {
     --background: #1D1116; --surface: #2A1820; --surface-2: #24151B; --cream: #33212A; --text: #F6E7EC; --muted: #B99DA8; --border: #43293A;
     --primary: #EE9DB1; --primary-dark: #F4B5C5; --primary-soft: #45243A; --primary-ink: #F7B9C9; --burgundy: #F6C4D1; --brown: #D9B8AB;
     --glass: rgba(42, 24, 32, .74); --glass-border: rgba(80, 48, 64, .9); --overlay: rgba(0, 0, 0, .55);
@@ -79,3 +79,38 @@
   --shadow-sm: 0 1px 2px rgba(0,0,0,.3); --shadow-md: 0 6px 20px rgba(0,0,0,.35); --shadow-lg: 0 16px 40px rgba(0,0,0,.45);
   color-scheme: dark;
 }
+
+/* ---------- 2.0 temaları (kişiye özel; Profil → Görünüm) ---------- */
+/* light = Romantik pembe (varsayılan :root değerleri) */
+:root[data-theme="cream"] {
+  --primary: #D49A72; --primary-dark: #A86F4C; --primary-soft: #F7E8DA; --primary-ink: #84512F;
+  --background: #FFFBF4; --surface-2: #FFFDF9; --cream: #FBF0E2; --border: #F0E2D1; --text: #3E3129; --muted: #8C7B6F;
+  --blush-1: rgba(212, 154, 114, .18); --blush-2: rgba(244, 214, 170, .35); --blush-3: rgba(132, 81, 47, .06);
+  --glass: rgba(255, 251, 244, .74); --glass-border: rgba(240, 226, 209, .9); --ring: 0 0 0 3px rgba(212, 154, 114, .42); --tone-pink: #F7E8DA;
+}
+:root[data-theme="lavender"] {
+  --primary: #A98ADA; --primary-dark: #7457A8; --primary-soft: #EEE6FA; --primary-ink: #5D4290;
+  --background: #FBF8FF; --surface-2: #FDFBFF; --cream: #F3EEFB; --border: #E6DDF5; --text: #352B44; --muted: #85799A;
+  --blush-1: rgba(169, 138, 218, .2); --blush-2: rgba(214, 196, 245, .35); --blush-3: rgba(93, 66, 144, .06);
+  --glass: rgba(251, 248, 255, .74); --glass-border: rgba(230, 221, 245, .9); --ring: 0 0 0 3px rgba(169, 138, 218, .42); --tone-pink: #EEE6FA;
+}
+:root[data-theme="burgundy"] {
+  --primary: #A3415E; --primary-dark: #762F48; --primary-soft: #F6DCE4; --primary-ink: #7A2541;
+  --background: #FFF7F8; --surface-2: #FFFBFB; --cream: #FBEDEF; --border: #F0D4DB; --text: #3A1F28; --muted: #8E6E78;
+  --blush-1: rgba(163, 65, 94, .14); --blush-2: rgba(240, 190, 200, .3); --blush-3: rgba(118, 47, 72, .08);
+  --glass: rgba(255, 247, 248, .76); --glass-border: rgba(240, 212, 219, .9); --ring: 0 0 0 3px rgba(163, 65, 94, .38); --on-primary: #FFFFFF;
+}
+:root[data-theme="night"] {
+  --background: #0E1524; --surface: #172136; --surface-2: #131C2F; --cream: #1F2B44; --text: #E8EEFA; --muted: #9AA8C4; --border: #27344F;
+  --primary: #8FB0F0; --primary-dark: #B6CBF7; --primary-soft: #23345A; --primary-ink: #B9CDF8; --burgundy: #C9D8FA; --brown: #B4C0D8;
+  --glass: rgba(23, 33, 54, .76); --glass-border: rgba(46, 61, 92, .9); --overlay: rgba(0, 0, 0, .6);
+  --blush-1: rgba(143, 176, 240, .12); --blush-2: rgba(120, 100, 200, .1); --blush-3: rgba(200, 216, 250, .04);
+  --warn-bg: #3A2F1B; --warn-ink: #F2CF8E; --ok-bg: #18332B; --ok-ink: #9BDCC2; --x-color: #A9C1F5; --o-color: #E4C9A8;
+  --tone-blue: #22345A; --tone-pink: #3A2A4A; --on-primary: #0E1524; --ring: 0 0 0 3px rgba(143, 176, 240, .45);
+  --shadow-sm: 0 1px 2px rgba(0,0,0,.35); --shadow-md: 0 6px 20px rgba(0,0,0,.4); --shadow-lg: 0 16px 40px rgba(0,0,0,.5);
+  color-scheme: dark;
+}
+/* Yazı boyutu (Profil → Görünüm) */
+:root[data-font="sm"] { font-size: 15px; }
+:root[data-font="lg"] { font-size: 17.5px; }
+:root[data-font="xl"] { font-size: 19px; }

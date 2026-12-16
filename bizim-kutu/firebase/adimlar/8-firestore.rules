@@ -45,6 +45,19 @@ service cloud.firestore {
     function created() {
       return d().createdBy == me() && d().createdAt == request.time && d().updatedBy == me() && d().updatedAt == request.time;
     }
+    // Çöp kutusu alanları (isteğe bağlı): taşırken sunucu zamanı + ben; geri alırken null + ''.
+    function trashOk() {
+      return (!('trashedAt' in d()) || d().trashedAt == null || d().trashedAt == request.time
+          || (resource != null && 'trashedAt' in resource.data && d().trashedAt == resource.data.trashedAt))
+        && (!('trashedBy' in d()) || d().trashedBy == '' || d().trashedBy == me()
+          || (resource != null && 'trashedBy' in resource.data && d().trashedBy == resource.data.trashedBy));
+    }
+    function opt(f) { return !(f in d()); }
+    function optStr(f, min, max) { return opt(f) || str(f, min, max); }
+    function num(f, min, max) { return (d()[f] is int || d()[f] is float) && d()[f] >= min && d()[f] <= max; }
+    function listMax(f, max) { return d()[f] is list && d()[f].size() <= max; }
+    function dateOrEmpty(f) { return d()[f] == '' || isoDate(f); }
+    function timeOrEmpty(f) { return d()[f] is string && (d()[f] == '' || d()[f].matches('^([01][0-9]|2[0-3]):[0-5][0-9]$')); }
     function updated() {
       return d().createdBy == resource.data.createdBy && d().createdAt == resource.data.createdAt
         && d().updatedBy == me() && d().updatedAt == request.time;
@@ -53,7 +66,7 @@ service cloud.firestore {
     // ---- PIN denemeleri: her deneme sayılır, sayaç atlanamaz/sıfırlanamaz, cihaz başına en fazla 10 ----
     match /pinTry/{deviceId} {
       function validTry() {
-        // PIN hem sayı (0822 → 822) hem metin ("0822") olarak gönderilir; secrets/pins hangisiyle kaydedildiyse eşleşir.
+        // PIN hem sayı (0123 → 123) hem metin ("0123") olarak gönderilir; secrets/pins hangisiyle kaydedildiyse eşleşir.
         return d().keys().hasOnly(['pin', 'pinText', 'person', 'n']) && d().keys().hasAll(['pin', 'pinText', 'person', 'n'])
           && d().pin is int && d().pin >= 0 && d().pin <= 9999
           && d().pinText is string && d().pinText.matches('^[0-9]{4}$')
@@ -91,19 +104,39 @@ service cloud.firestore {
       // ---------------- Anılar ----------------
       match /memories/{id} {
         function valid() {
-          return exactKeys(['title', 'date', 'description', 'emoji', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
-            && str('title', 1, 80) && isoDate('date') && str('description', 0, 2000) && str('emoji', 1, 16);
+          return d().keys().hasOnly(['title', 'date', 'description', 'emoji', 'category', 'favorite', 'place', 'reactions', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'date', 'description', 'emoji', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && isoDate('date') && str('description', 0, 2000) && str('emoji', 1, 16)
+            && (opt('category') || d().category in ['', 'date', 'travel', 'special', 'daily', 'funny', 'milestone', 'other'])
+            && (opt('favorite') || d().favorite is bool) && optStr('place', 0, 80)
+            && (opt('reactions') || (d().reactions is map && d().reactions.keys().hasOnly(['pt0Kmbc9rqdJekFyvA1wLItUnxw1', 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1'])))
+            && trashOk();
+        }
+        // Tepki: yalnızca kendi tepkini ekler/değiştirir/kaldırırsın; başka alan değişmez.
+        function reactOnly() {
+          return d().diff(resource.data).affectedKeys().hasOnly(['reactions'])
+            && d().reactions is map && d().reactions.keys().hasOnly(['pt0Kmbc9rqdJekFyvA1wLItUnxw1', 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1'])
+            && d().reactions.diff(resource.data.get('reactions', {})).affectedKeys().hasOnly([me()])
+            && (!(me() in d().reactions) || (d().reactions[me()] is string && d().reactions[me()].size() >= 1 && d().reactions[me()].size() <= 16));
         }
         allow read: if isCouple();
         allow create: if isCouple() && valid() && created();
-        allow update: if isCouple() && valid() && updated();
+        allow update: if isCouple() && ((valid() && updated()) || reactOnly());
         allow delete: if isCouple();
+        match /comments/{cid} {
+          allow read: if isCouple();
+          allow create: if isCouple() && exactKeys(['text', 'createdBy', 'createdAt']) && str('text', 1, 500)
+            && d().createdBy == me() && d().createdAt == request.time;
+          allow update: if false;
+          allow delete: if isCouple() && resource.data.createdBy == me();
+        }
       }
 
       // ---------------- Film & dizi ----------------
       match /movies/{id} {
         function valid() {
-          return exactKeys(['title', 'kind', 'genre', 'description', 'status', 'favorite', 'rating', 'comment', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+          return d().keys().hasOnly(['title', 'kind', 'genre', 'description', 'status', 'favorite', 'rating', 'comment', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'kind', 'genre', 'description', 'status', 'favorite', 'rating', 'comment', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt']) && trashOk()
             && str('title', 1, 120) && d().kind in ['film', 'dizi'] && str('genre', 0, 40) && str('description', 0, 1000)
             && d().status in ['watchlist', 'watching', 'watched'] && d().favorite is bool
             && d().rating is int && d().rating >= 0 && d().rating <= 5 && str('comment', 0, 1000);
@@ -117,7 +150,14 @@ service cloud.firestore {
       // ---------------- Görevler ----------------
       match /tasks/{id} {
         function valid() {
-          return exactKeys(['title', 'description', 'dueDate', 'priority', 'done', 'doneBy', 'doneAt', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+          return d().keys().hasOnly(['title', 'description', 'dueDate', 'priority', 'done', 'doneBy', 'doneAt', 'category', 'owner', 'status', 'steps', 'repeat', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'description', 'dueDate', 'priority', 'done', 'doneBy', 'doneAt', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && (opt('category') || d().category in ['home', 'shopping', 'travel', 'date', 'work', 'health', 'gift', 'other'])
+            && (opt('owner') || d().owner in ['both', 'pt0Kmbc9rqdJekFyvA1wLItUnxw1', 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1'])
+            && (opt('status') || d().status in ['waiting', 'doing', 'done', 'postponed'])
+            && (opt('steps') || listMax('steps', 40))
+            && (opt('repeat') || d().repeat in ['none', 'daily', 'weekly', 'monthly'])
+            && trashOk()
             && str('title', 1, 120) && str('description', 0, 1000)
             && (d().dueDate == '' || isoDate('dueDate'))
             && d().priority in ['low', 'medium', 'high'] && d().done is bool
@@ -132,7 +172,8 @@ service cloud.firestore {
             || (d().done == true && d().doneBy == me() && d().doneAt == request.time);
         }
         allow read: if isCouple();
-        allow create: if isCouple() && valid() && created() && d().done == false && d().doneBy == '' && d().doneAt == null;
+        allow create: if isCouple() && valid() && created()
+          && ((d().done == false && d().doneBy == '' && d().doneAt == null) || (d().done == true && d().doneBy == me() && d().doneAt == request.time));
         allow update: if isCouple() && valid() && updated() && doneOk();
         allow delete: if isCouple();
       }
@@ -155,7 +196,7 @@ service cloud.firestore {
         allow read: if isCouple();
         allow create: if isCouple()
           && exactKeys(['qid', 'category', 'question', 'answers', 'sessionId', 'createdBy', 'createdAt'])
-          && d().qid is int && d().qid >= 1 && d().qid <= 400
+          && d().qid is int && d().qid >= 1 && d().qid <= 2000
           && str('category', 1, 40) && str('question', 1, 300) && str('sessionId', 1, 64)
           && d().answers is map && d().answers.keys().hasOnly([me()])
           && d().answers[me()] is string && d().answers[me()].size() <= 1000
@@ -173,7 +214,7 @@ service cloud.firestore {
         allow create, update: if isCouple() && uid == me()
           && d().keys().hasOnly(['nickname', 'prefs', 'updatedAt'])
           && (!('nickname' in d()) || (d().nickname is string && d().nickname.size() <= 24))
-          && (!('prefs' in d()) || (d().prefs is map && d().prefs.keys().hasOnly(['theme', 'reduceMotion', 'notif', 'system', 'lockAfter', 'chat', 'home', 'hidePreview'])))
+          && (!('prefs' in d()) || (d().prefs is map && d().prefs.keys().hasOnly(['theme', 'reduceMotion', 'notif', 'system', 'lockAfter', 'chat', 'home', 'hidePreview', 'fontSize', 'vibrate', 'sound', 'avatar', 'hideLastSeen', 'watch', 'movieGenres'])))
           && d().updatedAt == request.time;
         allow delete: if false;
       }
@@ -203,13 +244,179 @@ service cloud.firestore {
         allow delete: if isCouple() && vaultOk();
       }
 
+
+      // ================= 2.0 Aşama 4–6: Ortak Alan =================
+      // ---------------- Takvim ----------------
+      match /events/{id} {
+        function valid() {
+          return d().keys().hasOnly(['title', 'date', 'time', 'category', 'color', 'repeat', 'remind', 'note', 'done', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'date', 'time', 'category', 'color', 'repeat', 'remind', 'note', 'done', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && isoDate('date') && timeOrEmpty('time')
+            && d().category in ['date', 'birthday', 'anniversary', 'travel', 'special', 'plan', 'movie', 'reminder', 'other']
+            && d().color in ['rose', 'peach', 'sun', 'mint', 'sky', 'lilac', 'plum', 'gray']
+            && d().repeat in ['none', 'weekly', 'monthly', 'yearly'] && d().remind in [-1, 0, 15, 60, 1440]
+            && str('note', 0, 1000) && d().done is bool
+            && trashOk();
+        }
+        allow read: if isCouple();
+        allow create: if isCouple() && valid() && created();
+        allow update: if isCouple() && valid() && updated();
+        allow delete: if isCouple();
+      }
+      // ---------------- Buluşma planlayıcısı ----------------
+      match /plans/{id} {
+        function valid() {
+          return d().keys().hasOnly(['title', 'date', 'time', 'city', 'place', 'mapUrl', 'budget', 'status', 'activities', 'prep', 'gifts', 'notes', 'memoryId', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'date', 'time', 'city', 'place', 'mapUrl', 'budget', 'status', 'activities', 'prep', 'gifts', 'notes', 'memoryId', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && dateOrEmpty('date') && timeOrEmpty('time') && str('city', 0, 60) && str('place', 0, 80)
+            && d().mapUrl is string && d().mapUrl.size() <= 500 && (d().mapUrl == '' || d().mapUrl.matches('^https://.+'))
+            && num('budget', 0, 100000000) && d().status in ['planning', 'confirmed', 'done', 'postponed', 'cancelled']
+            && listMax('activities', 30) && listMax('prep', 40) && listMax('gifts', 30) && str('notes', 0, 2000) && str('memoryId', 0, 64)
+            && trashOk();
+        }
+        allow read: if isCouple();
+        allow create: if isCouple() && valid() && created();
+        allow update: if isCouple() && valid() && updated();
+        allow delete: if isCouple();
+      }
+      // ---------------- Hayaller / hedefler ----------------
+      match /goals/{id} {
+        function valid() {
+          return d().keys().hasOnly(['title', 'description', 'category', 'priority', 'targetDate', 'progress', 'steps', 'notes', 'done', 'doneBy', 'doneAt', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'description', 'category', 'priority', 'targetDate', 'progress', 'steps', 'notes', 'done', 'doneBy', 'doneAt', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && str('description', 0, 1000)
+            && d().category in ['travel', 'marriage', 'home', 'shopping', 'education', 'career', 'saving', 'activity', 'other']
+            && d().priority in ['high', 'medium', 'low'] && dateOrEmpty('targetDate') && d().progress is int && d().progress >= 0 && d().progress <= 100
+            && listMax('steps', 40) && str('notes', 0, 2000) && d().done is bool
+            && ((d().done == false && d().doneBy == '' && d().doneAt == null)
+              || (d().done == true && resource != null && resource.data.done == true && d().doneBy == resource.data.doneBy && d().doneAt == resource.data.doneAt)
+              || (d().done == true && d().doneBy == me() && d().doneAt == request.time))
+            && trashOk();
+        }
+        allow read: if isCouple();
+        allow create: if isCouple() && valid() && created();
+        allow update: if isCouple() && valid() && updated();
+        allow delete: if isCouple();
+      }
+      // ---------------- İlişki zaman çizelgesi (elle eklenen olaylar) ----------------
+      match /timeline/{id} {
+        function valid() {
+          return d().keys().hasOnly(['title', 'date', 'kind', 'emoji', 'description', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'date', 'kind', 'emoji', 'description', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && isoDate('date') && d().kind in ['met', 'couple', 'firstDate', 'special', 'travel', 'moment', 'goal']
+            && str('emoji', 1, 16) && str('description', 0, 1000)
+            && trashOk();
+        }
+        allow read: if isCouple();
+        allow create: if isCouple() && valid() && created();
+        allow update: if isCouple() && valid() && updated();
+        allow delete: if isCouple();
+      }
+      // ---------------- Birikim hedefleri (yalnızca kayıt; gerçek para hareketi yok) ----------------
+      match /savings/{id} {
+        function valid() {
+          return d().keys().hasOnly(['title', 'target', 'targetDate', 'kind', 'emoji', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'target', 'targetDate', 'kind', 'emoji', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && num('target', 1, 1000000000) && dateOrEmpty('targetDate')
+            && d().kind in ['general', 'date', 'travel', 'home', 'gift', 'other'] && str('emoji', 1, 16)
+            && trashOk();
+        }
+        allow read: if isCouple();
+        allow create: if isCouple() && valid() && created();
+        allow update: if isCouple() && valid() && updated();
+        allow delete: if isCouple();
+      }
+      // ---------------- Ortak harcamalar ----------------
+      match /expenses/{id} {
+        function valid() {
+          return d().keys().hasOnly(['title', 'amount', 'category', 'date', 'paidBy', 'note', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt', 'trashedAt', 'trashedBy'])
+            && d().keys().hasAll(['title', 'amount', 'category', 'date', 'paidBy', 'note', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt'])
+            && str('title', 1, 80) && num('amount', 0.01, 1000000000) && isoDate('date') && isCoupleUid(d().paidBy)
+            && d().category in ['food', 'date', 'travel', 'gift', 'fun', 'transport', 'home', 'shopping', 'other'] && str('note', 0, 300)
+            && trashOk();
+        }
+        allow read: if isCouple();
+        allow create: if isCouple() && valid() && created();
+        allow update: if isCouple() && valid() && updated();
+        allow delete: if isCouple();
+      }
+      // Birikim katkıları: yalnızca eklenir (değiştirilemez); kişi yalnızca KENDİ katkısını yazar/siler.
+      match /savingsLog/{id} {
+        allow read: if isCouple();
+        allow create: if isCouple() && exactKeys(['goalId', 'amount', 'date', 'note', 'createdBy', 'createdAt', 'updatedBy', 'updatedAt']) && created()
+          && str('goalId', 1, 64) && num('amount', -1000000000, 1000000000) && d().amount != 0 && isoDate('date') && str('note', 0, 120);
+        allow update: if false;
+        allow delete: if isCouple() && resource.data.createdBy == me();
+      }
+      // ---------------- Günlük ruh hali: belge kimliği {kişi}_{tarih}; herkes yalnızca kendi ruh halini yazar ----------------
+      match /moods/{id} {
+        allow read: if isCouple();
+        allow create, update: if isCouple() && exactKeys(['uid', 'date', 'mood', 'note', 'answers', 'updatedAt'])
+          && d().uid == me() && isoDate('date') && id == me() + '_' + d().date
+          && d().mood in ['ecstatic', 'happy', 'calm', 'romantic', 'missing', 'normal', 'tired', 'sad', 'angry', 'worried']
+          && str('note', 0, 280) && d().answers is map && d().answers.size() <= 6 && d().answers.keys().hasOnly(['0', '1', '2', '3', '4', '5'])
+          && d().updatedAt == request.time;
+        allow delete: if isCouple() && resource.data.uid == me();
+      }
+      // ---------------- Mektuplar: zarf (herkes görür) + içerik (zaman kilidi SUNUCUDA) ----------------
+      match /letters/{id} {
+        allow read: if isCouple();
+        allow create: if isCouple() && exactKeys(['from', 'to', 'title', 'kind', 'envelope', 'openAt', 'readAt', 'createdAt'])
+          && d().from == me() && (d().to == partner() || d().to == 'both') && str('title', 1, 80)
+          && d().kind in ['now', 'date', 'birthday', 'anniversary', 'sad', 'miss', 'lonely', 'happy', 'meetup', 'capsule']
+          && d().envelope in ['rose', 'cream', 'lavender', 'night', 'gold']
+          && (d().openAt == null || (d().openAt is timestamp && d().openAt > request.time))
+          && d().readAt == null && d().createdAt == request.time;
+        // Alıcı yalnızca "okundu" zamanını, açılma zamanı geldiyse ve bir kez yazabilir.
+        allow update: if isCouple() && (resource.data.to == me() || resource.data.to == 'both') && resource.data.from != me()
+          && d().diff(resource.data).affectedKeys().hasOnly(['readAt']) && resource.data.readAt == null && d().readAt == request.time
+          && (resource.data.openAt == null || request.time >= resource.data.openAt);
+        allow delete: if isCouple() && resource.data.from == me();
+      }
+      match /letterBodies/{id} {
+        function env() { return get(/databases/$(database)/documents/couples/main/letters/$(id)).data; }
+        // Yazan her zaman okur; alıcı yalnızca açılma zamanı geldiyse (request.time = sunucu saati).
+        allow get: if isCouple() && (resource.data.from == me()
+          || ((env().to == me() || env().to == 'both') && (env().openAt == null || request.time >= env().openAt)));
+        allow list: if false;
+        allow create: if isCouple() && exactKeys(['from', 'text', 'createdAt']) && d().from == me() && str('text', 1, 5000)
+          && d().createdAt == request.time
+          && getAfter(/databases/$(database)/documents/couples/main/letters/$(id)).data.from == me();
+        allow update: if false;
+        allow delete: if isCouple() && resource.data.from == me();
+      }
+      // ---------------- Birbirimizi tanıyalım: herkes yalnızca kendi kartını yazar ----------------
+      match /about/{uid} {
+        allow read: if isCouple();
+        allow create, update: if isCouple() && uid == me() && exactKeys(['fields', 'custom', 'updatedAt'])
+          && d().fields is map && d().fields.size() <= 60 && listMax('custom', 30) && d().updatedAt == request.time;
+        allow delete: if false;
+      }
+      // ---------------- Soru-Cevap: mühürlü cevaplar ----------------
+      // Kimlik {soru}_{kişi}. Karşı tarafın cevabı, ben de aynı soruyu cevaplayana kadar OKUNAMAZ.
+      match /qaSealed/{id} {
+        allow get: if isCouple() && (resource.data.uid == me()
+          || exists(/databases/$(database)/documents/couples/main/qaSealed/$(string(resource.data.qid) + '_' + me())));
+        allow list: if isCouple() && resource.data.uid == me();
+        allow create: if isCouple() && exactKeys(['qid', 'uid', 'text', 'createdAt']) && d().uid == me()
+          && d().qid is int && d().qid >= 1 && d().qid <= 2000 && id == string(d().qid) + '_' + me()
+          && str('text', 1, 1000) && d().createdAt == request.time;
+        allow update, delete: if false;
+      }
+      match /qaFav/{uid} {
+        allow read: if isCouple();
+        allow create, update: if isCouple() && uid == me() && exactKeys(['uid', 'ids', 'updatedAt']) && d().uid == me()
+          && listMax('ids', 500) && d().updatedAt == request.time;
+        allow delete: if false;
+      }
+
       // ---------------- Bildirimler ----------------
       match /notifications/{id} {
         allow read: if isCouple() && resource.data.to == me();
         allow create: if isCouple()
           && exactKeys(['type', 'to', 'from', 'title', 'body', 'link', 'read', 'createdAt'])
           && d().from == me() && d().to == partner()
-          && d().type in ['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done', 'love']
+          && d().type in ['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done', 'love', 'mood', 'letter', 'question', 'event', 'plan', 'goal', 'comment']
           && str('title', 1, 80) && str('body', 0, 200) && str('link', 0, 100)
           && d().read == false && d().createdAt == request.time;
         allow update: if isCouple() && resource.data.to == me()

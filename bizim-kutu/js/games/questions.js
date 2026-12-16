@@ -1,4 +1,4 @@
-// OYUN 7 — Soru Cevap (400 soru, data/questions.json).
+// OYUN 7 — Soru Cevap (1000 soru, data/questions.json).
 // İkiniz de aynı soruyu gizlice cevaplarsınız (commit–reveal), sonra cevaplar birlikte açılır
 // ve Firestore'a (couples/main/qaAnswers) geçmiş olarak kaydedilir.
 import { h, clear, add } from '../utils/helpers.js';
@@ -25,7 +25,7 @@ export default {
     // Geçmiş + tamamlanan sayısı
     const countEl = h('strong', {}, '…');
     const histEl = h('div', { class: 'qa-history' });
-    add(side, h('h4', {}, 'Tamamlanan sorular'), h('p', { class: 'qa-count' }, countEl, ' / 400'), h('h4', {}, 'Geçmiş cevaplar'), histEl);
+    add(side, h('h4', {}, 'Tamamlanan sorular'), h('p', { class: 'qa-count' }, countEl, ' / 1000'), h('h4', {}, 'Geçmiş cevaplar'), histEl);
     const refreshCount = () => countOf(col('qaAnswers')).then((n) => { countEl.textContent = String(n); }).catch(() => { countEl.textContent = '?'; });
     api.scope.add(listen(query(col('qaAnswers'), orderBy('createdAt', 'desc'), limit(200)), (items) => {
       answered = new Set(items.map((x) => x.qid));

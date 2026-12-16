@@ -39,5 +39,5 @@ export const isPin = (s) => /^\d{4}$/.test(String(s || ''));
 export const MOVIE_STATUS = Object.freeze(['watchlist', 'watching', 'watched']);
 export const MOVIE_KIND = Object.freeze(['film', 'dizi']);
 export const TASK_PRIORITY = Object.freeze(['low', 'medium', 'high']);
-export const NOTIF_TYPES = Object.freeze(['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done']);
-export const GAME_IDS = Object.freeze(['xox', 'know-me', 'truth-dare', 'emoji', 'memory', 'story', 'questions']);
+export const NOTIF_TYPES = Object.freeze(['message', 'game_invite', 'game_accept', 'memory', 'task', 'task_done', 'love', 'mood', 'letter', 'question', 'event', 'plan', 'goal', 'comment']);
+export const GAME_IDS = Object.freeze(['xox', 'know-me', 'truth-dare', 'emoji', 'memory', 'story', 'questions', 'who-more', 'guess-me', 'would-you', 'word-chain', 'battleship', 'connect4', 'draw-guess', 'secret-answer', 'couple-quiz']);

@@ -1,4 +1,4 @@
-# Soru Cevap oyunu için 400 özgün Türkçe soru (8 kategori × 50).
+# Soru Cevap için 1000 özgün Türkçe soru: 8 kategori × 50 (1–400) + 8 kategori × 75 (401–1000).
 # Çalıştırma: python3 tools/questions_source.py  →  data/questions.json
 import json, os
 
@@ -420,10 +420,21 @@ C[('rastgele', 'Rastgele', '🎲')] = [
  "Hayatına bir film müziği eklesek hangi an için hangi şarkı çalardı?",
 ]
 
-out = {"version": 1, "total": 0, "categories": []}
+from questions_more import M  # 2.0: 8 yeni kategori × 75 (kimlik 401–1000)
+import re
+def norm(t): return re.sub(r'[^a-zçğıöşü0-9 ]', '', t.lower().replace('İ', 'i').replace('I', 'ı')).strip()
+seen = {}
+for group in (C, M):
+    for key, qs in group.items():
+        for q in qs:
+            n = norm(q)
+            assert n not in seen, ('tekrar eden soru', q, seen[n])
+            seen[n] = key[0]
+
+out = {"version": 2, "total": 0, "categories": []}
 qid = 1
-for (cid, name, emoji), qs in C.items():
-    assert len(qs) == 50, (cid, len(qs))
+for (cid, name, emoji), qs in list(C.items()) + list(M.items()):
+    assert len(qs) == (50 if (cid, name, emoji) in C else 75), (cid, len(qs))
     items = []
     for q in qs:
         items.append({"id": qid, "text": q}); qid += 1

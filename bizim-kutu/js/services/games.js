@@ -3,6 +3,9 @@
 //   games/sessions/{id}     — oyun oturumu (davet kimliğiyle aynı); durum, sıra, oyuncular
 //   games/scores/{oyun}/{uid|draw} — toplam galibiyetler
 //   games/history/{oturum}_{tur}   — oyun sonucu özeti (bir kez yazılır; skorun bir kez artmasını sağlar)
+//   games/sealed/{oturum}/…  — mühürlü cevaplar (karşı taraf ancak kendi cevabını yazınca okur)
+//   games/private/{oturum}/{uid} — yalnızca sahibinin okuyabildiği gizli oyun verisi (gemi konumu, kelime)
+//   games/draw/{oturum}/t{tur} — Çiz ve Tahmin Et çizgi koordinatları
 // Hamleler RTDB işlemleriyle (transaction) yazılır; aynı anda yapılan hamleler çakışmaz.
 import { rtdb } from '../firebase-config.js';
 import {
@@ -108,7 +111,13 @@ export async function cleanupOldGames() {
     const snap = await get(rtdbQuery(ref(rtdb, 'games/sessions'), orderByChild('createdAt'), endBefore(now - 7 * 86400000), limitToLast(50)));
     snap.forEach((c) => {
       const v = c.val();
-      if (v?.players?.[uid] && v.status !== 'active') jobs.push(remove(c.ref));
+      if (v?.players?.[uid] && v.status !== 'active') {
+        // Önce oyuna bağlı gizli veriler (mühürlü cevaplar, gizli tahta/kelime, çizimler), sonra oturum
+        const sid = c.key;
+        jobs.push(Promise.allSettled([
+          remove(ref(rtdb, `games/sealed/${sid}`)), remove(ref(rtdb, `games/private/${sid}/${uid}`)), remove(ref(rtdb, `games/draw/${sid}`)),
+        ]).then(() => remove(c.ref)));
+      }
     });
   } catch {}
   await Promise.allSettled(jobs);

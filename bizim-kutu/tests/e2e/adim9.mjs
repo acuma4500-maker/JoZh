@@ -22,6 +22,10 @@ async function step(name, fn) {
   // Hata ayıklama için yalnızca bazı adımlar: ONLY="PIN ile giri|Hızlı sevgi"
   if (process.env.ONLY && !new RegExp(process.env.ONLY).test(name)) return;
   const t0 = Date.now();
+  // Önceki adımdan açık kalmış pencere varsa kapat (bir adımın hatası diğerlerini zincirleme düşürmesin)
+  for (const pg of Object.values(live)) {
+    for (let i = 0; i < 3 && await pg.locator('.modal-backdrop:not(.modal-backdrop--out)').count().catch(() => 0); i++) { await pg.keyboard.press('Escape').catch(() => {}); await pg.waitForTimeout(250); }
+  }
   try { await fn(); results.push(`✅ ${name} (${Date.now() - t0} ms)`); }
   catch (e) { failures++; if (SHOTS) for (const [n, pg] of Object.entries(live)) await pg.screenshot({ path: `${SHOTS}/fail-${failures}-${n}.png` }).catch(() => {}); results.push(`❌ ${name}\n     ${String(e.message).split('\n').slice(0, Number(process.env.ERRLINES || 4)).join('\n     ')}`); }
   console.log(results.at(-1));
@@ -52,8 +56,15 @@ const errors = [];
 async function newUser(device) {
   const ctx = await browser.newContext({ ...device, locale: 'tr-TR', timezoneId: 'Europe/Istanbul' });
   await ctx.addInitScript({ path: fileURLToPath(new URL('./fake-youtube.js', import.meta.url)) });
+  // Hata baloncuklarını (toast--error) konsola yaz: başarısız adımın nedeni raporda görünsün.
+  await ctx.addInitScript(() => {
+    addEventListener('DOMContentLoaded', () => new MutationObserver((ms) => ms.forEach((m) => m.addedNodes.forEach((n) => {
+      if (n.classList?.contains('toast--error')) console.warn(`HATA-BALONU: ${n.textContent}`);
+    }))).observe(document.body, { childList: true, subtree: true }));
+  });
   const page = await ctx.newPage();
   page.setDefaultTimeout(12000);
+  page.on('console', (m) => { if (m.text().startsWith('HATA-BALONU')) errors.push(`${new Date().toISOString().slice(11, 19)} ${m.text()}`); });
   page.on('pageerror', (e) => errors.push(`pageerror: ${e.message}`));
   page.on('console', (m) => { if (m.type() === 'error' && !/permission|PERMISSION|ERR_|Failed to load resource|WebChannel|transport errored/i.test(m.text())) errors.push(`console: ${m.text()}`); });
   return { ctx, page };
@@ -99,9 +110,9 @@ try {
 
   await step('Adım 9: Cuma PIN ile giriyor, ana sayfa açılıyor', async () => { await login(cuma.page, 'cuma'); });
   await step('Adım 9: İlayda PIN ile giriyor', async () => { await login(ilayda.page, 'ilayda'); });
-  await step('Adım 9: menüde Ana Sayfa, Sohbet, Oyunlar, Anılar, Daha; tüm bölümler açık', async () => {
+  await step('Adım 9: menüde Ana Sayfa, Sohbet, İzle, Oyunlar, Ortak Alan; tüm bölümler açık', async () => {
     const labels = await cuma.page.locator('.tab:visible .tab__label').allInnerTexts();
-    assert.deepEqual(labels, ['Ana Sayfa', 'Sohbet', 'Oyunlar', 'Anılar', 'Daha']);
+    assert.deepEqual(labels, ['Ana Sayfa', 'Sohbet', 'İzle', 'Oyunlar', 'Ortak Alan']);
     // artık tüm bölümler açık
     await go(cuma.page, '#/home');
   });
@@ -394,7 +405,7 @@ try {
     await cuma.page.getByRole('button', { name: 'Görev ekle' }).first().click();
     await cuma.page.fill('.modal input.input >> nth=0', 'Sinema bileti al');
     await cuma.page.fill('.modal input[type=date]', '2026-11-28');
-    await cuma.page.locator('.modal select').selectOption('high');
+    await cuma.page.locator('.modal select >> nth=0').selectOption('high');
     await cuma.page.click('.modal button[type=submit]');
     await ilayda.page.locator('.task .card__title', { hasText: 'Sinema bileti al' }).waitFor({ timeout: 10000 });
     await ilayda.page.locator('.task', { hasText: 'Sinema bileti al' }).locator('.pill', { hasText: 'Yüksek' }).waitFor();
@@ -413,7 +424,7 @@ try {
     await shot(cuma.page, 'adim4-tasks');
   });
 
-  await step('Mobil menü: Görevler "Daha" menüsünden açılıyor', async () => {
+  await step('Mobil menü: Yapılacaklar "Ortak Alan" menüsünden açılıyor', async () => {
     await go(cuma.page, '#/more');
     await cuma.page.locator('.more-item', { hasText: 'Yapılacaklar' }).click();
     await cuma.page.locator('.page-title', { hasText: 'Yapılacaklar' }).waitFor();
@@ -635,7 +646,9 @@ try {
 
   async function startGame(name) {
     await go(cuma.page, '#/games'); await go(ilayda.page, '#/games');
-    await cuma.page.locator('.game-card', { hasText: name }).getByRole('button', { name: 'Davet et' }).click();
+    // Önceki oyundan kalan bildirim baloncukları alttaki kartın düğmesini örtebilir: kaybolmalarını bekle.
+    await cuma.page.waitForFunction(() => !document.querySelector('.toast'), null, { timeout: 10000 }).catch(() => {});
+    await cuma.page.locator('.game-card', { has: cuma.page.locator('.game-card__name', { hasText: name }) }).getByRole('button', { name: 'Davet et' }).click();
     await ilayda.page.locator('.invite--in', { hasText: name }).getByRole('button', { name: 'Kabul et' }).click({ timeout: 10000 });
     await ilayda.page.locator('.play-head').waitFor({ timeout: 10000 });
     await cuma.page.locator('.play-head').waitFor({ timeout: 10000 });
@@ -729,7 +742,8 @@ try {
     const v = await ilayda.page.locator('.qa form textarea').inputValue();
     assert.equal(v, 'Kar yağarken şömine başında', 'İlayda textarea değeri');
     await ilayda.page.getByRole('button', { name: 'Gizlice gönder' }).click();
-    await ilayda.page.locator('.qa .notice--ok').waitFor({ timeout: 8000 }).catch(async () => { throw new Error('İlayda commit görünmedi; toast: ' + await ilayda.page.locator('#toasts').innerText()); });
+    // Cuma önce cevapladıysa ara "gönderildi" notu atlanıp doğrudan açılışa geçilebilir: ikisi de geçerli.
+    await ilayda.page.locator('.qa .notice--ok').or(ilayda.page.locator('.qa', { hasText: 'Gün batımında sahilde' })).first().waitFor({ timeout: 8000 }).catch(async () => { throw new Error('İlayda commit görünmedi; toast: ' + await ilayda.page.locator('#toasts').innerText()); });
     await cuma.page.locator('.reveal-card', { hasText: 'şömine' }).waitFor({ timeout: 10000 });
     await ilayda.page.locator('.reveal-card', { hasText: 'Gün batımında' }).waitFor({ timeout: 10000 });
     await cuma.page.locator('.qa-count strong', { hasText: '1' }).waitFor({ timeout: 10000 });
@@ -757,6 +771,218 @@ try {
     await cuma.page.locator('.stats-tile', { hasText: 'Biten oyun' }).locator('b', { hasText: /^[1-9]/ }).waitFor({ timeout: 10000 });
     await cuma.page.locator('.stats-tile', { hasText: 'Anı' }).first().locator('b', { hasText: /^\d/ }).waitFor({ timeout: 10000 });
     await shot(cuma.page, '11-stats');
+  });
+
+  // ================= 2.0 Aşama 4–6 =================
+  const isoIn = (days) => { const d = new Date(Date.now() + days * 86400000); return `${d.getFullYear()}-${String(d.getMonth() + 1).padStart(2, '0')}-${String(d.getDate()).padStart(2, '0')}`; };
+  const modalField = (page, label) => page.locator('.modal').getByLabel(label, { exact: true });
+
+  await step('Ortak Alan: takvim etkinliği bir tarafta eklenir, diğerinde "Yaklaşan"da görünür', async () => {
+    await go(cuma.page, '#/calendar'); await go(ilayda.page, '#/calendar');
+    await cuma.page.getByRole('button', { name: 'Etkinlik ekle' }).first().click();
+    await modalField(cuma.page, 'Başlık').fill('Yılbaşı yemeği');
+    await modalField(cuma.page, 'Tarih').fill(isoIn(8));
+    await modalField(cuma.page, 'Saat').fill('20:00');
+    await cuma.page.locator('.modal button[type=submit]').click();
+    await ilayda.page.getByRole('tab', { name: /Yaklaşan/ }).click();
+    await ilayda.page.locator('.ev', { hasText: 'Yılbaşı yemeği' }).waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.ev', { hasText: 'Yılbaşı yemeği' }).locator('.ev__when', { hasText: '8 gün sonra' }).waitFor();
+    await shot(ilayda.page, '20-calendar');
+  });
+
+  await step('Mektup: tarihli mektup alıcıda kilitli (sunucu kuralı); hemen açılan mektup okunur', async () => {
+    await go(cuma.page, '#/letters'); await go(ilayda.page, '#/letters');
+    await cuma.page.getByRole('button', { name: 'Mektup yaz' }).first().click();
+    await modalField(cuma.page, 'Ne zaman açılsın?').selectOption('date');
+    await modalField(cuma.page, 'Açılma tarihi').fill(isoIn(30));
+    await modalField(cuma.page, 'Başlık').fill('Bir ay sonra oku');
+    await modalField(cuma.page, 'Mektubun').fill('Gelecekteki sana: çok seviliyorsun.');
+    await cuma.page.locator('.modal button[type=submit]').click();
+    const locked = ilayda.page.locator('.envelope.is-locked', { hasText: 'Bir ay sonra oku' });
+    await locked.waitFor({ timeout: 10000 });
+    await locked.click();
+    await ilayda.page.locator('.toast', { hasText: '🔒 Bu mektup' }).waitFor({ timeout: 5000 });
+    assert.equal(await ilayda.page.locator('.letter-paper').count(), 0, 'kilitli mektup açılmamalı');
+    await cuma.page.getByRole('button', { name: 'Mektup yaz' }).first().click();
+    await modalField(cuma.page, 'Başlık').fill('Şimdi oku');
+    await modalField(cuma.page, 'Mektubun').fill('Günaydın güzel insan ☀️');
+    await cuma.page.locator('.modal button[type=submit]').click();
+    await ilayda.page.locator('.envelope:not(.is-locked)', { hasText: 'Şimdi oku' }).click({ timeout: 10000 });
+    await ilayda.page.locator('.letter-paper__text', { hasText: 'Günaydın güzel insan' }).waitFor({ timeout: 10000 });
+    await shot(ilayda.page, '21-letter');
+    await ilayda.page.keyboard.press('Escape');
+    await cuma.page.getByRole('tab', { name: /Gönderdiklerim/ }).click();
+    await cuma.page.locator('.envelope', { hasText: 'Şimdi oku' }).locator('.envelope__when', { hasText: 'Okundu' }).waitFor({ timeout: 10000 });
+  });
+
+  await step('Ruh hali: paylaşılan ruh hali karşı tarafta görünür (puan/teşhis yok)', async () => {
+    await go(cuma.page, '#/mood'); await go(ilayda.page, '#/mood');
+    await cuma.page.locator('.mood-opt').nth(1).click();
+    await cuma.page.getByRole('button', { name: 'Paylaş' }).click();
+    await ilayda.page.locator('.mood-card .mood-big').first().waitFor({ timeout: 10000 });
+    assert.ok(!/puan|skor|teşhis/i.test(await ilayda.page.locator('.mood-card').first().innerText()), 'puan/teşhis üretilmemeli');
+  });
+
+  await step('Çöp kutusu: silinen anı burada; geri yüklenince iki tarafta yeniden görünür', async () => {
+    await go(cuma.page, '#/trash');
+    const item = cuma.page.locator('.card', { hasText: 'Silinecek anı' });
+    await item.waitFor({ timeout: 10000 });
+    await item.getByRole('button', { name: /Geri yükle/ }).click();
+    await go(ilayda.page, '#/memories');
+    await ilayda.page.locator('.timeline__item .card__title', { hasText: 'Silinecek anı' }).waitFor({ timeout: 10000 });
+  });
+
+  await step('Kasa 2.0: favori, silinenlere taşı → geri al; kilitlenince açık metin DOM\'dan silinir', async () => {
+    await go(cuma.page, '#/vault');
+    await cuma.page.locator('.vault-locked .pin-pad').waitFor({ timeout: 10000 });
+    await vaultPin(cuma.page, VAULT);
+    const note = cuma.page.locator('.vault-note', { hasText: 'Sürpriz planı' });
+    await note.waitFor({ timeout: 20000 });
+    await note.getByRole('button', { name: 'Favorile' }).click();
+    const seenToasts = new Set();
+    for (let i = 0; i < 12; i++) { for (const t of await cuma.page.locator('.toast').allInnerTexts().catch(() => [])) seenToasts.add(t); await cuma.page.waitForTimeout(150); }
+    try {
+      await cuma.page.locator('.vault-note .card__title', { hasText: '⭐ Sürpriz planı' }).waitFor({ timeout: 10000 });
+    } catch (e) {
+      const dump = await cuma.page.locator('.vault').innerText().catch(() => '?');
+      const tries = await firestoreDocs('vaultTry');
+      const nd = await firestoreDocs('couples/main/vaultNotes');
+      const brief = (x) => JSON.stringify(x).replace(/"(ct|iv|pin|pinText)":\{[^}]*\}/g, '"$1":"…"').slice(0, 700);
+      throw new Error(`favori işareti görünmedi. Baloncuklar: ${[...seenToasts].join(' | ')} || Ekran: ${dump.replace(/\s+/g, ' ').slice(-160)} || vaultTry: ${brief(tries)} || notlar: ${brief(nd)} || saat: ${new Date().toISOString()}`);
+    }
+    await cuma.page.getByRole('tab', { name: /Favoriler/ }).click();
+    await cuma.page.locator('.vault-note', { hasText: 'Sürpriz planı' }).waitFor({ timeout: 10000 });
+    await cuma.page.getByRole('tab', { name: /Notlar/ }).click();
+    await cuma.page.locator('.vault-note', { hasText: 'Sürpriz planı' }).getByRole('button', { name: 'Silinenlere taşı' }).click();
+    await cuma.page.locator('.vault-note', { hasText: 'Sürpriz planı' }).waitFor({ state: 'detached', timeout: 10000 });
+    await cuma.page.getByRole('tab', { name: /Silinenler/ }).click();
+    await cuma.page.locator('.vault-note', { hasText: 'Sürpriz planı' }).getByRole('button', { name: /Geri al/ }).click();
+    await cuma.page.getByRole('tab', { name: /Notlar/ }).click();
+    await cuma.page.locator('.vault-note', { hasText: 'Sürpriz planı' }).waitFor({ timeout: 10000 });
+    const raw = JSON.stringify(await firestoreDocs('couples/main/vaultNotes'));
+    assert.ok(!/Sürpriz|Kapadokya|favorite|deleted/.test(raw), 'favori/silindi bilgisi de şifreli');
+    await cuma.page.getByRole('button', { name: 'Kilitle' }).click();
+    assert.equal(await cuma.page.locator('text=Kapadokya').count(), 0);
+  });
+
+  await step('Oyun: Dört Bir Yana — dikey dörtlü kazanır, iki tarafta senkron', async () => {
+    await startGame('Dört Bir Yana');
+    const drop = async (p, c) => { await p.locator('.c4__col').nth(c).click(); };
+    for (let k = 0; k < 3; k++) {
+      await cuma.page.locator('.turn-banner.is-mine').waitFor({ timeout: 10000 }); await drop(cuma.page, 0);
+      await ilayda.page.locator('.turn-banner.is-mine').waitFor({ timeout: 10000 }); await drop(ilayda.page, 1);
+    }
+    await cuma.page.locator('.turn-banner.is-mine').waitFor({ timeout: 10000 }); await drop(cuma.page, 0);
+    await cuma.page.locator('.result__title', { hasText: 'Kazandın' }).waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.result__title', { hasText: 'Cuma kazandı' }).waitFor({ timeout: 10000 });
+    assert.equal(await ilayda.page.locator('.c4__cell.is-win').count(), 4);
+    await shot(ilayda.page, '22-connect4');
+  });
+
+  await step('Oyun: Gizli Cevap — karşı cevap kendi cevabını yazmadan görünmez, sonra ikisi açılır', async () => {
+    await startGame('Gizli Cevap');
+    await cuma.page.locator('.sealed-game textarea').fill('Seninle deniz kenarında kahvaltı');
+    await cuma.page.getByRole('button', { name: /Mühürle/ }).click();
+    await ilayda.page.locator('.sealed-game', { hasText: 'cevabını mühürledi' }).waitFor({ timeout: 10000 });
+    assert.equal(await ilayda.page.locator('text=deniz kenarında kahvaltı').count(), 0, 'erken görünmemeli');
+    // RTDB'de doğrudan okumayı dene: kural reddetmeli
+    const denied = await ilayda.page.evaluate(async (uidA) => {
+      const { rtdb } = await import('./js/firebase-config.js');
+      const { ref, get } = await import('./js/vendor/firebase.js');
+      const sid = location.hash.split('/').pop();
+      try { await get(ref(rtdb, `games/sealed/${sid}/r1q0/${uidA}`)); return false; } catch { return true; }
+    }, A);
+    assert.ok(denied, 'mühürlü cevap kuralla okunamamalı');
+    await ilayda.page.locator('.sealed-game textarea').fill('Sabah kahvesi ve sen');
+    await ilayda.page.getByRole('button', { name: /Mühürle/ }).click();
+    await cuma.page.locator('.reveal-card', { hasText: 'Sabah kahvesi ve sen' }).waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.reveal-card', { hasText: 'deniz kenarında kahvaltı' }).waitFor({ timeout: 10000 });
+    await shot(cuma.page, '23-secret');
+  });
+
+  await step('Oyun: Kim Daha Çok — seçimler mühürlü, ikisi seçince açılır', async () => {
+    await startGame('Kim Daha Çok');
+    await cuma.page.locator('.choice-btn').first().click();
+    await ilayda.page.locator('.choice-btn').nth(1).click();
+    await cuma.page.locator('.reveal-card').first().waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.reveal-card').first().waitFor({ timeout: 10000 });
+    await cuma.page.locator('text=Aynı kişiyi seçtiniz').waitFor({ timeout: 5000 }); // Cuma "Ben", İlayda "Cuma" seçti
+  });
+
+  await step('Oyun: Amiral Battı — gemiler rakibe gizli; atış cevabı karşı cihazdan gelir', async () => {
+    await startGame('Amiral Battı');
+    await cuma.page.getByRole('button', { name: /Hazırım/ }).click();
+    await ilayda.page.getByRole('button', { name: /Hazırım/ }).click();
+    await cuma.page.locator('.bship__grid.is-enemy').waitFor({ timeout: 10000 });
+    assert.equal(await ilayda.page.locator('.bship__grid.is-enemy .is-ship').count(), 0, 'rakip gemileri görünmemeli');
+    const priv = await ilayda.page.evaluate(async (uidA) => {
+      const { rtdb } = await import('./js/firebase-config.js');
+      const { ref, get } = await import('./js/vendor/firebase.js');
+      const sid = location.hash.split('/').pop();
+      try { await get(ref(rtdb, `games/private/${sid}/${uidA}`)); return 'okundu'; } catch { return 'reddedildi'; }
+    }, A);
+    assert.equal(priv, 'reddedildi');
+    await cuma.page.locator('.bship__grid.is-enemy .bship__cell').nth(0).click();
+    await cuma.page.locator('.bship__grid.is-enemy .bship__cell').nth(0).and(cuma.page.locator('.is-hit, .is-miss')).waitFor({ timeout: 10000 });
+    await shot(cuma.page, '24-battleship');
+  });
+
+  await step('Oyun: Kelime Zinciri — son harf kuralı, hatalı kelime reddi, senkron zincir', async () => {
+    await startGame('Kelime Zinciri');
+    await cuma.page.locator('.wordchain input').fill('elma');
+    await cuma.page.getByRole('button', { name: 'Gönder' }).click();
+    await ilayda.page.locator('.chain__word', { hasText: 'elma' }).waitFor({ timeout: 10000 });
+    await ilayda.page.locator('.wordchain input').fill('kiraz');
+    await ilayda.page.getByRole('button', { name: 'Gönder' }).click();
+    await ilayda.page.locator('.form-error', { hasText: '"A" harfiyle' }).waitFor();
+    await ilayda.page.locator('.wordchain input').fill('armut');
+    await ilayda.page.getByRole('button', { name: 'Gönder' }).click();
+    await cuma.page.locator('.chain__word', { hasText: 'armut' }).waitFor({ timeout: 10000 });
+  });
+
+  await step('Oyun: Çiz ve Tahmin Et — çizim koordinatları karşıya gider, doğru tahmin puanlanır', async () => {
+    await startGame('Çiz ve Tahmin Et');
+    const chip = cuma.page.locator('.drawg .chip').first();
+    await chip.waitFor({ timeout: 10000 });
+    const word = (await chip.innerText()).trim();
+    await chip.click();
+    await cuma.page.locator('.drawg__canvas').waitFor({ timeout: 10000 });
+    assert.equal(await ilayda.page.locator(`text="Çiz: “${word}”"`).count(), 0, 'kelime tahmin edene görünmemeli');
+    const box = await cuma.page.locator('.drawg__canvas').boundingBox();
+    await cuma.page.mouse.move(box.x + 30, box.y + 30); await cuma.page.mouse.down();
+    for (let i = 1; i <= 10; i++) await cuma.page.mouse.move(box.x + 30 + i * 15, box.y + 30 + i * 8);
+    await cuma.page.mouse.up();
+    let strokes = null;
+    for (let i = 0; i < 20 && !strokes; i++) { strokes = await (await fetch('http://127.0.0.1:9000/games/draw.json?ns=jozh-love-default-rtdb', { headers: { Authorization: 'Bearer owner' } })).json(); if (!strokes) await cuma.page.waitForTimeout(300); }
+    assert.ok(strokes && JSON.stringify(strokes).includes('"p"'), 'çizim RTDB\'ye koordinat olarak yazıldı');
+    await ilayda.page.locator('.drawg input').fill(word);
+    await ilayda.page.getByRole('button', { name: 'Tahmin et' }).click();
+    await ilayda.page.locator('.notice', { hasText: 'bilindi' }).waitFor({ timeout: 10000 });
+    await shot(ilayda.page, '25-draw');
+  });
+
+  await step('Oyunlar: 16 oyun, "Nasıl oynanır?" ve oyun istatistikleri', async () => {
+    await go(cuma.page, '#/games');
+    await cuma.page.locator('.game-card').nth(15).waitFor({ timeout: 10000 });
+    assert.equal(await cuma.page.locator('.game-card').count(), 16);
+    await cuma.page.locator('.game-card', { hasText: 'Amiral Battı' }).getByRole('button', { name: /nasıl oynanır/ }).click();
+    await cuma.page.locator('.modal li').first().waitFor();
+    await cuma.page.keyboard.press('Escape');
+    await cuma.page.locator('.game-stats', { hasText: 'Son oyunlar' }).waitFor({ timeout: 10000 });
+  });
+
+  await step('Profil: tema, yazı boyutu ve profil emojisi uygulanır', async () => {
+    await go(cuma.page, '#/profile');
+    await cuma.page.locator('.theme-opt', { hasText: 'Lavanta' }).click();
+    await cuma.page.waitForFunction(() => document.documentElement.dataset.theme === 'lavender');
+    await cuma.page.getByRole('radio', { name: 'Büyük', exact: true }).click();
+    await cuma.page.waitForFunction(() => document.documentElement.dataset.font === 'lg');
+    await cuma.page.locator('.avatar-opt', { hasText: '🐻' }).click();
+    await ilayda.page.evaluate(() => { location.hash = '#/profile'; });
+    await ilayda.page.locator('.profile-card__avatar', { hasText: '🐻' }).waitFor({ timeout: 10000 });
+    await shot(cuma.page, '26-theme');
+    await cuma.page.locator('.theme-opt', { hasText: 'Sistem' }).click();
+    await cuma.page.getByRole('radio', { name: 'Normal', exact: true }).click();
   });
 
   await step('Adım 9: profil kaydı (takma ad) ve çıkış', async () => {

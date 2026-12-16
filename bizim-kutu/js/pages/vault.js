@@ -6,7 +6,12 @@
 //  * Deneme sınırı: cihaz başına 10 dakikada en fazla 10 deneme (kurallar zorlar).
 //  * Doğru PIN'den sonra sunucu erişimi 15 dakika geçerlidir; ekranda kasa 3 dk hareketsizlikte kilitlenir.
 //  * Notlar ayrıca PIN'den türetilen anahtarla (PBKDF2 600.000 tur + AES-GCM) şifrelenir; Firebase
-//    Console'da düz metin görünmez. 4 haneli PIN'den türetilen anahtar, güçlü bir parolaya göre zayıftır.
+//    Console'da düz metin görünmez. 4 haneli PIN'den türetilen anahtar, güçlü bir parolaya göre zayıftır
+//    (yalnızca 10.000 olasılık): asıl koruma, sunucu kuralının yanlış PIN'le şifreli veriyi hiç vermemesidir.
+//  * 2.0: klasör, favori, sabitleme, silinenleri geri alma ve taslak bilgileri de ŞİFRELİ içeriğin içindedir;
+//    sunucuda yalnızca iv/ct ve kim-ne zaman bilgisi bulunur. Taslak yalnızca bellekte tutulur.
+//  * Kasa kilitlenince açık metin notlar, açık düzenleme penceresi ve taslak bellekten/ekrandan silinir.
+//  * Yedek: yalnızca ŞİFRELİ hâliyle dışa aktarılır; içe aktarırken çözülemeyen not yazılmaz.
 import { getState, serverNow } from '../state.js';
 import { userName } from '../constants.js';
 import { h, clear, vibrate, sleep, fill, add } from '../utils/helpers.js';
@@ -20,6 +25,24 @@ import { db, auth } from '../firebase-config.js';
 import { createVaultConfig, unlockVault, keyMatches, deriveVaultKey, encryptJSON, decryptJSON } from '../services/crypto.js';
 
 const AUTO_LOCK_MS = 3 * 60 * 1000;
+// Sunucu kuralı kasa PIN kanıtını 15 dk geçerli sayar; kasa en geç 14 dk sonra yeniden PIN ister.
+const MAX_OPEN_MS = 14 * 60 * 1000;
+export const VAULT_FOLDERS = [['general', '🗂️ Genel'], ['memories', '💭 Anılar'], ['plans', '📌 Planlar'], ['surprise', '🎁 Sürprizler'], ['letters', '💌 Mektuplar'], ['other', '✨ Diğer']];
+export const folderLabel = (id) => (VAULT_FOLDERS.find((f) => f[0] === id) || VAULT_FOLDERS[0])[1];
+
+/** Saf: çözülmüş notları filtreler ve sıralar (sabitlenenler hep üstte). */
+export function arrangeNotes(notes, { term = '', folder = 'all', view = 'active', sort = 'updated' } = {}) {
+  const t = term.trim().toLocaleLowerCase('tr-TR');
+  const ms = (x) => (typeof x === 'number' ? x : x?.toMillis?.() || 0);
+  return notes.filter((n) => n.plain)
+    .filter((n) => (view === 'trash' ? !!n.plain.deleted : !n.plain.deleted))
+    .filter((n) => view !== 'fav' || n.plain.favorite)
+    .filter((n) => folder === 'all' || (n.plain.folder || 'general') === folder)
+    .filter((n) => !t || `${n.plain.title || ''} ${n.plain.body || ''}`.toLocaleLowerCase('tr-TR').includes(t))
+    .sort((a, b) => (!!b.plain.pinned - !!a.plain.pinned)
+      || (sort === 'title' ? (a.plain.title || '').localeCompare(b.plain.title || '', 'tr')
+        : sort === 'created' ? ms(b.createdAt) - ms(a.createdAt) : ms(b.updatedAt) - ms(a.updatedAt)));
+}
 export const VAULT_MAX_TRIES = 10;
 export const VAULT_WINDOW_MS = 10 * 60 * 1000;
 const configRef = () => docRef('vault', 'config');
@@ -61,18 +84,29 @@ export default async function vault(page, { scope }) {
   let key = null;           // bellekteki anahtar (yalnızca kasa açıkken)
   let notesUnsub = null;
   let idleTimer = null;
+  let notes = [];           // çözülmüş notlar (yalnızca kasa açıkken bellekte)
+  let openModalRef = null;  // açık düzenleme penceresi (kilitlenince kapatılır)
+  let draftNote = null;     // kaydedilmemiş taslak (yalnızca bellekte; kilitlenince silinir)
+  const filt = { term: '', folder: 'all', view: 'active', sort: 'updated' };
   const body = h('div', { class: 'vault' });
   add(page,
     h('div', { class: 'page-head' }, h('div', {}, h('h2', { class: 'page-title' }, 'Özel Kasamız 🔐'), h('p', { class: 'page-sub' }, 'Sadece ikimizin okuyabileceği notlar.'))),
     body);
 
+  const wipe = () => { key = null; notes = []; draftNote = null; filt.term = ''; try { openModalRef?.close(); } catch {} openModalRef = null; };
   const lock = (reason) => {
-    key = null;
+    wipe();
     notesUnsub?.(); notesUnsub = null;
-    clearTimeout(idleTimer);
+    clearTimeout(idleTimer); clearTimeout(maxTimer);
     if (!scope.disposed) { renderLocked(); if (reason) toast(reason); }
   };
-  scope.add(() => { key = null; notesUnsub?.(); clearTimeout(idleTimer); });
+  let maxTimer = null;
+  scope.add(() => { wipe(); notesUnsub?.(); clearTimeout(idleTimer); clearTimeout(maxTimer); });
+  /** Yazma hatası: PIN kanıtının süresi dolduysa (izin yok) kasa kilitlenir ve PIN yeniden istenir. */
+  const failWrite = (e) => {
+    if (e?.code === 'permission-denied' && key) { lock('Güvenlik için kasa yeniden kilitlendi. PIN\'i tekrar gir 🔒'); return; }
+    toast(errorMessage(e), { type: 'error' });
+  };
 
   // Hareketsizlikte otomatik kilit
   const resetIdle = () => { if (!key) return; clearTimeout(idleTimer); idleTimer = setTimeout(() => lock('Kasa hareketsizlik nedeniyle kilitlendi 🔒'), AUTO_LOCK_MS); };
@@ -119,78 +153,217 @@ export default async function vault(page, { scope }) {
       h('p', { class: 'muted small' }, 'Kasa 3 dakika işlem yapılmazsa ve uygulamadan çıkınca kilitlenir.')));
   }
 
-  /** Kasa daha önce farklı bir şifreyle kurulmuşsa: sıfırlama seçeneği. */
+  /**
+   * Kasa daha önce farklı bir PIN ile kurulmuşsa (PIN Firebase'de değiştirildiyse):
+   * 1) Önerilen: eski PIN girilir, notlar eski anahtarla çözülüp YENİ PIN ile yeniden şifrelenir (silinmez).
+   * 2) Son çare: eski PIN bilinmiyorsa kasa sıfırlanır (eski notlar açılamaz olduğu için silinir).
+   */
   function renderMismatch(pin) {
+    const msg = h('p', { class: 'auth-hint', 'aria-live': 'polite' }, 'Eski kasa PIN\'ini gir');
+    const oldPad = pinEntry(async (oldPin) => {
+      msg.textContent = 'Eski notlar çözülüyor…';
+      try {
+        const cfgSnap = await getDoc(configRef());
+        const oldKey = await unlockVault(oldPin, cfgSnap.data());
+        if (!oldKey) { msg.textContent = 'Eski PIN eşleşmedi.'; return false; }
+        const snap = await getDocs(query(col('vaultNotes'), limit(450)));
+        const res = await createVaultConfig(pin);
+        const batch = writeBatch(db);
+        let moved = 0;
+        for (const d of snap.docs) {
+          let plain = null;
+          try { plain = await decryptJSON(oldKey, d.data(), d.id); } catch { continue; } // çözülemeyen not olduğu gibi kalır
+          const enc = await encryptJSON(res.key, plain, d.id);
+          batch.set(d.ref, { v: 1, ...enc, updatedBy: uid, updatedAt: serverTimestamp() }, { merge: true });
+          moved++;
+        }
+        batch.set(configRef(), { ...res.config, updatedBy: uid, updatedAt: serverTimestamp() }, { merge: true });
+        await batch.commit();
+        saveSalt(res.config);
+        toast(`${moved} not yeni PIN ile yeniden şifrelendi 🔐`);
+        openWith(res.key);
+        return true;
+      } catch (e) { msg.textContent = errorMessage(e); return false; }
+    });
     fill(body, h('div', { class: 'card vault-locked' },
       h('div', { class: 'vault-illu', 'aria-hidden': 'true' }, '🔁'),
-      h('h3', {}, 'Kasa farklı bir şifreyle kurulmuş'),
-      h('p', { class: 'muted' }, 'Kasa daha önce başka bir parolayla oluşturulmuş; mevcut notlar bu PIN ile açılamıyor. Kasayı bu PIN ile yeniden kurabilirsiniz — eski (açılamayan) notlar silinir.'),
-      h('button', { class: 'btn btn--danger btn--block', type: 'button', onclick: async (e) => {
-        if (!(await confirmDialog({ title: 'Kasa sıfırlansın mı?', message: 'Eski notlar kalıcı olarak silinecek.', confirmText: 'Sıfırla', danger: true }))) return;
-        setLoading(e.currentTarget, true, 'Sıfırlanıyor…');
-        try {
-          const snap = await getDocs(query(col('vaultNotes'), limit(450)));
-          const batch = writeBatch(db);
-          snap.docs.forEach((d) => batch.delete(d.ref));
-          const res = await createVaultConfig(pin);
-          batch.set(configRef(), { ...res.config, updatedBy: uid, updatedAt: serverTimestamp() }, { merge: true });
-          await batch.commit();
-          saveSalt(res.config);
-          toast('Kasa yeni PIN ile kuruldu 🔐');
-          openWith(res.key);
-        } catch (e2) { toast(errorMessage(e2), { type: 'error' }); renderLocked(); }
-      } }, 'Kasayı bu PIN ile yeniden kur'),
+      h('h3', {}, 'Kasa PIN\'i değişmiş'),
+      h('p', { class: 'muted' }, 'Notlar eski PIN ile şifrelenmiş. Eski PIN\'i girersen notlar silinmeden yeni PIN ile yeniden şifrelenir.'),
+      msg, oldPad,
+      h('details', { class: 'filters' }, h('summary', {}, 'Eski PIN\'i bilmiyorum'),
+        h('p', { class: 'muted small' }, 'Eski PIN olmadan eski notlar hiçbir şekilde açılamaz. Kasayı yeni PIN ile sıfırlayabilirsiniz; açılamayan eski notlar silinir.'),
+        h('button', { class: 'btn btn--danger btn--block', type: 'button', onclick: async (e) => {
+          if (!(await confirmDialog({ title: 'Kasa sıfırlansın mı?', message: 'Açılamayan eski notlar kalıcı olarak silinecek.', confirmText: 'Sıfırla', danger: true }))) return;
+          setLoading(e.currentTarget, true, 'Sıfırlanıyor…');
+          try {
+            const snap = await getDocs(query(col('vaultNotes'), limit(450)));
+            const batch = writeBatch(db);
+            snap.docs.forEach((d) => batch.delete(d.ref));
+            const res = await createVaultConfig(pin);
+            batch.set(configRef(), { ...res.config, updatedBy: uid, updatedAt: serverTimestamp() }, { merge: true });
+            await batch.commit();
+            saveSalt(res.config);
+            toast('Kasa yeni PIN ile kuruldu 🔐');
+            openWith(res.key);
+          } catch (e2) { toast(errorMessage(e2), { type: 'error' }); renderLocked(); }
+        } }, 'Kasayı sıfırla')),
       h('button', { class: 'btn btn--ghost btn--block', type: 'button', onclick: () => renderLocked() }, 'Vazgeç')));
   }
 
   function openWith(k) {
     key = k;
     resetIdle();
+    clearTimeout(maxTimer);
+    maxTimer = setTimeout(() => lock('Güvenlik için kasa 14 dakikada bir yeniden kilitlenir 🔒'), MAX_OPEN_MS);
     renderOpen();
   }
 
   function renderOpen() {
     const list = h('div', { class: 'card-list' }, skeletonList(2));
-    fill(body, 
+    const search = h('input', { class: 'input', type: 'search', placeholder: 'Kasada ara…', 'aria-label': 'Kasada ara', value: filt.term, oninput: (e) => { filt.term = e.target.value; draw(); } });
+    const folderSel = h('select', { class: 'input input--sm', 'aria-label': 'Klasör', onchange: (e) => { filt.folder = e.target.value; draw(); } },
+      h('option', { value: 'all' }, 'Tüm klasörler'), VAULT_FOLDERS.map(([v, l]) => h('option', { value: v, selected: filt.folder === v }, l)));
+    const sortSel = h('select', { class: 'input input--sm', 'aria-label': 'Sıralama', onchange: (e) => { filt.sort = e.target.value; draw(); } },
+      [['updated', 'Son düzenlenen'], ['created', 'Son eklenen'], ['title', 'Başlığa göre']].map(([v, l]) => h('option', { value: v, selected: filt.sort === v }, l)));
+    const tabs = h('div', { class: 'tabs', role: 'tablist' });
+    const drawTabs = () => fill(tabs, ...[['active', '🗂️ Notlar'], ['fav', '⭐ Favoriler'], ['trash', '🗑️ Silinenler']].map(([v, l]) =>
+      h('button', { class: `tabs__btn${filt.view === v ? ' is-active' : ''}`, type: 'button', role: 'tab', 'aria-selected': String(filt.view === v), onclick: () => { filt.view = v; drawTabs(); draw(); } }, l)));
+    drawTabs();
+    fill(body,
       h('div', { class: 'vault-open-bar card' },
         h('span', { class: 'vault-open-bar__icon', svg: icons.unlock, 'aria-hidden': 'true' }),
         h('div', {}, h('strong', {}, 'Kasa açık'), h('small', { class: 'muted' }, '3 dakika işlem yapılmazsa kendiliğinden kilitlenir.')),
         h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: () => lock('Kasa kilitlendi 🔒') }, h('span', { svg: icons.lock }), 'Kilitle')),
       h('div', { class: 'row' },
-        h('button', { class: 'btn btn--primary', type: 'button', onclick: () => editor() }, h('span', { svg: icons.plus }), 'Gizli not')),
-      list);
+        h('button', { class: 'btn btn--primary', type: 'button', onclick: () => editor() }, h('span', { svg: icons.plus }), 'Gizli not'),
+        h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: exportEncrypted }, '⬇️ Şifreli yedek'),
+        h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: importEncrypted }, '⬆️ Yedekten ekle')),
+      tabs, search, h('div', { class: 'row' }, folderSel, sortSel), list);
+
+    function draw() {
+      if (!key) return;
+      const shown = arrangeNotes(notes, filt);
+      clear(list);
+      const broken = notes.filter((n) => !n.plain).length;
+      if (broken && filt.view === 'active') add(list, h('p', { class: 'notice notice--warn' }, `${broken} not bu anahtarla çözülemedi (farklı PIN ile şifrelenmiş olabilir).`));
+      if (!shown.length) { add(list, emptyState({ emoji: filt.view === 'trash' ? '🗑️' : '🤫', title: filt.view === 'trash' ? 'Silinen not yok' : filt.term ? 'Sonuç yok' : 'Kasa boş', text: filt.view === 'trash' ? '' : 'Sadece ikinizin bileceği bir şey yazın.' })); return; }
+      for (const n of shown) {
+        const pl = n.plain;
+        add(list, h('article', { class: `card vault-note${pl.pinned ? ' is-pinned' : ''}` },
+          h('div', { class: 'row row--between' }, h('h4', { class: 'card__title' }, `${pl.pinned ? '📌 ' : ''}${pl.favorite ? '⭐ ' : ''}${pl.title || 'Başlıksız'}`), h('span', { class: 'pill' }, folderLabel(pl.folder))),
+          h('p', { class: 'card__text' }, pl.body),
+          h('div', { class: 'card__footer' },
+            h('small', { class: 'card__meta' }, `Son düzenleme: ${userName(n.updatedBy)} · ${relativeTime(n.updatedAt)}`),
+            filt.view === 'trash'
+              ? [h('button', { class: 'btn btn--soft btn--sm', type: 'button', onclick: () => patchNote(n, { deleted: false, deletedAt: 0 }, 'Not geri alındı') }, '↩️ Geri al'),
+                h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': 'Kalıcı sil', svg: icons.trash, onclick: () => removeNote(n) })]
+              : [h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': pl.pinned ? 'Sabitlemeyi kaldır' : 'Sabitle', onclick: () => patchNote(n, { pinned: !pl.pinned }) }, '📌'),
+                h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': pl.favorite ? 'Favoriden çıkar' : 'Favorile', onclick: () => patchNote(n, { favorite: !pl.favorite }) }, pl.favorite ? '⭐' : '☆'),
+                h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': 'Düzenle', svg: icons.edit, onclick: () => editor(n) }),
+                h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': 'Silinenlere taşı', svg: icons.trash, onclick: () => patchNote(n, { deleted: true, deletedAt: Date.now() }, 'Not silinenlere taşındı') })])));
+      }
+    }
     notesUnsub?.();
-    notesUnsub = listen(query(col('vaultNotes'), orderBy('updatedAt', 'desc'), limit(200)), async (items) => {
+    let snapSeq = 0; // şifre çözme eşzamansız: yalnızca EN SON anlık görüntü ekrana yansır (eski sonuç yenisini ezmesin)
+    notesUnsub = listen(query(col('vaultNotes'), orderBy('updatedAt', 'desc'), limit(300)), async (items) => {
       const k = key;
+      const seq = ++snapSeq;
       if (!k) return;
       const dec = await Promise.all(items.map(async (n) => {
         try { return { ...n, plain: await decryptJSON(k, n, n.id) }; } catch { return { ...n, plain: null }; }
       }));
-      if (key !== k) return;
-      clear(list);
-      if (!dec.length) { add(list, emptyState({ emoji: '🤫', title: 'Kasa boş', text: 'Sadece ikinizin bileceği bir şey yazın.' })); return; }
-      for (const n of dec) {
-        add(list, h('article', { class: 'card vault-note' },
-          n.plain ? h('h4', { class: 'card__title' }, n.plain.title || 'Başlıksız') : h('h4', { class: 'card__title text-danger' }, 'Bu not çözülemedi'),
-          n.plain ? h('p', { class: 'card__text' }, n.plain.body) : h('p', { class: 'muted' }, 'Farklı bir şifreyle şifrelenmiş ya da bozulmuş olabilir.'),
-          h('div', { class: 'card__footer' },
-            h('small', { class: 'card__meta' }, `${userName(n.updatedBy)} · ${relativeTime(n.updatedAt)}`),
-            n.plain ? h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': 'Düzenle', svg: icons.edit, onclick: () => editor(n) }) : null,
-            h('button', { class: 'icon-btn icon-btn--sm', type: 'button', 'aria-label': 'Sil', svg: icons.trash, onclick: () => removeNote(n) }))));
-      }
-    }, (e) => toast(errorMessage(e), { type: 'error' }));
+      if (key !== k || seq !== snapSeq) return;
+      notes = dec;
+      draw();
+    }, (e) => failWrite(e));
+  }
+
+  /** Şifreli içeriğin bir kısmını değiştirip yeniden şifreler. */
+  async function patchNote(n, patch, msg) {
+    if (!key || !n.plain) return;
+    try {
+      const enc = await encryptJSON(key, { ...n.plain, ...patch }, n.id);
+      await setDoc(docRef('vaultNotes', n.id), { v: 1, ...enc, updatedBy: uid, updatedAt: serverTimestamp() }, { merge: true });
+      if (msg) toast(msg);
+    } catch (e) { failWrite(e); }
   }
 
   async function removeNote(n) {
-    if (!(await confirmDialog({ title: 'Not silinsin mi?', message: 'Bu gizli not kalıcı olarak silinecek.', confirmText: 'Sil', danger: true }))) return;
-    try { await deleteDoc(docRef('vaultNotes', n.id)); toast('Not silindi'); } catch (e) { toast(errorMessage(e), { type: 'error' }); }
+    if (!(await confirmDialog({ title: 'Kalıcı olarak silinsin mi?', message: 'Bu gizli not geri alınamaz şekilde silinecek.', confirmText: 'Sil', danger: true }))) return;
+    try { await deleteDoc(docRef('vaultNotes', n.id)); toast('Not kalıcı olarak silindi'); } catch (e) { failWrite(e); }
+  }
+
+  // ---------------- Şifreli yedek ----------------
+  async function exportEncrypted() {
+    try {
+      const [cfg, snap] = await Promise.all([getDoc(configRef()), getDocs(query(col('vaultNotes'), limit(1000)))]);
+      const out = { app: 'bizim-kutu', kind: 'vault-encrypted', version: 1, exportedAt: new Date().toISOString(),
+        note: 'Bu dosya yalnızca ŞİFRELİ kasa notlarını içerir; kasa PIN\'i olmadan okunamaz. PIN bu dosyada yoktur.',
+        config: { salt: cfg.data().salt, iterations: cfg.data().iterations, check: cfg.data().check },
+        notes: snap.docs.map((d) => ({ id: d.id, v: d.data().v, iv: d.data().iv, ct: d.data().ct })) };
+      const blob = new Blob([JSON.stringify(out)], { type: 'application/json' });
+      const a = h('a', { href: URL.createObjectURL(blob), download: `bizimkutu-kasa-sifreli-${new Date().toISOString().slice(0, 10)}.json` });
+      document.body.appendChild(a); a.click(); a.remove();
+      setTimeout(() => URL.revokeObjectURL(a.href), 4000);
+      toast(`${out.notes.length} şifreli not dışa aktarıldı 🔐`);
+    } catch (e) { failWrite(e); }
+  }
+
+  function importEncrypted() {
+    const input = h('input', { type: 'file', accept: 'application/json,.json', hidden: true });
+    input.addEventListener('change', async () => {
+      const file = input.files?.[0];
+      if (!file || !key) return;
+      let data;
+      try { data = JSON.parse(await file.text()); } catch { return toast('Dosya okunamadı.', { type: 'error' }); }
+      if (data?.kind !== 'vault-encrypted' || !Array.isArray(data.notes)) return toast('Bu bir şifreli kasa yedeği değil.', { type: 'error' });
+      const existing = new Set(notes.map((n) => n.id));
+      let added = 0, skipped = 0, failed = 0;
+      // Önce mevcut anahtarla dene; yedek farklı tuzla alınmışsa aynı PIN'le o tuzdan anahtar türet.
+      let backupKey = key;
+      if (data.config?.salt && data.config.salt !== readSalt()?.salt) {
+        const pin = await askPin('Bu yedek farklı bir kasa kurulumundan alınmış. Yedeğin alındığı andaki kasa PIN\'ini gir.');
+        if (!pin) return;
+        backupKey = await unlockVault(pin, data.config).catch(() => null);
+        if (!backupKey) return toast('PIN bu yedeği açmadı.', { type: 'error' });
+      }
+      for (const n of data.notes.slice(0, 1000)) {
+        if (!n?.id || !/^[A-Za-z0-9_-]{1,64}$/.test(n.id)) { failed++; continue; }
+        if (existing.has(n.id)) { skipped++; continue; }
+        try {
+          const plain = await decryptJSON(backupKey, n, n.id);
+          const enc = await encryptJSON(key, plain, n.id);
+          await setDoc(docRef('vaultNotes', n.id), { v: 1, ...enc, createdBy: uid, createdAt: serverTimestamp(), updatedBy: uid, updatedAt: serverTimestamp() });
+          added++;
+        } catch { failed++; }
+      }
+      toast(`Eklenen: ${added} · Zaten olan: ${skipped} · Açılamayan: ${failed}`, { duration: 6000 });
+    });
+    document.body.appendChild(input); input.click(); setTimeout(() => input.remove(), 60000);
+  }
+
+  /** Kasa PIN'ini ekranda göstermeden sorar (yalnızca bellekte, hiçbir yere yazılmaz). */
+  function askPin(text) {
+    return new Promise((resolve) => {
+      let done = false;
+      const pad = pinEntry(async (pin) => { done = true; resolve(pin); m.close(); return true; });
+      const m = openModal({ title: 'Kasa PIN\'i', content: h('div', { class: 'stack center' }, h('p', { class: 'muted' }, text), pad), onClose: () => { if (!done) resolve(null); } });
+    });
   }
 
   function editor(n = null) {
     if (!key) return;
-    const title = h('input', { class: 'input', value: n?.plain?.title || '', placeholder: 'Başlık' });
-    const text = h('textarea', { class: 'input', rows: '8', placeholder: 'Gizli notunuz…', value: n?.plain?.body || '' });
+    const base = n?.plain || (draftNote && !draftNote.id ? draftNote : null) || {};
+    const start = n && draftNote?.id === n.id ? { ...n.plain, ...draftNote } : base;
+    const title = h('input', { class: 'input', value: start.title || '', placeholder: 'Başlık', maxlength: '80' });
+    const text = h('textarea', { class: 'input', rows: '8', placeholder: 'Gizli notunuz…', value: start.body || '' });
+    const folder = h('select', { class: 'input' }, VAULT_FOLDERS.map(([v, l]) => h('option', { value: v, selected: (start.folder || 'general') === v }, l)));
+    const fav = h('input', { type: 'checkbox', checked: !!start.favorite });
     const err = h('p', { class: 'form-error', role: 'alert' });
+    const draftInfo = h('small', { class: 'muted', 'aria-live': 'polite' }, draftNote && (draftNote.id || null) === (n?.id || null) ? '📝 Kaydedilmemiş taslak geri yüklendi' : '');
+    // Taslak: yalnızca bellekte (sunucuya ya da cihaza açık metin yazılmaz), kasa kilitlenince silinir.
+    const keepDraft = () => { draftNote = { id: n?.id || null, title: title.value, body: text.value, folder: folder.value, favorite: fav.checked }; draftInfo.textContent = '📝 Taslak (yalnızca bu oturumda) tutuluyor'; };
+    [title, text, folder, fav].forEach((el) => el.addEventListener('input', keepDraft));
     const save = h('button', { class: 'btn btn--primary btn--block', type: 'submit' }, h('span', { svg: icons.lock }), 'Şifrele ve kaydet');
     const form = h('form', { class: 'form', onsubmit: async (e) => {
       e.preventDefault();
@@ -201,16 +374,21 @@ export default async function vault(page, { scope }) {
       setLoading(save, true, 'Şifreleniyor…');
       try {
         const ref = n ? docRef('vaultNotes', n.id) : doc(col('vaultNotes'));
-        const payload = await encryptJSON(key, { title: t.value, body: b.value }, ref.id);
+        const plain = { ...(n?.plain || {}), title: t.value, body: b.value, folder: folder.value, favorite: fav.checked, created: n?.plain?.created || Date.now() };
+        const payload = await encryptJSON(key, plain, ref.id);
         if (payload.ct.length > LIMITS.vaultCipher) throw new Error('Not çok uzun.');
         const data = { v: 1, ...payload, updatedBy: uid, updatedAt: serverTimestamp() };
         if (!n) Object.assign(data, { createdBy: uid, createdAt: serverTimestamp() });
         await setDoc(ref, data, { merge: !!n });
+        draftNote = null;
         toast('Not şifrelenip kaydedildi 🔐');
         m.close();
-      } catch (e2) { err.textContent = errorMessage(e2); setLoading(save, false); }
-    } }, field('Başlık', title), field('Not', counted(text, LIMITS.vaultPlain)), err, save);
-    const m = openModal({ title: n ? 'Notu düzenle' : 'Yeni gizli not', content: form });
+      } catch (e2) { if (e2?.code === 'permission-denied') { failWrite(e2); return; } err.textContent = errorMessage(e2); setLoading(save, false); }
+    } }, field('Başlık', title), field('Klasör', folder), field('Not', counted(text, LIMITS.vaultPlain)),
+      h('label', { class: 'check-row' }, fav, h('span', {}, '⭐ Favori')), draftInfo, err, save,
+      draftNote ? h('button', { class: 'btn btn--ghost btn--sm', type: 'button', onclick: () => { draftNote = null; m.close(); } }, 'Taslağı at') : null);
+    const m = openModal({ title: n ? 'Notu düzenle' : 'Yeni gizli not', content: form, onClose: () => { if (openModalRef === m) openModalRef = null; } });
+    openModalRef = m;
   }
 
   renderLocked();

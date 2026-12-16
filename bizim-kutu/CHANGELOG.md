@@ -1,5 +1,44 @@
 # Değişiklik Günlüğü
 
+## 2.0 — Aşama 4, 5, 6: Ortak Alan, 16 oyun, kişiselleştirme, yedek, Kasa 2.0
+
+> Aşama 3 (film/dizi kataloğu, TMDB) kullanıcı isteğiyle iptal edildi; "İzle" bölümü YouTube bağlantısıyla birlikte izleme olarak kaldı.
+
+### Aşama 4 — Ortak Alan
+- **Takvim:** ay görünümü, etkinlik ekle/düzenle/sil, tekrar (yıllık/aylık), hatırlatma; "Yaklaşan" listesi ("8 gün sonra").
+- **Buluşma planları:** yer, tarih, yapılacaklar listesi, tamamlandı.
+- **Ruh halimiz:** günlük ruh hali + isteğe bağlı not ve sorular; geçmiş takvimi. Puan, skor veya psikolojik yorum **üretilmez**.
+- **Mektuplar ve zaman kapsülü:** hemen / belirli tarihte / yıl dönümünde açılan mektuplar. Tarihli mektubun metni ayrı bir belgede durur ve **açılma zamanı gelmeden sunucu kuralı okumaya izin vermez** (cihaz saatini ileri almak işe yaramaz). Okundu bilgisi.
+- **Hakkımızda:** her kişinin kendi alanları; bilinmeyen alanlar boş kalır, uydurulmaz.
+- **Zaman çizelgesi:** yalnızca sizin eklediğiniz olaylar; otomatik olay/tarih üretilmez.
+- **Hedefler**, **ortak birikim** (yalnızca kayıt tutar; banka/ödeme entegrasyonu yok), **etkinlik fikirleri**.
+- **Günlük sorular:** cevabın, karşı taraf kendi cevabını yazmadan **kuralla okunamaz**; 1000 soru, 16 kategori.
+- **Çöp kutusu:** silinen anı, görev, etkinlik, buluşma, hedef, birikim, harcama, zaman çizelgesi olayı ve film/dizi 30 gün burada bekler; geri yüklenen kayıt iki tarafta görünür. Sohbet mesajları çöp kutusuna düşmez.
+- **Anılara** tepki ve yorum.
+
+### Aşama 5 — Oyunlar (7 → 16)
+- Yeni: **Dört Bir Yana**, **Amiral Battı**, **Kelime Zinciri**, **Çiz ve Tahmin Et**, **Beni Tahmin Et**, **Çift Bilgi Yarışması**, **Kim Daha Çok**, **Hangisini Seçerdin**, **Gizli Cevap**.
+- **Mühürlü cevaplar:** cevaplar bir kez yazılır; karşı taraf kendi cevabını yazmadan veritabanı kuralı okumaya izin vermez.
+- **Amiral Battı:** gemi konumları yalnızca sahibinin okuyabildiği bir düğümde durur; oyun başında SHA-256 taahhüdü yazılır, sonda iki taraf da denetlenir. Atışın cevabını karşı cihaz verir.
+- **Çiz ve Tahmin Et:** çizim koordinat olarak Realtime Database ile aktarılır (Storage yok); kelime çizene özeldir.
+- **Çift Bilgi Yarışması:** sorular yalnızca sizin gerçek kayıtlarınızdan (hakkımızda, anılar, zaman çizelgesi, biten planlar, başlangıç tarihi) üretilir; yeterli veri yoksa oyun açılmaz.
+- Her oyunda **❓ Nasıl oynanır?**, oyun içi **emoji tepkileri**, Oyun Merkezi'nde **istatistikler** (galibiyet/mağlubiyet/beraberlik, son 10 oyun).
+- Soru bankası **400 → 1000** soru.
+
+### Aşama 6 — Kişiselleştirme, yedek, Kasa 2.0, istatistik
+- **7 tema** (sistem, açık, krem, lavanta, gece, bordo, koyu), **4 yazı boyutu**, **profil emojisi** (karşı tarafta da görünür), **titreşim** ve **ses** aç/kapa, **son görülmemi gizle**.
+- **Yedekleme:** ortak kayıtlar, açılabilen mektuplar, sohbet mesajları ve izleme geçmişi JSON olarak cihaza indirilir (sunucuya yüklenmez). Geri yükleme yalnızca ortak kayıtları ekler: var olan kayıtlar silinmez, aynı kayıt iki kez eklenmez. Kişisel bilgi uyarısı gösterilir. Kasa notları bu yedeğe girmez (kasa kendi sayfasından şifreli yedeklenir).
+- **Kasa 2.0:** klasörler, arama, sıralama, sabitle, favori, silinenler (geri al / kalıcı sil). Favori/silindi bilgisi de **şifreli** saklanır. Taslak yalnızca bellekte. **Şifreli yedek** al / yedekten ekle. Kasa PIN'i değiştiyse notlar **silinmeden** eski PIN ile çözülüp yeni PIN ile yeniden şifrelenir. Kilitlenince açık metin ekrandan ve uygulama durumundan temizlenir.
+- **İstatistikler:** mektup, tamamlanan buluşma, tamamlanan hedef, etkinlik ve ruh hali sayıları.
+
+### Test sırasında bulunan ve düzeltilen hatalar
+- Dört Bir Yana oyunu taş işaretleri (R/Y) veritabanı kuralına uymadığı için **hiç başlamıyordu** ("Oyun bulunamadı") → işaretler kuralın kabul ettiği X/O yapıldı (ekranda yine 🔴/🟡). Aynı hatanın tekrarlanmaması için her oyunun gerçek başlangıç durumunu kurallara karşı deneyen yeni test eklendi.
+- Sayaçlı metin alanlarında (mektup, not) etiket kutuya bağlı değildi (ekran okuyucu "Mektubun" alanını tanımıyordu) → düzeltildi.
+- Oyun bulunamadı ekranında tepki çubuğu görünüyordu → gizlendi.
+- **Kasa:** iki güncelleme art arda gelince, şifresi daha geç çözülen ESKİ hâl yeni hâlin üstüne yazılabiliyordu (ör. favori işareti kayboluyordu) → yalnızca en son güncelleme ekrana yansır.
+- **Kasa:** sunucu kuralı kasa PIN kanıtını 15 dk geçerli sayıyor; kasa sürekli kullanılırsa 15 dk sonra kaydetme "izin yok" hatası veriyordu → kasa 14 dk'da bir yeniden PIN ister; izin hatasında kasa düzgünce kilitlenip PIN sorar.
+- Alt kısımda biriken bildirim baloncukları altlarındaki düğmelere dokunmayı engelliyordu → baloncuğun gövdesi dokunuşu alttaki içeriğe geçirir (yalnızca "Aç" gibi düğmeleri tıklanır).
+
 ## 2.0 — Aşama 2: Sohbet, çevrim içi durum, ana sayfa, hızlı sevgi
 
 ### Gelişmiş sohbet

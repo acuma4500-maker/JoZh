@@ -120,16 +120,29 @@ export default async function stats(page, { scope }) {
   // ---------- Diğer ----------
   (async () => {
     const safe = (p) => p.catch(() => null);
-    const [memories, watched, done, videos] = await Promise.all([
+    const trashed = () => where('trashedAt', '>', new Date(0));
+    const minus = (a, b) => (typeof a === 'number' ? a - (Number(b) || 0) : a);
+    const [memories, memTrash, watched, done, videos, letters, plansDone, goalsDone, events, moods] = await Promise.all([
       safe(countOf(col('memories'))),
+      safe(countOf(query(col('memories'), trashed()))),
       safe(countOf(query(col('movies'), where('status', '==', 'watched')))),
       safe(countOf(query(col('tasks'), where('done', '==', true)))),
       safe(get(ref(rtdb, 'watch/history')).then((s) => s.size)),
+      safe(countOf(col('letters'))),
+      safe(countOf(query(col('plans'), where('status', '==', 'done')))),
+      safe(countOf(query(col('goals'), where('done', '==', true)))),
+      safe(countOf(col('events'))),
+      safe(countOf(col('moods'))),
     ]);
     if (scope.disposed) return;
     fill(otherBox, h('h3', { class: 'stats-title' }, '💗 Birlikte biriktirdiklerimiz'),
       h('div', { class: 'stats-tiles' },
-        tile('📖', num(memories), 'Anı'),
+        tile('📖', num(minus(memories, memTrash)), 'Anı'),
+        tile('💌', num(letters), 'Mektup'),
+        tile('💑', num(plansDone), 'Gerçekleşen buluşma'),
+        tile('🌠', num(goalsDone), 'Gerçekleşen hayal'),
+        tile('📅', num(events), 'Takvim etkinliği'),
+        tile('💭', num(moods), 'Ruh hali kaydı'),
         tile('🍿', num(watched), 'İzlenen film/dizi'),
         tile('✅', num(done), 'Tamamlanan görev'),
         tile('🎬', num(videos), 'Birlikte açılan video')));

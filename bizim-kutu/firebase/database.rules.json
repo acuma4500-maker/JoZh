@@ -135,8 +135,8 @@
       }
     },
     "games": {
-      ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
       "invitations": {
+        ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
         ".indexOn": [
           "createdAt"
         ],
@@ -150,7 +150,7 @@
             ".validate": "(newData.val() === 'pt0Kmbc9rqdJekFyvA1wLItUnxw1' || newData.val() === 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1') && newData.val() !== newData.parent().child('from').val() && (!data.exists() || data.val() === newData.val())"
           },
           "game": {
-            ".validate": "newData.isString() && newData.val().matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions)$/) && (!data.exists() || data.val() === newData.val())"
+            ".validate": "newData.isString() && newData.val().matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions|who-more|guess-me|would-you|word-chain|battleship|connect4|draw-guess|secret-answer|couple-quiz)$/) && (!data.exists() || data.val() === newData.val())"
           },
           "status": {
             ".validate": "(!data.exists() && newData.val() === 'pending') || (data.exists() && newData.val() === data.val()) || (data.val() === 'pending' && ((((newData.val() === 'accepted' && now - data.parent().child('createdAt').val() < 150000) || newData.val() === 'declined') && newData.parent().child('to').val() === root.child('pinTry').child(auth.uid).child('person').val()) || (newData.val() === 'cancelled' && newData.parent().child('from').val() === root.child('pinTry').child(auth.uid).child('person').val())))"
@@ -167,6 +167,7 @@
         }
       },
       "sessions": {
+        ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
         ".indexOn": [
           "createdAt"
         ],
@@ -174,7 +175,7 @@
           ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && ((data.exists() && data.child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true) || (!data.exists() && newData.child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true)) && (newData.exists() || data.child('status').val() !== 'active')",
           ".validate": "newData.hasChildren(['game', 'players', 'host', 'status', 'state', 'createdAt'])",
           "game": {
-            ".validate": "newData.isString() && newData.val().matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions)$/) && (!data.exists() || data.val() === newData.val())"
+            ".validate": "newData.isString() && newData.val().matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions|who-more|guess-me|would-you|word-chain|battleship|connect4|draw-guess|secret-answer|couple-quiz)$/) && (!data.exists() || data.val() === newData.val())"
           },
           "players": {
             ".validate": "newData.hasChildren(['pt0Kmbc9rqdJekFyvA1wLItUnxw1', 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1'])",
@@ -233,20 +234,36 @@
               }
             }
           },
+          "react": {
+            "$p": {
+              ".validate": "$p === root.child('pinTry').child(auth.uid).child('person').val() && newData.hasChildren(['e', 'at']) && newData.child('e').isString() && newData.child('e').val().length >= 1 && newData.child('e').val().length <= 16 && newData.child('at').val() === now",
+              "e": {
+                ".validate": true
+              },
+              "at": {
+                ".validate": true
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
+          },
           "$other": {
             ".validate": false
           }
         }
       },
       "scores": {
+        ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
         "$game": {
           "$key": {
             ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
-            ".validate": "$game.matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions)$/) && (($key === 'pt0Kmbc9rqdJekFyvA1wLItUnxw1' || $key === 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1') || $key === 'draw') && newData.isNumber() && ((!data.exists() && newData.val() === 1) || (data.exists() && newData.val() === data.val() + 1))"
+            ".validate": "$game.matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions|who-more|guess-me|would-you|word-chain|battleship|connect4|draw-guess|secret-answer|couple-quiz)$/) && (($key === 'pt0Kmbc9rqdJekFyvA1wLItUnxw1' || $key === 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1') || $key === 'draw') && newData.isNumber() && ((!data.exists() && newData.val() === 1) || (data.exists() && newData.val() === data.val() + 1))"
           }
         }
       },
       "history": {
+        ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val())",
         ".indexOn": [
           "at"
         ],
@@ -254,7 +271,7 @@
           ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && !data.exists()",
           ".validate": "$hid.matches(/^[A-Za-z0-9_-]{1,40}_[0-9]{1,4}$/) && newData.hasChildren(['game','winner','at'])",
           "game": {
-            ".validate": "newData.isString() && newData.val().matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions)$/)"
+            ".validate": "newData.isString() && newData.val().matches(/^(xox|know-me|truth-dare|emoji|memory|story|questions|who-more|guess-me|would-you|word-chain|battleship|connect4|draw-guess|secret-answer|couple-quiz)$/)"
           },
           "winner": {
             ".validate": "newData.val() === 'pt0Kmbc9rqdJekFyvA1wLItUnxw1' || newData.val() === 'cf6RqCRF6dPEWtSR1L9Dm2Uv4Ap1' || newData.val() === 'draw' || newData.val() === 'none'"
@@ -264,6 +281,58 @@
           },
           "$other": {
             ".validate": false
+          }
+        }
+      },
+      "sealed": {
+        "$sid": {
+          "$round": {
+            "$p": {
+              ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && ($p === root.child('pinTry').child(auth.uid).child('person').val() || (root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true && data.parent().child(root.child('pinTry').child(auth.uid).child('person').val()).exists()))",
+              ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val() && ((!data.exists() && newData.exists() && root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true && root.child('games').child('sessions').child($sid).child('status').val() === 'active') || (data.exists() && !newData.exists() && root.child('games').child('sessions').child($sid).child('status').val() !== 'active'))",
+              ".validate": "$round.matches(/^r[0-9]{1,4}q[0-9]{1,3}$/) && newData.isString() && newData.val().length >= 1 && newData.val().length <= 500"
+            }
+          },
+          ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && !newData.exists() && (root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true || !root.child('games').child('sessions').child($sid).child('status').exists()) && root.child('games').child('sessions').child($sid).child('status').val() !== 'active'"
+        }
+      },
+      "private": {
+        "$sid": {
+          "$p": {
+            ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val()",
+            ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && $p === root.child('pinTry').child(auth.uid).child('person').val() && (!newData.exists() || root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true)",
+            ".validate": "newData.hasChildren(['v'])",
+            "v": {
+              ".validate": "newData.isString() && newData.val().length <= 2000"
+            },
+            "$other": {
+              ".validate": false
+            }
+          }
+        }
+      },
+      "draw": {
+        "$sid": {
+          ".read": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true",
+          ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && !newData.exists() && (root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true || root.child('games').child('sessions').child($sid).child('status').val() === null)",
+          "$turn": {
+            ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && !newData.exists() && root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true",
+            "$k": {
+              ".write": "auth != null && (root.child('pinTry').child(auth.uid).child('pin').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val() || root.child('pinTry').child(auth.uid).child('pinText').val() === root.child('secrets').child('pins').child(root.child('pinTry').child(auth.uid).child('person').val()).val()) && !data.exists() && root.child('games').child('sessions').child($sid).child('players').child(root.child('pinTry').child(auth.uid).child('person').val()).val() === true && root.child('games').child('sessions').child($sid).child('status').val() === 'active' && root.child('games').child('sessions').child($sid).child('state').child('drawer').val() === root.child('pinTry').child(auth.uid).child('person').val() && $turn === 't' + root.child('games').child('sessions').child($sid).child('state').child('turnNo').val()",
+              ".validate": "$turn.matches(/^t[0-9]{1,5}$/) && newData.hasChildren(['c', 'w', 'p'])",
+              "c": {
+                ".validate": "newData.isString() && newData.val().matches(/^#[0-9a-fA-F]{6}$/)"
+              },
+              "w": {
+                ".validate": "newData.isNumber() && newData.val() >= 1 && newData.val() <= 40"
+              },
+              "p": {
+                ".validate": "newData.isString() && newData.val().length >= 3 && newData.val().length <= 6000"
+              },
+              "$other": {
+                ".validate": false
+              }
+            }
           }
         }
       }

@@ -1,6 +1,6 @@
 import './viewport.js';
 // Bizim Kutu — uygulama giriş noktası.
-import { partnerOf, userName, userEmoji } from './constants.js';
+import { partnerOf, userName, userEmoji, setUserEmoji } from './constants.js';
 import { watchAuth, logoutDevice } from './auth.js';
 import { auth, rtdb } from './firebase-config.js';
 import { ref as dbRef, onValue as onDbValue } from './vendor/firebase.js';
@@ -15,12 +15,14 @@ import { subscribeRecent, subscribeReceipts, markReceipt, primeReceipts, subscri
 import { startNotifications, announce, systemNotify, allowed, quiet } from './services/notifications.js';
 import { startLoveWatcher } from './components/love-overlay.js';
 import { subscribeInvites, isInviteLive, acceptInvite, cleanupOldGames } from './services/games.js';
-import { col, listen, saveProfile } from './services/firestore.js';
+import { col, listen, saveProfile, query, orderBy, limit } from './services/firestore.js';
+import { dueReminders } from './utils/calendar-logic.js';
 import { renderLogin } from './pages/login.js';
 import { on } from './features.js';
 import { gameById } from './games/registry.js';
 
 const root = document.getElementById('app');
+export const THEMES = [['system', '🖥️ Sistem'], ['light', '🌸 Romantik pembe'], ['cream', '🍦 Krem & pastel'], ['lavender', '💜 Lavanta'], ['night', '🌌 Gece mavisi'], ['burgundy', '🍷 Bordo'], ['dark', '🌙 Koyu']];
 const DEFAULT_PREFS = { theme: 'system', reduceMotion: false, notif: { message: true, game: true, memory: true, task: true }, system: false, lockAfter: 2 };
 let appScope = null;
 
@@ -28,10 +30,14 @@ let appScope = null;
 export function applyPrefs(prefs) {
   const p = { ...DEFAULT_PREFS, ...prefs, notif: { ...DEFAULT_PREFS.notif, ...(prefs?.notif || {}) } };
   const html = document.documentElement;
-  if (p.theme === 'light' || p.theme === 'dark') html.dataset.theme = p.theme; else delete html.dataset.theme;
+  if (THEMES.some(([id]) => id === p.theme) && p.theme !== 'system') html.dataset.theme = p.theme; else delete html.dataset.theme;
   html.classList.toggle('reduce-motion', !!p.reduceMotion);
-  const dark = p.theme === 'dark' || (p.theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
-  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', dark ? '#2A1720' : '#FFF8F6');
+  if (['sm', 'lg', 'xl'].includes(p.fontSize)) html.dataset.font = p.fontSize; else delete html.dataset.font;
+  html.dataset.vibrate = p.vibrate === false ? 'off' : 'on';
+  html.dataset.sound = p.sound ? 'on' : 'off';
+  const dark = p.theme === 'dark' || p.theme === 'night' || (p.theme === 'system' && matchMedia('(prefers-color-scheme: dark)').matches);
+  const bar = { dark: '#2A1720', night: '#0E1524', cream: '#FFFBF4', lavender: '#FBF8FF', burgundy: '#FFF7F8' }[p.theme];
+  document.querySelector('meta[name="theme-color"]')?.setAttribute('content', bar || (dark ? '#2A1720' : '#FFF8F6'));
   return p;
 }
 function cachedPrefs(uid) { try { return JSON.parse(localStorage.getItem(`bk.prefs.${uid}`) || 'null'); } catch { return null; } }
@@ -39,7 +45,7 @@ function cachedPrefs(uid) { try { return JSON.parse(localStorage.getItem(`bk.pre
 export async function updatePrefs(patch) {
   const cur = getState().prefs;
   const next = { ...cur, ...patch };
-  for (const k of ['notif', 'chat', 'home']) if (patch[k]) next[k] = { ...(cur[k] || {}), ...patch[k] };
+  for (const k of ['notif', 'chat', 'home', 'watch']) if (patch[k]) next[k] = { ...(cur[k] || {}), ...patch[k] };
   setPrefs(next);
   await saveProfile({ prefs: getState().prefs });
 }
@@ -107,19 +113,17 @@ function teardown() {
 const NAV_ALL = [
   { path: '/home', label: 'Ana Sayfa', icon: 'home' },
   { path: '/chat', label: 'Sohbet', icon: 'chat', badge: 'chat', feature: 'chat' },
+  { path: '/watch', label: 'İzle', icon: 'tv', feature: 'watch' },
   { path: '/games', label: 'Oyunlar', icon: 'game', badge: 'games', feature: 'games' },
-  { path: '/memories', label: 'Anılar', icon: 'book', feature: 'memories' },
-  { path: '/watch', label: 'Birlikte İzle', icon: 'tv', extra: true, feature: 'watch' },
-  { path: '/movies', label: 'Filmler', icon: 'film', extra: true, feature: 'movies' },
-  { path: '/tasks', label: 'Görevler', icon: 'tasks', extra: true, feature: 'tasks' },
+  { path: '/memories', label: 'Anılar', icon: 'book', extra: true, feature: 'memories' },
+  { path: '/calendar', label: 'Takvim', icon: 'calendar', extra: true },
+  { path: '/tasks', label: 'Yapılacaklar', icon: 'tasks', extra: true, feature: 'tasks' },
   { path: '/vault', label: 'Kasa', icon: 'lock', extra: true, feature: 'vault' },
-  { path: '/stats', label: 'İstatistik', icon: 'chart', extra: true, feature: 'stats' },
-  // Oyunlar açıkken mobil menüye sığması için Profil 'Daha' menüsüne geçer
-  { path: '/profile', label: 'Profil', icon: 'user', extra: on('games') },
-  { path: '/more', label: 'Daha', icon: 'menu', mobileOnly: true },
+  { path: '/profile', label: 'Profil', icon: 'user', extra: true },
+  { path: '/more', label: 'Ortak Alan', icon: 'menu' },
 ];
 // Kapalı bölümler menüde görünmez. Az bölüm açıkken "Daha" menüsüne gerek yok.
-const NAV = NAV_ALL.filter((n) => on(n.feature) && !(n.mobileOnly && !['movies', 'tasks', 'vault', 'notifications', 'games', 'watch'].some(on)));
+const NAV = NAV_ALL.filter((n) => on(n.feature));
 
 function startApp() {
   teardown();
@@ -165,7 +169,7 @@ function startApp() {
     shell.classList.toggle('shell--full', !!route.fullHeight);
     navLinks.forEach((a) => {
       const active = path === a.dataset.path || (a.dataset.path === '/games' && (path.startsWith('/play') || path === '/stories'))
-        || (a.dataset.path === '/more' && ['/movies', '/tasks', '/vault', '/profile', '/notifications', '/more', '/watch'].includes(path));
+        || (a.dataset.path === '/more' && !NAV.some((n) => n.path === path && n.path !== '/more') && !['/home', '/chat', '/watch', '/games', '/stories'].includes(path) && !path.startsWith('/play'));
       a.classList.toggle('is-active', active);
       if (active) a.setAttribute('aria-current', 'page'); else a.removeAttribute('aria-current');
     });
@@ -199,6 +203,7 @@ function startApp() {
   // Profiller ve tercihler
   scope.add(listen(col('profiles'), (items) => {
     const profiles = Object.fromEntries(items.map((p) => [p.id, p]));
+    for (const p of items) setUserEmoji(p.id, typeof p.prefs?.avatar === 'string' ? p.prefs.avatar.slice(0, 16) : '');
     setState({ profiles });
     if (profiles[uid]?.prefs) setPrefs(profiles[uid].prefs);
   }));
@@ -233,6 +238,27 @@ function startApp() {
 
   // Hızlı sevgi: karşı taraftan gelen ve henüz görülmemiş sevgi mesajları animasyonla gösterilir
   scope.add(startLoveWatcher(uid, partnerUid));
+
+  // Takvim hatırlatmaları: uygulama AÇIKKEN (ya da arka planda sekme açıkken) zamanı gelen etkinlik için bildirim.
+  // Uygulama tamamen kapalıyken bildirim için sunucu gerekir (FIREBASE_SETUP.md → push).
+  {
+    let events = [];
+    const shownKey = `bk.reminded.${uid}`;
+    const shown = new Set((() => { try { return JSON.parse(localStorage.getItem(shownKey) || '[]'); } catch { return []; } })());
+    scope.add(listen(query(col('events'), orderBy('date', 'asc'), limit(300)), (list) => { events = list.filter((e) => !e.trashedAt); checkReminders(); }, () => {}));
+    const checkReminders = () => {
+      for (const r of dueReminders(events, Date.now())) {
+        const key = `${r.ev.id}_${r.day}`;
+        if (shown.has(key)) continue;
+        shown.add(key);
+        const when = r.ev.time ? `${r.ev.time}` : 'bugün';
+        if (!quiet()) toast(`⏰ Hatırlatma: ${r.ev.title} (${when})`, { duration: 10000, action: { label: 'Takvim', onClick: () => { location.hash = '#/calendar'; } } });
+        systemNotify('⏰ Hatırlatma', `${r.ev.title} · ${when}`, '#/calendar', 'event');
+      }
+      try { localStorage.setItem(shownKey, JSON.stringify([...shown].slice(-200))); } catch {}
+    };
+    scope.interval(checkReminders, 60000);
+  }
 
   // Oyun davetleri
   const announced = new Set();

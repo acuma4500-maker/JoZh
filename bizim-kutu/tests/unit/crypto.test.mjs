@@ -11,7 +11,7 @@ test('kasa: doğru parola açar, yanlış parola açmaz', async () => {
   assert.ok(!JSON.stringify(config).includes(PASS), 'yapılandırmada parola yok');
   assert.ok(await unlockVault(PASS, config));
   assert.equal(await unlockVault('yanlış-parola-123', config), null);
-  assert.equal(await unlockVault('2208', config), null);
+  assert.equal(await unlockVault('9753', config), null);
   const enc = await encryptJSON(key, { title: 'Gizli', body: 'Seni seviyorum' }, 'note1');
   assert.ok(!enc.ct.includes('Seni'), 'şifreli metin düz metin içermez');
   const key2 = await unlockVault(PASS, config);
@@ -39,7 +39,7 @@ test('anahtar dışa aktarılamaz', async () => {
 });
 
 test('parola gücü: 4 haneli PIN reddedilir', () => {
-  assert.equal(passphraseStrength('2208').ok, false);
+  assert.equal(passphraseStrength('9753').ok, false);
   assert.equal(passphraseStrength('sifre123').ok, false);
   assert.equal(passphraseStrength(PASS).ok, true);
 });

@@ -1,6 +1,6 @@
 {
- "version": 1,
- "total": 400,
+ "version": 2,
+ "total": 1000,
  "categories": [
   {
    "id": "romantik",
@@ -1655,6 +1655,2462 @@
     {
      "id": 400,
      "text": "Hayatına bir film müziği eklesek hangi an için hangi şarkı çalardı?"
+    }
+   ]
+  },
+  {
+   "id": "cocukluk",
+   "name": "Çocukluk",
+   "emoji": "🧸",
+   "questions": [
+    {
+     "id": 401,
+     "text": "Çocukken en sevdiğin oyuncak hangisiydi ve şimdi nerede?"
+    },
+    {
+     "id": 402,
+     "text": "Çocukken bir meslek oyunu oynasan hangi rolü seçerdin?"
+    },
+    {
+     "id": 403,
+     "text": "Çocukluğundan aklında kalan en net koku hangisi?"
+    },
+    {
+     "id": 404,
+     "text": "İlkokuldaki en yakın arkadaşını hatırlıyor musun? Şimdi ne yapıyor?"
+    },
+    {
+     "id": 405,
+     "text": "Çocukken en çok korktuğun şey neydi?"
+    },
+    {
+     "id": 406,
+     "text": "Bayram sabahlarından aklında kalan bir an anlatır mısın?"
+    },
+    {
+     "id": 407,
+     "text": "Çocukken hangi çizgi filmi kaçırmamak için koşa koşa eve gelirdin?"
+    },
+    {
+     "id": 408,
+     "text": "Ailenden duyduğun en komik çocukluk hikâyen ne?"
+    },
+    {
+     "id": 409,
+     "text": "Küçükken yaptığın ve hâlâ utandığın bir yaramazlık var mı?"
+    },
+    {
+     "id": 410,
+     "text": "Çocukluğunda yazları nerede geçirirdin?"
+    },
+    {
+     "id": 411,
+     "text": "Okulda en sevdiğin ders hangisiydi, neden?"
+    },
+    {
+     "id": 412,
+     "text": "Çocukken en çok hangi yemeğe bayılırdın?"
+    },
+    {
+     "id": 413,
+     "text": "Küçükken bir hayvanın oldu mu? Adı neydi?"
+    },
+    {
+     "id": 414,
+     "text": "Çocukken uydurduğun bir oyun var mı? Kuralları neydi?"
+    },
+    {
+     "id": 415,
+     "text": "Hayatında aldığın ilk hediyeyi hatırlıyor musun?"
+    },
+    {
+     "id": 416,
+     "text": "Çocukluğunda seni en çok kim güldürürdü?"
+    },
+    {
+     "id": 417,
+     "text": "Karne günlerinde neler hissederdin?"
+    },
+    {
+     "id": 418,
+     "text": "Küçükken gizlice yaptığın ama kimsenin bilmediği bir şey var mı?"
+    },
+    {
+     "id": 419,
+     "text": "Çocukluk evinde en sevdiğin köşe neresiydi?"
+    },
+    {
+     "id": 420,
+     "text": "Bisiklete binmeyi kimden öğrendin?"
+    },
+    {
+     "id": 421,
+     "text": "Çocukken en sık hangi şarkıyı söylerdin?"
+    },
+    {
+     "id": 422,
+     "text": "Küçükken hayal ettiğin süper gücün neydi?"
+    },
+    {
+     "id": 423,
+     "text": "Okul gezilerinden aklında kalan en güzel hangisi?"
+    },
+    {
+     "id": 424,
+     "text": "Çocukken uyumadan önce sana kim masal anlatırdı?"
+    },
+    {
+     "id": 425,
+     "text": "İlk kez denize girdiğin günü hatırlıyor musun?"
+    },
+    {
+     "id": 426,
+     "text": "Çocukken pul, kart ya da taş gibi bir şey biriktirir miydin?"
+    },
+    {
+     "id": 427,
+     "text": "Küçükken hangi bölüme ya da filme defalarca baktın?"
+    },
+    {
+     "id": 428,
+     "text": "Çocukluğunda en çok hangi bayramı ya da günü beklerdin?"
+    },
+    {
+     "id": 429,
+     "text": "Okulda bir öğretmenin seni çok etkiledi mi?"
+    },
+    {
+     "id": 430,
+     "text": "Çocukken en uzun süre küs kaldığın kişi kimdi?"
+    },
+    {
+     "id": 431,
+     "text": "Küçükken mahallede en sevdiğin oyun hangisiydi?"
+    },
+    {
+     "id": 432,
+     "text": "Çocukluğunda yaşadığın en büyük macera neydi?"
+    },
+    {
+     "id": 433,
+     "text": "İlk kez tek başına bir yere gittiğinde kaç yaşındaydın?"
+    },
+    {
+     "id": 434,
+     "text": "Çocukken kendine bir isim takabilsen ne olurdu?"
+    },
+    {
+     "id": 435,
+     "text": "Küçükken en çok hangi akrabana benzetilirdin?"
+    },
+    {
+     "id": 436,
+     "text": "Çocukluğundan saklamak istediğin bir eşya var mı?"
+    },
+    {
+     "id": 437,
+     "text": "Çocukken hangi şeyin aslında başka türlü olduğunu sanıyordun?"
+    },
+    {
+     "id": 438,
+     "text": "Küçükken en sevdiğin atıştırmalık hangisiydi?"
+    },
+    {
+     "id": 439,
+     "text": "Çocukken yağmur yağınca ne yapmayı severdin?"
+    },
+    {
+     "id": 440,
+     "text": "Okulda sahneye çıktığın bir gösteri oldu mu?"
+    },
+    {
+     "id": 441,
+     "text": "Çocukken ilk aşkın kimdi? Kime hayrandın?"
+    },
+    {
+     "id": 442,
+     "text": "Küçükken en çok neyi merak ederdin?"
+    },
+    {
+     "id": 443,
+     "text": "Çocukluğunda unutamadığın bir kış gününü anlatır mısın?"
+    },
+    {
+     "id": 444,
+     "text": "Çocukken anne babana en çok sorduğun soru ne olurdu?"
+    },
+    {
+     "id": 445,
+     "text": "Küçükken kimseye söylemediğin bir hayalin var mıydı?"
+    },
+    {
+     "id": 446,
+     "text": "Çocukluğunda aileyle yapılan bir geleneğiniz var mıydı?"
+    },
+    {
+     "id": 447,
+     "text": "İlk telefonunu ya da ilk bilgisayarını hatırlıyor musun?"
+    },
+    {
+     "id": 448,
+     "text": "Çocukken bir gün okulu asmış mıydın?"
+    },
+    {
+     "id": 449,
+     "text": "Küçükken uğruna ağladığın ama şimdi gülümsediğin bir şey var mı?"
+    },
+    {
+     "id": 450,
+     "text": "Çocukken en çok hangi kitabı ya da dergiyi okurdun?"
+    },
+    {
+     "id": 451,
+     "text": "Çocukluğunda seni en mutlu eden basit şey neydi?"
+    },
+    {
+     "id": 452,
+     "text": "Küçükken evde sana verilen bir görev var mıydı?"
+    },
+    {
+     "id": 453,
+     "text": "Çocukken oynadığın en sevdiğin bilgisayar ya da konsol oyunu hangisiydi?"
+    },
+    {
+     "id": 454,
+     "text": "Çocukken hangi yetişkini çok havalı bulurdun?"
+    },
+    {
+     "id": 455,
+     "text": "Küçükken hasta olunca seni en çok ne iyileştirirdi?"
+    },
+    {
+     "id": 456,
+     "text": "Çocukken yaptığın en güzel resim neyi anlatıyordu?"
+    },
+    {
+     "id": 457,
+     "text": "Okul kantininden en sevdiğin şey neydi?"
+    },
+    {
+     "id": 458,
+     "text": "Çocukken bir yere taşındınız mı? Neler hissettin?"
+    },
+    {
+     "id": 459,
+     "text": "Küçükken uzun yolculuklarda arabada ne yapardın?"
+    },
+    {
+     "id": 460,
+     "text": "Çocukken hiç kaybolduğun oldu mu?"
+    },
+    {
+     "id": 461,
+     "text": "Çocukluğundan bugüne hiç değişmeyen bir huyun var mı?"
+    },
+    {
+     "id": 462,
+     "text": "Küçükken doğum günlerini nasıl kutlardınız?"
+    },
+    {
+     "id": 463,
+     "text": "Çocukken hangi kelimeyi yanlış söylerdin?"
+    },
+    {
+     "id": 464,
+     "text": "Çocukluğunda dedenle ya da ninenle ilgili en tatlı anın ne?"
+    },
+    {
+     "id": 465,
+     "text": "Küçükken en sevdiğin pijama ya da kıyafet neydi?"
+    },
+    {
+     "id": 466,
+     "text": "Çocukken ilk kez sinemaya gittiğinde ne izlemiştin?"
+    },
+    {
+     "id": 467,
+     "text": "Çocukken yemekte en çok neyi tabağın kenarına ayırırdın?"
+    },
+    {
+     "id": 468,
+     "text": "Küçükken bir şeyi kırıp sakladığın oldu mu?"
+    },
+    {
+     "id": 469,
+     "text": "Çocukken gece gökyüzüne bakıp ne düşünürdün?"
+    },
+    {
+     "id": 470,
+     "text": "Çocukluğunda seni en çok gururlandıran başarı neydi?"
+    },
+    {
+     "id": 471,
+     "text": "Küçükken hangi sesten korkardın?"
+    },
+    {
+     "id": 472,
+     "text": "Çocukken hangi mevsimi daha çok severdin, neden?"
+    },
+    {
+     "id": 473,
+     "text": "Çocukluğuna bir mektup yazsan ilk cümlen ne olurdu?"
+    },
+    {
+     "id": 474,
+     "text": "Küçük hâlinle bir gün geçirebilsen ona ne gösterirdin?"
+    },
+    {
+     "id": 475,
+     "text": "Çocukken öğrendiğin ve hâlâ işine yarayan bir şey ne?"
+    }
+   ]
+  },
+  {
+   "id": "hayaller",
+   "name": "Hayaller",
+   "emoji": "🌠",
+   "questions": [
+    {
+     "id": 476,
+     "text": "Hiçbir engel olmasaydı hayatını nasıl yaşamak isterdin?"
+    },
+    {
+     "id": 477,
+     "text": "Yıllardır içinden geçen ama henüz söylemediğin bir hayal var mı?"
+    },
+    {
+     "id": 478,
+     "text": "Bir yıl tamamen özgür olsan neler yapardın?"
+    },
+    {
+     "id": 479,
+     "text": "Hayalindeki evin bir odasını anlatır mısın?"
+    },
+    {
+     "id": 480,
+     "text": "Bir gün kendi işini kursan ne olurdu?"
+    },
+    {
+     "id": 481,
+     "text": "Hayalindeki sabah nasıl başlar?"
+    },
+    {
+     "id": 482,
+     "text": "Bir sanatı ustalık seviyesinde yapabilsen hangisini seçerdin?"
+    },
+    {
+     "id": 483,
+     "text": "Hayallerinden birini bugün gerçekleştirebilsen hangisini seçerdin?"
+    },
+    {
+     "id": 484,
+     "text": "Bir gün yazacağın kitabın adı ne olurdu?"
+    },
+    {
+     "id": 485,
+     "text": "Hayalindeki tatil hangi ülkede, kaç gün?"
+    },
+    {
+     "id": 486,
+     "text": "Ünlü olsan neyle tanınmak isterdin?"
+    },
+    {
+     "id": 487,
+     "text": "Hayalindeki doğum günü kutlaması nasıl olurdu?"
+    },
+    {
+     "id": 488,
+     "text": "Bir gün bir hayvan sahiplensen hangisi olurdu, adını ne koyardın?"
+    },
+    {
+     "id": 489,
+     "text": "Hayalindeki iş ortamı nasıl bir yer?"
+    },
+    {
+     "id": 490,
+     "text": "Bir hayalini çocukluktan beri taşıyor musun?"
+    },
+    {
+     "id": 491,
+     "text": "Bir gün bir bahçen olsa içinde neler yetiştirirdin?"
+    },
+    {
+     "id": 492,
+     "text": "Hayallerinden hangisinden vazgeçtin, neden?"
+    },
+    {
+     "id": 493,
+     "text": "Hayalindeki araba ya da yolculuk aracı ne?"
+    },
+    {
+     "id": 494,
+     "text": "Bir gün bir yemek tarifiyle ünlü olsan hangi tarif olurdu?"
+    },
+    {
+     "id": 495,
+     "text": "Bir festivali baştan sona sen düzenlesen nasıl olurdu?"
+    },
+    {
+     "id": 496,
+     "text": "Dünyanın herhangi bir yerinde bir yıl yaşayabilsen nereyi seçerdin?"
+    },
+    {
+     "id": 497,
+     "text": "Hayalindeki kütüphane ya da çalışma köşesi nasıl görünür?"
+    },
+    {
+     "id": 498,
+     "text": "Bir sabah piyangodan büyük ikramiye çıksa ilk ne yapardın?"
+    },
+    {
+     "id": 499,
+     "text": "Bir hayalini gerçekleştirmek için neyi feda ederdin?"
+    },
+    {
+     "id": 500,
+     "text": "Hayalindeki hafta sonu nasıl geçer?"
+    },
+    {
+     "id": 501,
+     "text": "Birlikte yaşlandığımızı hayal ettiğinde ilk ne görüyorsun?"
+    },
+    {
+     "id": 502,
+     "text": "Bir enstrüman çalabilsen hangisini seçerdin?"
+    },
+    {
+     "id": 503,
+     "text": "Hayalindeki düğün nasıl bir yerde olurdu?"
+    },
+    {
+     "id": 504,
+     "text": "Bir gün bir belgesel çekecek olsan konusu ne olurdu?"
+    },
+    {
+     "id": 505,
+     "text": "Bir yeteneği bir gecede kazanabilsen hangisi olurdu?"
+    },
+    {
+     "id": 506,
+     "text": "Bir gün okula geri dönsen ne okumak isterdin?"
+    },
+    {
+     "id": 507,
+     "text": "Hayalindeki kahve ya da çay köşesi nasıl görünürdü?"
+    },
+    {
+     "id": 508,
+     "text": "Hayallerini birine anlatırken en çok hangisinde gözlerin parlar?"
+    },
+    {
+     "id": 509,
+     "text": "Bir gün bir kafe açsan adı ne olurdu?"
+    },
+    {
+     "id": 510,
+     "text": "On yıl sonra bir gününü anlatır mısın?"
+    },
+    {
+     "id": 511,
+     "text": "Hayalindeki şehir hayatı mı, kasaba hayatı mı?"
+    },
+    {
+     "id": 512,
+     "text": "Bir hayalini benimle birlikte gerçekleştirmek istersen hangisi olurdu?"
+    },
+    {
+     "id": 513,
+     "text": "Hayalini kurduğun ama sana fazla büyük gelen bir şey var mı?"
+    },
+    {
+     "id": 514,
+     "text": "Bir yıl boyunca her ay yeni bir şey öğrenecek olsan listen nasıl olurdu?"
+    },
+    {
+     "id": 515,
+     "text": "Hayalindeki kitap kapağında ne yazardı?"
+    },
+    {
+     "id": 516,
+     "text": "Bir gün sahnede bir konser verecek olsan hangi şarkıyla açardın?"
+    },
+    {
+     "id": 517,
+     "text": "Hayalindeki gün batımını nerede izlerdin?"
+    },
+    {
+     "id": 518,
+     "text": "Bir sabah yepyeni bir dil konuşarak uyansan hangisi olsun isterdin?"
+    },
+    {
+     "id": 519,
+     "text": "Hayalindeki ev hayvanı ile ev hayatı nasıl olurdu?"
+    },
+    {
+     "id": 520,
+     "text": "Bir gün bir yolculuk günlüğü tutsan ilk sayfada ne yazardı?"
+    },
+    {
+     "id": 521,
+     "text": "Hangi hayalini düşününce içini bir heyecan kaplıyor?"
+    },
+    {
+     "id": 522,
+     "text": "Bir gün gönüllü olarak çalışmak istesen hangi alanda olurdu?"
+    },
+    {
+     "id": 523,
+     "text": "Hayalindeki ilk ev eşyası ne olurdu?"
+    },
+    {
+     "id": 524,
+     "text": "Bir hayalin için bugün atabileceğin en küçük adım ne?"
+    },
+    {
+     "id": 525,
+     "text": "Bir yıl sonra bugün nerede olmak isterdin?"
+    },
+    {
+     "id": 526,
+     "text": "Hayalindeki emeklilik nasıl bir hayat?"
+    },
+    {
+     "id": 527,
+     "text": "Bir hayalini erteleyip duruyorsan nedeni ne?"
+    },
+    {
+     "id": 528,
+     "text": "Hayalindeki manzara deniz mi, dağ mı, orman mı?"
+    },
+    {
+     "id": 529,
+     "text": "Bir gün kendi ellerinle yapmak istediğin bir şey var mı?"
+    },
+    {
+     "id": 530,
+     "text": "Hayalindeki hediye nedir, birinin sana vermesini istediğin?"
+    },
+    {
+     "id": 531,
+     "text": "Bir gün bir rekor kırmak istesen hangisi olurdu?"
+    },
+    {
+     "id": 532,
+     "text": "Hayalindeki kahvaltı sofrasında neler var?"
+    },
+    {
+     "id": 533,
+     "text": "Bir gün bir yerin tarihini yeniden yazabilsen hangisini seçerdin?"
+    },
+    {
+     "id": 534,
+     "text": "Bir hayalini bugüne kadar kimseye anlatmadıysan bana anlatır mısın?"
+    },
+    {
+     "id": 535,
+     "text": "Bir gün çocuklarımız olursa onlara hangi hayali aşılamak isterdin?"
+    },
+    {
+     "id": 536,
+     "text": "Hayalindeki gece gökyüzünde ne olurdu?"
+    },
+    {
+     "id": 537,
+     "text": "Hayalindeki yaz nasıl geçer?"
+    },
+    {
+     "id": 538,
+     "text": "Bir gün bir yarışmaya katılsan hangisi olurdu?"
+    },
+    {
+     "id": 539,
+     "text": "Bir hayal ile bir plan arasındaki farkı sence ne belirler?"
+    },
+    {
+     "id": 540,
+     "text": "Hayalindeki doğum günü hediyesini sana ben versem ne olurdu?"
+    },
+    {
+     "id": 541,
+     "text": "Hayalindeki bir gün boyunca hiç telefona bakmasan ne yapardın?"
+    },
+    {
+     "id": 542,
+     "text": "Bir gün bir ağaç diksen nereye dikerdin?"
+    },
+    {
+     "id": 543,
+     "text": "Hayalindeki konser hangi sanatçının, hangi şehirde?"
+    },
+    {
+     "id": 544,
+     "text": "Hayallerini kâğıda yazıp saklar mısın?"
+    },
+    {
+     "id": 545,
+     "text": "Hayalindeki iş seyahati mi, tatil mi?"
+    },
+    {
+     "id": 546,
+     "text": "Bir gün bir hayalin gerçekleşince ilk kime haber verirdin?"
+    },
+    {
+     "id": 547,
+     "text": "Hayalindeki yılbaşı gecesi nasıl geçer?"
+    },
+    {
+     "id": 548,
+     "text": "Bir gün bir ödül alsan teşekkür konuşmanda kimi anardın?"
+    },
+    {
+     "id": 549,
+     "text": "Hayalini kurduğun ama korktuğun bir şey var mı?"
+    },
+    {
+     "id": 550,
+     "text": "Şu an hayalini kurduğun en küçük, en tatlı şey ne?"
+    }
+   ]
+  },
+  {
+   "id": "tercihler",
+   "name": "Kişisel Tercihler",
+   "emoji": "🎯",
+   "questions": [
+    {
+     "id": 551,
+     "text": "Sabah insanı mısın, gece kuşu mu?"
+    },
+    {
+     "id": 552,
+     "text": "Kahve mi çay mı? Nasıl içersin?"
+    },
+    {
+     "id": 553,
+     "text": "Tatlı mı tuzlu mu?"
+    },
+    {
+     "id": 554,
+     "text": "Kalabalık bir parti mi, küçük bir ev toplantısı mı?"
+    },
+    {
+     "id": 555,
+     "text": "Yazın sıcağı mı, kışın soğuğu mu?"
+    },
+    {
+     "id": 556,
+     "text": "Kitabın kâğıdı mı, e-kitap mı?"
+    },
+    {
+     "id": 557,
+     "text": "Duşta şarkı söyler misin?"
+    },
+    {
+     "id": 558,
+     "text": "Mesajlaşmak mı, sesli aramak mı?"
+    },
+    {
+     "id": 559,
+     "text": "Yemekte en sevdiğin lokmayı başa mı alırsın, sona mı?"
+    },
+    {
+     "id": 560,
+     "text": "Plan yapmayı mı seversin, akışına bırakmayı mı?"
+    },
+    {
+     "id": 561,
+     "text": "Uzun saç mı kısa saç mı sence daha çok yakışıyor bana?"
+    },
+    {
+     "id": 562,
+     "text": "Pijama mı, rahat bir eşofman mı?"
+    },
+    {
+     "id": 563,
+     "text": "Kedi mi köpek mi?"
+    },
+    {
+     "id": 564,
+     "text": "Film izlerken altyazı mı, dublaj mı?"
+    },
+    {
+     "id": 565,
+     "text": "Telefonun her zaman sessizde mi, sesli mi?"
+    },
+    {
+     "id": 566,
+     "text": "Yürüyüş mü, bisiklet mi?"
+    },
+    {
+     "id": 567,
+     "text": "Acı sever misin? Ne kadar?"
+    },
+    {
+     "id": 568,
+     "text": "Pizzada ananas: evet mi hayır mı?"
+    },
+    {
+     "id": 569,
+     "text": "Kahvaltıda tatlı mı tuzlu mu tercih edersin?"
+    },
+    {
+     "id": 570,
+     "text": "Hediye almak mı, vermek mi daha keyifli?"
+    },
+    {
+     "id": 571,
+     "text": "Yolculukta cam kenarı mı, koridor mu?"
+    },
+    {
+     "id": 572,
+     "text": "Sıcak bir duş mu, ılık bir duş mu?"
+    },
+    {
+     "id": 573,
+     "text": "Ev temizliğinde en sevmediğin iş ne?"
+    },
+    {
+     "id": 574,
+     "text": "Sabah alarmı bir kez mi kurarsın, beş kez mi?"
+    },
+    {
+     "id": 575,
+     "text": "Fotoğraf çekmek mi, çekilmek mi?"
+    },
+    {
+     "id": 576,
+     "text": "Kitapta sonu önceden okur musun?"
+    },
+    {
+     "id": 577,
+     "text": "Yemek yapmak mı, bulaşık yıkamak mı?"
+    },
+    {
+     "id": 578,
+     "text": "Uyurken yorgan mı, ince bir örtü mü?"
+    },
+    {
+     "id": 579,
+     "text": "En sevdiğin pizza malzemesi ne?"
+    },
+    {
+     "id": 580,
+     "text": "Gürültülü bir kafe mi, sessiz bir köşe mi?"
+    },
+    {
+     "id": 581,
+     "text": "Spor salonu mu, açık havada spor mu?"
+    },
+    {
+     "id": 582,
+     "text": "Sabah duşu mu, akşam duşu mu?"
+    },
+    {
+     "id": 583,
+     "text": "Tek başına sinema: evet mi hayır mı?"
+    },
+    {
+     "id": 584,
+     "text": "Ayakkabıda rahatlık mı, şıklık mı?"
+    },
+    {
+     "id": 585,
+     "text": "Dondurmada külah mı, kase mi?"
+    },
+    {
+     "id": 586,
+     "text": "Telefonda kaç sekme açık tutarsın?"
+    },
+    {
+     "id": 587,
+     "text": "Masa düzenli mi olmalı, yaratıcı bir dağınıklık mı?"
+    },
+    {
+     "id": 588,
+     "text": "Bir şarkıyı tekrar tekrar dinler misin?"
+    },
+    {
+     "id": 589,
+     "text": "Sürpriz yapılmasını sever misin?"
+    },
+    {
+     "id": 590,
+     "text": "Yemeği sıcak mı seversin, ılık mı?"
+    },
+    {
+     "id": 591,
+     "text": "Alışverişte listeyle mi gidersin, gezerek mi?"
+    },
+    {
+     "id": 592,
+     "text": "Yazın deniz mi, havuz mu?"
+    },
+    {
+     "id": 593,
+     "text": "Uzun mesaj mı, kısa ve sık mesaj mı?"
+    },
+    {
+     "id": 594,
+     "text": "Hangi emojiyi en çok kullanırsın?"
+    },
+    {
+     "id": 595,
+     "text": "Patates kızartması mı, fırın patates mi?"
+    },
+    {
+     "id": 596,
+     "text": "Klasik müzik mi, pop mu, rock mı?"
+    },
+    {
+     "id": 597,
+     "text": "Kitap okurken müzik dinler misin?"
+    },
+    {
+     "id": 598,
+     "text": "Sıcak çikolata mı, sahlep mi?"
+    },
+    {
+     "id": 599,
+     "text": "Bir diziyi tek seferde mi bitirirsin, yavaş yavaş mı?"
+    },
+    {
+     "id": 600,
+     "text": "Kokulu mum sever misin? Hangi koku?"
+    },
+    {
+     "id": 601,
+     "text": "Kar yağınca dışarı mı çıkarsın, cama mı yapışırsın?"
+    },
+    {
+     "id": 602,
+     "text": "Yazı yazarken kalem mi, klavye mi?"
+    },
+    {
+     "id": 603,
+     "text": "En sevdiğin pasta hangisi?"
+    },
+    {
+     "id": 604,
+     "text": "Açık renk mi, koyu renk giyinmeyi mi seversin?"
+    },
+    {
+     "id": 605,
+     "text": "Uyumadan önce ne yaparsın?"
+    },
+    {
+     "id": 606,
+     "text": "Çorba sever misin? En sevdiğin hangisi?"
+    },
+    {
+     "id": 607,
+     "text": "Bir restoranda hep aynı yemeği mi söylersin, yeni bir şey mi denersin?"
+    },
+    {
+     "id": 608,
+     "text": "En sevdiğin saat dilimi hangisi?"
+    },
+    {
+     "id": 609,
+     "text": "Bulmaca mı, yapboz mu?"
+    },
+    {
+     "id": 610,
+     "text": "Sakin bir akşam için ilk tercihin ne?"
+    },
+    {
+     "id": 611,
+     "text": "Gökkuşağının en sevdiğin rengi?"
+    },
+    {
+     "id": 612,
+     "text": "Kahvaltıda yumurta: haşlanmış mı, sahanda mı, menemen mi?"
+    },
+    {
+     "id": 613,
+     "text": "Ayda bir kez mi, haftada bir kez mi dışarıda yemek yeriz sence?"
+    },
+    {
+     "id": 614,
+     "text": "Not almak için defter mi, telefon mu?"
+    },
+    {
+     "id": 615,
+     "text": "Bir sabah erkenden uyanıp gün doğumunu izler misin?"
+    },
+    {
+     "id": 616,
+     "text": "Uzun bir yürüyüşte kulaklık takar mısın?"
+    },
+    {
+     "id": 617,
+     "text": "Romantik komedi mi, gerilim mi?"
+    },
+    {
+     "id": 618,
+     "text": "Fotoğraflarda gülümseyen mi, ciddi poz mu?"
+    },
+    {
+     "id": 619,
+     "text": "Ev dekorasyonunda sade mi, renkli mi?"
+    },
+    {
+     "id": 620,
+     "text": "Şemsiye taşır mısın, yoksa ıslanmayı mı göze alırsın?"
+    },
+    {
+     "id": 621,
+     "text": "En sevdiğin kahve çeşidi hangisi?"
+    },
+    {
+     "id": 622,
+     "text": "Çiçek mi, çikolata mı?"
+    },
+    {
+     "id": 623,
+     "text": "Sabah kahvaltı mı, sadece kahve mi?"
+    },
+    {
+     "id": 624,
+     "text": "Bir oyunu kaybetmek seni ne kadar sinirlendirir?"
+    },
+    {
+     "id": 625,
+     "text": "Benim hangi tercihimi en çok ilginç buluyorsun?"
+    }
+   ]
+  },
+  {
+   "id": "seyahat",
+   "name": "Seyahat",
+   "emoji": "✈️",
+   "questions": [
+    {
+     "id": 626,
+     "text": "Birlikte gidebileceğimiz ilk yurt dışı şehri hangisi olsun?"
+    },
+    {
+     "id": 627,
+     "text": "Şimdiye kadar gittiğin en güzel yer neresi?"
+    },
+    {
+     "id": 628,
+     "text": "Tatilde sabah erken mi kalkarsın, öğlene kadar mı uyursun?"
+    },
+    {
+     "id": 629,
+     "text": "Bavulunu son dakikada mı hazırlarsın?"
+    },
+    {
+     "id": 630,
+     "text": "Kamp mı, otel mi?"
+    },
+    {
+     "id": 631,
+     "text": "Türkiye'de görmeden ölmem dediğin bir yer var mı?"
+    },
+    {
+     "id": 632,
+     "text": "Bir seyahatte mutlaka yanına aldığın eşya ne?"
+    },
+    {
+     "id": 633,
+     "text": "Uçak mı, tren mi, otobüs mü, araba mı?"
+    },
+    {
+     "id": 634,
+     "text": "Yolculukta dinlediğin bir şarkı listesi var mı?"
+    },
+    {
+     "id": 635,
+     "text": "Gittiğin bir yerde kaybolduğun oldu mu?"
+    },
+    {
+     "id": 636,
+     "text": "Bir şehre gidince ilk neyi tadarsın?"
+    },
+    {
+     "id": 637,
+     "text": "Tatilde müze mi, plaj mı?"
+    },
+    {
+     "id": 638,
+     "text": "Kar tatili mi, deniz tatili mi?"
+    },
+    {
+     "id": 639,
+     "text": "Hiç yalnız seyahat ettin mi? Nasıldı?"
+    },
+    {
+     "id": 640,
+     "text": "En uzun yolculuğun ne kadar sürdü?"
+    },
+    {
+     "id": 641,
+     "text": "Seyahatlerde hatıra olarak ne biriktirirsin?"
+    },
+    {
+     "id": 642,
+     "text": "Gece otobüsünde uyuyabilir misin?"
+    },
+    {
+     "id": 643,
+     "text": "Bir tatil planlarken önce neye bakarsın?"
+    },
+    {
+     "id": 644,
+     "text": "Gittiğin yerde yerel halkla sohbet etmeyi sever misin?"
+    },
+    {
+     "id": 645,
+     "text": "Hangi ülkenin mutfağını yerinde tatmak istersin?"
+    },
+    {
+     "id": 646,
+     "text": "Bir yolculukta başına gelen en komik olay ne?"
+    },
+    {
+     "id": 647,
+     "text": "Hayalindeki yolculuk karavanla mı olurdu?"
+    },
+    {
+     "id": 648,
+     "text": "Birlikte bir hafta sonu kaçamağı yapsak nereye gideriz?"
+    },
+    {
+     "id": 649,
+     "text": "Gittiğin bir yerde 'burada yaşarım' dediğin oldu mu?"
+    },
+    {
+     "id": 650,
+     "text": "Tatil fotoğraflarını hemen paylaşır mısın?"
+    },
+    {
+     "id": 651,
+     "text": "Seyahatte en çok neyi özlersin?"
+    },
+    {
+     "id": 652,
+     "text": "Bir yerin sokaklarını yürüyerek mi keşfedersin, rehberle mi?"
+    },
+    {
+     "id": 653,
+     "text": "Dağ evi mi, sahil kasabası mı?"
+    },
+    {
+     "id": 654,
+     "text": "Seyahatte bütçeyi kim tutsun: sen mi ben mi?"
+    },
+    {
+     "id": 655,
+     "text": "Bir şehirde 24 saatin olsa planın ne olurdu?"
+    },
+    {
+     "id": 656,
+     "text": "Hiç kaçırdığın bir uçak ya da otobüs oldu mu?"
+    },
+    {
+     "id": 657,
+     "text": "Yurt dışında en çok hangi şehirde kahve içmek isterdin?"
+    },
+    {
+     "id": 658,
+     "text": "Gece gökyüzünü izlemek için hangi yere giderdin?"
+    },
+    {
+     "id": 659,
+     "text": "Kuzey ışıklarını görmek ister misin?"
+    },
+    {
+     "id": 660,
+     "text": "Bir adada bir hafta geçirsek nasıl olurdu?"
+    },
+    {
+     "id": 661,
+     "text": "Tatil dönüşü en çok neyi özlersin?"
+    },
+    {
+     "id": 662,
+     "text": "Gittiğin yerin dilinden birkaç kelime öğrenir misin?"
+    },
+    {
+     "id": 663,
+     "text": "Bir yolculuğu en çok ne mahveder?"
+    },
+    {
+     "id": 664,
+     "text": "Ülkemizde hangi şehrin yemeklerini en çok seviyorsun?"
+    },
+    {
+     "id": 665,
+     "text": "Bir festival için yolculuk yapar mısın? Hangisi?"
+    },
+    {
+     "id": 666,
+     "text": "Hiç tekneyle uzun bir yolculuk yaptın mı?"
+    },
+    {
+     "id": 667,
+     "text": "Seyahat ederken günlük tutar mısın?"
+    },
+    {
+     "id": 668,
+     "text": "Bir yerde kalacak yer seçerken en önemli şey ne?"
+    },
+    {
+     "id": 669,
+     "text": "Tatilde telefonu tamamen kapatabilir misin?"
+    },
+    {
+     "id": 670,
+     "text": "Kartpostal göndermeyi sever misin?"
+    },
+    {
+     "id": 671,
+     "text": "Hangi ülkeye gitmek seni biraz korkutur?"
+    },
+    {
+     "id": 672,
+     "text": "Bir seyahatte yaşadığın en güzel tesadüf neydi?"
+    },
+    {
+     "id": 673,
+     "text": "Yolculukta atıştırmalık olarak ne alırsın?"
+    },
+    {
+     "id": 674,
+     "text": "Tatilde tembellik mi, macera mı?"
+    },
+    {
+     "id": 675,
+     "text": "Bir balon turuna biner misin?"
+    },
+    {
+     "id": 676,
+     "text": "Hangi şehirde bir gün sokak müzisyeni olmak isterdin?"
+    },
+    {
+     "id": 677,
+     "text": "Seyahatte en çok hangi anı fotoğraflarsın?"
+    },
+    {
+     "id": 678,
+     "text": "Bir yolculukta kimseyle konuşmadan saatlerce oturabilir misin?"
+    },
+    {
+     "id": 679,
+     "text": "Tren yolculuğunda cama bakıp ne düşünürsün?"
+    },
+    {
+     "id": 680,
+     "text": "Doğa yürüyüşü mü, şehir turu mu?"
+    },
+    {
+     "id": 681,
+     "text": "Birlikte hangi yeri ilk kez keşfetmek isterdin?"
+    },
+    {
+     "id": 682,
+     "text": "Bir yerde sabah kahvaltısını nerede yapmak isterdin?"
+    },
+    {
+     "id": 683,
+     "text": "En çok merak ettiğin antik kent hangisi?"
+    },
+    {
+     "id": 684,
+     "text": "Bir yolculukta yağmur yağarsa ne yaparsın?"
+    },
+    {
+     "id": 685,
+     "text": "Sana göre en romantik şehir hangisi?"
+    },
+    {
+     "id": 686,
+     "text": "Bir yerin sesi ya da kokusu aklında kaldı mı?"
+    },
+    {
+     "id": 687,
+     "text": "Tatile çıkmadan önceki gece uyuyabilir misin?"
+    },
+    {
+     "id": 688,
+     "text": "Bir yolculuk sırasında yeni biriyle arkadaş oldun mu?"
+    },
+    {
+     "id": 689,
+     "text": "Valizde en çok yer kaplayan şey ne olur?"
+    },
+    {
+     "id": 690,
+     "text": "Seyahatte yöresel bir yemeği tadıp pişman olduğun oldu mu?"
+    },
+    {
+     "id": 691,
+     "text": "Bir gün dünya turuna çıksak ilk durak neresi olsun?"
+    },
+    {
+     "id": 692,
+     "text": "Bir şehirde trafikte mi, kalabalıkta mı daha çok bunalırsın?"
+    },
+    {
+     "id": 693,
+     "text": "Seyahatte en sevdiğin an: yola çıkış mı, varış mı?"
+    },
+    {
+     "id": 694,
+     "text": "Tatil için en sevdiğin ay hangisi?"
+    },
+    {
+     "id": 695,
+     "text": "Bir yolculukta yanına sadece üç şey alabilsen ne alırdın?"
+    },
+    {
+     "id": 696,
+     "text": "Bir seyahati sana unutulmaz yapan şey ne olur?"
+    },
+    {
+     "id": 697,
+     "text": "Bir yerde güneşin doğuşunu izlemek için erken kalkar mısın?"
+    },
+    {
+     "id": 698,
+     "text": "Birlikte bir yol haritası çizsek ilk üç şehir hangisi olur?"
+    },
+    {
+     "id": 699,
+     "text": "Seyahat sonrası en çok anlattığın anı hangisi?"
+    },
+    {
+     "id": 700,
+     "text": "Bir sonraki tatilimizi tek kelimeyle anlatsan ne derdin?"
+    }
+   ]
+  },
+  {
+   "id": "hayat",
+   "name": "Hayat",
+   "emoji": "🌿",
+   "questions": [
+    {
+     "id": 701,
+     "text": "Hayatında dönüm noktası dediğin bir an var mı?"
+    },
+    {
+     "id": 702,
+     "text": "Sabah yataktan kalkmak için en güçlü sebebin ne?"
+    },
+    {
+     "id": 703,
+     "text": "Zor bir günde kendine nasıl iyi gelirsin?"
+    },
+    {
+     "id": 704,
+     "text": "Hayatta en çok minnet duyduğun şey ne?"
+    },
+    {
+     "id": 705,
+     "text": "Başarıyı sen nasıl tanımlıyorsun?"
+    },
+    {
+     "id": 706,
+     "text": "Bir hatandan öğrendiğin en değerli ders ne?"
+    },
+    {
+     "id": 707,
+     "text": "Yaşadığın en zor kararı nasıl verdin?"
+    },
+    {
+     "id": 708,
+     "text": "Mutluluk sence küçük şeylerde mi, büyük hedeflerde mi?"
+    },
+    {
+     "id": 709,
+     "text": "Hayatında tekrar yaşamak istediğin bir gün hangisi?"
+    },
+    {
+     "id": 710,
+     "text": "Para olmasaydı ne iş yapardın?"
+    },
+    {
+     "id": 711,
+     "text": "Seni en çok ne sakinleştirir?"
+    },
+    {
+     "id": 712,
+     "text": "Hayatta asla vazgeçmeyeceğin bir değer var mı?"
+    },
+    {
+     "id": 713,
+     "text": "Bir gününü verimli saymak için ne olmalı?"
+    },
+    {
+     "id": 714,
+     "text": "Hayatta seni en çok kim etkiledi?"
+    },
+    {
+     "id": 715,
+     "text": "Bir alışkanlığını değiştirebilsen hangisi olurdu?"
+    },
+    {
+     "id": 716,
+     "text": "Yaşlandıkça daha çok değer verdiğin şey ne?"
+    },
+    {
+     "id": 717,
+     "text": "Sana iyi gelen bir sabah rutini var mı?"
+    },
+    {
+     "id": 718,
+     "text": "Hayatında 'iyi ki' dediğin bir karar hangisi?"
+    },
+    {
+     "id": 719,
+     "text": "Bir şeyi bırakmanın da cesaret olduğunu ne zaman anladın?"
+    },
+    {
+     "id": 720,
+     "text": "Sence iyi bir insan olmanın en önemli şartı ne?"
+    },
+    {
+     "id": 721,
+     "text": "Stresli olduğunu nasıl anlarsın?"
+    },
+    {
+     "id": 722,
+     "text": "Hayatında en çok ne zaman kendinle gurur duydun?"
+    },
+    {
+     "id": 723,
+     "text": "Sana göre gerçek dostluk nasıl olur?"
+    },
+    {
+     "id": 724,
+     "text": "Bir günün 25 saat olsa fazladan saati neye ayırırdın?"
+    },
+    {
+     "id": 725,
+     "text": "Hayatta seni en çok ne şaşırttı?"
+    },
+    {
+     "id": 726,
+     "text": "Kendine en çok hangi konuda sabırlısın?"
+    },
+    {
+     "id": 727,
+     "text": "Bir kriz anında ilk kimi ararsın?"
+    },
+    {
+     "id": 728,
+     "text": "Hayatta ertelediğin ama artık yapmak istediğin şey ne?"
+    },
+    {
+     "id": 729,
+     "text": "Sana göre ev neresidir?"
+    },
+    {
+     "id": 730,
+     "text": "Hayatında hangi dönemi bir film gibi anlatırdın?"
+    },
+    {
+     "id": 731,
+     "text": "Bir iyiliği hiç unutmadığın kişi kim?"
+    },
+    {
+     "id": 732,
+     "text": "Hayatın sana öğrettiği en basit ama önemli şey ne?"
+    },
+    {
+     "id": 733,
+     "text": "Yalnız kalmak mı, kalabalıkta olmak mı seni şarj eder?"
+    },
+    {
+     "id": 734,
+     "text": "Hangi konuda fikrin yıllar içinde tamamen değişti?"
+    },
+    {
+     "id": 735,
+     "text": "Hayatında sadeleştirmek istediğin bir şey var mı?"
+    },
+    {
+     "id": 736,
+     "text": "Kendine verdiğin bir söz var mı?"
+    },
+    {
+     "id": 737,
+     "text": "Bir kitabın ya da filmin hayatına bakışını değiştirdiği oldu mu?"
+    },
+    {
+     "id": 738,
+     "text": "Sence insanlar gerçekten değişebilir mi?"
+    },
+    {
+     "id": 739,
+     "text": "Yorgun olduğunda en çok neye ihtiyaç duyarsın?"
+    },
+    {
+     "id": 740,
+     "text": "Bir gün sakin bir hayata mı, hareketli bir hayata mı geçerdin?"
+    },
+    {
+     "id": 741,
+     "text": "Hayatında en çok hangi yaşı sevdin?"
+    },
+    {
+     "id": 742,
+     "text": "Bir şeyi başarmak için en uzun ne kadar uğraştın?"
+    },
+    {
+     "id": 743,
+     "text": "Hayatta seni en çok ne güldürür?"
+    },
+    {
+     "id": 744,
+     "text": "Biri sana akıl danışsa en sık verdiğin öğüt ne olur?"
+    },
+    {
+     "id": 745,
+     "text": "Bir hata yaptığında kendine nasıl davranırsın?"
+    },
+    {
+     "id": 746,
+     "text": "Seni en iyi tanımlayan üç kelime ne?"
+    },
+    {
+     "id": 747,
+     "text": "Yıllar içinde kendinde gelişmesinden en çok mutlu olduğun yön ne?"
+    },
+    {
+     "id": 748,
+     "text": "Hayatında bir şarkının denk geldiği unutulmaz bir an var mı?"
+    },
+    {
+     "id": 749,
+     "text": "Bir gününü kötü yapan şey genelde ne olur?"
+    },
+    {
+     "id": 750,
+     "text": "Sana göre cömertlik nedir?"
+    },
+    {
+     "id": 751,
+     "text": "Zamanın en hızlı geçtiğini ne yaparken hissedersin?"
+    },
+    {
+     "id": 752,
+     "text": "Hayatta 'zamanı gelince' dediğin bir şey var mı?"
+    },
+    {
+     "id": 753,
+     "text": "Kendine bir mektup yazsan 'unutma' diye ne eklerdin?"
+    },
+    {
+     "id": 754,
+     "text": "Bir iyilik yaptığında kimseye söylemez misin?"
+    },
+    {
+     "id": 755,
+     "text": "Hayatında bir rol modelin var mı?"
+    },
+    {
+     "id": 756,
+     "text": "Bir haftalık tatil mi, her gün bir saat kendine zaman mı?"
+    },
+    {
+     "id": 757,
+     "text": "Seni en çok ne üzer ama kimseye söylemezsin?"
+    },
+    {
+     "id": 758,
+     "text": "Bir sorunla karşılaşınca önce düşünür müsün, hemen harekete mi geçersin?"
+    },
+    {
+     "id": 759,
+     "text": "Kendini en huzurlu hissettiğin yer neresi?"
+    },
+    {
+     "id": 760,
+     "text": "Hayatta şansa inanır mısın?"
+    },
+    {
+     "id": 761,
+     "text": "Bir yıl öncesine göre hangi konuda daha iyisin?"
+    },
+    {
+     "id": 762,
+     "text": "Hayatta seni en çok ne heyecanlandırıyor şu sıralar?"
+    },
+    {
+     "id": 763,
+     "text": "Bir şeyi yarım bırakmak sana zor gelir mi?"
+    },
+    {
+     "id": 764,
+     "text": "Önemli bir karar öncesi kime danışırsın?"
+    },
+    {
+     "id": 765,
+     "text": "Bir günü 'güzel' yapan üç şey ne?"
+    },
+    {
+     "id": 766,
+     "text": "Kendine en çok hangi konuda haksızlık edersin?"
+    },
+    {
+     "id": 767,
+     "text": "Hayatta sabretmeyi nereden öğrendin?"
+    },
+    {
+     "id": 768,
+     "text": "Bugünkü sen, beş yıl önceki sana ne söylerdi?"
+    },
+    {
+     "id": 769,
+     "text": "Sana göre iyi bir dinleyici nasıl olur?"
+    },
+    {
+     "id": 770,
+     "text": "Hayatında bir kapanış yaşadın mı ve sana ne kattı?"
+    },
+    {
+     "id": 771,
+     "text": "En sevdiğin söz ya da atasözü hangisi?"
+    },
+    {
+     "id": 772,
+     "text": "Bir ritüelin var mı, her yıl yaptığın?"
+    },
+    {
+     "id": 773,
+     "text": "Hayatta dengeyi sen nasıl kurarsın?"
+    },
+    {
+     "id": 774,
+     "text": "Hangi küçük şey gününü bir anda güzelleştirir?"
+    },
+    {
+     "id": 775,
+     "text": "Hayatta en çok neyin peşindesin şu an?"
+    }
+   ]
+  },
+  {
+   "id": "hayalgucu",
+   "name": "Hayal Gücü",
+   "emoji": "🦄",
+   "questions": [
+    {
+     "id": 776,
+     "text": "Bir hayvanın dilini anlayabilsen hangisini seçerdin?"
+    },
+    {
+     "id": 777,
+     "text": "Hayvanlarla konuşabilsen ilk hangisine ne sorardın?"
+    },
+    {
+     "id": 778,
+     "text": "Zaman makinesiyle bir kez gidebilsen geçmişe mi, geleceğe mi?"
+    },
+    {
+     "id": 779,
+     "text": "Bir masal kahramanı olsan hangisi olurdun?"
+    },
+    {
+     "id": 780,
+     "text": "Bir gün boyunca bir başkasının hayatını yaşayabilsen kimi seçerdin?"
+    },
+    {
+     "id": 781,
+     "text": "Uçabilseydin ilk nereye uçardın?"
+    },
+    {
+     "id": 782,
+     "text": "Bir gezegene isim versen ne koyardın?"
+    },
+    {
+     "id": 783,
+     "text": "Bir kitabın içine girebilsen hangi dünyayı seçerdin?"
+    },
+    {
+     "id": 784,
+     "text": "Bir ejderhan olsa adı ne olurdu?"
+    },
+    {
+     "id": 785,
+     "text": "Kendi icadın olsa ne icat ederdin?"
+    },
+    {
+     "id": 786,
+     "text": "Bir gün dünyanın belediye başkanı olsan ilk kararın ne olurdu?"
+    },
+    {
+     "id": 787,
+     "text": "Dünyada tek bir kuralı değiştirebilsen hangisi olurdu?"
+    },
+    {
+     "id": 788,
+     "text": "Rüyalarını kaydedebilsen birine izletir miydin?"
+    },
+    {
+     "id": 789,
+     "text": "Bir süper kahraman takımımız olsa senin gücün ne olurdu?"
+    },
+    {
+     "id": 790,
+     "text": "Bir sabah dünyada herkes şarkı söyleyerek konuşsa ne olurdu?"
+    },
+    {
+     "id": 791,
+     "text": "Bir filmin sonunu değiştirebilsen hangisini seçerdin?"
+    },
+    {
+     "id": 792,
+     "text": "Bir gün minik bir böcek kadar küçülsen evde ne keşfederdin?"
+    },
+    {
+     "id": 793,
+     "text": "Bir sihirli kelimen olsa ne işe yarardı?"
+    },
+    {
+     "id": 794,
+     "text": "Bulutların üzerinde bir ev olsa içinde ne olurdu?"
+    },
+    {
+     "id": 795,
+     "text": "Bir robot asistanın olsa ona ne isim verirdin?"
+    },
+    {
+     "id": 796,
+     "text": "Bir ressamın tablosunun içine girebilsen hangisini seçerdin?"
+    },
+    {
+     "id": 797,
+     "text": "Bir gün boyunca sadece emojiyle konuşmak zorunda kalsan zorlanır mıydın?"
+    },
+    {
+     "id": 798,
+     "text": "Dünyanın en garip dondurma lezzetini sen icat etsen ne olurdu?"
+    },
+    {
+     "id": 799,
+     "text": "Bir hayvanın bir gününü yaşayabilsen hangisi olurdu?"
+    },
+    {
+     "id": 800,
+     "text": "Bir gün deniz altında bir şehirde uyansan ilk ne yapardın?"
+    },
+    {
+     "id": 801,
+     "text": "Bir gün tüm renkler kaybolsa hangisini ilk geri getirirdin?"
+    },
+    {
+     "id": 802,
+     "text": "Kendi tatilini icat etsen adı ne olurdu, nasıl kutlanırdı?"
+    },
+    {
+     "id": 803,
+     "text": "Bir uzaylı seninle tanışmak istese ona ilk neyi gösterirdin?"
+    },
+    {
+     "id": 804,
+     "text": "Ay'da bir kafemiz olsa menüde ne olurdu?"
+    },
+    {
+     "id": 805,
+     "text": "Bir sabah rüyanda gördüğün şey gerçek olsa hangisi olsun isterdin?"
+    },
+    {
+     "id": 806,
+     "text": "Bir hazine haritası bulsan önce kime gösterirdin?"
+    },
+    {
+     "id": 807,
+     "text": "Bir gün bir masal yazsak kötü karakter kim olurdu?"
+    },
+    {
+     "id": 808,
+     "text": "Saatleri durdurabilsen hangi anı dondururdun?"
+    },
+    {
+     "id": 809,
+     "text": "Bir oyunun içine düşsen hangi oyun olsun isterdin?"
+    },
+    {
+     "id": 810,
+     "text": "Bir gün herkesin düşüncelerini duyabilsen bunu ister miydin?"
+    },
+    {
+     "id": 811,
+     "text": "Bir gökkuşağının ucunda ne olduğunu hayal ediyorsun?"
+    },
+    {
+     "id": 812,
+     "text": "Kendi adını taşıyan bir yıldız olsa nasıl parlardı?"
+    },
+    {
+     "id": 813,
+     "text": "Bir sabah evimiz bir ağaç evine dönüşse ilk ne yapardık?"
+    },
+    {
+     "id": 814,
+     "text": "Bir kediye dönüşsen bir gününü nasıl geçirirdin?"
+    },
+    {
+     "id": 815,
+     "text": "Bir sihirli kapı sadece bir kez açılsa nereye açılmasını isterdin?"
+    },
+    {
+     "id": 816,
+     "text": "Bir gün bir yapay zekâyla yer değiştirsen ne yapardın?"
+    },
+    {
+     "id": 817,
+     "text": "Bir masal ormanında kaybolsak bizi kim kurtarırdı?"
+    },
+    {
+     "id": 818,
+     "text": "Bir çizgi filmin karakteri olsak hangi çizim tarzında olurduk?"
+    },
+    {
+     "id": 819,
+     "text": "Bir sabah tüm dünyada yerçekimi azalsa ilk ne yapardın?"
+    },
+    {
+     "id": 820,
+     "text": "Bir yemek bir kişiliğe sahip olsa en eğlenceli hangisi olurdu?"
+    },
+    {
+     "id": 821,
+     "text": "Rüyanda tekrar tekrar gördüğün bir yer var mı?"
+    },
+    {
+     "id": 822,
+     "text": "Kendi şehrini tasarlasan en tuhaf binası ne olurdu?"
+    },
+    {
+     "id": 823,
+     "text": "Bir lamba cini üç dilek hakkı verse ilk dileğin ne olurdu?"
+    },
+    {
+     "id": 824,
+     "text": "Bir gün yaşadığımız her şey bir film olsa türü ne olurdu?"
+    },
+    {
+     "id": 825,
+     "text": "Geçmişten bir kişiyle akşam yemeği yiyebilsen kimi seçerdin?"
+    },
+    {
+     "id": 826,
+     "text": "Bir gün kendi müziğini yaratsan türünün adı ne olurdu?"
+    },
+    {
+     "id": 827,
+     "text": "Dünyanın bir gün tersine döndüğünü hayal et: ilk ne değişirdi?"
+    },
+    {
+     "id": 828,
+     "text": "Bir gün bir dinozor görsen ne yapardın?"
+    },
+    {
+     "id": 829,
+     "text": "Bir kahraman olsan kostümünün rengi ne olurdu?"
+    },
+    {
+     "id": 830,
+     "text": "Bir gün okyanusun en derin yerine insen ne bulmak isterdin?"
+    },
+    {
+     "id": 831,
+     "text": "Gelecekten bir mesaj alsan ne yazmasını isterdin?"
+    },
+    {
+     "id": 832,
+     "text": "Bir uçan halımız olsa ilk durağımız neresi olurdu?"
+    },
+    {
+     "id": 833,
+     "text": "Sana eğlenceli bir unvan verilecek olsa ne olurdu?"
+    },
+    {
+     "id": 834,
+     "text": "Bir gün her şeyin konuşabildiği bir evde uyansan en çok hangi eşya konuşur?"
+    },
+    {
+     "id": 835,
+     "text": "Bir buluşmamızı bir masal gibi anlatsan nasıl başlardı?"
+    },
+    {
+     "id": 836,
+     "text": "Rüyalarda buluşabilseydik nerede buluşurduk?"
+    },
+    {
+     "id": 837,
+     "text": "Kendi ülkeni kursan bayrağında ne olurdu?"
+    },
+    {
+     "id": 838,
+     "text": "Bir gün yağmur yerine şeker yağsa ne yapardın?"
+    },
+    {
+     "id": 839,
+     "text": "Kendi süper kahraman sloganın ne olurdu?"
+    },
+    {
+     "id": 840,
+     "text": "Bir gün bir fotoğrafın içine girebilsen hangisini seçerdin?"
+    },
+    {
+     "id": 841,
+     "text": "Bir gün herkes bir hayvanla eşleşse senin hayvanın ne olurdu?"
+    },
+    {
+     "id": 842,
+     "text": "Bir gün sihirli bir bahçede tek bir çiçek koparabilsen ne dilerdin?"
+    },
+    {
+     "id": 843,
+     "text": "Bir oyuncağın canlandığını görsen ilk hangisi olurdu?"
+    },
+    {
+     "id": 844,
+     "text": "Bir gün dünyanın bütün dillerini konuşabilsen ilk nereye giderdin?"
+    },
+    {
+     "id": 845,
+     "text": "Bir gün iki bedene bölünebilsen ikinci sen ne yapardı?"
+    },
+    {
+     "id": 846,
+     "text": "Bir gün zaman bir hafta geri sarılsa neyi farklı yapardın?"
+    },
+    {
+     "id": 847,
+     "text": "Bir ışınlanma cihazın olsa her sabah nerede kahvaltı ederdin?"
+    },
+    {
+     "id": 848,
+     "text": "Bir gün yıldızlar bize bir mesaj yazsa ne yazmasını isterdin?"
+    },
+    {
+     "id": 849,
+     "text": "Hayal gücünle bir oda tasarlasak içinde ne olurdu?"
+    },
+    {
+     "id": 850,
+     "text": "Bir masalın sonunda 've sonsuza dek…' cümlesini nasıl tamamlardın?"
+    }
+   ]
+  },
+  {
+   "id": "filmdizi",
+   "name": "Film ve Diziler",
+   "emoji": "🎬",
+   "questions": [
+    {
+     "id": 851,
+     "text": "Hayatında defalarca izlediğin film hangisi?"
+    },
+    {
+     "id": 852,
+     "text": "Bir dizinin finali seni hiç kızdırdı mı?"
+    },
+    {
+     "id": 853,
+     "text": "Bir film karakteriyle bir gün geçirebilsen kimi seçerdin?"
+    },
+    {
+     "id": 854,
+     "text": "Sinemada en son ağladığın film hangisiydi?"
+    },
+    {
+     "id": 855,
+     "text": "Korku filmi izlerken gözlerini kapatır mısın?"
+    },
+    {
+     "id": 856,
+     "text": "Birlikte izlemek istediğin bir dizi var mı?"
+    },
+    {
+     "id": 857,
+     "text": "Bir filmin müziğini hiç unutamadın mı?"
+    },
+    {
+     "id": 858,
+     "text": "Bir filmin içinde yaşamak istesen hangisi olurdu?"
+    },
+    {
+     "id": 859,
+     "text": "En sevdiğin animasyon filmi hangisi?"
+    },
+    {
+     "id": 860,
+     "text": "Bir diziyi yarıda bıraktığın oldu mu? Neden?"
+    },
+    {
+     "id": 861,
+     "text": "Sana göre gelmiş geçmiş en iyi film hangisi?"
+    },
+    {
+     "id": 862,
+     "text": "Hiç bir film yüzünden bir yere gitmek istedin mi?"
+    },
+    {
+     "id": 863,
+     "text": "En sevdiğin film repliği ne?"
+    },
+    {
+     "id": 864,
+     "text": "Bir film çekilse hayatını kim oynamalı?"
+    },
+    {
+     "id": 865,
+     "text": "Bir diziyi bitirdikten sonra boşluk hissettiğin oldu mu?"
+    },
+    {
+     "id": 866,
+     "text": "Romantik filmlerde en çok hangi sahne tipine bayılırsın?"
+    },
+    {
+     "id": 867,
+     "text": "Sinemada patlamış mısır mı, nachos mu?"
+    },
+    {
+     "id": 868,
+     "text": "Bir filmin sonunu tahmin etmekte iyi misin?"
+    },
+    {
+     "id": 869,
+     "text": "Çocukken çok sevdiğin ama şimdi izleyince gülümsediğin film hangisi?"
+    },
+    {
+     "id": 870,
+     "text": "Bir dizide en sevdiğin kötü karakter kim?"
+    },
+    {
+     "id": 871,
+     "text": "Hangi film seni en çok güldürdü?"
+    },
+    {
+     "id": 872,
+     "text": "Film izlerken telefona bakar mısın?"
+    },
+    {
+     "id": 873,
+     "text": "Bir belgesel seni hiç derinden etkiledi mi?"
+    },
+    {
+     "id": 874,
+     "text": "Bir filmdeki aşk hikâyesi bize benziyor mu sence?"
+    },
+    {
+     "id": 875,
+     "text": "Bir yerli dizi önerin var mı?"
+    },
+    {
+     "id": 876,
+     "text": "Hangi film türünü hiç sevmezsin?"
+    },
+    {
+     "id": 877,
+     "text": "Bir filmi kitabından önce mi izlersin, sonra mı?"
+    },
+    {
+     "id": 878,
+     "text": "Seni en çok korkutan film hangisi?"
+    },
+    {
+     "id": 879,
+     "text": "Bir diziyi tek gecede bitirdiğin oldu mu?"
+    },
+    {
+     "id": 880,
+     "text": "Hangi film karakterine çok benzediğini düşünüyorsun?"
+    },
+    {
+     "id": 881,
+     "text": "Hangi film karakterine benzediğimi düşünüyorsun?"
+    },
+    {
+     "id": 882,
+     "text": "Bir dizide yaşanan bir olay seni gerçekten şaşırttı mı?"
+    },
+    {
+     "id": 883,
+     "text": "Birlikte bir film gecesi yapsak menüde ne olur?"
+    },
+    {
+     "id": 884,
+     "text": "En sevdiğin film yönetmeni kim?"
+    },
+    {
+     "id": 885,
+     "text": "Bir filmi neden ikinci kez izlersin?"
+    },
+    {
+     "id": 886,
+     "text": "Bir filmin afişini duvarına asacak olsan hangisi olurdu?"
+    },
+    {
+     "id": 887,
+     "text": "Hangi diziyi izlerken kendini bir karakterle özdeşleştirdin?"
+    },
+    {
+     "id": 888,
+     "text": "Hiç bir filmi tek başına sinemada izledin mi?"
+    },
+    {
+     "id": 889,
+     "text": "Bir film için en önemli şey sence hikâye mi, oyunculuk mu?"
+    },
+    {
+     "id": 890,
+     "text": "Bir filmin devamı çekilse hangisi olmasını isterdin?"
+    },
+    {
+     "id": 891,
+     "text": "Bir dizide en uzun izlediğin sezon sayısı kaç?"
+    },
+    {
+     "id": 892,
+     "text": "Hangi film sahnesi seni hep ağlatır?"
+    },
+    {
+     "id": 893,
+     "text": "Bir filme figüran olarak çıkabilsen hangisi olurdu?"
+    },
+    {
+     "id": 894,
+     "text": "En sevdiğin süper kahraman filmi hangisi?"
+    },
+    {
+     "id": 895,
+     "text": "Bir yabancı dilde dizi izleyip o dili öğrendiğin oldu mu?"
+    },
+    {
+     "id": 896,
+     "text": "Bir dizinin jeneriğini ezbere bilir misin?"
+    },
+    {
+     "id": 897,
+     "text": "Hangi filmi izlerken hep uyuyakalırsın?"
+    },
+    {
+     "id": 898,
+     "text": "Bir film karakterinin kıyafetini giymek istesen hangisi olurdu?"
+    },
+    {
+     "id": 899,
+     "text": "Bir dizide arkadaş grubuna katılabilsen hangisi olurdu?"
+    },
+    {
+     "id": 900,
+     "text": "Bir filmin en sevdiğin açılış sahnesi hangisi?"
+    },
+    {
+     "id": 901,
+     "text": "Fantastik filmler mi, gerçek hikâyeler mi?"
+    },
+    {
+     "id": 902,
+     "text": "Bir filmi izledikten sonra günlerce düşündüğün oldu mu?"
+    },
+    {
+     "id": 903,
+     "text": "Bir oyuncuya hayranlığın var mı?"
+    },
+    {
+     "id": 904,
+     "text": "Bir film sahnesini birlikte yeniden çeksek hangisini seçerdin?"
+    },
+    {
+     "id": 905,
+     "text": "Hiç bir filme bilet bulamadığın oldu mu?"
+    },
+    {
+     "id": 906,
+     "text": "Bir film önerisinde en çok kime güvenirsin?"
+    },
+    {
+     "id": 907,
+     "text": "En son izlediğin ve beğendiğin dizi hangisi?"
+    },
+    {
+     "id": 908,
+     "text": "Bir filmin müziğini çalma listene eklediğin oldu mu?"
+    },
+    {
+     "id": 909,
+     "text": "Bir filmde en çok sevdiğin şehir hangisiydi?"
+    },
+    {
+     "id": 910,
+     "text": "Hangi dizinin evinde yaşamak isterdin?"
+    },
+    {
+     "id": 911,
+     "text": "Bir filmin kötü karakterine hak verdiğin oldu mu?"
+    },
+    {
+     "id": 912,
+     "text": "Bir dizi izlerken bölüm arasında atıştırmak için ne hazırlarsın?"
+    },
+    {
+     "id": 913,
+     "text": "Siyah beyaz bir film izledin mi? Hangisi?"
+    },
+    {
+     "id": 914,
+     "text": "Bir filmdeki bir aşk itirafını kendi cümlelerinle nasıl söylerdin?"
+    },
+    {
+     "id": 915,
+     "text": "Birlikte izlediğimiz ilk film ya da video neydi?"
+    },
+    {
+     "id": 916,
+     "text": "Bir filmin finalinden sonra jenerik sonu sahnesini bekler misin?"
+    },
+    {
+     "id": 917,
+     "text": "Bir dizinin karakteriyle mesajlaşabilsen kime yazardın?"
+    },
+    {
+     "id": 918,
+     "text": "Bir film festivaline gitmek ister misin?"
+    },
+    {
+     "id": 919,
+     "text": "Hangi filmi bana kesinlikle izletmek istersin?"
+    },
+    {
+     "id": 920,
+     "text": "Bir film gecesinde battaniye mi, minder mi?"
+    },
+    {
+     "id": 921,
+     "text": "Hangi dizinin bölümünü tekrar tekrar izlersin?"
+    },
+    {
+     "id": 922,
+     "text": "Bir filmin adını bizim ilişkimize koysak ne olurdu?"
+    },
+    {
+     "id": 923,
+     "text": "Bir filmi izlerken sesli yorum yapar mısın?"
+    },
+    {
+     "id": 924,
+     "text": "Bir kısa film çeksek konusu ne olurdu?"
+    },
+    {
+     "id": 925,
+     "text": "Sana göre her çiftin birlikte izlemesi gereken film hangisi?"
+    }
+   ]
+  },
+  {
+   "id": "birlikte",
+   "name": "Birlikte Yapılacaklar",
+   "emoji": "🫶",
+   "questions": [
+    {
+     "id": 926,
+     "text": "Birlikte ilk yemek yapacak olsak menü ne olsun?"
+    },
+    {
+     "id": 927,
+     "text": "Birlikte bir hobi edinsek hangisi olurdu?"
+    },
+    {
+     "id": 928,
+     "text": "Birlikte bir sabah gün doğumunu izlemeye nereye gideriz?"
+    },
+    {
+     "id": 929,
+     "text": "Bir hafta sonunu tamamen evde geçirsek neler yaparız?"
+    },
+    {
+     "id": 930,
+     "text": "Birlikte bir dans kursuna gider miyiz?"
+    },
+    {
+     "id": 931,
+     "text": "Birlikte gönüllü olabileceğimiz bir iş var mı?"
+    },
+    {
+     "id": 932,
+     "text": "Birlikte bir piknik yapsak sepette neler olur?"
+    },
+    {
+     "id": 933,
+     "text": "Birlikte bir bitki yetiştirsek hangisi olsun?"
+    },
+    {
+     "id": 934,
+     "text": "Birlikte bir yapboz bitirmek ister misin? Kaç parça?"
+    },
+    {
+     "id": 935,
+     "text": "Birlikte bir konsere gitsek kimin konseri olur?"
+    },
+    {
+     "id": 936,
+     "text": "Birlikte bir günlük tutsak adı ne olsun?"
+    },
+    {
+     "id": 937,
+     "text": "Birlikte bir yemek yarışması yapsak kim kazanır?"
+    },
+    {
+     "id": 938,
+     "text": "Birlikte bir sabah yürüyüşü rutini başlatır mıyız?"
+    },
+    {
+     "id": 939,
+     "text": "Birlikte bir tiyatro oyununa gidelim mi? Hangisi?"
+    },
+    {
+     "id": 940,
+     "text": "Birlikte bir el işi yapsak ne olur?"
+    },
+    {
+     "id": 941,
+     "text": "Birlikte bir çalma listesi yapsak adı ne olur?"
+    },
+    {
+     "id": 942,
+     "text": "Birlikte bir şehirde sadece sokak lezzetleri tadacağımız bir gün geçirelim mi?"
+    },
+    {
+     "id": 943,
+     "text": "Birlikte bir kitap okusak hangisi olsun?"
+    },
+    {
+     "id": 944,
+     "text": "Birlikte bir oyun gecesi düzenlesek hangi oyunlar olur?"
+    },
+    {
+     "id": 945,
+     "text": "Birlikte bir hayvan barınağını ziyaret edelim mi?"
+    },
+    {
+     "id": 946,
+     "text": "Birlikte bir fotoğraf albümü hazırlasak kapağında ne olur?"
+    },
+    {
+     "id": 947,
+     "text": "Birlikte bir dil öğrenmek ister misin? Hangisi?"
+    },
+    {
+     "id": 948,
+     "text": "Birlikte bir gün telefonsuz geçirebilir miyiz?"
+    },
+    {
+     "id": 949,
+     "text": "Birlikte bir tarif defteri oluşturalım mı?"
+    },
+    {
+     "id": 950,
+     "text": "Birlikte bir bisiklet turuna çıkalım mı?"
+    },
+    {
+     "id": 951,
+     "text": "Birlikte bir 'evet günü' yapsak, her şeye evet dersek ne olur?"
+    },
+    {
+     "id": 952,
+     "text": "Birlikte bir kumsalda yıldızları sayalım mı?"
+    },
+    {
+     "id": 953,
+     "text": "Birlikte bir kurabiye tarifi deneyelim mi?"
+    },
+    {
+     "id": 954,
+     "text": "Birlikte bir yağmurlu günü nasıl değerlendiririz?"
+    },
+    {
+     "id": 955,
+     "text": "Birlikte bir sürpriz kutusu hazırlasak kime hazırlarız?"
+    },
+    {
+     "id": 956,
+     "text": "Birlikte bir doğa kampına gidelim mi?"
+    },
+    {
+     "id": 957,
+     "text": "Birlikte bir mektup yazıp gelecekte açalım mı?"
+    },
+    {
+     "id": 958,
+     "text": "Birlikte bir dans videosu çeksek hangi şarkıyla olur?"
+    },
+    {
+     "id": 959,
+     "text": "Birlikte bir sabah kahvaltısını yatakta yapalım mı?"
+    },
+    {
+     "id": 960,
+     "text": "Birlikte bir seramik atölyesine gidelim mi?"
+    },
+    {
+     "id": 961,
+     "text": "Birlikte bir masa oyunu öğrenelim mi?"
+    },
+    {
+     "id": 962,
+     "text": "Birlikte bir 'ilkler listesi' yapsak ilk madde ne olur?"
+    },
+    {
+     "id": 963,
+     "text": "Birlikte bir film maratonu yapsak hangi seriyi seçeriz?"
+    },
+    {
+     "id": 964,
+     "text": "Birlikte bir yemek kursuna katılalım mı? Hangi mutfak?"
+    },
+    {
+     "id": 965,
+     "text": "Birlikte bir sokak hayvanına mama bırakmak için yürüyüşe çıkalım mı?"
+    },
+    {
+     "id": 966,
+     "text": "Birlikte bir günü tamamen birbirimizin isteğine göre geçirelim mi?"
+    },
+    {
+     "id": 967,
+     "text": "Birlikte bir ağaç dikelim mi?"
+    },
+    {
+     "id": 968,
+     "text": "Birlikte bir karaoke gecesi yapsak ilk şarkı ne olur?"
+    },
+    {
+     "id": 969,
+     "text": "Birlikte bir bulmacayı çözerken kim daha hızlı?"
+    },
+    {
+     "id": 970,
+     "text": "Birlikte bir pazar sabahı pazara gidelim mi?"
+    },
+    {
+     "id": 971,
+     "text": "Birlikte bir gün batımı yürüyüşü yapalım mı?"
+    },
+    {
+     "id": 972,
+     "text": "Birlikte bir resim yapsak neyi çizeriz?"
+    },
+    {
+     "id": 973,
+     "text": "Birlikte bir hafta boyunca birbirimize küçük notlar bırakalım mı?"
+    },
+    {
+     "id": 974,
+     "text": "Birlikte bir kar tatili mi, deniz tatili mi yapalım önce?"
+    },
+    {
+     "id": 975,
+     "text": "Birlikte bir müzeye gidelim mi? Hangisi?"
+    },
+    {
+     "id": 976,
+     "text": "Birlikte bir 'evimizin kuralları' listesi yazsak ilk kural ne olur?"
+    },
+    {
+     "id": 977,
+     "text": "Birlikte bir sabah yoga yapalım mı?"
+    },
+    {
+     "id": 978,
+     "text": "Birlikte bir konsept fotoğraf çekimi yapsak tema ne olur?"
+    },
+    {
+     "id": 979,
+     "text": "Birlikte bir şehri sadece toplu taşımayla gezelim mi?"
+    },
+    {
+     "id": 980,
+     "text": "Birlikte bir gün boyunca sadece yeni şeyler deneyelim mi?"
+    },
+    {
+     "id": 981,
+     "text": "Birlikte bir köy kahvaltısına gidelim mi?"
+    },
+    {
+     "id": 982,
+     "text": "Birlikte bir hediye yapalım mı, birilerine?"
+    },
+    {
+     "id": 983,
+     "text": "Birlikte bir festivalde gönüllü olur muyuz?"
+    },
+    {
+     "id": 984,
+     "text": "Birlikte bir 'bucket list' yazsak ilk üç madde ne olur?"
+    },
+    {
+     "id": 985,
+     "text": "Birlikte bir akşam sadece mum ışığında oturalım mı?"
+    },
+    {
+     "id": 986,
+     "text": "Birlikte bir puzzle duvarımız olsun mu?"
+    },
+    {
+     "id": 987,
+     "text": "Birlikte bir kısa yolculuğu rastgele bir otobüse binerek yapalım mı?"
+    },
+    {
+     "id": 988,
+     "text": "Birlikte bir ders çalışma ya da üretme günü yapalım mı?"
+    },
+    {
+     "id": 989,
+     "text": "Birlikte bir yemek tarifini farklı yorumlayıp yarışalım mı?"
+    },
+    {
+     "id": 990,
+     "text": "Birlikte bir sabah balık tutmaya gidelim mi?"
+    },
+    {
+     "id": 991,
+     "text": "Birlikte bir el yazısı mektup değişimi yapalım mı?"
+    },
+    {
+     "id": 992,
+     "text": "Birlikte bir hayalimiz için kumbara açalım mı?"
+    },
+    {
+     "id": 993,
+     "text": "Birlikte bir parkta kitap okuyalım mı?"
+    },
+    {
+     "id": 994,
+     "text": "Birlikte bir 'aynı anda aynı filmi izleme' gecesi yapalım mı?"
+    },
+    {
+     "id": 995,
+     "text": "Birlikte bir günü fotoğraflarla belgeleyelim mi?"
+    },
+    {
+     "id": 996,
+     "text": "Birlikte bir tatlı yapıp komşulara götürelim mi?"
+    },
+    {
+     "id": 997,
+     "text": "Birlikte bir yıldız gözlemi gecesine gidelim mi?"
+    },
+    {
+     "id": 998,
+     "text": "Birlikte bir hafta boyunca her gün birbirimize bir iltifat edelim mi?"
+    },
+    {
+     "id": 999,
+     "text": "Birlikte yapmak istediğin ama hiç söylemediğin bir şey var mı?"
+    },
+    {
+     "id": 1000,
+     "text": "Bu ay birlikte yapacağımız tek bir şey seçsek ne olurdu?"
     }
    ]
   }

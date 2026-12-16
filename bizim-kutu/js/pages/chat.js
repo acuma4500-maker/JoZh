@@ -2,7 +2,7 @@
 // Basılı tut → işlem menüsü: tepki, yanıtla, kopyala, favori, sabitle, düzenle, benden/herkesten sil.
 import { getState, subscribe, serverNow } from '../state.js';
 import { userName, userEmoji } from '../constants.js';
-import { h, debounce, fill, add } from '../utils/helpers.js';
+import { h, debounce, fill, add, vibrate } from '../utils/helpers.js';
 import { icons } from '../utils/icons.js';
 import { toast, confirmDialog, emptyState, openModal, emojiPicker, errorMessage } from '../utils/ui.js';
 import { dayKey, dayLabel, formatTime } from '../utils/dates.js';
@@ -278,7 +278,7 @@ export default async function chat(page, { scope }) {
     const id = idOf(b);
     cancelPress();
     b.classList.add('is-pressing');
-    press = { el: b, x: e.clientX, y: e.clientY, t: setTimeout(() => { cancelPress(); navigator.vibrate?.(12); openMenu(id); }, 450) };
+    press = { el: b, x: e.clientX, y: e.clientY, t: setTimeout(() => { cancelPress(); vibrate(12); openMenu(id); }, 450) };
   });
   scope.on(list, 'pointermove', (e) => { if (press && Math.hypot(e.clientX - press.x, e.clientY - press.y) > 10) cancelPress(); });
   ['pointerup', 'pointercancel', 'pointerleave'].forEach((ev) => scope.on(list, ev, cancelPress));

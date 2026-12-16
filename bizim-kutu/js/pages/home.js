@@ -19,6 +19,11 @@ import { rtdb } from '../firebase-config.js';
 import { ref, onValue, rtdbQuery, orderByChild, limitToLast } from '../vendor/firebase.js';
 import { updatePrefs } from '../app.js';
 import { on } from '../features.js';
+import { listenCol } from '../services/shared.js';
+import { nextPlan } from './plans.js';
+import { moodOf } from './mood.js';
+import { todayISO } from '../utils/dates.js';
+import { nextOccurrence, anniversaryEvents, countdownText, diffDays, addDays } from '../utils/calendar-logic.js';
 
 const STATUS_TR = { watchlist: 'İzlemek istediklerimiz', watching: 'İzliyoruz', watched: 'İzlediklerimiz' };
 
@@ -37,6 +42,9 @@ export const HOME_CARDS = [
   ['memory', 'Son anı', '', 'memories'],
   ['tasks', 'Yaklaşan yapılacaklar', '', 'tasks'],
   ['movie', 'İzlenecek film veya dizi', '', 'movies'],
+  ['nextPlan', 'Yaklaşan buluşma', 'Geri sayımla bir sonraki buluşma'],
+  ['events', 'Takvimde yaklaşanlar', 'Önümüzdeki günlerin etkinlikleri'],
+  ['mood', 'Bugünkü ruh hallerimiz', 'İkimiz bugün nasılız?'],
   ['continue', 'İzlemeye devam et', 'Birlikte İzle\'de son açılan video', 'watch'],
   ['activity', 'Son aktivitelerimiz', 'Sana gelen son bildirimler', 'notifications'],
 ];
@@ -241,7 +249,8 @@ export default async function home(page, { scope }) {
       cRand.set(h('p', { class: 'home-card__text' }, `${pick.emoji || '💗'} ${pick.title}`), h('small', { class: 'muted' }, formatISODate(pick.date)),
         all.length > 1 ? h('button', { class: 'chip', type: 'button', onclick: (e) => { e.preventDefault(); e.stopPropagation(); const others = all.filter((m) => m.id !== pick.id); pick = others[Math.floor(Math.random() * others.length)]; drawRand(); } }, '🎲 Başka bir anı') : null);
     };
-    scope.add(listen(query(col('memories'), orderBy('createdAt', 'desc'), limit(200)), (list) => {
+    scope.add(listen(query(col('memories'), orderBy('createdAt', 'desc'), limit(200)), (raw) => {
+      const list = raw.filter((x) => !x.trashedAt);
       all = list;
       const m = list[0];
       if (!m) cLast.set(muted('İlk anınızı deftere yazın 📖'));
@@ -254,7 +263,7 @@ export default async function home(page, { scope }) {
   if (on('tasks')) {
     const c = card('tasks', '#/tasks', 'tasks');
     scope.add(listen(query(col('tasks'), orderBy('createdAt', 'desc'), limit(100)), (all) => {
-      const open = all.filter((x) => !x.done);
+      const open = all.filter((x) => !x.done && !x.trashedAt);
       const dated = open.filter((x) => x.dueDate).sort((a, b) => (a.dueDate < b.dueDate ? -1 : 1));
       const list = [...dated, ...open.filter((x) => !x.dueDate)].slice(0, 3);
       if (!list.length) return c.set(muted('Bekleyen görev yok ✨'));
@@ -267,7 +276,7 @@ export default async function home(page, { scope }) {
   if (on('movies')) {
     const c = card('movie', '#/movies', 'film');
     scope.add(listen(query(col('movies'), orderBy('createdAt', 'desc'), limit(100)), (all) => {
-      const items = all.filter((x) => x.status === 'watching' || x.status === 'watchlist');
+      const items = all.filter((x) => !x.trashedAt && (x.status === 'watching' || x.status === 'watchlist'));
       const m = items.find((x) => x.status === 'watching') || items[0];
       if (!m) return c.set(muted('Listeye bir film ekleyin 🍿'));
       c.set(h('p', { class: 'home-card__text' }, `${m.kind === 'dizi' ? '📺' : '🎬'} ${m.title}`), h('small', { class: 'muted' }, STATUS_TR[m.status]));
@@ -293,6 +302,44 @@ export default async function home(page, { scope }) {
       c.set(...list.map((n) => h('p', { class: 'home-card__text activity-line' }, `${NOTIF_EMOJI[n.type] || '🔔'} ${n.title}`, h('small', { class: 'muted' }, ` · ${relativeTime(n.createdAt)}`))));
     };
     draw(); scope.add(subscribe(draw, ['notifications']));
+  }
+
+  // ---------- Yaklaşan buluşma (geri sayım) ----------
+  {
+    const c = card('nextPlan', '#/plans', 'calendar');
+    const today = todayISO();
+    scope.add(listenCol('plans', {}, (list) => {
+      const p = nextPlan(list, today);
+      if (!p) return c.set(muted('Planlanmış buluşma yok. Bir tane planlayın 💑'));
+      const n = diffDays(today, p.date);
+      c.set(h('p', { class: 'home-card__text' }, `💑 ${p.title}`),
+        h('p', { class: 'countdown' }, h('b', {}, n === 0 ? 'Bugün!' : String(n)), n === 0 ? '' : ' gün kaldı'),
+        h('small', { class: 'muted' }, `${formatISODate(p.date)}${p.time ? ` ${p.time}` : ''}${p.place ? ` · ${p.place}` : ''}`));
+    }, fail(c)));
+  }
+
+  // ---------- Takvimde yaklaşanlar ----------
+  {
+    const c = card('events', '#/calendar', 'calendar');
+    const today = todayISO();
+    scope.add(listenCol('events', { order: 'date', dir: 'asc', max: 300 }, (list) => {
+      const up = [];
+      for (const ev of list) { if (ev.done) continue; const d = nextOccurrence(ev, today); if (d && diffDays(today, d) <= 30) up.push({ ev, d }); }
+      for (const a of anniversaryEvents(today, addDays(today, 30))) up.push({ ev: a, d: a.date });
+      up.sort((a, b) => (a.d < b.d ? -1 : 1));
+      if (!up.length) return c.set(muted('Önümüzdeki 30 günde etkinlik yok.'));
+      c.set(...up.slice(0, 3).map(({ ev, d }) => h('p', { class: 'home-card__text' }, ev.title, h('small', { class: 'muted' }, ` · ${countdownText(d, today)}`))));
+    }, fail(c)));
+  }
+
+  // ---------- Ruh hali ----------
+  {
+    const c = card('mood', '#/mood', 'heart');
+    const today = todayISO();
+    scope.add(listen(query(col('moods'), orderBy('date', 'desc'), limit(4)), (list) => {
+      const row = (u) => { const m = list.find((x) => x.uid === u && x.date === today); const mo = m && moodOf(m.mood); return h('p', { class: 'home-card__text' }, `${userEmoji(u)} ${u === uid ? 'Sen' : userName(u)}: `, mo ? `${mo[1]} ${mo[2]}` : h('span', { class: 'muted' }, 'henüz paylaşılmadı')); };
+      c.set(row(uid), row(partnerUid));
+    }, fail(c)));
   }
 
   // ---------- Yerleşim ----------

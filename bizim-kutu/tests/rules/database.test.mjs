@@ -1,4 +1,5 @@
 import test, { before, after, beforeEach } from 'node:test';
+import assert from 'node:assert/strict';
 import { assertFails, assertSucceeds } from '@firebase/rules-unit-testing';
 import { ref, set, update, get, remove, serverTimestamp } from 'firebase/database';
 import { env, A, B, X, DEV, PINS, seedDatabase } from './setup.mjs';
@@ -262,4 +263,84 @@ test('hızlı sevgi: 10 sn bekleme kuralla zorunlu, gönderen sahte olamaz, geç
   await assertSucceeds(set(ref(db(B), `love/seen/${B}`), Date.now()));
   await assertFails(set(ref(db(B), `love/seen/${B}`), 5));
   await assertFails(get(ref(db(X), 'love/events')));
+});
+
+// ---------------- 2.0 oyunları: mühürlü cevap, gizli tahta, çizim ----------------
+const session = (game, extra = {}) => ({ game, players: { [A]: true, [B]: true }, host: A, status: 'active', round: 1, state: { drawer: A, turnNo: 1 }, createdAt: 1, updatedAt: 1, ...extra });
+
+test('yeni oyun kimlikleri kabul edilir, bilinmeyen reddedilir', async () => {
+  for (const g of ['who-more', 'guess-me', 'would-you', 'word-chain', 'battleship', 'connect4', 'draw-guess', 'secret-answer', 'couple-quiz']) {
+    await assertSucceeds(set(ref(db(A), `games/invitations/i-${g}`), { from: A, to: B, game: g, status: 'pending', createdAt: serverTimestamp() }));
+  }
+  await assertFails(set(ref(db(A), 'games/invitations/i-x'), { from: A, to: B, game: 'poker', status: 'pending', createdAt: serverTimestamp() }));
+});
+
+test('mühürlü cevap: karşı taraf kendi cevabını yazmadan OKUYAMAZ, sonradan değiştirilemez', async () => {
+  await seed('games/sessions/s1', session('secret-answer'));
+  await assertSucceeds(set(ref(db(A), `games/sealed/s1/r1q0/${A}`), 'Benim cevabım'));
+  await assertFails(set(ref(db(A), `games/sealed/s1/r1q0/${B}`), 'sahte'));
+  await assertFails(get(ref(db(B), `games/sealed/s1/r1q0/${A}`)));
+  await assertFails(get(ref(db(B), 'games/sealed/s1')));
+  await assertFails(get(ref(db(B), 'games')));
+  await assertSucceeds(set(ref(db(B), `games/sealed/s1/r1q0/${B}`), 'Onun cevabı'));
+  await assertSucceeds(get(ref(db(B), `games/sealed/s1/r1q0/${A}`)));
+  await assertFails(set(ref(db(A), `games/sealed/s1/r1q0/${A}`), 'değiştirdim'));
+  await assertFails(get(ref(db(X), `games/sealed/s1/r1q0/${A}`)));
+  await assertFails(set(ref(db(A), `games/sealed/s1/kotu/${A}`), 'x'));
+});
+
+test('mühürlü cevap: oyun bitmeden silinemez; bitince oyuncu temizler', async () => {
+  await seed('games/sessions/s2', session('who-more'));
+  await set(ref(db(A), `games/sealed/s2/r1q0/${A}`), 'x');
+  await assertFails(remove(ref(db(A), 'games/sealed/s2')));
+  await seed('games/sessions/s2/status', 'finished');
+  await assertSucceeds(remove(ref(db(A), 'games/sealed/s2')));
+});
+
+test('amiral battı: gemi konumlarını yalnızca sahibi okur', async () => {
+  await seed('games/sessions/s3', session('battleship'));
+  await assertSucceeds(set(ref(db(A), `games/private/s3/${A}`), { v: '{"ships":[]}' }));
+  await assertFails(get(ref(db(B), `games/private/s3/${A}`)));
+  await assertFails(get(ref(db(B), 'games/private/s3')));
+  await assertFails(set(ref(db(B), `games/private/s3/${A}`), { v: 'x' }));
+  await assertSucceeds(get(ref(db(A), `games/private/s3/${A}`)));
+  await assertFails(set(ref(db(A), `games/private/yok/${A}`), { v: 'x' }));
+  await assertFails(set(ref(db(A), `games/private/s3/${A}`), { v: 'x', extra: 1 }));
+});
+
+test('çizim: yalnızca o turun çizeni koordinat ekler; oyuncular okur', async () => {
+  await seed('games/sessions/s4', session('draw-guess'));
+  const stroke = { c: '#E56B75', w: 9, p: '10,10 50,60 90,90' };
+  await assertSucceeds(set(ref(db(A), 'games/draw/s4/t1/k1'), stroke));
+  await assertFails(set(ref(db(B), 'games/draw/s4/t1/k2'), stroke));
+  await assertFails(set(ref(db(A), 'games/draw/s4/t2/k3'), stroke));
+  await assertFails(set(ref(db(A), 'games/draw/s4/t1/k4'), { ...stroke, c: 'red' }));
+  await assertFails(set(ref(db(A), 'games/draw/s4/t1/k1'), stroke));
+  await assertSucceeds(get(ref(db(B), 'games/draw/s4')));
+  await assertFails(get(ref(db(X), 'games/draw/s4')));
+  await assertSucceeds(remove(ref(db(A), 'games/draw/s4/t1')));
+});
+
+test('oyun içi tepki: yalnızca kendi adına', async () => {
+  await seed('games/sessions/s5', session('connect4'));
+  await assertSucceeds(set(ref(db(A), `games/sessions/s5/react/${A}`), { e: '😍', at: serverTimestamp() }));
+  await assertFails(set(ref(db(A), `games/sessions/s5/react/${B}`), { e: '😡', at: serverTimestamp() }));
+});
+
+test('her oyunun gerçek başlangıç durumu oturum kurallarınca kabul edilir', async () => {
+  await import('../unit/_browser-stub.mjs');
+  const { GAMES } = await import('../../js/games/registry.js');
+  let checked = 0;
+  for (const g of GAMES) {
+    let state;
+    try {
+      const mod = (await import(`../../js/games/${g.id}.js`)).default;
+      state = await mod.create({ players: [A, B], host: A, prev: null });
+    } catch { continue; } // ağ/veritabanı verisi gerektiren oyunlar (ör. soru bankası, çift testi) burada atlanır
+    await assertSucceeds(set(ref(db(B), `games/sessions/s-${g.id}`), {
+      game: g.id, players: { [A]: true, [B]: true }, host: A, status: 'active', round: 1, state,
+      createdAt: serverTimestamp(), updatedAt: serverTimestamp() }));
+    checked++;
+  }
+  assert.ok(checked >= 12, `yalnızca ${checked} oyun denetlendi`);
 });

@@ -35,9 +35,10 @@ Cuma & İlayda için özel, gerçek zamanlı web uygulaması — `bizimkutu.tech
 | **Görevler** | Son tarih, öncelik, tamamla/geri al, düzenle, sil; bekleyen/tamamlanan |
 | **Film & dizi** | İzlemek istediklerimiz · İzliyoruz · İzlediklerimiz · Favorilerimiz; tür, ⭐ puan, ortak yorum |
 | **Bildirimler** | Yeni mesaj, oyun daveti/kabulü, yeni anı, yeni görev, görev tamamlandı; okundu/okunmadı; tür bazında açma/kapama; 14 günden eski okunmuşlar otomatik silinir |
-| **Özel Kasa 🔐** | Sabit 4 haneli kasa PIN'i ile açılan şifreli gizli notlar; 3 dk hareketsizlikte ve manuel kilit |
-| **Oyun Merkezi** | Davet → kabul/ret → canlı oyun → sonuç → tekrar oyna. 7 oyun: XOX · Birbirimizi Ne Kadar Tanıyoruz? · Doğruluk mu Cesaret mi? · Emojiyle Anlat · Hafıza · Birlikte Hikâye · Soru Cevap (400 soru) |
-| **Profil** | İsimler, kimlikler, durumlar; tema (sistem/açık/koyu), animasyonları azalt, bildirim tercihleri, otomatik kilit süresi, çıkış |
+| **Özel Kasa 🔐** | 4 haneli kasa PIN'i ile açılan şifreli gizli notlar; klasör, arama, sıralama, sabitle, favori, silinenler; yalnızca bellekte taslak; şifreli yedek al/geri yükle; PIN değişince notlar silinmeden yeniden şifrelenir; 3 dk hareketsizlikte ve manuel kilit (kilitlenince açık metin ekrandan ve bellekten temizlenir) |
+| **Oyun Merkezi** | Davet → kabul/ret → canlı oyun → sonuç → tekrar oyna. 16 oyun: XOX · Dört Bir Yana · Amiral Battı · Kelime Zinciri · Çiz ve Tahmin Et · Birbirimizi Ne Kadar Tanıyoruz? · Beni Tahmin Et · Çift Bilgi Yarışması · Kim Daha Çok · Hangisini Seçerdin · Gizli Cevap · Doğruluk mu Cesaret mi? · Emojiyle Anlat · Hafıza · Birlikte Hikâye · Soru Cevap (1000 soru). Her oyunda "Nasıl oynanır?", oyun içi emoji tepkileri, kazanma/kaybetme/beraberlik istatistikleri |
+| **Ortak Alan** | Takvim (etkinlik, hatırlatma, yaklaşanlar), buluşma planları, ruh hali (puan/teşhis yok), zamanı gelince açılan mektuplar ve zaman kapsülü (kilit sunucu kuralıyla), hakkımızda, ilişki zaman çizelgesi, hedefler, ortak birikim (yalnızca kayıt; gerçek para işlemi yok), günlük sorular (gizli cevap), etkinlik fikirleri, çöp kutusu (30 gün), yedekleme (JSON dışa/içe aktarma, çoğaltmadan) |
+| **Profil** | İsimler, kimlikler, durumlar; 7 tema (sistem, açık, krem, lavanta, gece, bordo, koyu), 4 yazı boyutu, profil emojisi, titreşim ve ses aç/kapa, son görülmeyi gizle, animasyonları azalt, bildirim tercihleri, otomatik kilit süresi, çıkış |
 | **Mobil** | Klavye açılınca üst çerçeve ve yazı kutusu yerinde kalır, alt menü gizlenir; çift dokunma ve iki parmakla yakınlaştırma kapalı |
 
 ---
@@ -185,10 +186,10 @@ Kişi kimlikleri (Cuma `pt0Kmbc9…`, İlayda `cf6RqCRF…`) veri anahtarı olar
 
 | Komut | Kapsam | Son sonuç |
 |---|---|---|
-| `npm test` | 44 birim/statik test: tarih & yaz/kış saati, oyun kuralları, şifreleme, sohbet durumları, doğrulama, 400 soru (sayı/benzersizlik/benzerlik), import yolları, SW listesi, kaynakta PIN yok, Storage yok, `innerHTML` ve `append` denetimi, CSP | ✅ 44/44 |
-| `npm run test:rules` | Firebase emülatörlerinde güvenlik kuralları: yanlış PIN'li cihaz engeli, PIN deneme sayaçları, secrets okunamaz, yazım farklarına dayanıklı PIN eşleşmesi, kasa PIN'i, başkası adına yazma, şema, XOX sıra/hücre, davetler, skorlar | ✅ 31/31 |
-| `npm run test:e2e` | İki tarayıcı (iPhone 13 + Pixel 5 öykünmesi) + Auth/Firestore/RTDB emülatörleri, tüm bölümler | ✅ 28/28 |
-| `tests/e2e/adim1…8.mjs` | Her adımı yalnızca o adımın kurallarıyla test eder (`firebase.adimN.json`) | ✅ adım 8: 32/32 |
+| `npm test` | Birim/statik testler: tarih & yaz/kış saati, takvim, form doğrulama, oyun kuralları (16 oyun), şifreleme, kasa notu düzeni, sohbet, 1000 soru, import yolları, SW listesi, kaynakta PIN yok, Storage yok, `innerHTML`/`append` denetimi, CSP | ✅ 80/80 |
+| `npm run test:rules` | Emülatörde güvenlik kuralları: PIN'li cihaz engeli, deneme sayaçları, kasa, mektup zaman kilidi, gizli cevaplar, gemi konumu gizliliği, çizim, her oyunun başlangıç durumu, Ortak Alan koleksiyonları | ✅ 54/54 |
+| `tests/e2e/adim9.mjs` (`firebase.adim9.json`) | İki tarayıcı, tüm 2.0 senaryosu (sohbet, izle, 16 oyun, Ortak Alan, Kasa 2.0, tema) | ✅ 59/59 |
+| `npm run test:e2e` | İki tarayıcı (iPhone 13 + Pixel 5 öykünmesi) + Auth/Firestore/RTDB emülatörleri | ✅ 28/28 |
 
 Testlerde gerçek PIN'ler kullanılmaz. Emülatörler Java 11+ ister.
 
@@ -216,5 +217,10 @@ Yeni bir bölüm eklerken kapalı başlatmak için `js/features.js` kullanılabi
 - **Push bildirimi yok:** Telefon kilitliyken ya da uygulama kapalıyken bildirim gelmez. Bunun için Firebase **Blaze** planı + Cloud Functions gerekir.
 - **Fotoğraf/ses/video yok:** Kasaya medya ekleme denendi, kullanıcı isteğiyle kaldırıldı. Kasa yalnızca yazılı not tutar.
 - **PIN güvenliği:** 4 hane ile sınırlıdır (yukarıda açıklandı). Gerçek sunucu tarafı deneme sınırı için Cloud Functions (Blaze) gerekir.
-- **Kasa PIN'i değişirse** eski notlar açılamaz (sıfırlama eski notları siler).
+- **Kasa PIN'i değişirse** eski PIN girilerek notlar silinmeden yeni PIN ile yeniden şifrelenir. Eski PIN bilinmiyorsa son çare olarak sıfırlama vardır (açılamayan notlar silinir).
+- **4 haneli kasa PIN'i** şifreleme açısından sınırlı koruma sağlar: 10.000 olasılık vardır. Şifreli veriyi ele geçiren biri PBKDF2'ye rağmen zamanla deneyerek açabilir. Asıl koruma, verinin yalnızca iki UID'ye açık olmasıdır (Firebase kuralları).
+- **Çift Bilgi Yarışması:** Doğru cevabın sırası oyun oturumunda durur; tarayıcı geliştirici araçlarıyla bakan biri görebilir. Bu bir oyun hilesi riskidir, gizli veri sızıntısı değildir (sorular zaten ikinizin kayıtlarından üretilir).
+- **İzle (YouTube):** Oynatıcı resmi YouTube IFrame API'si ile gömülür ve `controls: 0` parametresi ile kendi düğmelerimiz gösterilir. Video indirilmez, yeniden barındırılmaz, reklam engellenmez; YouTube logosu ve oynatıcı yine YouTube'a aittir. Gizlilik/yerleştirme kapalı videolar oynatılamaz.
+- **Yedek dosyaları** kişisel bilgiler (sohbet mesajları dahil) içerir; güvenli yerde saklayın. Kasa yedeği yalnızca şifreli notları içerir.
+- **Otomatik sunucu yedeği yok:** Firestore'un zamanlanmış yedeği Blaze planı ve Cloud Storage ister (ücretli olabilir); eklenmedi. Yedek, Ortak Alan → Yedekleme'den elle alınır.
 - **Eski tarayıcılar:** iOS Safari 15.4+ ve güncel Android Chrome hedeflenir.

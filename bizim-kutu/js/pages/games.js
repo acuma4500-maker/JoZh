@@ -1,11 +1,12 @@
-// Oyun Merkezi: davetler, devam eden oyunlar, 7 oyun.
+// Oyun Merkezi: davetler, devam eden oyunlar, 16 oyun, nasıl oynanır, oyun istatistikleri.
 import { getState, subscribe, serverNow } from '../state.js';
 import { userName } from '../constants.js';
 import { rtdb } from '../firebase-config.js';
 import { ref, onValue, rtdbQuery, orderByChild, limitToLast } from '../vendor/firebase.js';
 import { h, clear, add } from '../utils/helpers.js';
 import { icons } from '../utils/icons.js';
-import { toast, errorMessage, setLoading } from '../utils/ui.js';
+import { toast, errorMessage, setLoading, openModal } from '../utils/ui.js';
+import { relativeTime } from '../utils/dates.js';
 import { GAMES, gameById } from '../games/registry.js';
 import { sendInvite, isInviteLive, acceptInvite, declineInvite, cancelInvite, subscribeScores, INVITE_TTL } from '../services/games.js';
 
@@ -15,6 +16,9 @@ export default async function games(page, { scope }) {
   const invitesEl = h('div', { class: 'invite-list' });
   const activeEl = h('div', { class: 'invite-list' });
   const grid = h('div', { class: 'game-grid' });
+  const statsEl = h('section', { class: 'card game-stats' });
+  const allScores = {};
+  let recent = [];
   const scoreEls = {};
   const inviteBtns = [];
 
@@ -78,20 +82,55 @@ export default async function games(page, { scope }) {
       h('div', { class: 'game-card__emoji', 'aria-hidden': 'true' }, g.emoji),
       h('h3', { class: 'game-card__name' }, g.name),
       h('p', { class: 'game-card__tag' }, g.tagline),
-      scoreEl, btn));
-    if (['xox', 'know-me', 'emoji', 'memory', 'truth-dare'].includes(g.id)) {
+      scoreEl, h('div', { class: 'row row--center' }, btn,
+        g.howTo ? h('button', { class: 'btn btn--ghost btn--sm', type: 'button', 'aria-label': `${g.name}: nasıl oynanır?`, onclick: () => howTo(g) }, '❓') : null)));
+    if (g.scored !== false) {
       scope.add(subscribeScores(g.id, (sc) => {
+        allScores[g.id] = sc;
         const parts = [`${userName(uid)} ${sc[uid] || 0}`, `${userName(partnerUid)} ${sc[partnerUid] || 0}`];
         if (sc.draw) parts.push(`berabere ${sc.draw}`);
         scoreEl.textContent = `🏆 ${parts.join(' · ')}`;
+        drawStats();
       }));
-    }
+    } else scoreEl.textContent = '💞 Birlikte oynanır';
+  }
+
+  function howTo(g) {
+    openModal({ title: `${g.emoji} ${g.name}`, content: h('div', { class: 'stack' },
+      h('p', { class: 'muted' }, g.tagline),
+      h('ol', { class: 'bullets' }, g.howTo.map((t) => h('li', {}, t))),
+      h('p', { class: 'muted small' }, 'Oyunlar canlıdır: ikiniz de çevrim içiyken davetle başlar. Bağlantı koparsa kaldığınız yerden devam edersiniz.')) });
+  }
+
+  // Oyun istatistikleri: toplam galibiyet/beraberlik (games/scores) ve son oyunlar (games/history)
+  scope.add(onValue(rtdbQuery(ref(rtdb, 'games/history'), orderByChild('at'), limitToLast(10)), (snap) => {
+    const list = [];
+    snap.forEach((c) => { list.push({ id: c.key, ...c.val() }); });
+    recent = list.reverse();
+    drawStats();
+  }, () => {}));
+  function drawStats() {
+    const tot = { [uid]: 0, [partnerUid]: 0, draw: 0 };
+    for (const sc of Object.values(allScores)) { tot[uid] += sc[uid] || 0; tot[partnerUid] += sc[partnerUid] || 0; tot.draw += sc.draw || 0; }
+    clear(statsEl);
+    add(statsEl, h('h3', {}, '📊 Oyun istatistiklerimiz'),
+      h('div', { class: 'stats-tiles' },
+        h('div', { class: 'stats-tile' }, h('span', { class: 'stats-tile__emoji' }, '🏆'), h('b', {}, String(tot[uid])), h('small', {}, `${userName(uid)} galibiyet`)),
+        h('div', { class: 'stats-tile' }, h('span', { class: 'stats-tile__emoji' }, '🏆'), h('b', {}, String(tot[partnerUid])), h('small', {}, `${userName(partnerUid)} galibiyet`)),
+        h('div', { class: 'stats-tile' }, h('span', { class: 'stats-tile__emoji' }, '🤝'), h('b', {}, String(tot.draw)), h('small', {}, 'Berabere'))),
+      h('p', { class: 'muted small' }, `Senin galibiyetin ${tot[uid]}, mağlubiyetin ${tot[partnerUid]}, beraberliğin ${tot.draw}.`),
+      recent.length ? h('details', { class: 'history' }, h('summary', {}, 'Son oyunlar'),
+        recent.map((r) => {
+          const g = gameById(r.game);
+          const who = r.winner === 'draw' ? 'Berabere 🤝' : r.winner === 'none' ? 'Birlikte oynandı 💞' : `${userName(r.winner)} kazandı`;
+          return h('p', { class: 'small' }, `${g?.emoji || '🎮'} ${g?.name || r.game} — ${who} · ${relativeTime(r.at)}`);
+        })) : h('p', { class: 'muted small' }, 'Henüz biten oyun yok.'));
   }
 
   add(page, 
     h('div', { class: 'page-head' }, h('div', {}, h('h2', { class: 'page-title' }, 'Oyun Merkezi'), h('p', { class: 'page-sub' }, 'Birlikte oynayan çift, birlikte güler.')),
       h('a', { class: 'btn btn--ghost btn--sm', href: '#/stories' }, '📜 Hikâyelerimiz')),
-    banner, invitesEl, activeEl, grid);
+    banner, invitesEl, activeEl, grid, statsEl);
   drawBanner(); drawInvites();
   scope.add(subscribe(drawBanner, ['presence']));
   scope.add(subscribe(drawInvites, ['invites']));

@@ -60,13 +60,15 @@ test('PIN değerleri ve parolalar kaynak kodda yok', () => {
   assert.deepEqual(offenders, []);
 });
 
-test('Firebase Storage kullanılmıyor ve dosya yükleme alanı yok', () => {
+test('Firebase Storage kullanılmıyor; dosya seçimi yalnızca yedek geri yüklemede (yerel okuma, yükleme yok)', () => {
   const entry = readFileSync(join(ROOT, 'tools/firebase-entry.js'), 'utf8');
   assert.ok(!/firebase\/storage/.test(entry));
   for (const f of appJs) {
     const src = readFileSync(join(ROOT, f), 'utf8');
     assert.ok(!/firebase\/storage|getStorage|uploadBytes/.test(src), f);
-    assert.ok(!/type:\s*['"]file['"]/.test(src), `${f}: dosya girişi`);
+    // İstisna: yedekten geri yükleme (genel yedek ve şifreli kasa yedeği) dosyayı cihazda okur, hiçbir yere yüklemez.
+    if (f === 'js/pages/backup.js' || f === 'js/pages/vault.js') assert.ok(/FileReader|\.text\(\)/.test(src), 'yedek dosyası yerelde okunmalı');
+    else assert.ok(!/type:\s*['"]file['"]/.test(src), `${f}: dosya girişi`);
   }
 });
 

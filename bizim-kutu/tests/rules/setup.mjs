@@ -36,7 +36,7 @@ export async function seedFirestore(t) {
 export async function seedDatabase(t) {
   await t.withSecurityRulesDisabled(async (ctx) => {
     const db = ctx.database();
-    // RTDB'de PIN'ler SAYI olarak (konsolun 0822 → 822 yaptığı durum)
+    // RTDB'de PIN'ler SAYI olarak (konsolun 0123 → 123 yaptığı durum)
     await set(ref(db, 'secrets/pins'), { [A]: Number(PINS[A]), [B]: Number(PINS[B]) });
     await set(ref(db, `pinTry/${DEV[A]}`), { pin: Number(PINS[A]), pinText: PINS[A], person: A, n: 1 });
     await set(ref(db, `pinTry/${DEV[B]}`), { pin: Number(PINS[B]), pinText: PINS[B], person: B, n: 1 });

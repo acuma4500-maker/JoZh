@@ -5,10 +5,11 @@ import { h, clear, fill, add } from '../utils/helpers.js';
 import { icons } from '../utils/icons.js';
 import { toast, confirmDialog, openModal, errorMessage, field } from '../utils/ui.js';
 import { formatLongDate } from '../utils/dates.js';
-import { presenceText, dotClass, setPresenceFlags } from '../services/presence.js';
+import { presenceText, dotClass, setPresenceFlags, setLastSeenHidden } from '../services/presence.js';
 import { LIMITS, validateText } from '../utils/validation.js';
 import { saveProfile } from '../services/firestore.js';
-import { setPrefs, logout } from '../app.js';
+import { setPrefs, logout, THEMES } from '../app.js';
+import { playSound } from '../utils/sound.js';
 
 export default async function profile(page, { scope }) {
   const { uid, user } = getState();
@@ -34,6 +35,7 @@ export default async function profile(page, { scope }) {
   const prefs = () => getState().prefs;
   const persist = async (patch) => {
     const next = { ...prefs(), ...patch, notif: { ...prefs().notif, ...(patch.notif || {}) } };
+    if (patch.watch) next.watch = { ...(prefs().watch || {}), ...patch.watch };
     setPrefs(next);
     try { await saveProfile({ prefs: next }); } catch (e) { toast(errorMessage(e), { type: 'error' }); }
   };
@@ -48,10 +50,28 @@ export default async function profile(page, { scope }) {
   } }, nick, h('button', { class: 'btn btn--soft btn--sm', type: 'submit' }, 'Kaydet'));
 
   // Tema
-  const themeGroup = h('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Tema' });
-  const drawTheme = () => fill(themeGroup, ...[['system', '🖥️ Sistem'], ['light', '☀️ Açık'], ['dark', '🌙 Koyu']].map(([v, l]) =>
-    h('button', { class: `segmented__btn${prefs().theme === v ? ' is-active' : ''}`, type: 'button', role: 'radio', 'aria-checked': String(prefs().theme === v), onclick: async () => { await persist({ theme: v }); drawTheme(); } }, l)));
+  const themeGroup = h('div', { class: 'theme-grid', role: 'radiogroup', 'aria-label': 'Tema' });
+  const drawTheme = () => fill(themeGroup, ...THEMES.map(([v, l]) =>
+    h('button', { class: `theme-opt theme-opt--${v}${prefs().theme === v ? ' is-active' : ''}`, type: 'button', role: 'radio', 'aria-checked': String(prefs().theme === v), onclick: async () => { await persist({ theme: v }); drawTheme(); } },
+      h('span', { class: 'theme-opt__swatch', 'aria-hidden': 'true' }), l)));
   drawTheme();
+
+  // Yazı boyutu
+  const fontGroup = h('div', { class: 'segmented', role: 'radiogroup', 'aria-label': 'Yazı boyutu' });
+  const drawFont = () => fill(fontGroup, ...[['sm', 'Küçük'], ['md', 'Normal'], ['lg', 'Büyük'], ['xl', 'Çok büyük']].map(([v, l]) => {
+    const cur = prefs().fontSize || 'md';
+    return h('button', { class: `segmented__btn${cur === v ? ' is-active' : ''}`, type: 'button', role: 'radio', 'aria-checked': String(cur === v), onclick: async () => { await persist({ fontSize: v }); drawFont(); } }, l);
+  }));
+  drawFont();
+
+  // Profil emojisi
+  const AVATARS = ['', '🐻', '🐰', '🦊', '🐱', '🐶', '🐼', '🦁', '🐨', '🌸', '🌙', '⭐', '💙', '💗', '🍓', '☕'];
+  const avatarGroup = h('div', { class: 'avatar-grid', role: 'radiogroup', 'aria-label': 'Profil emojisi' });
+  const drawAvatar = () => fill(avatarGroup, ...AVATARS.map((e) => {
+    const cur = prefs().avatar || '';
+    return h('button', { class: `avatar-opt${cur === e ? ' is-active' : ''}`, type: 'button', role: 'radio', 'aria-checked': String(cur === e), title: e ? e : 'Varsayılan', onclick: async () => { await persist({ avatar: e }); drawAvatar(); drawCards(); } }, e || '↺');
+  }));
+  drawAvatar();
 
   const toggle = (label, checked, onChange, hint) => {
     const input = h('input', { type: 'checkbox', role: 'switch', checked, onchange: (e) => onChange(e.target.checked, e.target) });
@@ -66,6 +86,9 @@ export default async function profile(page, { scope }) {
   const myP = () => getState().presence[uid] || {};
   const flag = (k) => async (v, input) => { try { await setPresenceFlags(uid, { [k]: v }); } catch (e) { input.checked = !v; toast(errorMessage(e), { type: 'error' }); } };
   const dndToggle = toggle('❤️ Rahatsız etmeyin', !!myP().dnd, flag('dnd'), 'Durumun "Rahatsız etmeyin" görünür; açılır bildirimler gösterilmez (rozetler güncellenir).');
+  const seenToggle = toggle('Son görülmemi gizle', !!prefs().hideLastSeen, async (v, input) => {
+    try { await persist({ hideLastSeen: v }); await setLastSeenHidden(uid, v); } catch (e) { input.checked = !v; toast(errorMessage(e), { type: 'error' }); }
+  }, 'Açıkken "son görülme" saatin kaydedilmez ve silinir; yalnızca çevrim içi olup olmadığın görünür.');
   const hideToggle = toggle('Aktivitemi gizle', !!myP().hide, flag('hide'), 'Yalnızca çevrim içi / uzakta görünürsün; yazıyor, oyunda, izliyor bilgisi paylaşılmaz.');
   const systemToggle = toggle('Tarayıcı bildirimleri', !!prefs().system, async (v, input) => {
     if (v) {
@@ -87,8 +110,12 @@ export default async function profile(page, { scope }) {
       h('h3', {}, 'Profilim'), field('Takma ad (isteğe bağlı)', nickForm)),
     h('section', { class: 'card settings' },
       h('h3', {}, 'Görünüm'), h('div', { class: 'field' }, h('span', { class: 'field__label' }, 'Tema'), themeGroup),
-      toggle('Animasyonları azalt', !!prefs().reduceMotion, (v) => persist({ reduceMotion: v }), 'Cihazın "hareketi azalt" ayarına zaten uyulur.')),
-    h('section', { class: 'card settings' }, h('h3', {}, 'Durumum'), dndToggle, hideToggle),
+      h('div', { class: 'field' }, h('span', { class: 'field__label' }, 'Yazı boyutu'), fontGroup),
+      h('div', { class: 'field' }, h('span', { class: 'field__label' }, 'Profil emojim'), avatarGroup),
+      toggle('Animasyonları azalt', !!prefs().reduceMotion, (v) => persist({ reduceMotion: v }), 'Cihazın "hareketi azalt" ayarına zaten uyulur.'),
+      toggle('Titreşim', prefs().vibrate !== false, (v) => persist({ vibrate: v }), 'Destekleyen telefonlarda dokunma geri bildirimi.'),
+      toggle('Sesler', !!prefs().sound, async (v) => { await persist({ sound: v }); playSound('ok'); }, 'Oyunlarda ve bildirimlerde kısa sesler.')),
+    h('section', { class: 'card settings' }, h('h3', {}, 'Durumum'), dndToggle, hideToggle, seenToggle),
     h('section', { class: 'card settings' }, h('h3', {}, 'Bildirimler'), ...notifRows, systemToggle, hidePreview,
       h('p', { class: 'muted small' }, 'Not: Uygulama tamamen kapalıyken gelen (push) bildirimler henüz yok. Bunun için bir sunucu gerekir: Firebase Cloud Functions (ücretli Blaze planı) ya da hostingde PHP. Uygulama açıkken veya arka planda bir sekmede açıkken bildirimler çalışır.')),
     h('section', { class: 'card settings' }, h('h3', {}, 'Oturum güvenliği'),

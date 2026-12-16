@@ -39,7 +39,7 @@ service cloud.firestore {
     // ---- PIN denemeleri: her deneme sayılır, sayaç atlanamaz/sıfırlanamaz, cihaz başına en fazla 10 ----
     match /pinTry/{deviceId} {
       function validTry() {
-        // PIN hem sayı (0822 → 822) hem metin ("0822") olarak gönderilir; secrets/pins hangisiyle kaydedildiyse eşleşir.
+        // PIN hem sayı (0123 → 123) hem metin ("0123") olarak gönderilir; secrets/pins hangisiyle kaydedildiyse eşleşir.
         return d().keys().hasOnly(['pin', 'pinText', 'person', 'n']) && d().keys().hasAll(['pin', 'pinText', 'person', 'n'])
           && d().pin is int && d().pin >= 0 && d().pin <= 9999
           && d().pinText is string && d().pinText.matches('^[0-9]{4}$')

@@ -68,9 +68,10 @@ export function randomInt(max) {
   return buf[0] % max;
 }
 
-export function shuffle(arr) {
+/** Karıştırır. rand verilirse (test için) [0,1) üreten o fonksiyon kullanılır. */
+export function shuffle(arr, rand) {
   const a = [...arr];
-  for (let i = a.length - 1; i > 0; i--) { const j = randomInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; }
+  for (let i = a.length - 1; i > 0; i--) { const j = rand ? Math.floor(rand() * (i + 1)) : randomInt(i + 1); [a[i], a[j]] = [a[j], a[i]]; }
   return a;
 }
 
@@ -107,7 +108,7 @@ export function prefersReducedMotion() {
 }
 
 export function vibrate(pattern) {
-  try { if (!prefersReducedMotion() && navigator.vibrate) navigator.vibrate(pattern); } catch {}
+  try { if (document.documentElement.dataset.vibrate !== 'off' && !prefersReducedMotion() && navigator.vibrate) navigator.vibrate(pattern); } catch {}
 }
 
 /** Elemanı temizleyip null-güvenli şekilde çocukları ekler. */

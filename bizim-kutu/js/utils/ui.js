@@ -99,8 +99,10 @@ export function errorState(message, retry) {
 
 /** Etiketli form alanı. */
 export function field(label, input, hint) {
-  const id = input.id || `f-${Math.random().toString(36).slice(2)}`;
-  input.id = id;
+  // Sayaçlı sarmalayıcı (div) verilirse etiket içteki gerçek alana bağlanır.
+  const target = /^(INPUT|TEXTAREA|SELECT)$/.test(input.tagName) ? input : (input.querySelector?.('input, textarea, select') || input);
+  const id = target.id || `f-${Math.random().toString(36).slice(2)}`;
+  target.id = id;
   return h('div', { class: 'field' },
     h('label', { class: 'field__label', for: id }, label), input,
     hint ? h('small', { class: 'field__hint' }, hint) : null);

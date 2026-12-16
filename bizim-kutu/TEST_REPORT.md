@@ -1,4 +1,40 @@
-# Test Raporu — 2.0 Aşama 2
+# Test Raporu — 2.0 Aşama 4, 5, 6
+
+Testler bu geliştirme ortamında **Firebase Emulator** (Auth, Firestore, Realtime Database) ve **Chromium (Playwright, telefon ölçüleri)** ile çalıştırıldı. Gerçek telefonlarda ve canlı Firebase projesinde **test edilmedi**.
+
+| Test takımı | Komut | Sonuç |
+|---|---|---|
+| Birim testleri | `npm test` | 80/80 geçti |
+| Güvenlik kuralları (RTDB + Firestore) | `npm run test:rules` | 54/54 geçti |
+| Uçtan uca (iki kullanıcı, tüm 2.0 senaryosu) | `firebase emulators:exec --config firebase.adim9.json … tests/e2e/adim9.mjs` | 59/59 geçti |
+| Uçtan uca (tam senaryo) | `npm run test:e2e` | 28/28 geçti |
+
+## Bu aşamada eklenen testler
+- **Birim:** takvim mantığı (tekrar eden etkinlik, yaklaşanlar), form doğrulama, kasa notu filtreleme/sıralama (sabitlenen üstte, favori, silinenler, klasör, arama), Dört Bir Yana (düşme, dörtlü bulma), Kelime Zinciri (Türkçe son harf, ğ kuralı), Beni Tahmin Et puanlaması, Çift Bilgi Yarışması (yalnızca kayıtlı bilgilerden soru, doğru seçenek kayıttaki değer), Çiz ve Tahmin Et (koordinat sıkıştırma, sınırlar, tahmin karşılaştırma), Amiral Battı (filo, atış cevabı, batırma, taahhüt denetimi), zaman çizelgesi (uydurma olay yok), yedekten geri yükleme alan süzgeci, mühürlü cevap uyumu, 1000 soru (benzersizlik/benzerlik/16 kategori).
+- **Kural:** takvim, çöp kutusu, anı tepki/yorum, ruh hali (yalnızca kendi kaydı), **tarihli mektubun metni açılma zamanından önce okunamaz**, günlük soru gizli cevabı karşı taraf yazmadan okunamaz, birikim kaydı, hakkımızda, profil tercihleri; RTDB'de yeni oyun kimlikleri, **mühürlü cevap** (önce kendin yaz, sonra okursun; değiştirilemez; oyun bitmeden silinemez), **Amiral Battı gemi konumu yalnızca sahibine açık**, çizim yalnızca o turun çizeninden, oyun içi tepki yalnızca kendi adına, **her oyunun gerçek başlangıç durumunun kurallarca kabul edilmesi** (14 oyun; Gizli Cevap soru bankasını, Çift Bilgi Yarışması Firestore kayıtlarını gerektirdiği için bu testte atlanır; Gizli Cevap uçtan uca testte denenir).
+- **Uçtan uca:** takvim etkinliği karşı tarafta "Yaklaşan"da; tarihli mektup alıcıda kilitli, hemen açılan okunur ve "Okundu" görünür; ruh hali paylaşımı (puan/teşhis metni yok); çöp kutusundan geri yükleme iki tarafta; Kasa 2.0 (favori, silinenlere taşı → geri al; favori/silindi bilgisi sunucuda da şifreli; kilitlenince açık metin DOM'dan silinir); Dört Bir Yana, Gizli Cevap (doğrudan RTDB okuma denemesi kuralca reddedilir), Kim Daha Çok, Amiral Battı (rakip gemi konumu okunamaz), Kelime Zinciri, Çiz ve Tahmin Et (çizim RTDB'ye koordinat olarak yazılır); 16 oyun, nasıl oynanır, istatistikler; tema/yazı boyutu/profil emojisi (karşı tarafta görünür).
+
+## Test sırasında bulunan ve düzeltilen hatalar
+- **Dört Bir Yana hiç başlamıyordu:** taş işaretleri (R/Y) RTDB kuralına uymuyordu, oturum yazılamıyordu ("Oyun bulunamadı"). Birim testleri yakalayamamıştı; uçtan uca test yakaladı. Düzeltildi ve tüm oyunların başlangıç durumunu kurallara karşı deneyen kural testi eklendi.
+- **Kasa yarış durumu:** art arda gelen iki güncellemede eski hâl yenisini ezebiliyordu (favori işareti kayboluyordu). Yalnızca tam senaryoda, yük altında ortaya çıktı. Düzeltildi.
+- **Kasa 15 dk sınırı:** kasa sürekli açık kalırsa 15 dk sonra kaydetme sunucuca reddediliyordu. 14 dk'da yeniden PIN istenir; izin hatası kasayı düzgünce kilitler.
+- **Bildirim baloncukları** alttaki düğmelere dokunmayı engelliyordu. Düzeltildi.
+- Sayaçlı metin alanlarında etiket alana bağlı değildi (erişilebilirlik). Düzeltildi.
+- Test betiği kaynaklı birkaç hata (seçicilerin iki öğeye uyması, sonucu beklemeden sayma, ara bildirim atlanınca beklenen "gönderildi" notu) düzeltildi. Uygulama davranışı değişmedi.
+
+## Test edilemeyenler (dürüst not)
+- **Gerçek telefon:** dokunmatik çizim (Çiz ve Tahmin Et), titreşim, sesler, tema renkleri ve yazı boyutları gerçek cihazda denenmedi; otomatik testte fare ve öykünülmüş telefon kullanıldı.
+- **Canlı Firebase:** kurallar yalnızca emülatörde denendi. Konsola yapıştırdıktan sonra kısa bir el ile deneme önerilir (FIREBASE_KURALLAR.md → Kontrol listesi).
+- **Mektubun belirli tarihte açılması:** sunucu kuralı testte doğrulandı (gelecek tarih reddedilir). Gün dönümünde gerçek açılış saat beklenerek denenmedi.
+- **Yedekten geri yükleme:** birim testi yalnızca izinli alanların alındığını ve geçersiz kimliklerin reddedildiğini doğrular. Var olan kaydı atlama (çoğaltmama, silmeme) kodda var ama otomatik testte denenmedi; gerçek bir yedek dosyasıyla da denenmedi.
+- **Çift Bilgi Yarışması** uçtan uca testte oynanmadı (yalnızca birim testi var).
+- **Kasa şifreli yedeğini farklı PIN ile içe aktarma** ve **PIN değişince yeniden şifreleme** akışları otomatik uçtan uca testte yok; mantık kod incelemesi ve şifreleme birim testleriyle desteklendi.
+- **Push bildirimi** (uygulama kapalıyken) yok: sunucu gerektirir (Blaze/Cloud Functions ya da PHP).
+- **YouTube** gerçek oynatıcısı testte sahte bir oynatıcıyla değiştirildi; gerçek YouTube ile çalışma testte yok.
+
+---
+
+## Önceki: 2.0 Aşama 2
 
 Testler bu geliştirme ortamında **Firebase Emulator** (Auth, Firestore, Realtime Database) ve **Chromium (Playwright, telefon ölçüleri)** ile çalıştırıldı. Gerçek telefonlarda ve canlı Firebase projesinde **test edilmedi**.
 

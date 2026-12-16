@@ -40,10 +40,12 @@ export function startPresence(uid) {
       const conn = push(ref(rtdb, `presence/${uid}/connections`));
       // Önce onDisconnect kur, sonra kendini çevrim içi yaz (sıralama önemli).
       await onDisconnect(conn).remove();
-      await onDisconnect(ref(rtdb, `presence/${uid}/lastSeen`)).set(rtdbServerTimestamp());
+      const seenRef = ref(rtdb, `presence/${uid}/lastSeen`);
+      const hideSeen = !!getState().prefs?.hideLastSeen; // "Son görülmemi gizle": kayıt hiç tutulmaz
+      if (hideSeen) await onDisconnect(seenRef).remove(); else await onDisconnect(seenRef).set(rtdbServerTimestamp());
       current = desired();
       await set(conn, { ...current, at: rtdbServerTimestamp() });
-      await set(ref(rtdb, `presence/${uid}/lastSeen`), rtdbServerTimestamp());
+      if (hideSeen) await remove(seenRef); else await set(seenRef, rtdbServerTimestamp());
       myConnRef = conn;
     } catch (e) { console.warn('presence', e); }
   }));
@@ -72,6 +74,13 @@ export function startPresence(uid) {
   unsubs.push(() => { evs.forEach((e) => window.removeEventListener(e, onInput)); document.removeEventListener('visibilitychange', push2); clearInterval(idleTimer); unRoute(); });
 }
 
+/** "Son görülmemi gizle": açıkken son görülme zamanı veritabanından silinir ve hiç yazılmaz. */
+export async function setLastSeenHidden(uid, hidden) {
+  const seenRef = ref(rtdb, `presence/${uid}/lastSeen`);
+  if (hidden) { await onDisconnect(seenRef).remove(); await remove(seenRef); }
+  else { await onDisconnect(seenRef).set(rtdbServerTimestamp()); await set(seenRef, rtdbServerTimestamp()); }
+}
+
 /** Rahatsız etmeyin / aktiviteyi gizle (iki cihazda da geçerli). */
 export function setPresenceFlags(uid, flags) {
   const patch = {};
@@ -87,7 +96,7 @@ export async function stopPresence() {
   if (myConnRef && uid) {
     try {
       await remove(myConnRef);
-      await set(ref(rtdb, `presence/${uid}/lastSeen`), rtdbServerTimestamp());
+      if (!getState().prefs?.hideLastSeen) await set(ref(rtdb, `presence/${uid}/lastSeen`), rtdbServerTimestamp());
     } catch {}
   }
   myConnRef = null;
