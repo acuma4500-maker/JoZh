@@ -810,7 +810,7 @@ Kasa: 13.700 ₺
 
 ## Bölüm 2 · Kütahya · Çini Gibi Kırılgan
 
-**Kasa:** açılış 13.700 ₺ → kapanış 14.850 ₺ · **Hava:** açık
+**Kasa:** açılış 13.700 ₺ → kapanış 13.850 ₺ · **Hava:** açık
 
 **Hikâye:** Şafakta Hamdi Amca'nın eski dostu Nuri Usta radyatör hortumunu değiştirir, kamyonet yola çıkar. Kütahya'da lületaşı biblolarını bir hediyelik eşya dükkânına satarlar. Cimcik yerler, Kütahya Kalesi'ne çıkarlar. Bir çini atölyesinden el boyaması çini tabak alırlar. Kaan kolileri aceleyle yükler, Elif uyarır.
 
@@ -950,17 +950,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:40 sabah · Kütahya, hediyelik eşya dükkânı · KASA: 22.200 ₺
+### Sahne 2 · 09:40 sabah · Kütahya, hediyelik eşya dükkânı · KASA: 24.200 ₺
 
-Kütahya'da bir hediyelik eşya dükkânına lületaşı biblolarını satarlar. Elif bibloyu ışığa tutup gösterir. Kasaya 9.000 ₺ girer.
+Kütahya'da bir hediyelik eşya dükkânına lületaşı biblolarını satarlar. Elif bibloyu ışığa tutup gösterir. Kasaya 11.000 ₺ girer.
 
 - **HEDİYELİKÇİ SEVGİ** (pleased): Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Turistler buna bayılır.
-- **ELİF** (crisp, businesslike): Yirmi biblo, hepsi el oyması. Hepsini alırsanız fiyat dokuz bin lira.
-- **HEDİYELİKÇİ SEVGİ** (decisive): Anlaştık, dokuz bin lira. Paranız burada, sayın isterseniz.
+- **ELİF** (crisp, businesslike): Yirmi biblo, hepsi el oyması. Hepsini alırsanız fiyat on bir bin lira.
+- **HEDİYELİKÇİ SEVGİ** (decisive): Anlaştık, on bir bin lira. Paranız burada, sayın isterseniz.
 - **ELİF** (satisfied): Saydım. Faturası da hazır. İlk satışımız hayırlı olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA, HEDİYELİK EŞYA DÜKKÂNI · 09:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 13.200 ₺ → 22.200 ₺ (+9.000 ₺) · satış +9.000 ₺
+- _Kasa videosu:_ 13.200 ₺ → 24.200 ₺ (+11.000 ₺) · satış +11.000 ₺
 
 ```
 VISUAL STYLE:
@@ -978,12 +978,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 11,000 Turkish lira onto the glass counter. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 GIFT SHOP OWNER [pleased]: "Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Turistler buna bayılır."
-ELIF [crisp, businesslike]: "Yirmi biblo, hepsi el oyması. Hepsini alırsanız fiyat dokuz bin lira."
-GIFT SHOP OWNER [decisive]: "Anlaştık, dokuz bin lira. Paranız burada, sayın isterseniz."
+ELIF [crisp, businesslike]: "Yirmi biblo, hepsi el oyması. Hepsini alırsanız fiyat on bir bin lira."
+GIFT SHOP OWNER [decisive]: "Anlaştık, on bir bin lira. Paranız burada, sayın isterseniz."
 ELIF [satisfied]: "Saydım. Faturası da hazır. İlk satışımız hayırlı olsun."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -1023,7 +1023,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 11,000 Turkish lira onto the glass counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 GIFT SHOP OWNER [pleased]: "Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Turistler buna bayılır."
@@ -1041,7 +1041,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:20 sabah · Kütahya Kalesi · KASA: 22.200 ₺
+### Sahne 3 · 11:20 sabah · Kütahya Kalesi · KASA: 24.200 ₺
 
 Kütahya Kalesi'nin surlarından şehre bakarlar. Elif bilgiyi verir: Kütahya, İznik'le birlikte Türk çiniciliğinin iki büyük merkezinden biridir.
 
@@ -1089,7 +1089,7 @@ LIGHTING:
 Morning, around 11:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:40 to 11:20, after the previous shot where: Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:20, after the previous shot where: Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 11,000 Turkish lira onto the glass counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1131,7 +1131,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Kütahya, lokanta · KASA: 21.850 ₺
+### Sahne 4 · 13:00 iç-gündüz · Kütahya, lokanta · KASA: 23.850 ₺
 
 Öğle yemeğinde Kütahya'nın cimcik mantısını yerler; lokantacı üstüne sarımsaklı yoğurdu döker. Hesap 350 ₺.
 
@@ -1140,7 +1140,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **LOKANTACI YUSUF** (laughing): Tarif bizde sır evlat. Hesap üç yüz elli lira, tatlısı benden.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA, LOKANTA · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 22.200 ₺ → 21.850 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
+- _Kasa videosu:_ 24.200 ₺ → 23.850 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
 
 ```
 VISUAL STYLE:
@@ -1221,7 +1221,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 14:50 iç-gündüz · Kütahya, çini atölyesi · KASA: 21.850 ₺
+### Sahne 5 · 14:50 iç-gündüz · Kütahya, çini atölyesi · KASA: 23.850 ₺
 
 Çini atölyesinde Ayten Usta tabağa kobalt mavisi lale çizer. Kaan denemek ister, fırçayı bastırınca mavi bir leke bırakır.
 
@@ -1311,16 +1311,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:30 iç-gündüz · Kütahya, çini atölyesi · KASA: 14.850 ₺
+### Sahne 6 · 16:30 iç-gündüz · Kütahya, çini atölyesi · KASA: 13.850 ₺
 
-El boyaması otuz çini tabak alırlar. Elif tabakları tek tek kontrol eder, parayı sayar. Kasadan 7.000 ₺ çıkar.
+El boyaması otuz çini tabak alırlar. Elif tabakları tek tek kontrol eder, parayı sayar. Kasadan 10.000 ₺ çıkar.
 
-- **ÇİNİ USTASI AYTEN** (proud): Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. Yedi bin lira.
+- **ÇİNİ USTASI AYTEN** (proud): Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. On bin lira.
 - **ELİF** (checking, dry): Kenarları kusursuz. Kaan'ınki hariç, onu almıyoruz.
 - **ÇİNİ USTASI AYTEN** (laughing): Onu ben hediye ederim. Hatıra olsun, kamyonette dursun.
-- **ELİF** (smiling slightly): Teşekkürler. Yedi bin lira, sayın lütfen.
+- **ELİF** (smiling slightly): Teşekkürler. On bin lira, sayın lütfen.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 21.850 ₺ → 14.850 ₺ (−7.000 ₺) · alış (mal) −7.000 ₺
+- _Kasa videosu:_ 23.850 ₺ → 13.850 ₺ (−10.000 ₺) · alış (mal) −10.000 ₺
 
 ```
 VISUAL STYLE:
@@ -1338,13 +1338,13 @@ CAMERA MOVEMENT:
 static medium shot across the worktable. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 10,000 Turkish lira into the tile painter's open hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. Yedi bin lira."
+TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. On bin lira."
 ELIF [checking, dry]: "Kenarları kusursuz. Kaan'ınki hariç, onu almıyoruz."
 TILE PAINTER [laughing]: "Onu ben hediye ederim. Hatıra olsun, kamyonette dursun."
-ELIF [smiling slightly]: "Teşekkürler. Yedi bin lira, sayın lütfen."
+ELIF [smiling slightly]: "Teşekkürler. On bin lira, sayın lütfen."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -1383,10 +1383,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 10,000 Turkish lira into the tile painter's open hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. Yedi bin lira."
+TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. On bin lira."
 
 VOICE AND LIP SYNC:
 TILE PAINTER: real native Turkish female voice, calm, precise, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1401,7 +1401,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 18:40 akşam · Kütahya, çini atölyesi · KASA: 14.850 ₺
+### Sahne 7 · 18:40 akşam · Kütahya, çini atölyesi · KASA: 13.850 ₺
 
 Atölyenin kapısında Kaan kolileri aceleyle kamyonete atar. Elif uyarır: çini koli, patates çuvalı değil.
 
@@ -1448,7 +1448,7 @@ LIGHTING:
 Early evening, around 18:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. Same location as the previous shot, a little later (16:30 to 18:40); the previous shot was: Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. Same location as the previous shot, a little later (16:30 to 18:40); the previous shot was: Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 10,000 Turkish lira into the tile painter's open hand. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1490,7 +1490,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:10 gece · Kütahya–Afyon yolu · KASA: 14.850 ₺
+### Sahne 8 · 22:10 gece · Kütahya–Afyon yolu · KASA: 13.850 ₺
 
 Gece Afyon yolunda kamyonet bir çukura girer, sarsılır. Kasadan bir çatırtı gelir: bir çini kırılmıştır.
 
@@ -1591,7 +1591,7 @@ Kütahya, İznik'le birlikte çiniciliğin iki büyük merkezinden biri. Kaan f�
 
 Sence kaç tabak kırıldı? 👇
 
-Kasa: 14.850 ₺
+Kasa: 13.850 ₺
 
 #İkiDiplomaBirKasa #Kütahya #Çini #81İl
 ```
@@ -1600,7 +1600,7 @@ Kasa: 14.850 ₺
 
 ## Bölüm 3 · Afyonkarahisar · Kırık Tabak, Tatlı Lokum
 
-**Kasa:** açılış 14.850 ₺ → kapanış 15.850 ₺ · **Hava:** açık
+**Kasa:** açılış 13.850 ₺ → kapanış 17.350 ₺ · **Hava:** açık
 
 **Hikâye:** Sabah koliyi açarlar: tek tabak kırık. Kaan şaka yapar, Elif zararı deftere yazar. Sağlam çinileri bir konak restorana satarlar. Sucuklu pide yerler, Afyon Kalesi'nin kara kayasına bakarlar. Bir lokumcudan kaymaklı lokum alırlar. Rakip tüccar Tuncay ilk kez görünür.
 
@@ -1651,7 +1651,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:20 sabah · Afyon yolu, park cebi · KASA: 14.250 ₺
+### Sahne 1 · 07:20 sabah · Afyon yolu, park cebi · KASA: 13.250 ₺
 
 Sabah yol kenarında koliyi açarlar: otuz tabaktan yalnızca biri kırık. Kaan şaka yapar, Elif zararı deftere yazar. Yakıt ve yol 600 ₺.
 
@@ -1661,7 +1661,7 @@ Sabah yol kenarında koliyi açarlar: otuz tabaktan yalnızca biri kırık. Kaan
 - **ELİF** (dry): Başarı, Afyon'a yakıtın yetmesi. Hadi, restoran sahibi bizi bekliyor.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR · BÖLÜM 3 · 07:20
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 14.850 ₺ → 14.250 ₺ (−600 ₺) · yol (mazot) −600 ₺
+- _Kasa videosu:_ 13.850 ₺ → 13.250 ₺ (−600 ₺) · yol (mazot) −600 ₺
 
 ```
 VISUAL STYLE:
@@ -1742,16 +1742,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:50 sabah · Afyonkarahisar, konak restoran · KASA: 22.750 ₺
+### Sahne 2 · 09:50 sabah · Afyonkarahisar, konak restoran · KASA: 31.750 ₺
 
-Sağlam yirmi dokuz çini tabak, tarihi bir konak restorana satılır. Restoran sahibi tabakları duvara asacaktır. Kasaya 8.500 ₺ girer.
+Sağlam yirmi dokuz çini tabak, tarihi bir konak restorana satılır. Restoran sahibi tabakları duvara asacaktır. Kasaya 18.500 ₺ girer.
 
 - **KONAK RESTORAN SAHİBİ HAKAN** (admiring): Kütahya çinisi bu taş duvarlara çok yakışır. Yirmi dokuz tabağın hepsini alıyorum.
-- **ELİF** (businesslike): Hepsi el boyaması, fiyatı sekiz bin beş yüz lira. Kırık olanı saymadık, merak etmeyin.
-- **KONAK RESTORAN SAHİBİ HAKAN** (pleased): Dürüst esnafla iş yapmak güzel. Sekiz bin beş yüz lira, buyurun.
+- **ELİF** (businesslike): Hepsi el boyaması, fiyatı on sekiz bin beş yüz lira. Kırık olanı saymadık, merak etmeyin.
+- **KONAK RESTORAN SAHİBİ HAKAN** (pleased): Dürüst esnafla iş yapmak güzel. On sekiz bin beş yüz lira, buyurun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR, KONAK RESTORAN · 09:50
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 14.250 ₺ → 22.750 ₺ (+8.500 ₺) · satış +8.500 ₺
+- _Kasa videosu:_ 13.250 ₺ → 31.750 ₺ (+18.500 ₺) · satış +18.500 ₺
 
 ```
 VISUAL STYLE:
@@ -1769,12 +1769,12 @@ CAMERA MOVEMENT:
 static medium shot in the courtyard. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 18,500 Turkish lira into Elif's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 RESTAURANT OWNER [admiring]: "Kütahya çinisi bu taş duvarlara çok yakışır. Yirmi dokuz tabağın hepsini alıyorum."
-ELIF [businesslike]: "Hepsi el boyaması, fiyatı sekiz bin beş yüz lira. Kırık olanı saymadık, merak etmeyin."
-RESTAURANT OWNER [pleased]: "Dürüst esnafla iş yapmak güzel. Sekiz bin beş yüz lira, buyurun."
+ELIF [businesslike]: "Hepsi el boyaması, fiyatı on sekiz bin beş yüz lira. Kırık olanı saymadık, merak etmeyin."
+RESTAURANT OWNER [pleased]: "Dürüst esnafla iş yapmak güzel. On sekiz bin beş yüz lira, buyurun."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -1813,7 +1813,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 18,500 Turkish lira into Elif's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 RESTAURANT OWNER [admiring]: "Kütahya çinisi bu taş duvarlara çok yakışır. Yirmi dokuz tabağın hepsini alıyorum."
@@ -1831,7 +1831,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:30 sabah · Afyon Kalesi manzarası · KASA: 22.750 ₺
+### Sahne 3 · 11:30 sabah · Afyon Kalesi manzarası · KASA: 31.750 ₺
 
 Afyon Kalesi'nin oturduğu kara kayaya bakarlar. Elif bilgiyi verir: şehrin adındaki Karahisar, bu kara volkanik kayadan gelir.
 
@@ -1879,7 +1879,7 @@ LIGHTING:
 Morning, around 11:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:50 to 11:30, after the previous shot where: In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:50 to 11:30, after the previous shot where: In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 18,500 Turkish lira into Elif's hand. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1921,7 +1921,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Afyonkarahisar, pideci · KASA: 22.350 ₺
+### Sahne 4 · 13:00 iç-gündüz · Afyonkarahisar, pideci · KASA: 31.350 ₺
 
 Öğle yemeğinde Afyon sucuğuyla yapılmış sucuklu pide yerler. Pideci fırından sıcak pideyi çıkarır. Hesap 400 ₺.
 
@@ -1930,7 +1930,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **PİDECİ MURAT** (friendly): Afiyet olsun. Lokum alacaksanız Nesrin Hanım'a gidin, en tazesi onda.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR, PİDECİ · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 22.750 ₺ → 22.350 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
+- _Kasa videosu:_ 31.750 ₺ → 31.350 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -2011,7 +2011,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Afyonkarahisar, lokum imalathanesi · KASA: 22.350 ₺
+### Sahne 5 · 15:00 iç-gündüz · Afyonkarahisar, lokum imalathanesi · KASA: 31.350 ₺
 
 Lokum imalathanesinde Nesrin Hanım kaymaklı lokumu tattırır. Kaan bir tane yerken pudra şekeri yüzüne bulaşır.
 
@@ -2101,16 +2101,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 iç-gündüz · Afyonkarahisar, lokum imalathanesi · KASA: 15.850 ₺
+### Sahne 6 · 16:40 iç-gündüz · Afyonkarahisar, lokum imalathanesi · KASA: 17.350 ₺
 
-Kaymaklı lokum alırlar; kolileri soğuk tutmaları gerekecektir. Elif parayı sayar, kasadan 6.500 ₺ çıkar.
+Kaymaklı lokum alırlar; kolileri soğuk tutmaları gerekecektir. Elif parayı sayar, kasadan 14.000 ₺ çıkar.
 
-- **LOKUMCU NESRİN** (serious): Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi altı bin beş yüz lira.
-- **ELİF** (decisive): Yarın Uşak'ta biter, söz. Altı bin beş yüz lira, sayıyorum.
+- **LOKUMCU NESRİN** (serious): Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi on dört bin lira.
+- **ELİF** (decisive): Yarın Uşak'ta biter, söz. On dört bin lira, sayıyorum.
 - **LOKUMCU NESRİN** (warm): Sağlıcakla gidin. Kolileri sakın güneşe koymayın.
 - **ELİF** (dry, joking): Gölgeye koyarız. Kaan'ı güneşe koyarız.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 22.350 ₺ → 15.850 ₺ (−6.500 ₺) · alış (mal) −6.500 ₺
+- _Kasa videosu:_ 31.350 ₺ → 17.350 ₺ (−14.000 ₺) · alış (mal) −14.000 ₺
 
 ```
 VISUAL STYLE:
@@ -2128,11 +2128,11 @@ CAMERA MOVEMENT:
 static medium shot over the steel table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 6,500 Turkish lira onto the steel table and slides it across. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 14,000 Turkish lira onto the steel table and slides it across. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TURKISH DELIGHT MAKER [serious]: "Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi altı bin beş yüz lira."
-ELIF [decisive]: "Yarın Uşak'ta biter, söz. Altı bin beş yüz lira, sayıyorum."
+TURKISH DELIGHT MAKER [serious]: "Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi on dört bin lira."
+ELIF [decisive]: "Yarın Uşak'ta biter, söz. On dört bin lira, sayıyorum."
 TURKISH DELIGHT MAKER [warm]: "Sağlıcakla gidin. Kolileri sakın güneşe koymayın."
 ELIF [dry, joking]: "Gölgeye koyarız. Kaan'ı güneşe koyarız."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -2173,10 +2173,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 6,500 Turkish lira onto the steel table and slides it across. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 14,000 Turkish lira onto the steel table and slides it across. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TURKISH DELIGHT MAKER [serious]: "Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi altı bin beş yüz lira."
+TURKISH DELIGHT MAKER [serious]: "Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi on dört bin lira."
 
 VOICE AND LIP SYNC:
 TURKISH DELIGHT MAKER: real native Turkish female voice, warm, proud, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -2191,7 +2191,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Afyonkarahisar, otel otoparkı · KASA: 15.850 ₺
+### Sahne 7 · 19:30 akşam · Afyonkarahisar, otel otoparkı · KASA: 17.350 ₺
 
 Otel otoparkında lokum kolilerini kamyonetin gölgeli köşesine dizerler. Elif yarının satış planını anlatır.
 
@@ -2281,7 +2281,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 21:40 gece · Afyonkarahisar, otel otoparkı · KASA: 15.850 ₺
+### Sahne 8 · 21:40 gece · Afyonkarahisar, otel otoparkı · KASA: 17.350 ₺
 
 Parlak siyah bir kamyonet yanlarına yanaşır. Şoför Tuncay camı indirir, lokum kolilerine bakıp güler.
 
@@ -2382,7 +2382,7 @@ Afyonkarahisar adındaki 'Karahisar', kalenin oturduğu kara volkanik kayadan ge
 
 Rakibimizle tanışın. 😏
 
-Kasa: 15.850 ₺
+Kasa: 17.350 ₺
 
 #İkiDiplomaBirKasa #Afyonkarahisar #Lokum #81İl
 ```
@@ -2391,7 +2391,7 @@ Kasa: 15.850 ₺
 
 ## Bölüm 4 · Uşak · Karun'un Hazinesi
 
-**Kasa:** açılış 15.850 ₺ → kapanış 17.320 ₺ · **Hava:** açık
+**Kasa:** açılış 17.350 ₺ → kapanış 21.520 ₺ · **Hava:** açık
 
 **Hikâye:** Uşak pazarında Tuncay lokumu yarı fiyatına satmaktadır. Elif pazarı bırakıp lokumu bir pastaneye satma fikrini bulur. Tarhana çorbası içerler, Uşak Arkeoloji Müzesi'nde Karun Hazinesi'ni görürler. Bir dokuma atölyesinden el dokuması kilim yastık alırlar.
 
@@ -2440,7 +2440,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:10 sabah · Uşak, pazar yeri · KASA: 15.400 ₺
+### Sahne 1 · 07:10 sabah · Uşak, pazar yeri · KASA: 16.900 ₺
 
 Uşak pazarına vardıklarında Tuncay'ın tezgâhında lokum yarı fiyatına satılmaktadır. Elif yol masrafını deftere yazar: 450 ₺.
 
@@ -2450,7 +2450,7 @@ Uşak pazarına vardıklarında Tuncay'ın tezgâhında lokum yarı fiyatına sa
 - **ELİF** (sudden idea): Pazarda değil, pastanede satacağız. Kaymaklı lokumu tadan anlar.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK · BÖLÜM 4 · 07:10
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 15.850 ₺ → 15.400 ₺ (−450 ₺) · yol (mazot) −450 ₺
+- _Kasa videosu:_ 17.350 ₺ → 16.900 ₺ (−450 ₺) · yol (mazot) −450 ₺
 
 ```
 VISUAL STYLE:
@@ -2531,17 +2531,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:30 sabah · Uşak, pastane · KASA: 24.900 ₺
+### Sahne 2 · 09:30 sabah · Uşak, pastane · KASA: 41.900 ₺
 
-Elif pazarı bırakıp kaymaklı lokumu bir pastaneye satma fikrini bulur. Pastaneci tadar, hepsini alır. Kasaya 9.500 ₺ girer.
+Elif pazarı bırakıp kaymaklı lokumu bir pastaneye satma fikrini bulur. Pastaneci tadar, hepsini alır. Kasaya 25.000 ₺ girer.
 
 - **PASTANECİ KEMAL** (tasting, impressed): Kaymağı gerçek. Pazardakiyle bir değil, ağızda dağılıyor.
-- **ELİF** (confident): Afyon'dan dün geldi. Hepsini alırsanız dokuz bin beş yüz lira.
-- **PASTANECİ KEMAL** (decisive): Hepsini alıyorum, dokuz bin beş yüz lira. Çay yanında müşterilerime ikram edeceğim.
+- **ELİF** (confident): Afyon'dan dün geldi. Hepsini alırsanız yirmi beş bin lira.
+- **PASTANECİ KEMAL** (decisive): Hepsini alıyorum, yirmi beş bin lira. Çay yanında müşterilerime ikram edeceğim.
 - **ELİF** (satisfied): Pazarda fiyat konuşur, pastanede lezzet. Hayırlı işler.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK, PASTANE · 09:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 15.400 ₺ → 24.900 ₺ (+9.500 ₺) · satış +9.500 ₺
+- _Kasa videosu:_ 16.900 ₺ → 41.900 ₺ (+25.000 ₺) · satış +25.000 ₺
 
 ```
 VISUAL STYLE:
@@ -2559,12 +2559,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 25,000 Turkish lira onto the marble counter for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 PASTRY SHOP OWNER [tasting, impressed]: "Kaymağı gerçek. Pazardakiyle bir değil, ağızda dağılıyor."
-ELIF [confident]: "Afyon'dan dün geldi. Hepsini alırsanız dokuz bin beş yüz lira."
-PASTRY SHOP OWNER [decisive]: "Hepsini alıyorum, dokuz bin beş yüz lira. Çay yanında müşterilerime ikram edeceğim."
+ELIF [confident]: "Afyon'dan dün geldi. Hepsini alırsanız yirmi beş bin lira."
+PASTRY SHOP OWNER [decisive]: "Hepsini alıyorum, yirmi beş bin lira. Çay yanında müşterilerime ikram edeceğim."
 ELIF [satisfied]: "Pazarda fiyat konuşur, pastanede lezzet. Hayırlı işler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -2604,7 +2604,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 25,000 Turkish lira onto the marble counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 PASTRY SHOP OWNER [tasting, impressed]: "Kaymağı gerçek. Pazardakiyle bir değil, ağızda dağılıyor."
@@ -2622,7 +2622,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:20 iç-gündüz · Uşak Arkeoloji Müzesi · KASA: 24.900 ₺
+### Sahne 3 · 11:20 iç-gündüz · Uşak Arkeoloji Müzesi · KASA: 41.900 ₺
 
 Uşak Arkeoloji Müzesi'nde Karun Hazinesi'ne bakarlar. Bilgi: hazine yurt dışına kaçırılmış, 1993'te geri getirilmiştir.
 
@@ -2670,7 +2670,7 @@ LIGHTING:
 Interior during the day, around 11:20. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 25,000 Turkish lira onto the marble counter for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2712,7 +2712,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Uşak, ev yemekleri lokantası · KASA: 24.520 ₺
+### Sahne 4 · 13:00 iç-gündüz · Uşak, ev yemekleri lokantası · KASA: 41.520 ₺
 
 Öğle yemeğinde Uşak'ın tarhana çorbasını içerler. Aşçı Hatice Hanım tarhanayı evde kuruttuğunu söyler. Hesap 380 ₺.
 
@@ -2721,7 +2721,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **AŞÇI HATİCE** (smiling): Olur oğlum. İkisi de üç yüz seksen lira, ikinci kase benden.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK, EV YEMEKLERİ LOKANTASI · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 24.900 ₺ → 24.520 ₺ (−380 ₺) · masraf (öğle yemeği) −380 ₺
+- _Kasa videosu:_ 41.900 ₺ → 41.520 ₺ (−380 ₺) · masraf (öğle yemeği) −380 ₺
 
 ```
 VISUAL STYLE:
@@ -2802,7 +2802,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 14:50 iç-gündüz · Uşak, dokuma atölyesi · KASA: 24.520 ₺
+### Sahne 5 · 14:50 iç-gündüz · Uşak, dokuma atölyesi · KASA: 41.520 ₺
 
 Dokuma atölyesinde Semra Hanım tezgâhta düğüm atar. Uşak yüzyıllardır halı ve kilimiyle bilinir. Kaan saymaya çalışır, şaşırır.
 
@@ -2892,16 +2892,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:30 iç-gündüz · Uşak, dokuma atölyesi · KASA: 17.320 ₺
+### Sahne 6 · 16:30 iç-gündüz · Uşak, dokuma atölyesi · KASA: 21.520 ₺
 
-El dokuması kilim yastık alırlar. Elif yastıkların arkasını çevirip dikişlere bakar, parayı sayar. Kasadan 7.200 ₺ çıkar.
+El dokuması kilim yastık alırlar. Elif yastıkların arkasını çevirip dikişlere bakar, parayı sayar. Kasadan 20.000 ₺ çıkar.
 
-- **DOKUMACI SEMRA** (proud): Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yedi bin iki yüz lira.
+- **DOKUMACI SEMRA** (proud): Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yirmi bin lira.
 - **ELİF** (inspecting, respectful): Arkası da önü kadar düzgün. Bu emeğe pazarlık yakışmaz.
 - **DOKUMACI SEMRA** (touched): Sağ ol kızım. Sözün yüreğime iyi geldi.
 - **ELİF** (warm, handing over the money): Buyurun. Bu yastıklar Pamukkale'de yer bulur.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 24.520 ₺ → 17.320 ₺ (−7.200 ₺) · alış (mal) −7.200 ₺
+- _Kasa videosu:_ 41.520 ₺ → 21.520 ₺ (−20.000 ₺) · alış (mal) −20.000 ₺
 
 ```
 VISUAL STYLE:
@@ -2919,10 +2919,10 @@ CAMERA MOVEMENT:
 static medium shot across the bench. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif flips a red and blue kilim cushion over to check the stitching, then counts 20,000 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [proud]: "Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yedi bin iki yüz lira."
+WEAVER [proud]: "Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yirmi bin lira."
 ELIF [inspecting, respectful]: "Arkası da önü kadar düzgün. Bu emeğe pazarlık yakışmaz."
 WEAVER [touched]: "Sağ ol kızım. Sözün yüreğime iyi geldi."
 ELIF [warm, handing over the money]: "Buyurun. Bu yastıklar Pamukkale'de yer bulur."
@@ -2964,10 +2964,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif flips a red and blue kilim cushion over to check the stitching, then counts 20,000 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [proud]: "Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yedi bin iki yüz lira."
+WEAVER [proud]: "Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yirmi bin lira."
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, quiet, proud, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -2982,7 +2982,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:20 akşam · Uşak, pansiyon otoparkı · KASA: 17.320 ₺
+### Sahne 7 · 19:20 akşam · Uşak, pansiyon otoparkı · KASA: 21.520 ₺
 
 Pansiyonun önünde Kaan, Tuncay'ı yendiklerini söyleyip sevinir. Elif onu yere indirir: yenmediler, sadece kaçtılar.
 
@@ -3030,7 +3030,7 @@ LIGHTING:
 Early evening, around 19:20. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 16:30 to 19:20, after the previous shot where: Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 16:30 to 19:20, after the previous shot where: Elif flips a red and blue kilim cushion over to check the stitching, then counts 20,000 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3072,7 +3072,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:00 gece · Uşak, pansiyon otoparkı · KASA: 17.320 ₺
+### Sahne 8 · 22:00 gece · Uşak, pansiyon otoparkı · KASA: 21.520 ₺
 
 Gece Hamdi Amca arar: Pamukkale'de bir tanıdığı vardır. Ama yeğeni olduğunu söylememesini tembihler ve kapatır.
 
@@ -3170,7 +3170,7 @@ Tuncay pazarda lokumu yarı fiyatına satıyordu. Elif pazarı bıraktı, pastan
 
 Uşak'ta Karun Hazinesi'ni gördük: yurt dışına kaçırılmış, 1993'te geri getirilmiş. Gece Hamdi Amca aradı: 'Pamukkale'de bir tanıdığım var. Ama sakın yeğenim olduğunu söyleme.' Neden acaba?
 
-Kasa: 17.320 ₺
+Kasa: 21.520 ₺
 
 #İkiDiplomaBirKasa #Uşak #KarunHazinesi #81İl
 ```
@@ -3179,7 +3179,7 @@ Kasa: 17.320 ₺
 
 ## Bölüm 5 · Denizli · Beyaz Basamaklar
 
-**Kasa:** açılış 17.320 ₺ → kapanış 19.200 ₺ · **Hava:** açık
+**Kasa:** açılış 21.520 ₺ → kapanış 27.700 ₺ · **Hava:** açık
 
 **Hikâye:** Yolda Kaan amcasını arar: Hamdi Amca'nın o tanıdığa otuz yıllık bir tavla borcu vardır. Kilim yastıkları Pamukkale'deki pansiyoncu Rıfat'a satarlar; Rıfat kamyoneti tanıyıp güler. Denizli kebabı yerler, travertenlere yalınayak çıkarlar. Buldan'dan peştemal alırlar.
 
@@ -3228,7 +3228,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 08:10 sabah · Denizli yolu, kamyonet içi · KASA: 16.920 ₺
+### Sahne 1 · 08:10 sabah · Denizli yolu, kamyonet içi · KASA: 21.120 ₺
 
 Yolda Kaan amcasını arar. Hamdi Amca itiraf eder: o tanıdığa otuz yıllık bir tavla borcu vardır. Yol 400 ₺.
 
@@ -3238,7 +3238,7 @@ Yolda Kaan amcasını arar. Hamdi Amca itiraf eder: o tanıdığa otuz yıllık 
 - **HAMDİ AMCA (telefon)** (laughing): Sen yastık sat, borcu ben hallederim. Kamyoneti tanımazsa tabii.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): DENİZLİ · BÖLÜM 5 · 08:10
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 17.320 ₺ → 16.920 ₺ (−400 ₺) · yol (mazot) −400 ₺
+- _Kasa videosu:_ 21.520 ₺ → 21.120 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -3318,16 +3318,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 10:00 sabah · Pamukkale, pansiyon bahçesi · KASA: 27.420 ₺
+### Sahne 2 · 10:00 sabah · Pamukkale, pansiyon bahçesi · KASA: 56.120 ₺
 
-Pamukkale'deki pansiyoncu Rıfat kamyoneti görünce tanır ve kahkahayı basar. Kilim yastıkların hepsini alır. Kasaya 10.500 ₺ girer.
+Pamukkale'deki pansiyoncu Rıfat kamyoneti görünce tanır ve kahkahayı basar. Kilim yastıkların hepsini alır. Kasaya 35.000 ₺ girer.
 
 - **PANSİYONCU RIFAT** (bursting out laughing): Bu Hamdi'nin kamyoneti! O turuncu çizgiyi nerede görsem tanırım!
 - **KAAN** (stammering): Ben kimsenin yeğeni değilim, efendim. Biz sadece kilim yastık satıyoruz.
-- **PANSİYONCU RIFAT** (grinning): Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı, amcana selam söyle!
+- **PANSİYONCU RIFAT** (grinning): Yastıkları alıyorum, otuz beş bin lira. Tavla borcu ayrı, amcana selam söyle!
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): PAMUKKALE, PANSİYON BAHÇESİ · 10:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 16.920 ₺ → 27.420 ₺ (+10.500 ₺) · satış +10.500 ₺
+- _Kasa videosu:_ 21.120 ₺ → 56.120 ₺ (+35.000 ₺) · satış +35.000 ₺
 
 ```
 VISUAL STYLE:
@@ -3346,12 +3346,12 @@ CAMERA MOVEMENT:
 static medium wide shot under the vine arbor. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 35,000 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 GUESTHOUSE OWNER [bursting out laughing]: "Bu Hamdi'nin kamyoneti! O turuncu çizgiyi nerede görsem tanırım!"
 KAAN [stammering]: "Ben kimsenin yeğeni değilim, efendim. Biz sadece kilim yastık satıyoruz."
-GUESTHOUSE OWNER [grinning]: "Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı, amcana selam söyle!"
+GUESTHOUSE OWNER [grinning]: "Yastıkları alıyorum, otuz beş bin lira. Tavla borcu ayrı, amcana selam söyle!"
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -3390,7 +3390,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 35,000 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 GUESTHOUSE OWNER [bursting out laughing]: "Bu Hamdi'nin kamyoneti! O turuncu çizgiyi nerede görsem tanırım!"
@@ -3408,7 +3408,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:30 sabah · Pamukkale travertenleri · KASA: 27.420 ₺
+### Sahne 3 · 11:30 sabah · Pamukkale travertenleri · KASA: 56.120 ₺
 
 Pamukkale travertenlerinde yalınayak yürürler. Elif bilgiyi verir: Pamukkale ve Hierapolis 1988'de UNESCO Dünya Mirası Listesi'ne girdi, travertenlere ayakkabıyla çıkılmaz.
 
@@ -3456,7 +3456,7 @@ LIGHTING:
 Morning, around 11:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 10:00 to 11:30, after the previous shot where: the old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 10:00 to 11:30, after the previous shot where: the old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 35,000 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3498,7 +3498,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 iç-gündüz · Denizli, kebapçı · KASA: 27.000 ₺
+### Sahne 4 · 13:10 iç-gündüz · Denizli, kebapçı · KASA: 55.700 ₺
 
 Öğle yemeğinde fırından çıkan Denizli kebabını yerler; kuzu eti pidenin üstünde gelir. Hesap 420 ₺.
 
@@ -3507,7 +3507,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **KEBAPÇI SELİM** (friendly): Hesap dört yüz yirmi lira. Bir de ayran ikramımız olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): DENİZLİ, KEBAPÇI · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 27.420 ₺ → 27.000 ₺ (−420 ₺) · masraf (öğle yemeği) −420 ₺
+- _Kasa videosu:_ 56.120 ₺ → 55.700 ₺ (−420 ₺) · masraf (öğle yemeği) −420 ₺
 
 ```
 VISUAL STYLE:
@@ -3588,7 +3588,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:20 ikindi · Pamukkale travertenleri · KASA: 27.000 ₺
+### Sahne 5 · 15:20 ikindi · Pamukkale travertenleri · KASA: 55.700 ₺
 
 İkindi ışığında Kaan travertenlerde video çeker. Elif kameraya girmek istemez ama sonunda tek kaşını kaldırıp gülümser.
 
@@ -3678,16 +3678,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 17:00 iç-gündüz · Buldan, dokuma atölyesi · KASA: 19.200 ₺
+### Sahne 6 · 17:00 iç-gündüz · Buldan, dokuma atölyesi · KASA: 27.700 ₺
 
-Buldan'daki dokuma atölyesinden çizgili Buldan peştemalı alırlar. Fatma Hanım pamuğun yumuşaklığını gösterir. Kasadan 7.800 ₺ çıkar.
+Buldan'daki dokuma atölyesinden çizgili Buldan peştemalı alırlar. Fatma Hanım pamuğun yumuşaklığını gösterir. Kasadan 28.000 ₺ çıkar.
 
-- **BULDANLI DOKUMACI FATMA** (warm): Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Kırk peştemal, yedi bin sekiz yüz lira.
-- **ELİF** (dry humor): Kasamız da yıkandıkça yumuşamasın da. Peki, yedi bin sekiz yüz lira.
+- **BULDANLI DOKUMACI FATMA** (warm): Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Seksen peştemal, yirmi sekiz bin lira.
+- **ELİF** (dry humor): Kasamız da yıkandıkça yumuşamasın da. Peki, yirmi sekiz bin lira.
 - **BULDANLI DOKUMACI FATMA** (laughing): Kasa yumuşamaz kızım, bu peştemaller satılır. Sahile götürün, kapışırlar.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BULDAN, DOKUMA ATÖLYESİ · 17:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 27.000 ₺ → 19.200 ₺ (−7.800 ₺) · alış (mal) −7.800 ₺
+- _Kasa videosu:_ 55.700 ₺ → 27.700 ₺ (−28.000 ₺) · alış (mal) −28.000 ₺
 
 ```
 VISUAL STYLE:
@@ -3705,11 +3705,11 @@ CAMERA MOVEMENT:
 static medium shot beside the loom. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 7,800 Turkish lira onto the loom bench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 28,000 Turkish lira onto the loom bench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [warm]: "Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Kırk peştemal, yedi bin sekiz yüz lira."
-ELIF [dry humor]: "Kasamız da yıkandıkça yumuşamasın da. Peki, yedi bin sekiz yüz lira."
+WEAVER [warm]: "Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Seksen peştemal, yirmi sekiz bin lira."
+ELIF [dry humor]: "Kasamız da yıkandıkça yumuşamasın da. Peki, yirmi sekiz bin lira."
 WEAVER [laughing]: "Kasa yumuşamaz kızım, bu peştemaller satılır. Sahile götürün, kapışırlar."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -3749,10 +3749,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 7,800 Turkish lira onto the loom bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 28,000 Turkish lira onto the loom bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [warm]: "Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Kırk peştemal, yedi bin sekiz yüz lira."
+WEAVER [warm]: "Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Seksen peştemal, yirmi sekiz bin lira."
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, gentle, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -3767,12 +3767,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:40 akşam · Pamukkale, pansiyon bahçesi · KASA: 19.200 ₺
+### Sahne 7 · 19:40 akşam · Pamukkale, pansiyon bahçesi · KASA: 27.700 ₺
 
-Pansiyon bahçesinde Kaan videoyu paylaşır. Elif kasayı sayar: kasa ilk sermayeye yaklaşmıştır.
+Pansiyon bahçesinde Kaan videoyu paylaşır. Elif kasayı sayar: kasa sermayeyi geçmiştir.
 
 - **KAAN** (proud): Paylaştım! Yarın ünlüyüz, bak gör.
-- **ELİF** (counting): Ünlü olmak kasaya girmiyor. Kasa on dokuz bin iki yüz lira, ilk sermayeye yaklaştık.
+- **ELİF** (counting): Ünlü olmak kasaya girmiyor. Kasa yirmi yedi bin yedi yüz lira, sermayeyi çoktan geçtik.
 - **KAAN** (excited): Gördün mü? Ünlü ve zengin, aynı gün!
 - **ELİF** (tired, amused): Zenginliği bilmem. Uyu, yarın Aydın yolu var.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): PAMUKKALE, PANSİYON BAHÇESİ · 19:40
@@ -3798,7 +3798,7 @@ Under the vine arbor Kaan taps 'share' on his phone with a flourish; across the 
 
 TURKISH DIALOGUE:
 KAAN [proud]: "Paylaştım! Yarın ünlüyüz, bak gör."
-ELIF [counting]: "Ünlü olmak kasaya girmiyor. Kasa on dokuz bin iki yüz lira, ilk sermayeye yaklaştık."
+ELIF [counting]: "Ünlü olmak kasaya girmiyor. Kasa yirmi yedi bin yedi yüz lira, sermayeyi çoktan geçtik."
 KAAN [excited]: "Gördün mü? Ünlü ve zengin, aynı gün!"
 ELIF [tired, amused]: "Zenginliği bilmem. Uyu, yarın Aydın yolu var."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -3857,7 +3857,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:30 gece · Pamukkale, pansiyon bahçesi · KASA: 19.200 ₺
+### Sahne 8 · 22:30 gece · Pamukkale, pansiyon bahçesi · KASA: 27.700 ₺
 
 Gece video patlar. Kaan sevinçle yorumları okurken birine takılır: 'Bu ikisi dolandırıcı.' Yazan hesap: tuncayticaret.
 
@@ -3955,7 +3955,7 @@ Otuz yıllık bir tavla borcu ortaya çıktı. 🎲
 
 Pamukkale 1988'den beri UNESCO listesinde ve travertenlere ayakkabıyla çıkılmıyor. Yalınayak yürüdük, video çektik, video patladı. Ama yorumlarda biri bize dolandırıcı dedi. Hesabın adı tanıdık geldi mi?
 
-Kasa: 19.200 ₺
+Kasa: 27.700 ₺
 
 #İkiDiplomaBirKasa #Denizli #Pamukkale #81İl
 ```
@@ -3964,7 +3964,7 @@ Kasa: 19.200 ₺
 
 ## Bölüm 6 · Aydın · İncir Çekirdeği
 
-**Kasa:** açılış 19.200 ₺ → kapanış 21.450 ₺ · **Hava:** açık
+**Kasa:** açılış 27.700 ₺ → kapanış 36.950 ₺ · **Hava:** açık
 
 **Hikâye:** Kaan yoruma kavgayla cevap vermek ister; Elif faturaların fotoğrafını paylaşır ve takipçiler onlardan yana çıkar. Peştemalları Kuşadası'nda bir plaj dükkânına satarlar. Çöp şiş yerler, Afrodisias antik kentini gezerler. Germencik'te bir üreticiden kuru incir alırlar.
 
@@ -4013,7 +4013,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:50 sabah · Aydın yolu, kamyonet içi · KASA: 18.850 ₺
+### Sahne 1 · 07:50 sabah · Aydın yolu, kamyonet içi · KASA: 27.350 ₺
 
 Yolda Kaan yoruma kavgayla cevap yazmak ister. Elif telefonu alır, faturaların fotoğrafını paylaşır. Yol 350 ₺.
 
@@ -4023,7 +4023,7 @@ Yolda Kaan yoruma kavgayla cevap yazmak ister. Elif telefonu alır, faturaların
 - **ELİF** (confident): Dürüst esnaf bakar. Kuşadası'na varınca görürsün.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AYDIN · BÖLÜM 6 · 07:50
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 19.200 ₺ → 18.850 ₺ (−350 ₺) · yol (mazot) −350 ₺
+- _Kasa videosu:_ 27.700 ₺ → 27.350 ₺ (−350 ₺) · yol (mazot) −350 ₺
 
 ```
 VISUAL STYLE:
@@ -4104,17 +4104,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 10:10 sabah · Kuşadası, plaj dükkânı · KASA: 29.850 ₺
+### Sahne 2 · 10:10 sabah · Kuşadası, plaj dükkânı · KASA: 75.350 ₺
 
-Kuşadası'nda bir plaj dükkânı sahibi videoyu ve faturaları görmüştür. Buldan peştemalı kolisinin hepsini alır. Kasaya 11.000 ₺ girer.
+Kuşadası'nda bir plaj dükkânı sahibi videoyu ve faturaları görmüştür. Buldan peştemalı kolisinin hepsini alır. Kasaya 48.000 ₺ girer.
 
 - **PLAJ DÜKKÂNI SAHİBİ DENİZ** (friendly, decisive): Videonuzu da faturalarınızı da gördüm. Dürüst esnafla çalışırım. Peştemallerin hepsi benim.
-- **ELİF** (businesslike): Kırk Buldan peştemalı, hepsi el dokuması. Toplam on bir bin lira.
-- **PLAJ DÜKKÂNI SAHİBİ DENİZ** (pleased): On bir bin lira, buyurun. Yaz bitmeden biter bunlar.
+- **ELİF** (businesslike): Kırk Buldan peştemalı, hepsi el dokuması. Toplam kırk sekiz bin lira.
+- **PLAJ DÜKKÂNI SAHİBİ DENİZ** (pleased): Kırk sekiz bin lira, buyurun. Yaz bitmeden biter bunlar.
 - **ELİF** (dry, half-smiling): Faturalar işe yaradı. Kaan'a söylemeyin, şımarır.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KUŞADASI, PLAJ DÜKKÂNI · 10:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 18.850 ₺ → 29.850 ₺ (+11.000 ₺) · satış +11.000 ₺
+- _Kasa videosu:_ 27.350 ₺ → 75.350 ₺ (+48.000 ₺) · satış +48.000 ₺
 
 ```
 VISUAL STYLE:
@@ -4132,12 +4132,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 48,000 Turkish lira into Elif's hand with the sea sparkling behind them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 BEACH SHOP OWNER [friendly, decisive]: "Videonuzu da faturalarınızı da gördüm. Dürüst esnafla çalışırım. Peştemallerin hepsi benim."
-ELIF [businesslike]: "Kırk Buldan peştemalı, hepsi el dokuması. Toplam on bir bin lira."
-BEACH SHOP OWNER [pleased]: "On bir bin lira, buyurun. Yaz bitmeden biter bunlar."
+ELIF [businesslike]: "Kırk Buldan peştemalı, hepsi el dokuması. Toplam kırk sekiz bin lira."
+BEACH SHOP OWNER [pleased]: "Kırk sekiz bin lira, buyurun. Yaz bitmeden biter bunlar."
 ELIF [dry, half-smiling]: "Faturalar işe yaradı. Kaan'a söylemeyin, şımarır."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -4177,7 +4177,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 48,000 Turkish lira into Elif's hand with the sea sparkling behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 BEACH SHOP OWNER [friendly, decisive]: "Videonuzu da faturalarınızı da gördüm. Dürüst esnafla çalışırım. Peştemallerin hepsi benim."
@@ -4195,7 +4195,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:50 sabah · Afrodisias antik kenti · KASA: 29.850 ₺
+### Sahne 3 · 11:50 sabah · Afrodisias antik kenti · KASA: 75.350 ₺
 
 Afrodisias antik kentinde Tetrapylon kapısının önündedirler. Bilgi: kent adını Afrodit'ten alır, 2017'de UNESCO listesine girmiştir.
 
@@ -4243,7 +4243,7 @@ LIGHTING:
 Morning, around 11:50. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 10:10 to 11:50, after the previous shot where: the shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 10:10 to 11:50, after the previous shot where: the shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 48,000 Turkish lira into Elif's hand with the sea sparkling behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4285,7 +4285,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 öğle · Aydın, çöp şişçi · KASA: 29.450 ₺
+### Sahne 4 · 13:10 öğle · Aydın, çöp şişçi · KASA: 74.950 ₺
 
 Öğle yemeğinde Aydın'ın küçük şişlere dizilmiş çöp şiş kebabını yerler. Kaan şişleri sayarak yer. Hesap 400 ₺.
 
@@ -4294,7 +4294,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **ÇÖP ŞİŞÇİ RAMAZAN** (laughing): Hesap dört yüz lira. On yedinci şiş benden olsun, delikanlı.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AYDIN, ÇÖP ŞİŞÇİ · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 29.850 ₺ → 29.450 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
+- _Kasa videosu:_ 75.350 ₺ → 74.950 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -4375,7 +4375,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:20 ikindi · Germencik, incir bahçesi · KASA: 29.450 ₺
+### Sahne 5 · 15:20 ikindi · Germencik, incir bahçesi · KASA: 74.950 ₺
 
 Germencik'te Mehmet Amca hasırlarda kuruyan incirleri gösterir. Aydın, kuru incirin Türkiye'deki merkezidir. Kaan bir tane tadar.
 
@@ -4465,16 +4465,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 ikindi · Germencik, incir bahçesi · KASA: 21.450 ₺
+### Sahne 6 · 16:40 ikindi · Germencik, incir bahçesi · KASA: 36.950 ₺
 
-Mehmet Amca'dan kuru incir alırlar. Elif çuvalların ağzını açıp kontrol eder, parayı sayar. Kasadan 8.000 ₺ çıkar.
+Mehmet Amca'dan kuru incir alırlar. Elif çuvalların ağzını açıp kontrol eder, parayı sayar. Kasadan 38.000 ₺ çıkar.
 
-- **İNCİR ÜRETİCİSİ MEHMET AMCA** (fair): Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Sekiz bin lira.
-- **ELİF** (satisfied): Çuvalları açtım, hepsi temiz, hepsi iri. Sekiz bin lira, buyurun.
+- **İNCİR ÜRETİCİSİ MEHMET AMCA** (fair): Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Otuz sekiz bin lira.
+- **ELİF** (satisfied): Çuvalları açtım, hepsi temiz, hepsi iri. Otuz sekiz bin lira, buyurun.
 - **İNCİR ÜRETİCİSİ MEHMET AMCA** (advising): Bodrum'a götürün. Kahvaltıda incir tutar.
 - **ELİF** (warm): Teşekkürler amca. Yarın ilk durak Bodrum.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 29.450 ₺ → 21.450 ₺ (−8.000 ₺) · alış (mal) −8.000 ₺
+- _Kasa videosu:_ 74.950 ₺ → 36.950 ₺ (−38.000 ₺) · alış (mal) −38.000 ₺
 
 ```
 VISUAL STYLE:
@@ -4492,11 +4492,11 @@ CAMERA MOVEMENT:
 static medium shot beside the shed. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The farmer ties the mouth of a burlap sack of dried figs; Elif counts 8,000 Turkish lira into his rough palm beside the stone shed. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The farmer ties the mouth of a burlap sack of dried figs; Elif counts 38,000 Turkish lira into his rough palm beside the stone shed. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FIG FARMER [fair]: "Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Sekiz bin lira."
-ELIF [satisfied]: "Çuvalları açtım, hepsi temiz, hepsi iri. Sekiz bin lira, buyurun."
+FIG FARMER [fair]: "Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Otuz sekiz bin lira."
+ELIF [satisfied]: "Çuvalları açtım, hepsi temiz, hepsi iri. Otuz sekiz bin lira, buyurun."
 FIG FARMER [advising]: "Bodrum'a götürün. Kahvaltıda incir tutar."
 ELIF [warm]: "Teşekkürler amca. Yarın ilk durak Bodrum."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -4537,10 +4537,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The farmer ties the mouth of a burlap sack of dried figs; Elif counts 8,000 Turkish lira into his rough palm beside the stone shed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The farmer ties the mouth of a burlap sack of dried figs; Elif counts 38,000 Turkish lira into his rough palm beside the stone shed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FIG FARMER [fair]: "Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Sekiz bin lira."
+FIG FARMER [fair]: "Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Otuz sekiz bin lira."
 
 VOICE AND LIP SYNC:
 FIG FARMER: real native Turkish male voice, slow, kind, sounds about 70 years old, natural standard Turkish pronunciation.
@@ -4555,11 +4555,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Aydın, pansiyon odası · KASA: 21.450 ₺
+### Sahne 7 · 19:30 akşam · Aydın, pansiyon odası · KASA: 36.950 ₺
 
-Pansiyon odasında Elif kasayı sayar: kasa ilk kez Hamdi Amca'nın verdiği sermayeyi geçmiştir. Kaan amcasına müjde vermek ister.
+Pansiyon odasında Elif kasayı sayar: kasa Hamdi Amca'nın verdiği sermayenin neredeyse iki katıdır. Kaan amcasına müjde vermek ister.
 
-- **ELİF** (quietly proud): Kasa yirmi bir bin dört yüz elli lira. Kaan, ilk kez Hamdi Amca'nın sermayesini geçtik.
+- **ELİF** (quietly proud): Kasa otuz altı bin dokuz yüz elli lira. Kaan, Hamdi Amca'nın sermayesinin neredeyse iki katı.
 - **KAAN** (overjoyed): Ciddi misin? Amcamı arıyorum! Bu müjde bekletilmez!
 - **ELİF** (smiling): Gece yarısı olmadan ara bari. Uyuyordur.
 - **KAAN** (laughing, dialing): Amcam uyumaz, kamyonet gibi gece de çalışır.
@@ -4585,7 +4585,7 @@ CHARACTER ACTION:
 Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook; Kaan jumps up from the bed and grabs his phone. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly proud]: "Kasa yirmi bir bin dört yüz elli lira. Kaan, ilk kez Hamdi Amca'nın sermayesini geçtik."
+ELIF [quietly proud]: "Kasa otuz altı bin dokuz yüz elli lira. Kaan, Hamdi Amca'nın sermayesinin neredeyse iki katı."
 KAAN [overjoyed]: "Ciddi misin? Amcamı arıyorum! Bu müjde bekletilmez!"
 ELIF [smiling]: "Gece yarısı olmadan ara bari. Uyuyordur."
 KAAN [laughing, dialing]: "Amcam uyumaz, kamyonet gibi gece de çalışır."
@@ -4630,7 +4630,7 @@ CHARACTER ACTION:
 Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook; Kaan jumps up from the bed and grabs his phone. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly proud]: "Kasa yirmi bir bin dört yüz elli lira. Kaan, ilk kez Hamdi Amca'nın sermayesini geçtik."
+ELIF [quietly proud]: "Kasa otuz altı bin dokuz yüz elli lira. Kaan, Hamdi Amca'nın sermayesinin neredeyse iki katı."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -4645,7 +4645,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 21:50 iç-gece · Aydın, pansiyon odası · KASA: 21.450 ₺
+### Sahne 8 · 21:50 iç-gece · Aydın, pansiyon odası · KASA: 36.950 ₺
 
 Gece Kaan amcasını arar. Telefonu bir hemşire açar: Hamdi Bey serviste yatmaktadır.
 
@@ -4743,9 +4743,9 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 ```
 Kaan yoruma kavgayla cevap vermek istedi. Elif ise sadece faturaları paylaştı. 🧾
 
-Dürüst esnaf dürüst esnafı buldu, peştemallar bir sabahta satıldı. Afrodisias adını Afrodit'ten alıyor, Germencik'te kuru incir aldık. Kasa ilk kez sermayeyi geçti. Müjdeyi vermek için Hamdi Amca'yı aradık ama telefonu bir hemşire açtı...
+Dürüst esnaf dürüst esnafı buldu, peştemallar bir sabahta satıldı. Afrodisias adını Afrodit'ten alıyor, Germencik'te kuru incir aldık. Kasa sermayenin neredeyse iki katına çıktı. Müjdeyi vermek için Hamdi Amca'yı aradık ama telefonu bir hemşire açtı...
 
-Kasa: 21.450 ₺
+Kasa: 36.950 ₺
 
 #İkiDiplomaBirKasa #Aydın #İncir #81İl
 ```
@@ -4754,7 +4754,7 @@ Kasa: 21.450 ₺
 
 ## Bölüm 7 · Muğla · Çam Balı
 
-**Kasa:** açılış 21.450 ₺ → kapanış 23.350 ₺ · **Hava:** açık
+**Kasa:** açılış 36.950 ₺ → kapanış 49.850 ₺ · **Hava:** açık
 
 **Hikâye:** Sabah Hamdi Amca telefonda güler: sadece tansiyonudur, taburcu olmaktadır. 'Ben ölmem, kamyonet ölür.' İnciri Bodrum'da bir kahvaltı salonuna satarlar. Çökertme kebabı yerler, Bodrum Kalesi'ni gezerler. Marmaris'te bir arıcıdan çam balı alırlar.
 
@@ -4803,7 +4803,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 06:50 şafak · Bodrum, sahil yolu · KASA: 20.950 ₺
+### Sahne 1 · 06:50 şafak · Bodrum, sahil yolu · KASA: 36.450 ₺
 
 Şafakta Hamdi Amca hastaneden arar, güler: sadece tansiyondur, bugün taburcu olacaktır. Bodrum'a girerken yol 500 ₺.
 
@@ -4813,7 +4813,7 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 - **KAAN** (softening): Tamam amca. Ama ilacını içeceksin, söz ver.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): MUĞLA · BÖLÜM 7 · 06:50
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 21.450 ₺ → 20.950 ₺ (−500 ₺) · yol (mazot) −500 ₺
+- _Kasa videosu:_ 36.950 ₺ → 36.450 ₺ (−500 ₺) · yol (mazot) −500 ₺
 
 ```
 VISUAL STYLE:
@@ -4896,17 +4896,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:30 sabah · Bodrum, kahvaltı salonu · KASA: 32.950 ₺
+### Sahne 2 · 09:30 sabah · Bodrum, kahvaltı salonu · KASA: 100.450 ₺
 
-Bodrum'da bir kahvaltı salonuna kuru incir satarlar. Ayla Hanım inciri kahvaltı tabağına koyar. Kasaya 12.000 ₺ girer.
+Bodrum'da bir kahvaltı salonuna kuru incir satarlar. Ayla Hanım inciri kahvaltı tabağına koyar. Kasaya 64.000 ₺ girer.
 
 - **KAHVALTICI AYLA** (delighted): Germencik inciri kahvaltının yıldızı olur. Kaymakla, cevizle... Hepsini alıyorum.
-- **ELİF** (businesslike): Hepsi bu yılın inciri. Toplam on iki bin lira.
-- **KAHVALTICI AYLA** (eager): On iki bin lira, buyurun. Haftaya yine getirir misiniz?
+- **ELİF** (businesslike): Hepsi bu yılın inciri. Toplam altmış dört bin lira.
+- **KAHVALTICI AYLA** (eager): Altmış dört bin lira, buyurun. Haftaya yine getirir misiniz?
 - **ELİF** (pleased, writing): Getiririz. Haftaya yine gelebiliriz, kayıt tutuyorum.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BODRUM, KAHVALTI SALONU · 09:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 20.950 ₺ → 32.950 ₺ (+12.000 ₺) · satış +12.000 ₺
+- _Kasa videosu:_ 36.450 ₺ → 100.450 ₺ (+64.000 ₺) · satış +64.000 ₺
 
 ```
 VISUAL STYLE:
@@ -4924,12 +4924,12 @@ CAMERA MOVEMENT:
 static medium shot at the garden table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 64,000 Turkish lira into Elif's hand under the bougainvillea. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 BREAKFAST CAFE OWNER [delighted]: "Germencik inciri kahvaltının yıldızı olur. Kaymakla, cevizle... Hepsini alıyorum."
-ELIF [businesslike]: "Hepsi bu yılın inciri. Toplam on iki bin lira."
-BREAKFAST CAFE OWNER [eager]: "On iki bin lira, buyurun. Haftaya yine getirir misiniz?"
+ELIF [businesslike]: "Hepsi bu yılın inciri. Toplam altmış dört bin lira."
+BREAKFAST CAFE OWNER [eager]: "Altmış dört bin lira, buyurun. Haftaya yine getirir misiniz?"
 ELIF [pleased, writing]: "Getiririz. Haftaya yine gelebiliriz, kayıt tutuyorum."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -4969,7 +4969,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 64,000 Turkish lira into Elif's hand under the bougainvillea. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 BREAKFAST CAFE OWNER [delighted]: "Germencik inciri kahvaltının yıldızı olur. Kaymakla, cevizle... Hepsini alıyorum."
@@ -4987,7 +4987,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:20 sabah · Bodrum Kalesi · KASA: 32.950 ₺
+### Sahne 3 · 11:20 sabah · Bodrum Kalesi · KASA: 100.450 ₺
 
 Bodrum Kalesi'nin surlarında yürürler. Kalede sualtından çıkarılmış eski gemi kalıntılarının sergilendiği bir müze vardır.
 
@@ -5035,7 +5035,7 @@ LIGHTING:
 Morning, around 11:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 64,000 Turkish lira into Elif's hand under the bougainvillea. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5077,7 +5077,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 öğle · Bodrum, lokanta · KASA: 32.350 ₺
+### Sahne 4 · 13:10 öğle · Bodrum, lokanta · KASA: 99.850 ₺
 
 Öğle yemeğinde Bodrum'un çökertme kebabını yerler: kibrit patates, yoğurt ve et. Hesap 600 ₺.
 
@@ -5086,7 +5086,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **AŞÇI CEMAL** (laughing): Sayılmaz evlat, ama mutluluk sayılır. Hesap altı yüz lira.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BODRUM, LOKANTA · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 32.950 ₺ → 32.350 ₺ (−600 ₺) · masraf (öğle yemeği) −600 ₺
+- _Kasa videosu:_ 100.450 ₺ → 99.850 ₺ (−600 ₺) · masraf (öğle yemeği) −600 ₺
 
 ```
 VISUAL STYLE:
@@ -5167,7 +5167,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:30 ikindi · Marmaris, çam ormanı arılığı · KASA: 32.350 ₺
+### Sahne 5 · 15:30 ikindi · Marmaris, çam ormanı arılığı · KASA: 99.850 ₺
 
 Marmaris'teki çam ormanında arıcı Hüsnü kovanları gösterir. Bilgi: dünyadaki çam balının büyük bölümü Muğla'da üretilir.
 
@@ -5257,16 +5257,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 17:00 ikindi · Marmaris, çam ormanı arılığı · KASA: 23.350 ₺
+### Sahne 6 · 17:00 ikindi · Marmaris, çam ormanı arılığı · KASA: 49.850 ₺
 
-Hüsnü Usta'dan çam balı alırlar. Elif kavanozların mühürlerine bakar, parayı sayar. Kasadan 9.000 ₺ çıkar.
+Hüsnü Usta'dan çam balı alırlar. Elif kavanozların mühürlerine bakar, parayı sayar. Kasadan 50.000 ₺ çıkar.
 
-- **ARICI HÜSNÜ** (proud): Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Dokuz bin lira.
-- **ELİF** (dry, pleased): Analiz raporu, en sevdiğim tatlı. Mühürler sağlam, dokuz bin lira.
+- **ARICI HÜSNÜ** (proud): Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Elli bin lira.
+- **ELİF** (dry, pleased): Analiz raporu, en sevdiğim tatlı. Mühürler sağlam, elli bin lira.
 - **ARICI HÜSNÜ** (advising): Antalya'da otellere götürün, kahvaltıda bal çok aranır.
 - **ELİF** (writing): Not ettim. Otellere.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 32.350 ₺ → 23.350 ₺ (−9.000 ₺) · alış (mal) −9.000 ₺
+- _Kasa videosu:_ 99.850 ₺ → 49.850 ₺ (−50.000 ₺) · alış (mal) −50.000 ₺
 
 ```
 VISUAL STYLE:
@@ -5284,11 +5284,11 @@ CAMERA MOVEMENT:
 static medium shot beside the crate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 9,000 Turkish lira into his gloved hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 50,000 Turkish lira into his gloved hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEEKEEPER [proud]: "Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Dokuz bin lira."
-ELIF [dry, pleased]: "Analiz raporu, en sevdiğim tatlı. Mühürler sağlam, dokuz bin lira."
+BEEKEEPER [proud]: "Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Elli bin lira."
+ELIF [dry, pleased]: "Analiz raporu, en sevdiğim tatlı. Mühürler sağlam, elli bin lira."
 BEEKEEPER [advising]: "Antalya'da otellere götürün, kahvaltıda bal çok aranır."
 ELIF [writing]: "Not ettim. Otellere."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -5329,10 +5329,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 9,000 Turkish lira into his gloved hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 50,000 Turkish lira into his gloved hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEEKEEPER [proud]: "Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Dokuz bin lira."
+BEEKEEPER [proud]: "Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Elli bin lira."
 
 VOICE AND LIP SYNC:
 BEEKEEPER: real native Turkish male voice, quiet, steady, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -5347,12 +5347,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:40 akşam · Marmaris limanı · KASA: 23.350 ₺
+### Sahne 7 · 19:40 akşam · Marmaris limanı · KASA: 49.850 ₺
 
 Marmaris limanında kamyonetin kasasına oturup simit yerler. Kaan günü özetler, Elif kasayı.
 
 - **KAAN** (content, chewing a simit): Amcam iyi, bal aldık, deniz güzel. Bal gibi bir gün!
-- **ELİF** (satisfied): Kasa da bal gibi. Yirmi üç bin üç yüz elli lira.
+- **ELİF** (satisfied): Kasa da bal gibi. Kırk dokuz bin sekiz yüz elli lira.
 - **KAAN** (dreamy): Yarın Antalya. Ben bu işi sevmeye başladım, Elif.
 - **ELİF** (softly, smiling): Ben de. Ama kimseye söyleme.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): MARMARİS LİMANI · 19:40
@@ -5378,7 +5378,7 @@ Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel; Ka
 
 TURKISH DIALOGUE:
 KAAN [content, chewing a simit]: "Amcam iyi, bal aldık, deniz güzel. Bal gibi bir gün!"
-ELIF [satisfied]: "Kasa da bal gibi. Yirmi üç bin üç yüz elli lira."
+ELIF [satisfied]: "Kasa da bal gibi. Kırk dokuz bin sekiz yüz elli lira."
 KAAN [dreamy]: "Yarın Antalya. Ben bu işi sevmeye başladım, Elif."
 ELIF [softly, smiling]: "Ben de. Ama kimseye söyleme."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -5437,7 +5437,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 21:50 gece · Marmaris limanı · KASA: 23.350 ₺
+### Sahne 8 · 21:50 gece · Marmaris limanı · KASA: 49.850 ₺
 
 Gece limanda Tuncay kamyonetin yanına gelir. Antalya'da bal fiyatını yarıya indireceğini söyler, gülümseyerek uzaklaşır.
 
@@ -5536,7 +5536,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Bodrum Kalesi'nde batık gemileri gördük, Marmaris'te arıların arasına girdik. Dünyadaki çam balının büyük kısmı Muğla'dan çıkıyor. Ama limanda Tuncay yine çıktı karşımıza: Antalya'da bal fiyatını yarıya indirecekmiş.
 
-Kasa: 23.350 ₺
+Kasa: 49.850 ₺
 
 #İkiDiplomaBirKasa #Muğla #ÇamBalı #81İl
 ```
@@ -5545,7 +5545,7 @@ Kasa: 23.350 ₺
 
 ## Bölüm 8 · Antalya · Kaleiçi Pazarlığı
 
-**Kasa:** açılış 23.350 ₺ → kapanış 26.750 ₺ · **Hava:** açık
+**Kasa:** açılış 49.850 ₺ → kapanış 68.750 ₺ · **Hava:** açık
 
 **Hikâye:** Elif bir plan yapar: balı pazara değil, butik otellerin kahvaltısına satacaklar. Plan tutar, Tuncay'ın indirimi işe yaramaz. Tahinli piyaz yerler, Hadrian Kapısı'ndan Kaleiçi'ne girerler. Finike'den portakal alırlar.
 
@@ -5594,7 +5594,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:40 sabah · Antalya sahil yolu, kamyonet içi · KASA: 22.750 ₺
+### Sahne 1 · 07:40 sabah · Antalya sahil yolu, kamyonet içi · KASA: 49.250 ₺
 
 Yolda Elif planını anlatır: balı pazara değil, butik otellerin kahvaltısına satacaklar. Tuncay'ın indirimi otelde işlemez. Yol 600 ₺.
 
@@ -5604,7 +5604,7 @@ Yolda Elif planını anlatır: balı pazara değil, butik otellerin kahvaltısı
 - **KAAN** (excited): Dokuzda mı? Bas o zaman, Antalya!
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTALYA · BÖLÜM 8 · 07:40
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 23.350 ₺ → 22.750 ₺ (−600 ₺) · yol (mazot) −600 ₺
+- _Kasa videosu:_ 49.850 ₺ → 49.250 ₺ (−600 ₺) · yol (mazot) −600 ₺
 
 ```
 VISUAL STYLE:
@@ -5685,17 +5685,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:20 sabah · Kaleiçi, butik otel avlusu · KASA: 35.750 ₺
+### Sahne 2 · 09:20 sabah · Kaleiçi, butik otel avlusu · KASA: 134.250 ₺
 
-Kaleiçi'nde butik bir otelin sahibi Sibel Hanım çam balını kahvaltıda tadar, bütün kavanozları alır. Kasaya 13.000 ₺ girer.
+Kaleiçi'nde butik bir otelin sahibi Sibel Hanım çam balını kahvaltıda tadar, bütün kavanozları alır. Kasaya 85.000 ₺ girer.
 
 - **BUTİK OTELCİ SİBEL** (tasting, delighted): Misafirlerim bunu soracak. Çam balı, analizli... Kavanozların hepsi benim.
-- **ELİF** (businesslike): Muğla'dan geldi, hepsi mühürlü. Toplam on üç bin lira.
-- **BUTİK OTELCİ SİBEL** (decisive): On üç bin lira, buyurun. Pazardaki ucuz baldan çok farklı.
+- **ELİF** (businesslike): Muğla'dan geldi, hepsi mühürlü. Toplam seksen beş bin lira.
+- **BUTİK OTELCİ SİBEL** (decisive): Seksen beş bin lira, buyurun. Pazardaki ucuz baldan çok farklı.
 - **ELİF** (pleased): Analiz raporu da sizde kalsın. Misafirleriniz okusun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KALEİÇİ, BUTİK OTEL AVLUSU · 09:20
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 22.750 ₺ → 35.750 ₺ (+13.000 ₺) · satış +13.000 ₺
+- _Kasa videosu:_ 49.250 ₺ → 134.250 ₺ (+85.000 ₺) · satış +85.000 ₺
 
 ```
 VISUAL STYLE:
@@ -5713,12 +5713,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the hotel owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 85,000 Turkish lira into Elif's hand under the lemon tree. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 BOUTIQUE HOTEL OWNER [tasting, delighted]: "Misafirlerim bunu soracak. Çam balı, analizli... Kavanozların hepsi benim."
-ELIF [businesslike]: "Muğla'dan geldi, hepsi mühürlü. Toplam on üç bin lira."
-BOUTIQUE HOTEL OWNER [decisive]: "On üç bin lira, buyurun. Pazardaki ucuz baldan çok farklı."
+ELIF [businesslike]: "Muğla'dan geldi, hepsi mühürlü. Toplam seksen beş bin lira."
+BOUTIQUE HOTEL OWNER [decisive]: "Seksen beş bin lira, buyurun. Pazardaki ucuz baldan çok farklı."
 ELIF [pleased]: "Analiz raporu da sizde kalsın. Misafirleriniz okusun."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -5758,7 +5758,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 85,000 Turkish lira into Elif's hand under the lemon tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 BOUTIQUE HOTEL OWNER [tasting, delighted]: "Misafirlerim bunu soracak. Çam balı, analizli... Kavanozların hepsi benim."
@@ -5776,7 +5776,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:00 sabah · Hadrian Kapısı · KASA: 35.750 ₺
+### Sahne 3 · 11:00 sabah · Hadrian Kapısı · KASA: 134.250 ₺
 
 Hadrian Kapısı'ndan Kaleiçi'ne girerler. Bilgi: kapı MS 130'da İmparator Hadrianus'un ziyareti anısına yapılmıştır.
 
@@ -5824,7 +5824,7 @@ LIGHTING:
 Morning, around 11:00. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:20 to 11:00, after the previous shot where: the hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:20 to 11:00, after the previous shot where: the hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 85,000 Turkish lira into Elif's hand under the lemon tree. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5866,7 +5866,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 öğle · Antalya, piyazcı · KASA: 35.250 ₺
+### Sahne 4 · 13:00 öğle · Antalya, piyazcı · KASA: 133.750 ₺
 
 Öğle yemeğinde Antalya'nın tahinli piyazını şiş köfteyle yerler. Kaan tahini ilk kez fasulyede görür. Hesap 500 ₺.
 
@@ -5875,7 +5875,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **PİYAZCI RECEP** (laughing): Şahide hesap yok derdim ama beş yüz lira. Afiyet olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTALYA, PİYAZCI · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 35.750 ₺ → 35.250 ₺ (−500 ₺) · masraf (öğle yemeği) −500 ₺
+- _Kasa videosu:_ 134.250 ₺ → 133.750 ₺ (−500 ₺) · masraf (öğle yemeği) −500 ₺
 
 ```
 VISUAL STYLE:
@@ -5956,7 +5956,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 14:40 ikindi · Kaleiçi Yat Limanı · KASA: 35.250 ₺
+### Sahne 5 · 14:40 ikindi · Kaleiçi Yat Limanı · KASA: 133.750 ₺
 
 Kaleiçi Yat Limanı'nda Kaan tekne turuyla kutlamak ister. Elif masrafı reddeder, manzarayı önerir.
 
@@ -6046,17 +6046,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 ikindi · Finike, portakal bahçesi · KASA: 26.750 ₺
+### Sahne 6 · 16:40 ikindi · Finike, portakal bahçesi · KASA: 68.750 ₺
 
-Finike'deki bahçede Halil Bey'den Finike portakalı alırlar. Kaan kasaları kendisi doldurur. Kasadan 8.500 ₺ çıkar.
+Finike'deki bahçede Halil Bey'den Finike portakalı alırlar. Kaan kasaları kendisi doldurur. Kasadan 65.000 ₺ çıkar.
 
-- **PORTAKAL ÜRETİCİSİ HALİL** (proud): Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Sekiz bin beş yüz lira.
-- **KAAN** (happy): Kokusu kasaya da sinsin, iyi olur. Sekiz bin beş yüz lira, buyurun usta.
+- **PORTAKAL ÜRETİCİSİ HALİL** (proud): Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Altmış beş bin lira.
+- **KAAN** (happy): Kokusu kasaya da sinsin, iyi olur. Altmış beş bin lira, buyurun usta.
 - **PORTAKAL ÜRETİCİSİ HALİL** (advising): Isparta'ya götürün, meyve suyucular bayılır.
 - **KAAN** (energetic): Isparta, yarın! Kasaları ben dolduruyorum.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): FİNİKE, PORTAKAL BAHÇESİ · 16:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 35.250 ₺ → 26.750 ₺ (−8.500 ₺) · alış (mal) −8.500 ₺
+- _Kasa videosu:_ 133.750 ₺ → 68.750 ₺ (−65.000 ₺) · alış (mal) −65.000 ₺
 
 ```
 VISUAL STYLE:
@@ -6074,11 +6074,11 @@ CAMERA MOVEMENT:
 static medium shot between the orange trees. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 8,500 Turkish lira to the grower. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 65,000 Turkish lira to the grower. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ORANGE GROWER [proud]: "Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Sekiz bin beş yüz lira."
-KAAN [happy]: "Kokusu kasaya da sinsin, iyi olur. Sekiz bin beş yüz lira, buyurun usta."
+ORANGE GROWER [proud]: "Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Altmış beş bin lira."
+KAAN [happy]: "Kokusu kasaya da sinsin, iyi olur. Altmış beş bin lira, buyurun usta."
 ORANGE GROWER [advising]: "Isparta'ya götürün, meyve suyucular bayılır."
 KAAN [energetic]: "Isparta, yarın! Kasaları ben dolduruyorum."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -6119,10 +6119,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 8,500 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 65,000 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ORANGE GROWER [proud]: "Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Sekiz bin beş yüz lira."
+ORANGE GROWER [proud]: "Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Altmış beş bin lira."
 
 VOICE AND LIP SYNC:
 ORANGE GROWER: real native Turkish male voice, easygoing, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -6137,7 +6137,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Antalya, otopark · KASA: 26.750 ₺
+### Sahne 7 · 19:30 akşam · Antalya, otopark · KASA: 68.750 ₺
 
 Otoparkta Kaan portakallarla hokkabazlık yapmaya çalışır, düşürür. Elif ilk kez kahkaha atar.
 
@@ -6227,7 +6227,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 21:40 gece · Antalya, otopark · KASA: 26.750 ₺
+### Sahne 8 · 21:40 gece · Antalya, otopark · KASA: 68.750 ₺
 
 Gece kamyonete döndüklerinde camda bir not bulurlar: 'Isparta'da büyük iş var. Büyük para. T.'
 
@@ -6327,7 +6327,7 @@ Hadrian Kapısı MS 130'da bir imparatorun ziyareti için yapılmış. Antalya'd
 
 Sizce açalım mı bu kapıyı? 🚪
 
-Kasa: 26.750 ₺
+Kasa: 68.750 ₺
 
 #İkiDiplomaBirKasa #Antalya #Kaleiçi #81İl
 ```
@@ -6336,7 +6336,7 @@ Kasa: 26.750 ₺
 
 ## Bölüm 9 · Isparta · Gülün Dikeni
 
-**Kasa:** açılış 26.750 ₺ → kapanış 28.000 ₺ · **Hava:** açık
+**Kasa:** açılış 68.750 ₺ → kapanış 93.000 ₺ · **Hava:** açık
 
 **Hikâye:** Elif notu buruşturup atar; Kaan, Elif görmeden notu yerden alıp cebine koyar. Portakalları bir meyve suyu dükkânına satarlar. Fırın kebabı yerler, Eğirdir Gölü'nde Yeşilada'ya yürürler. Bir gül kooperatifinden gül suyu alırlar.
 
@@ -6385,7 +6385,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:30 sabah · Isparta yolu, benzin istasyonu · KASA: 26.450 ₺
+### Sahne 1 · 07:30 sabah · Isparta yolu, benzin istasyonu · KASA: 68.450 ₺
 
 Benzinlikte Elif notu buruşturup çöpe atar ve yol parasını ödemeye gider: 300 ₺. Kaan, Elif görmeden notu çöpten alıp cebine koyar.
 
@@ -6395,7 +6395,7 @@ Benzinlikte Elif notu buruşturup çöpe atar ve yol parasını ödemeye gider: 
 - **KAAN** (quietly, glancing at the bin): Tamam... depoyu kapatıyorum.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA · BÖLÜM 9 · 07:30
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 26.750 ₺ → 26.450 ₺ (−300 ₺) · yol (mazot) −300 ₺
+- _Kasa videosu:_ 68.750 ₺ → 68.450 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
 VISUAL STYLE:
@@ -6476,17 +6476,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:30 sabah · Isparta, meyve suyu dükkânı · KASA: 37.950 ₺
+### Sahne 2 · 09:30 sabah · Isparta, meyve suyu dükkânı · KASA: 178.450 ₺
 
-Isparta'da bir meyve suyu dükkânına Finike portakalı satarlar. Onur Bey bir portakal sıkıp tadar. Kasaya 11.500 ₺ girer.
+Isparta'da bir meyve suyu dükkânına Finike portakalı satarlar. Onur Bey bir portakal sıkıp tadar. Kasaya 110.000 ₺ girer.
 
 - **MEYVE SUYUCU ONUR** (tasting, impressed): Finike'nin suyu bambaşka. Bak, tek portakaldan bir bardak çıktı. Hepsini alıyorum.
-- **ELİF** (dry, businesslike): Toplam on bir bin beş yüz lira. Kaan'ın düşürdüğü üçü hariç.
-- **MEYVE SUYUCU ONUR** (laughing): On bir bin beş yüz lira, buyurun. Düşenleri de getirin, onlar da sıkılır.
+- **ELİF** (dry, businesslike): Toplam yüz on bin lira. Kaan'ın düşürdüğü üçü hariç.
+- **MEYVE SUYUCU ONUR** (laughing): Yüz on bin lira, buyurun. Düşenleri de getirin, onlar da sıkılır.
 - **ELİF** (half-smiling): Onları Kaan'ın cezası olarak saklıyorum.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA, MEYVE SUYU DÜKKÂNI · 09:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 26.450 ₺ → 37.950 ₺ (+11.500 ₺) · satış +11.500 ₺
+- _Kasa videosu:_ 68.450 ₺ → 178.450 ₺ (+110.000 ₺) · satış +110.000 ₺
 
 ```
 VISUAL STYLE:
@@ -6504,12 +6504,12 @@ CAMERA MOVEMENT:
 static medium shot across the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 110,000 Turkish lira onto the counter for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 JUICE BAR OWNER [tasting, impressed]: "Finike'nin suyu bambaşka. Bak, tek portakaldan bir bardak çıktı. Hepsini alıyorum."
-ELIF [dry, businesslike]: "Toplam on bir bin beş yüz lira. Kaan'ın düşürdüğü üçü hariç."
-JUICE BAR OWNER [laughing]: "On bir bin beş yüz lira, buyurun. Düşenleri de getirin, onlar da sıkılır."
+ELIF [dry, businesslike]: "Toplam yüz on bin lira. Kaan'ın düşürdüğü üçü hariç."
+JUICE BAR OWNER [laughing]: "Yüz on bin lira, buyurun. Düşenleri de getirin, onlar da sıkılır."
 ELIF [half-smiling]: "Onları Kaan'ın cezası olarak saklıyorum."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -6549,7 +6549,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 110,000 Turkish lira onto the counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 JUICE BAR OWNER [tasting, impressed]: "Finike'nin suyu bambaşka. Bak, tek portakaldan bir bardak çıktı. Hepsini alıyorum."
@@ -6567,7 +6567,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:20 sabah · Eğirdir Gölü, Yeşilada yolu · KASA: 37.950 ₺
+### Sahne 3 · 11:20 sabah · Eğirdir Gölü, Yeşilada yolu · KASA: 178.450 ₺
 
 Eğirdir Gölü'nde Yeşilada'ya giden dar yolda yürürler. Eğirdir, Türkiye'nin en büyük tatlı su göllerinden biridir. Kaan dalgındır.
 
@@ -6615,7 +6615,7 @@ LIGHTING:
 Morning, around 11:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 110,000 Turkish lira onto the counter for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6657,7 +6657,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 iç-gündüz · Isparta, fırın kebapçısı · KASA: 37.500 ₺
+### Sahne 4 · 13:10 iç-gündüz · Isparta, fırın kebapçısı · KASA: 178.000 ₺
 
 Öğle yemeğinde Isparta'nın taş fırında saatlerce pişen fırın kebabını yerler. Hesap 450 ₺.
 
@@ -6666,7 +6666,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **FIRIN KEBAPÇISI ŞERİFE** (wise, smiling): Hesap dört yüz elli lira. Sessiz yiyen ya çok acıkmıştır ya çok düşünüyordur.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA, FIRIN KEBAPÇISI · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 37.950 ₺ → 37.500 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
+- _Kasa videosu:_ 178.450 ₺ → 178.000 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
 
 ```
 VISUAL STYLE:
@@ -6747,7 +6747,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Isparta, gül kooperatifi · KASA: 37.500 ₺
+### Sahne 5 · 15:00 iç-gündüz · Isparta, gül kooperatifi · KASA: 178.000 ₺
 
 Gül kooperatifinde Sultan Hanım bakır imbikleri gösterir. Bilgi: bir kilo gül yağı için yaklaşık üç-dört ton gül yaprağı gerekir.
 
@@ -6837,16 +6837,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 iç-gündüz · Isparta, gül kooperatifi · KASA: 28.000 ₺
+### Sahne 6 · 16:40 iç-gündüz · Isparta, gül kooperatifi · KASA: 93.000 ₺
 
-Kooperatiften gül suyu alırlar. Kaan şişeleri kasaya dizerken Sultan Hanım'a parayı uzatır. Kasadan 9.500 ₺ çıkar.
+Kooperatiften gül suyu alırlar. Kaan şişeleri kasaya dizerken Sultan Hanım'a parayı uzatır. Kasadan 85.000 ₺ çıkar.
 
-- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (proud): Hakiki gül suyu, kooperatif kadınlarının emeği. Kırk şişe, dokuz bin beş yüz lira.
-- **KAAN** (gentle): Emeğe sağlık. Dokuz bin beş yüz lira, buyurun. Şişeleri bebek gibi taşıyacağım.
+- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (proud): Hakiki gül suyu, kooperatif kadınlarının emeği. Beş yüz şişe, seksen beş bin lira.
+- **KAAN** (gentle): Emeğe sağlık. Seksen beş bin lira, buyurun. Şişeleri bebek gibi taşıyacağım.
 - **GÜL KOOPERATİFİ BAŞKANI SULTAN** (advising): Burdur'a götürün, aktarlar hakikisini bilir.
 - **KAAN** (distracted, glancing at his pocket): Burdur. Peki. Teşekkürler.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 37.500 ₺ → 28.000 ₺ (−9.500 ₺) · alış (mal) −9.500 ₺
+- _Kasa videosu:_ 178.000 ₺ → 93.000 ₺ (−85.000 ₺) · alış (mal) −85.000 ₺
 
 ```
 VISUAL STYLE:
@@ -6864,11 +6864,11 @@ CAMERA MOVEMENT:
 static medium shot beside the crate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan places glass bottles of rose water into a padded crate, then hands 85,000 Turkish lira to the cooperative head, who counts it with a smile. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROSE COOPERATIVE HEAD [proud]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Kırk şişe, dokuz bin beş yüz lira."
-KAAN [gentle]: "Emeğe sağlık. Dokuz bin beş yüz lira, buyurun. Şişeleri bebek gibi taşıyacağım."
+ROSE COOPERATIVE HEAD [proud]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Beş yüz şişe, seksen beş bin lira."
+KAAN [gentle]: "Emeğe sağlık. Seksen beş bin lira, buyurun. Şişeleri bebek gibi taşıyacağım."
 ROSE COOPERATIVE HEAD [advising]: "Burdur'a götürün, aktarlar hakikisini bilir."
 KAAN [distracted, glancing at his pocket]: "Burdur. Peki. Teşekkürler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -6909,10 +6909,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan places glass bottles of rose water into a padded crate, then hands 85,000 Turkish lira to the cooperative head, who counts it with a smile. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROSE COOPERATIVE HEAD [proud]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Kırk şişe, dokuz bin beş yüz lira."
+ROSE COOPERATIVE HEAD [proud]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Beş yüz şişe, seksen beş bin lira."
 
 VOICE AND LIP SYNC:
 ROSE COOPERATIVE HEAD: real native Turkish female voice, proud, gentle, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -6927,7 +6927,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:20 akşam · Eğirdir Gölü, Yeşilada yolu · KASA: 28.000 ₺
+### Sahne 7 · 19:20 akşam · Eğirdir Gölü, Yeşilada yolu · KASA: 93.000 ₺
 
 Göl kıyısında gün kararırken Elif, Kaan'ın bütün gün dalgın olduğunu söyler. Kaan geçiştirir.
 
@@ -6975,7 +6975,7 @@ LIGHTING:
 Early evening, around 19:20. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 16:40 to 19:20, after the previous shot where: Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:20, after the previous shot where: Kaan places glass bottles of rose water into a padded crate, then hands 85,000 Turkish lira to the cooperative head, who counts it with a smile. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7017,7 +7017,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:10 iç-gece · Isparta, pansiyon odası · KASA: 28.000 ₺
+### Sahne 8 · 22:10 iç-gece · Isparta, pansiyon odası · KASA: 93.000 ₺
 
 Pansiyon odasında Kaan'ın sandalyeye astığı ceket düşer; cebinden buruşuk not çıkar. Elif notu açar. Kaan kapıda donup kalır.
 
@@ -7118,7 +7118,7 @@ Isparta'da öğrendik: bir kilo gül yağı için üç-dört ton gül yaprağı 
 
 Sen olsan ne derdin?
 
-Kasa: 28.000 ₺
+Kasa: 93.000 ₺
 
 #İkiDiplomaBirKasa #Isparta #Gül #81İl
 ```
@@ -7127,7 +7127,7 @@ Kasa: 28.000 ₺
 
 ## Bölüm 10 · Burdur · Salda'nın Rengi
 
-**Kasa:** açılış 28.000 ₺ → kapanış 30.250 ₺ · **Hava:** açık
+**Kasa:** açılış 93.000 ₺ → kapanış 132.250 ₺ · **Hava:** açık
 
 **Hikâye:** Elif sabah Kaan'la yüzleşir; Kaan notu kendisi yırtar. Söz verirler: büyük alım ikisinin onayıyla yapılacak. Gül suyunu bir aktara satarlar. Burdur şiş köftesi yerler, Salda Gölü'ne giderler. Bir ceviz ezmesi imalathanesinden ceviz ezmesi alırlar.
 
@@ -7176,7 +7176,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:30 sabah · Burdur yolu, kamyonet içi · KASA: 27.650 ₺
+### Sahne 1 · 07:30 sabah · Burdur yolu, kamyonet içi · KASA: 92.650 ₺
 
 Sabah kamyonette Kaan notu kendisi yırtar. Söz verirler: büyük alımlar ikisinin onayıyla yapılacak. Yola çıkarlar, yol 350 ₺.
 
@@ -7186,7 +7186,7 @@ Sabah kamyonette Kaan notu kendisi yırtar. Söz verirler: büyük alımlar ikis
 - **ELİF** (softening): Tamam. Şimdi Burdur'a sür. Gül suyunu satalım.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR · BÖLÜM 10 · 07:30
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 28.000 ₺ → 27.650 ₺ (−350 ₺) · yol (mazot) −350 ₺
+- _Kasa videosu:_ 93.000 ₺ → 92.650 ₺ (−350 ₺) · yol (mazot) −350 ₺
 
 ```
 VISUAL STYLE:
@@ -7267,17 +7267,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:40 sabah · Burdur, aktar dükkânı · KASA: 37.650 ₺
+### Sahne 2 · 09:40 sabah · Burdur, aktar dükkânı · KASA: 232.650 ₺
 
-Burdur'da eski bir aktara gül suyu satarlar. Nazım Bey şişeyi koklar, gülümser. Kasaya 10.000 ₺ girer.
+Burdur'da eski bir aktara gül suyu satarlar. Nazım Bey şişeyi koklar, gülümser. Kasaya 140.000 ₺ girer.
 
 - **AKTAR NAZIM** (sniffing, smiling): Hakiki gül bu. Kokusu yalan söylemez. Isparta kooperatifinden, değil mi?
-- **ELİF** (businesslike): Evet. Kırk şişe, toplam on bin lira.
-- **AKTAR NAZIM** (warm): On bin lira, buyurun. Hakikisini satana pazarlık yapmam.
+- **ELİF** (businesslike): Evet. Beş yüz şişe, toplam yüz kırk bin lira.
+- **AKTAR NAZIM** (warm): Yüz kırk bin lira, buyurun. Hakikisini satana pazarlık yapmam.
 - **ELİF** (pleased, writing): Kokusu yalan söylemez. Bunu not ediyorum, çok güzel bir cümle.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, AKTAR DÜKKÂNI · 09:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 27.650 ₺ → 37.650 ₺ (+10.000 ₺) · satış +10.000 ₺
+- _Kasa videosu:_ 92.650 ₺ → 232.650 ₺ (+140.000 ₺) · satış +140.000 ₺
 
 ```
 VISUAL STYLE:
@@ -7295,12 +7295,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the herbalist. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 140,000 Turkish lira onto the brass scale tray for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 HERBALIST [sniffing, smiling]: "Hakiki gül bu. Kokusu yalan söylemez. Isparta kooperatifinden, değil mi?"
-ELIF [businesslike]: "Evet. Kırk şişe, toplam on bin lira."
-HERBALIST [warm]: "On bin lira, buyurun. Hakikisini satana pazarlık yapmam."
+ELIF [businesslike]: "Evet. Beş yüz şişe, toplam yüz kırk bin lira."
+HERBALIST [warm]: "Yüz kırk bin lira, buyurun. Hakikisini satana pazarlık yapmam."
 ELIF [pleased, writing]: "Kokusu yalan söylemez. Bunu not ediyorum, çok güzel bir cümle."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -7340,7 +7340,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 140,000 Turkish lira onto the brass scale tray for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 HERBALIST [sniffing, smiling]: "Hakiki gül bu. Kokusu yalan söylemez. Isparta kooperatifinden, değil mi?"
@@ -7358,7 +7358,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:10 sabah · Salda Gölü · KASA: 37.650 ₺
+### Sahne 3 · 11:10 sabah · Salda Gölü · KASA: 232.650 ₺
 
 Salda Gölü'nün beyaz kıyısında yürürler. Bilgi: NASA, Mars'taki Jezero Krateri'ne benzediği için Salda Gölü'nü inceledi.
 
@@ -7406,7 +7406,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 140,000 Turkish lira onto the brass scale tray for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7448,7 +7448,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 iç-gündüz · Burdur, köfteci · KASA: 37.250 ₺
+### Sahne 4 · 13:10 iç-gündüz · Burdur, köfteci · KASA: 232.250 ₺
 
 Öğle yemeğinde uzun şişlerde pişen Burdur şiş köftesi yerler. Hesap 400 ₺.
 
@@ -7457,7 +7457,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **KÖFTECİ ERKAN** (laughing): Barış yemeğine indirim yaparım. Hesap dört yüz lira, afiyet olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, KÖFTECİ · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 37.650 ₺ → 37.250 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
+- _Kasa videosu:_ 232.650 ₺ → 232.250 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -7538,7 +7538,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Burdur, ceviz ezmesi imalathanesi · KASA: 37.250 ₺
+### Sahne 5 · 15:00 iç-gündüz · Burdur, ceviz ezmesi imalathanesi · KASA: 232.250 ₺
 
 İmalathanede Hülya Hanım cevizi şerbetle yoğurup ezme yapar. Kaan bir parça tadar, gözleri parlar.
 
@@ -7628,16 +7628,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 iç-gündüz · Burdur, ceviz ezmesi imalathanesi · KASA: 30.250 ₺
+### Sahne 6 · 16:40 iç-gündüz · Burdur, ceviz ezmesi imalathanesi · KASA: 132.250 ₺
 
-Ceviz ezmesi alırlar. Elif bu kez Kaan'a dönüp onay ister, Kaan başını sallar. Kasadan 7.000 ₺ çıkar.
+Ceviz ezmesi alırlar. Elif bu kez Kaan'a dönüp onay ister, Kaan başını sallar. Kasadan 100.000 ₺ çıkar.
 
-- **CEVİZ EZMECİSİ HÜLYA** (fair): Ceviz ezmesi, bugün taze yapıldı. Kırk kutu, yedi bin lira.
+- **CEVİZ EZMECİSİ HÜLYA** (fair): Ceviz ezmesi, bugün taze yapıldı. Dört yüz kutu, yüz bin lira.
 - **ELİF** (turning to him, serious): Kaan, onaylıyor musun?
 - **CEVİZ EZMECİSİ HÜLYA** (amused, patient): Gençler, ikiniz de bakın. Ezme kaçmaz.
-- **ELİF** (satisfied): Kaan onayladı, ben onayladım. Yedi bin lira, alıyoruz. Teşekkürler Hülya Hanım.
+- **ELİF** (satisfied): Kaan onayladı, ben onayladım. Yüz bin lira, alıyoruz. Teşekkürler Hülya Hanım.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 37.250 ₺ → 30.250 ₺ (−7.000 ₺) · alış (mal) −7.000 ₺
+- _Kasa videosu:_ 232.250 ₺ → 132.250 ₺ (−100.000 ₺) · alış (mal) −100.000 ₺
 
 ```
 VISUAL STYLE:
@@ -7655,13 +7655,13 @@ CAMERA MOVEMENT:
 static medium shot across the worktable. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif glances at Kaan off-screen, nods, then counts 100,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT PASTE MAKER [fair]: "Ceviz ezmesi, bugün taze yapıldı. Kırk kutu, yedi bin lira."
+WALNUT PASTE MAKER [fair]: "Ceviz ezmesi, bugün taze yapıldı. Dört yüz kutu, yüz bin lira."
 ELIF [turning to him, serious]: "Kaan, onaylıyor musun?"
 WALNUT PASTE MAKER [amused, patient]: "Gençler, ikiniz de bakın. Ezme kaçmaz."
-ELIF [satisfied]: "Kaan onayladı, ben onayladım. Yedi bin lira, alıyoruz. Teşekkürler Hülya Hanım."
+ELIF [satisfied]: "Kaan onayladı, ben onayladım. Yüz bin lira, alıyoruz. Teşekkürler Hülya Hanım."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -7700,10 +7700,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif glances at Kaan off-screen, nods, then counts 100,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT PASTE MAKER [fair]: "Ceviz ezmesi, bugün taze yapıldı. Kırk kutu, yedi bin lira."
+WALNUT PASTE MAKER [fair]: "Ceviz ezmesi, bugün taze yapıldı. Dört yüz kutu, yüz bin lira."
 
 VOICE AND LIP SYNC:
 WALNUT PASTE MAKER: real native Turkish female voice, friendly, sounds about 47 years old, natural standard Turkish pronunciation.
@@ -7718,14 +7718,14 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:40 akşam · Burdur, pansiyon terası · KASA: 30.250 ₺
+### Sahne 7 · 19:40 akşam · Burdur, pansiyon terası · KASA: 132.250 ₺
 
-Pansiyon terasında ayranla kadeh kaldırırlar. Elif kasayı söyler: sermayenin bir buçuk katı.
+Pansiyon terasında ayranla kadeh kaldırırlar. Elif kasayı söyler: sermayenin altı katından fazla.
 
-- **ELİF** (proud): Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı.
+- **ELİF** (proud): Kasa yüz otuz iki bin iki yüz elli lira. Sermayenin altı katından fazla.
 - **KAAN** (raising his glass): Söz tuttu, kasa büyüdü. Ayranla şerefe!
-- **ELİF** (smiling): Şerefe. On ilde bu kadar. Kötü değil.
-- **KAAN** (excited): Kötü değil mi? Efsane! Yarın Konya, kimse tutamaz bizi.
+- **ELİF** (smiling): Şerefe. On ilde bu kadar. Fena değil.
+- **KAAN** (excited): Fena değil mi? Efsane! Yarın Konya, kimse tutamaz bizi.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, PANSİYON TERASI · 19:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
@@ -7748,10 +7748,10 @@ CHARACTER ACTION:
 Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her small brown notebook and turns it toward Kaan. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [proud]: "Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı."
+ELIF [proud]: "Kasa yüz otuz iki bin iki yüz elli lira. Sermayenin altı katından fazla."
 KAAN [raising his glass]: "Söz tuttu, kasa büyüdü. Ayranla şerefe!"
-ELIF [smiling]: "Şerefe. On ilde bu kadar. Kötü değil."
-KAAN [excited]: "Kötü değil mi? Efsane! Yarın Konya, kimse tutamaz bizi."
+ELIF [smiling]: "Şerefe. On ilde bu kadar. Fena değil."
+KAAN [excited]: "Fena değil mi? Efsane! Yarın Konya, kimse tutamaz bizi."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -7766,7 +7766,7 @@ LIGHTING:
 Early evening, around 19:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: Elif glances at Kaan off-screen, nods, then counts 100,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7793,7 +7793,7 @@ CHARACTER ACTION:
 Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her small brown notebook and turns it toward Kaan. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [proud]: "Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı."
+ELIF [proud]: "Kasa yüz otuz iki bin iki yüz elli lira. Sermayenin altı katından fazla."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7808,7 +7808,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:00 gece · Burdur, pansiyon terası · KASA: 30.250 ₺
+### Sahne 8 · 22:00 gece · Burdur, pansiyon terası · KASA: 132.250 ₺
 
 Gece Kaan'ın telefonu çalar: Tuncay. Bu kez Kaan açar ve hoparlöre verir. Tuncay Hatay'dan yarı fiyatına defne sabunu teklif eder.
 
@@ -7906,9 +7906,9 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 ```
 Kaan notu kendi eliyle yırttı. Yeni kural: büyük alımı ikimiz onaylarız. 🤝
 
-Salda Gölü'nün beyaz kumunda barıştık. NASA burayı Mars'taki Jezero Krateri'ne benzediği için incelemiş! Kasa sermayenin bir buçuk katı oldu. Ama gece telefon çaldı: 'Hatay'dan defne sabunu, piyasanın yarı fiyatına.'
+Salda Gölü'nün beyaz kumunda barıştık. NASA burayı Mars'taki Jezero Krateri'ne benzediği için incelemiş! Kasa sermayenin altı katını geçti. Ama gece telefon çaldı: 'Hatay'dan defne sabunu, piyasanın yarı fiyatına.'
 
-Kasa: 30.250 ₺
+Kasa: 132.250 ₺
 
 #İkiDiplomaBirKasa #Burdur #SaldaGölü #81İl
 ```
@@ -7917,7 +7917,7 @@ Kasa: 30.250 ₺
 
 ## Bölüm 11 · Konya · Kaparo
 
-**Kasa:** açılış 30.250 ₺ → kapanış 19.000 ₺ · **Hava:** açık
+**Kasa:** açılış 132.250 ₺ → kapanış 156.500 ₺ · **Hava:** açık
 
 **Hikâye:** Sabah tartışırlar: Kaan heyecanlıdır, Elif 'Tuncay neden bize iyilik yapsın?' der. Kaan, Tuncay'ın sadece numara verdiğini söyler. Ceviz ezmesini bir kuruyemişçiye satarlar. Mevlana Müzesi'ni gezerler, etli ekmek yerler. Aracı Sedat'ın getirdiği numune sabunu Elif test eder: hakikidir. Sille'den seramik kupa alırlar. Akşam ikisinin onayıyla Sedat'a kaparo verilir.
 
@@ -7967,7 +7967,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:20 sabah · Konya yolu, kamyonet içi · KASA: 29.850 ₺
+### Sahne 1 · 07:20 sabah · Konya yolu, kamyonet içi · KASA: 131.850 ₺
 
 Burdur'dan Konya'ya giderken tartışırlar. Kaan teklife heyecanlıdır; Elif, Tuncay'ın neden iyilik yaptığını sorar. Kaan, Tuncay'ın sadece numara verdiğini söyler. Yol 400 ₺.
 
@@ -7977,7 +7977,7 @@ Burdur'dan Konya'ya giderken tartışırlar. Kaan teklife heyecanlıdır; Elif, 
 - **KAAN** (relieved, smiling): Anlaştık. Senin gözün, benim heyecanım. Konya'ya!
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA · BÖLÜM 11 · 07:20
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 30.250 ₺ → 29.850 ₺ (−400 ₺) · yol (mazot) −400 ₺
+- _Kasa videosu:_ 132.250 ₺ → 131.850 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -8058,17 +8058,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:40 sabah · Konya, kuruyemişçi · KASA: 39.350 ₺
+### Sahne 2 · 09:40 sabah · Konya, kuruyemişçi · KASA: 296.850 ₺
 
-Konya'da eski bir kuruyemişçiye ceviz ezmesi satarlar. Abdullah Bey bir dilim keser, tadar, hepsini alır. Kasaya 9.500 ₺ girer.
+Konya'da eski bir kuruyemişçiye ceviz ezmesi satarlar. Abdullah Bey bir dilim keser, tadar, hepsini alır. Kasaya 165.000 ₺ girer.
 
 - **KURUYEMİŞÇİ ABDULLAH** (tasting, satisfied): Burdur'un ezmesi Konya'da da sevilir. Cevizi bol, şekeri kararında. Hepsini alıyorum.
-- **ELİF** (businesslike): Kırk kutu, toplam dokuz bin beş yüz lira.
-- **KURUYEMİŞÇİ ABDULLAH** (kind, noticing): Dokuz bin beş yüz lira, buyurun kızım. Yüzün düşük, hayırdır?
+- **ELİF** (businesslike): Dört yüz kutu, toplam yüz altmış beş bin lira.
+- **KURUYEMİŞÇİ ABDULLAH** (kind, noticing): Yüz altmış beş bin lira, buyurun kızım. Yüzün düşük, hayırdır?
 - **ELİF** (forced smile): Bugün kafam başka yerde ama hesabım burada. Teşekkürler.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, KURUYEMİŞÇİ · 09:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 29.850 ₺ → 39.350 ₺ (+9.500 ₺) · satış +9.500 ₺
+- _Kasa videosu:_ 131.850 ₺ → 296.850 ₺ (+165.000 ₺) · satış +165.000 ₺
 
 ```
 VISUAL STYLE:
@@ -8086,12 +8086,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 165,000 Turkish lira onto the brass scale for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 NUT SHOP OWNER [tasting, satisfied]: "Burdur'un ezmesi Konya'da da sevilir. Cevizi bol, şekeri kararında. Hepsini alıyorum."
-ELIF [businesslike]: "Kırk kutu, toplam dokuz bin beş yüz lira."
-NUT SHOP OWNER [kind, noticing]: "Dokuz bin beş yüz lira, buyurun kızım. Yüzün düşük, hayırdır?"
+ELIF [businesslike]: "Dört yüz kutu, toplam yüz altmış beş bin lira."
+NUT SHOP OWNER [kind, noticing]: "Yüz altmış beş bin lira, buyurun kızım. Yüzün düşük, hayırdır?"
 ELIF [forced smile]: "Bugün kafam başka yerde ama hesabım burada. Teşekkürler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -8131,7 +8131,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 165,000 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 NUT SHOP OWNER [tasting, satisfied]: "Burdur'un ezmesi Konya'da da sevilir. Cevizi bol, şekeri kararında. Hepsini alıyorum."
@@ -8149,7 +8149,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:10 sabah · Mevlana Müzesi · KASA: 39.350 ₺
+### Sahne 3 · 11:10 sabah · Mevlana Müzesi · KASA: 296.850 ₺
 
 Mevlana Müzesi'nin avlusunda yeşil kubbeye bakarlar. Bilgi: bu kubbeye Kubbe-i Hadra, yani Yeşil Kubbe denir.
 
@@ -8197,7 +8197,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 165,000 Turkish lira onto the brass scale for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8239,7 +8239,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Konya, etli ekmek fırını · KASA: 39.000 ₺
+### Sahne 4 · 13:00 iç-gündüz · Konya, etli ekmek fırını · KASA: 296.500 ₺
 
 Öğle yemeğinde Konya'nın upuzun etli ekmek pidesini yerler. Fırıncı ekmeği kürekle masaya uzatır. Hesap 350 ₺.
 
@@ -8248,7 +8248,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **ETLİ EKMEKÇİ BURAK** (approving): Öyle ortaklık uzun sürer. Hesap üç yüz elli lira, ayranlar benden.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, ETLİ EKMEK FIRINI · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 39.350 ₺ → 39.000 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
+- _Kasa videosu:_ 296.850 ₺ → 296.500 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
 
 ```
 VISUAL STYLE:
@@ -8329,7 +8329,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 ikindi · Konya, çay bahçesi · KASA: 39.000 ₺
+### Sahne 5 · 15:00 ikindi · Konya, çay bahçesi · KASA: 296.500 ₺
 
 Çay bahçesinde aracı Sedat numune defne sabunu getirir. Elif sabunu ikiye keser: içi yeşildir, kokusu temizdir. Numune hakikidir.
 
@@ -8420,17 +8420,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 iç-gündüz · Sille, seramik atölyesi · KASA: 34.000 ₺
+### Sahne 6 · 16:40 iç-gündüz · Sille, seramik atölyesi · KASA: 256.500 ₺
 
-Sille'deki atölyeden el yapımı Sille seramik kupa alırlar. Kaan kupaları gazeteye sararken Gönül Hanım'a parayı uzatır. Kasadan 5.000 ₺ çıkar.
+Sille'deki atölyeden el yapımı Sille seramik kupa alırlar. Kaan kupaları gazeteye sararken Gönül Hanım'a parayı uzatır. Kasadan 40.000 ₺ çıkar.
 
-- **SİLLELİ SERAMİKÇİ GÖNÜL** (proud): Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Beş bin lira.
-- **KAAN** (careful, wrapping cups): Beş bin lira, buyurun. Bu sefer çini gibi taşıyacağım, söz.
+- **SİLLELİ SERAMİKÇİ GÖNÜL** (proud): Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Kırk bin lira.
+- **KAAN** (careful, wrapping cups): Kırk bin lira, buyurun. Bu sefer çini gibi taşıyacağım, söz.
 - **SİLLELİ SERAMİKÇİ GÖNÜL** (motherly): Gazeteye iki kat sar. Yolun uzun, toprak hassastır.
 - **KAAN** (determined): İki kat. Hatay'a kadar tek çizik olmayacak.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): SİLLE, SERAMİK ATÖLYESİ · 16:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 39.000 ₺ → 34.000 ₺ (−5.000 ₺) · alış (mal) −5.000 ₺
+- _Kasa videosu:_ 296.500 ₺ → 256.500 ₺ (−40.000 ₺) · alış (mal) −40.000 ₺
 
 ```
 VISUAL STYLE:
@@ -8448,11 +8448,11 @@ CAMERA MOVEMENT:
 static medium shot beside the potter's wheel. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 5,000 Turkish lira to her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 40,000 Turkish lira to her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CERAMICIST [proud]: "Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Beş bin lira."
-KAAN [careful, wrapping cups]: "Beş bin lira, buyurun. Bu sefer çini gibi taşıyacağım, söz."
+CERAMICIST [proud]: "Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Kırk bin lira."
+KAAN [careful, wrapping cups]: "Kırk bin lira, buyurun. Bu sefer çini gibi taşıyacağım, söz."
 CERAMICIST [motherly]: "Gazeteye iki kat sar. Yolun uzun, toprak hassastır."
 KAAN [determined]: "İki kat. Hatay'a kadar tek çizik olmayacak."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -8493,10 +8493,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 5,000 Turkish lira to her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 40,000 Turkish lira to her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CERAMICIST [proud]: "Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Beş bin lira."
+CERAMICIST [proud]: "Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Kırk bin lira."
 
 VOICE AND LIP SYNC:
 CERAMICIST: real native Turkish female voice, warm, sounds about 44 years old, natural standard Turkish pronunciation.
@@ -8511,17 +8511,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:40 akşam · Konya, otel otoparkı · KASA: 19.000 ₺
+### Sahne 7 · 19:40 akşam · Konya, otel otoparkı · KASA: 156.500 ₺
 
-Otel otoparkında ikisi de başını sallar, söz yerine gelir. Elif kaparoyu Sedat'ın eline sayar: 15.000 ₺. Sedat makbuz yazar.
+Otel otoparkında ikisi de başını sallar, söz yerine gelir. Elif kaparoyu Sedat'ın eline sayar: 100.000 ₺. Sedat makbuz yazar.
 
-- **ARACI SEDAT** (businesslike): Kaparo on beş bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz.
-- **ELİF** (careful, counting): İkimiz de onaylıyoruz. On beş bin lira, sayın. Makbuz lütfen.
+- **ARACI SEDAT** (businesslike): Kaparo yüz bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz.
+- **ELİF** (careful, counting): İkimiz de onaylıyoruz. Yüz bin lira, sayın. Makbuz lütfen.
 - **ARACI SEDAT** (quick, smiling): Makbuz burada, imzalı. Hatay'da görüşürüz, hayırlı olsun.
 - **ELİF** (folding it into her notebook): Makbuzu ben saklıyorum.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, OTEL OTOPARKI · 19:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 34.000 ₺ → 19.000 ₺ (−15.000 ₺) · kaparo −15.000 ₺
+- _Kasa videosu:_ 256.500 ₺ → 156.500 ₺ (−100.000 ₺) · kaparo −100.000 ₺
 
 ```
 VISUAL STYLE:
@@ -8540,11 +8540,11 @@ CAMERA MOVEMENT:
 static medium shot beside the pickup's tailgate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif exchange a look and both nod; Elif counts 15,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif exchange a look and both nod; Elif counts 100,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [businesslike]: "Kaparo on beş bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz."
-ELIF [careful, counting]: "İkimiz de onaylıyoruz. On beş bin lira, sayın. Makbuz lütfen."
+MIDDLEMAN [businesslike]: "Kaparo yüz bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz."
+ELIF [careful, counting]: "İkimiz de onaylıyoruz. Yüz bin lira, sayın. Makbuz lütfen."
 MIDDLEMAN [quick, smiling]: "Makbuz burada, imzalı. Hatay'da görüşürüz, hayırlı olsun."
 ELIF [folding it into her notebook]: "Makbuzu ben saklıyorum."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -8585,10 +8585,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Kaan and Elif exchange a look and both nod; Elif counts 15,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif exchange a look and both nod; Elif counts 100,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [businesslike]: "Kaparo on beş bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz."
+MIDDLEMAN [businesslike]: "Kaparo yüz bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz."
 
 VOICE AND LIP SYNC:
 MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -8603,7 +8603,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:30 iç-gece · Konya, otel otoparkı · KASA: 19.000 ₺
+### Sahne 8 · 22:30 iç-gece · Konya, otel otoparkı · KASA: 156.500 ₺
 
 Gece kamyonetin içinde Elif makbuzu, Uşak pazarında Tuncay'ın tezgâhından aldığı kartvizitin yanına koyar. İmzalar birbirine çok benzemektedir. Kaan uyumaktadır.
 
@@ -8701,7 +8701,7 @@ Numuneyi Elif kendi eliyle kesti: içi yeşil, kokusu temiz. Hakiki. 🌿
 
 Mevlana Müzesi'nin yeşil kubbesine Kubbe-i Hadra deniyor. Etli ekmeği metresiyle yedik, Sille'den kupa aldık. Akşam ikimiz de onay verdik ve kaparoyu ödedik. Gece Elif makbuzdaki imzaya baktı: çok tanıdık bir imza...
 
-Kasa: 19.000 ₺
+Kasa: 156.500 ₺
 
 #İkiDiplomaBirKasa #Konya #Mevlana #81İl
 ```
@@ -8710,7 +8710,7 @@ Kasa: 19.000 ₺
 
 ## Bölüm 12 · Hatay · Defne Kokusu
 
-**Kasa:** açılış 19.000 ₺ → kapanış 2.650 ₺ · **Hava:** açık
+**Kasa:** açılış 156.500 ₺ → kapanış 5.150 ₺ · **Hava:** açık
 
 **Hikâye:** Sabah imzaları karşılaştırırlar; Kaan 'benzer imza çok' der. Elif şart koşar: mal açılmadan para yok. Sille kupalarını Antakya'da bir kafeye satarlar. Hatay Arkeoloji Müzesi'nde mozaikleri görürler, tepsi kebabı yerler. Yaşlı bir sabun ustası hakiki defne sabununun nasıl anlaşıldığını anlatır, Kaan acele eder. Sedat'ın deposunda üstteki kolileri açarlar, hepsi hakiki görünür; Sedat depoyu kapatmakta acele ettirir, kalan parayı öderler ve defne sabunu kolilerini yüklerler.
 
@@ -8759,7 +8759,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 06:40 şafak · Hatay yolu, kamyonet içi · KASA: 18.100 ₺
+### Sahne 1 · 06:40 şafak · Hatay yolu, kamyonet içi · KASA: 155.600 ₺
 
 Hatay yolunda Elif makbuzla kartviziti gösterir. Kaan 'benzer imza çok' der. Elif şartını koyar: mal açılmadan para yok. Yol uzundur, 900 ₺.
 
@@ -8769,7 +8769,7 @@ Hatay yolunda Elif makbuzla kartviziti gösterir. Kaan 'benzer imza çok' der. E
 - **ELİF** (firm): Tamam. Ama şartım var: mal açılmadan para yok. Tek bir kuruş bile.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): HATAY · BÖLÜM 12 · 06:40
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 19.000 ₺ → 18.100 ₺ (−900 ₺) · yol (mazot) −900 ₺
+- _Kasa videosu:_ 156.500 ₺ → 155.600 ₺ (−900 ₺) · yol (mazot) −900 ₺
 
 ```
 VISUAL STYLE:
@@ -8850,17 +8850,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 10:20 sabah · Antakya, kafe · KASA: 25.100 ₺
+### Sahne 2 · 10:20 sabah · Antakya, kafe · KASA: 225.600 ₺
 
-Antakya'da taş avlulu bir kafeye Sille seramik kupa satarlar. Rojda Hanım kupaya kahve koyup dener. Kasaya 7.000 ₺ girer.
+Antakya'da taş avlulu bir kafeye Sille seramik kupa satarlar. Rojda Hanım kupaya kahve koyup dener. Kasaya 70.000 ₺ girer.
 
 - **ANTAKYALI KAFECİ ROJDA** (delighted, sipping): Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Hepsini alıyorum.
-- **ELİF** (businesslike): Yirmi kupa, toplam yedi bin lira.
-- **ANTAKYALI KAFECİ ROJDA** (warm): Yedi bin lira, buyurun. Kahveniz de benden.
+- **ELİF** (businesslike): Yüz kupa, toplam yetmiş bin lira.
+- **ANTAKYALI KAFECİ ROJDA** (warm): Yetmiş bin lira, buyurun. Kahveniz de benden.
 - **ELİF** (dry, small smile): Kahveniz kupaya yakıştı, biz değil. Ama teşekkürler.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, KAFE · 10:20
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 18.100 ₺ → 25.100 ₺ (+7.000 ₺) · satış +7.000 ₺
+- _Kasa videosu:_ 155.600 ₺ → 225.600 ₺ (+70.000 ₺) · satış +70.000 ₺
 
 ```
 VISUAL STYLE:
@@ -8878,12 +8878,12 @@ CAMERA MOVEMENT:
 static medium shot at the courtyard table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 70,000 Turkish lira onto the table for Elif under the fig tree. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 CAFE OWNER [delighted, sipping]: "Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Hepsini alıyorum."
-ELIF [businesslike]: "Yirmi kupa, toplam yedi bin lira."
-CAFE OWNER [warm]: "Yedi bin lira, buyurun. Kahveniz de benden."
+ELIF [businesslike]: "Yüz kupa, toplam yetmiş bin lira."
+CAFE OWNER [warm]: "Yetmiş bin lira, buyurun. Kahveniz de benden."
 ELIF [dry, small smile]: "Kahveniz kupaya yakıştı, biz değil. Ama teşekkürler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -8923,7 +8923,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 70,000 Turkish lira onto the table for Elif under the fig tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 CAFE OWNER [delighted, sipping]: "Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Hepsini alıyorum."
@@ -8941,7 +8941,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:40 iç-gündüz · Hatay Arkeoloji Müzesi · KASA: 25.100 ₺
+### Sahne 3 · 11:40 iç-gündüz · Hatay Arkeoloji Müzesi · KASA: 225.600 ₺
 
 Hatay Arkeoloji Müzesi'nde mozaiklerin üstündeki cam yolda yürürler. Bilgi: müze, dünyanın en zengin Roma dönemi mozaik koleksiyonlarından birine sahiptir.
 
@@ -8989,7 +8989,7 @@ LIGHTING:
 Interior during the day, around 11:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 10:20 to 11:40, after the previous shot where: the cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 10:20 to 11:40, after the previous shot where: the cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 70,000 Turkish lira onto the table for Elif under the fig tree. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9031,7 +9031,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 iç-gündüz · Antakya, tepsi kebapçısı · KASA: 24.650 ₺
+### Sahne 4 · 13:10 iç-gündüz · Antakya, tepsi kebapçısı · KASA: 225.150 ₺
 
 Öğle yemeğinde Antakya'nın tepsi kebabını yerler. Yakup Usta bakır tepsiyi masaya koyar. Hesap 450 ₺.
 
@@ -9040,7 +9040,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **TEPSİ KEBAPÇISI YAKUP** (cautious, kind): Hayırlısı olsun. Hesap dört yüz elli lira. Büyük işe dikkat, evlat.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, TEPSİ KEBAPÇISI · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 25.100 ₺ → 24.650 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
+- _Kasa videosu:_ 225.600 ₺ → 225.150 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
 
 ```
 VISUAL STYLE:
@@ -9121,7 +9121,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Antakya, sabun atölyesi · KASA: 24.650 ₺
+### Sahne 5 · 15:00 iç-gündüz · Antakya, sabun atölyesi · KASA: 225.150 ₺
 
 Eski bir sabun atölyesinde Halil Dede hakiki defne sabununun nasıl anlaşıldığını anlatır. Kaan saatine bakıp acele eder, sözü yarıda keser.
 
@@ -9211,17 +9211,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:50 iç-gündüz · Antakya dışı, depo · KASA: 2.650 ₺
+### Sahne 6 · 16:50 iç-gündüz · Antakya dışı, depo · KASA: 5.150 ₺
 
-Sedat'ın deposunda defne sabunu kolilerinin üsttekilerini açarlar, hepsi hakiki görünür. Sedat depoyu kapatmak için acele ettirir. Elif alttakilere bakmak isterken Kaan onay verir, kalan parayı sayarlar: 22.000 ₺.
+Sedat'ın deposunda defne sabunu kolilerinin üsttekilerini açarlar, hepsi hakiki görünür. Sedat depoyu kapatmak için acele ettirir. Elif alttakilere bakmak isterken Kaan onay verir, kalan parayı sayarlar: 220.000 ₺.
 
 - **ELİF** (insistent): Alttaki kolileri de açalım, Kaan. Bir tanesine bakmak istiyorum.
 - **KAAN** (impatient, waving her on): Üsttekiler hakiki, Elif. Sedat acele ediyor, depo kapanıyor. Hadi, say.
-- **ELİF** (reluctant, counting): Peki. Kalan yirmi iki bin lira... Ama içime hiç sinmedi.
+- **ELİF** (reluctant, counting): Peki. Kalan iki yüz yirmi bin lira... Ama içime hiç sinmedi.
 - **KAAN** (confident, smiling): Sinecek. Yarın bu saatte gülüyor olacağız.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA DIŞI, DEPO · 16:50
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 24.650 ₺ → 2.650 ₺ (−22.000 ₺) · alış (mal) −22.000 ₺
+- _Kasa videosu:_ 225.150 ₺ → 5.150 ₺ (−220.000 ₺) · alış (mal) −220.000 ₺
 
 ```
 VISUAL STYLE:
@@ -9240,12 +9240,12 @@ CAMERA MOVEMENT:
 static medium wide shot from the warehouse door. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 22,000 Turkish lira into Sedat's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 220,000 Turkish lira into Sedat's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ELIF [insistent]: "Alttaki kolileri de açalım, Kaan. Bir tanesine bakmak istiyorum."
 KAAN [impatient, waving her on]: "Üsttekiler hakiki, Elif. Sedat acele ediyor, depo kapanıyor. Hadi, say."
-ELIF [reluctant, counting]: "Peki. Kalan yirmi iki bin lira... Ama içime hiç sinmedi."
+ELIF [reluctant, counting]: "Peki. Kalan iki yüz yirmi bin lira... Ama içime hiç sinmedi."
 KAAN [confident, smiling]: "Sinecek. Yarın bu saatte gülüyor olacağız."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -9285,7 +9285,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 22,000 Turkish lira into Sedat's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 220,000 Turkish lira into Sedat's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ELIF [insistent]: "Alttaki kolileri de açalım, Kaan. Bir tanesine bakmak istiyorum."
@@ -9303,12 +9303,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Antakya, pansiyon · KASA: 2.650 ₺
+### Sahne 7 · 19:30 akşam · Antakya, pansiyon · KASA: 5.150 ₺
 
-Pansiyon avlusunda defne sabunu kolilerini kamyonete yüklerler. Kaan kârı hesaplar. Elif kasada sadece 2.650 ₺ kaldığını söyler.
+Pansiyon avlusunda defne sabunu kolilerini kamyonete yüklerler. Kaan kârı hesaplar. Elif kasada sadece 5.150 ₺ kaldığını söyler.
 
 - **KAAN** (excited, stacking boxes): Bunlar satılınca kasa ikiye katlanır! Adana'da Zehra Abla hepsini alacak!
-- **ELİF** (quiet, worried): Kasada iki bin altı yüz elli lira kaldı, Kaan. Her şeyimiz bu kolilerde.
+- **ELİF** (quiet, worried): Kasada beş bin yüz elli lira kaldı, Kaan. Her şeyimiz bu kolilerde.
 - **KAAN** (hopeful): Biliyorum. Ama bu sefer kazanacağız, hissediyorum.
 - **ELİF** (soft, tired): Hislerle değil, kasayla yaşıyoruz.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, PANSİYON · 19:30
@@ -9334,7 +9334,7 @@ Kaan stacks the last box onto the overloaded pickup and pats it proudly; Elif si
 
 TURKISH DIALOGUE:
 KAAN [excited, stacking boxes]: "Bunlar satılınca kasa ikiye katlanır! Adana'da Zehra Abla hepsini alacak!"
-ELIF [quiet, worried]: "Kasada iki bin altı yüz elli lira kaldı, Kaan. Her şeyimiz bu kolilerde."
+ELIF [quiet, worried]: "Kasada beş bin yüz elli lira kaldı, Kaan. Her şeyimiz bu kolilerde."
 KAAN [hopeful]: "Biliyorum. Ama bu sefer kazanacağız, hissediyorum."
 ELIF [soft, tired]: "Hislerle değil, kasayla yaşıyoruz."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -9393,7 +9393,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:40 iç-gece · Antakya, pansiyon · KASA: 2.650 ₺
+### Sahne 8 · 22:40 iç-gece · Antakya, pansiyon · KASA: 5.150 ₺
 
 Gece Elif uyuyamaz, alt sıradaki bir koliden sabun alıp ikiye keser: içi bembeyazdır, odaya ağır bir parfüm kokusu yayılır.
 
@@ -9491,7 +9491,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Hatay Arkeoloji Müzesi dünyanın en zengin mozaik koleksiyonlarından birine sahip. Yaşlı sabun ustası bir şey anlatacaktı ama dinlemedik. Gece Elif bir sabunu ikiye kesti...
 
-Kasa: 2.650 ₺
+Kasa: 5.150 ₺
 
 #İkiDiplomaBirKasa #Hatay #DefneSabunu #81İl
 ```
@@ -9500,7 +9500,7 @@ Kasa: 2.650 ₺
 
 ## Bölüm 13 · Adana · Batış
 
-**Kasa:** açılış 2.650 ₺ → kapanış 5.650 ₺ · **Hava:** bulutlu
+**Kasa:** açılış 5.150 ₺ → kapanış 44.650 ₺ · **Hava:** bulutlu
 
 **Hikâye:** Şafakta benzinlikte bütün kolileri açarlar: üst sıra dışında hepsi sahte. Sedat'ın numarası kullanılmıyor. Adana'da alıcı Zehra Abla sabunu keser: 'Bu defne değil kızım.' Kaan Taşköprü'de yıkılır, Elif onu bulur. Bir porsiyon Adana kebabını iki çatalla yerler. Hamdi Amca telefonda 'Kasa daha sıfıra düşmedi' der. Zehra Abla sabunları dürüstçe sıradan sabun diye bir oto yıkamacıya kilo hesabı sattırır. Gece Elif kasayı sayar: 'İkimiz batırdık.' Bu bölümde mal alınmaz.
 
@@ -9549,7 +9549,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 05:50 şafak · Hatay–Adana yolu, benzinlik · KASA: 2.350 ₺
+### Sahne 1 · 05:50 şafak · Hatay–Adana yolu, benzinlik · KASA: 4.850 ₺
 
 Şafakta bir benzinlikte bütün kolileri açarlar: üst sıra dışında hepsi sahtedir. Kaan Sedat'ı arar, numara kullanılmıyor. Elif sessizce yakıt parasını öder: 300 ₺.
 
@@ -9559,7 +9559,7 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 - **ELİF** (quiet, holding herself together): Bin. Adana'ya gidiyoruz. Zehra Abla'ya gösterelim.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA · BÖLÜM 13 · 05:50
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 2.650 ₺ → 2.350 ₺ (−300 ₺) · yol (mazot) −300 ₺
+- _Kasa videosu:_ 5.150 ₺ → 4.850 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
 VISUAL STYLE:
@@ -9640,7 +9640,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:20 iç-gündüz · Adana, Zehra Abla'nın deposu · KASA: 2.350 ₺
+### Sahne 2 · 09:20 iç-gündüz · Adana, Zehra Abla'nın deposu · KASA: 4.850 ₺
 
 Adana'da alıcıları Zehra Abla'nın deposuna gelirler. Zehra Abla sabunu keser, koklar, başını sallar: bu defne değildir.
 
@@ -9731,7 +9731,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:00 sabah · Taşköprü · KASA: 2.350 ₺
+### Sahne 3 · 11:00 sabah · Taşköprü · KASA: 4.850 ₺
 
 Kaan Taşköprü'nün ortasında korkuluğa yaslanıp yere çöker. Elif onu bulur. Bilgi: Taşköprü yaklaşık 1900 yıllık bir Roma köprüsüdür ve hâlâ kullanılır.
 
@@ -9819,7 +9819,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 iç-gündüz · Adana, kebapçı · KASA: 2.150 ₺
+### Sahne 4 · 13:10 iç-gündüz · Adana, kebapçı · KASA: 4.650 ₺
 
 Öğle yemeğinde bir porsiyon Adana kebabı söyleyip iki çatalla paylaşırlar. Usta durumu anlar, salata ve lavaşı ikram eder. Hesap 200 ₺.
 
@@ -9828,7 +9828,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **ELİF** (moved): Hesap iki yüz lira, değil mi? Teşekkür ederiz usta, gerçekten.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, KEBAPÇI · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 2.350 ₺ → 2.150 ₺ (−200 ₺) · masraf (öğle yemeği) −200 ₺
+- _Kasa videosu:_ 4.850 ₺ → 4.650 ₺ (−200 ₺) · masraf (öğle yemeği) −200 ₺
 
 ```
 VISUAL STYLE:
@@ -9909,7 +9909,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:10 ikindi · Seyhan kıyısı · KASA: 2.150 ₺
+### Sahne 5 · 15:10 ikindi · Seyhan kıyısı · KASA: 4.650 ₺
 
 Seyhan kıyısında Kaan amcasını arar ve her şeyi anlatır. Hamdi Amca kızmaz: kasa daha sıfıra düşmemiştir.
 
@@ -9998,17 +9998,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 17:10 ikindi · Adana, oto yıkama · KASA: 5.650 ₺
+### Sahne 6 · 17:10 ikindi · Adana, oto yıkama · KASA: 44.650 ₺
 
-Zehra Abla'nın bulduğu oto yıkamacıya sahte defne sabunu kolilerini, defne olmadığını açıkça söyleyerek sıradan sabun diye kilo hesabı satarlar. Kasaya 3.500 ₺ girer.
+Zehra Abla'nın bulduğu oto yıkamacıya sahte defne sabunu kolilerini, defne olmadığını açıkça söyleyerek sıradan sabun diye kilo hesabı satarlar. Kasaya 40.000 ₺ girer.
 
-- **OTO YIKAMACI CEMİL** (practical, friendly): Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, üç bin beş yüz lira.
+- **OTO YIKAMACI CEMİL** (practical, friendly): Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, kırk bin lira.
 - **ELİF** (honest, tired): Defne değil, baştan söyledik. Sizi kandırmak istemeyiz.
-- **OTO YIKAMACI CEMİL** (approving): Dürüstsünüz, o yüzden aldım. Üç bin beş yüz lira, buyurun.
+- **OTO YIKAMACI CEMİL** (approving): Dürüstsünüz, o yüzden aldım. Kırk bin lira, buyurun.
 - **ELİF** (quiet relief): Teşekkürler. Bu para kirli değil, en azından.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, OTO YIKAMA · 17:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 2.150 ₺ → 5.650 ₺ (+3.500 ₺) · satış +3.500 ₺
+- _Kasa videosu:_ 4.650 ₺ → 44.650 ₺ (+40.000 ₺) · satış +40.000 ₺
 
 ```
 VISUAL STYLE:
@@ -10026,12 +10026,12 @@ CAMERA MOVEMENT:
 static medium shot beside the pickup. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 40,000 Turkish lira into Elif's hand beside the stacked boxes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAR WASH OWNER [practical, friendly]: "Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, üç bin beş yüz lira."
+CAR WASH OWNER [practical, friendly]: "Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, kırk bin lira."
 ELIF [honest, tired]: "Defne değil, baştan söyledik. Sizi kandırmak istemeyiz."
-CAR WASH OWNER [approving]: "Dürüstsünüz, o yüzden aldım. Üç bin beş yüz lira, buyurun."
+CAR WASH OWNER [approving]: "Dürüstsünüz, o yüzden aldım. Kırk bin lira, buyurun."
 ELIF [quiet relief]: "Teşekkürler. Bu para kirli değil, en azından."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -10071,10 +10071,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 40,000 Turkish lira into Elif's hand beside the stacked boxes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAR WASH OWNER [practical, friendly]: "Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, üç bin beş yüz lira."
+CAR WASH OWNER [practical, friendly]: "Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, kırk bin lira."
 
 VOICE AND LIP SYNC:
 CAR WASH OWNER: real native Turkish male voice, plain, honest, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -10089,14 +10089,14 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 20:30 iç-gece · Adana, ucuz pansiyon odası · KASA: 5.650 ₺
+### Sahne 7 · 20:30 iç-gece · Adana, ucuz pansiyon odası · KASA: 44.650 ₺
 
-Pansiyonda Elif yatağın üstündeki paraları sayar: kasada 5.650 ₺ kalmıştır. Kaan özür diler. Elif suçu paylaşır: numuneyi o test etmiş, imzayı o görmüştür.
+Pansiyonda Elif yatağın üstündeki paraları sayar: kasada 44.650 ₺ kalmıştır. Kaan özür diler. Elif suçu paylaşır: numuneyi o test etmiş, imzayı o görmüştür.
 
 - **KAAN** (ashamed, not looking at her): Hepsi benim suçum. Ben acele etmeseydim...
 - **ELİF** (firm, gentle): Numuneyi ben test ettim. İmzayı ben gördüm ve sustum. İkimiz batırdık, Kaan.
-- **KAAN** (quiet): Kasa beş bin altı yüz elli lira. Baştan başlamak gibi.
-- **ELİF** (resolute, small smile): Baştan değil. Tecrübeyle başlıyoruz. O da kasaya yazılır.
+- **KAAN** (quiet): Kasa kırk dört bin altı yüz elli lira. Üç yüz yirmi binlik sabundan bu kaldı.
+- **ELİF** (resolute, small smile): Tecrübeyle başlıyoruz. O da kasaya yazılır.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, UCUZ PANSİYON ODASI · 20:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
@@ -10116,13 +10116,13 @@ CAMERA MOVEMENT:
 static medium wide shot from the doorway. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif sits on the bed with a modest stack of banknotes spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 KAAN [ashamed, not looking at her]: "Hepsi benim suçum. Ben acele etmeseydim..."
 ELIF [firm, gentle]: "Numuneyi ben test ettim. İmzayı ben gördüm ve sustum. İkimiz batırdık, Kaan."
-KAAN [quiet]: "Kasa beş bin altı yüz elli lira. Baştan başlamak gibi."
-ELIF [resolute, small smile]: "Baştan değil. Tecrübeyle başlıyoruz. O da kasaya yazılır."
+KAAN [quiet]: "Kasa kırk dört bin altı yüz elli lira. Üç yüz yirmi binlik sabundan bu kaldı."
+ELIF [resolute, small smile]: "Tecrübeyle başlıyoruz. O da kasaya yazılır."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -10137,7 +10137,7 @@ LIGHTING:
 Interior at night, around 20:30. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 17:10 to 20:30, after the previous shot where: the car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 17:10 to 20:30, after the previous shot where: the car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 40,000 Turkish lira into Elif's hand beside the stacked boxes. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10161,7 +10161,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif sits on the bed with a modest stack of banknotes spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 KAAN [ashamed, not looking at her]: "Hepsi benim suçum. Ben acele etmeseydim..."
@@ -10179,7 +10179,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:50 iç-gece · Adana, ucuz pansiyon odası · KASA: 5.650 ₺
+### Sahne 8 · 22:50 iç-gece · Adana, ucuz pansiyon odası · KASA: 44.650 ₺
 
 Gece Elif'in telefonuna Zehra Abla'dan sesli mesaj ve fotoğraf gelir: Sedat'ın deposunun kira sözleşmesi. Kiracı: Tuncay Ticaret.
 
@@ -10227,7 +10227,7 @@ LIGHTING:
 Interior at night, around 22:50. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8. Same location as the previous shot, a little later (20:30 to 22:50); the previous shot was: Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 8 of 8. Same location as the previous shot, a little later (20:30 to 22:50); the previous shot was: Elif sits on the bed with a modest stack of banknotes spread on the blanket, closes the notebook and presses it to her chest. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10281,7 +10281,7 @@ Kolilerin hepsi sahte çıktı. Taşköprü 1900 yıldır ayakta, biz bir sabunl
 
 Ama gece gelen fotoğrafta bir isim vardı.
 
-Kasa: 5.650 ₺
+Kasa: 44.650 ₺
 
 #İkiDiplomaBirKasa #Adana #Taşköprü #81İl
 ```
@@ -10290,7 +10290,7 @@ Kasa: 5.650 ₺
 
 ## Bölüm 14 · Mersin · Gündelik
 
-**Kasa:** açılış 5.650 ₺ → kapanış 4.100 ₺ · **Hava:** açık
+**Kasa:** açılış 44.650 ₺ → kapanış 6.600 ₺ · **Hava:** açık
 
 **Hikâye:** Kaan Tuncay'a gitmek ister; Elif 'Kavga değil dilekçe' der, kanıtları dosyalar. Satacak malları yoktur. Zehra Abla'nın ayarladığı bir limon paketleme tesisinde yarım gün çalışırlar, gündeliklerini öğlen alırlar. Tantuni yerler, Kızkalesi'ne bakarlar. Gündelikle birlikte küçük bir parti Mersin limonu alırlar.
 
@@ -10339,7 +10339,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 06:40 şafak · Adana–Mersin yolu, yol kenarı · KASA: 5.400 ₺
+### Sahne 1 · 06:40 şafak · Adana–Mersin yolu, yol kenarı · KASA: 44.400 ₺
 
 Şafakta yol kenarında Kaan, Tuncay'ın üstüne gitmek ister. Elif kanıtları dosyaya koymuştur: kavga değil dilekçe. Mersin'e yola çıkarlar, yol 250 ₺.
 
@@ -10349,7 +10349,7 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 - **ELİF** (practical): Zehra Abla Mersin'de iş ayarladı. Bugün çalışıyoruz.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): MERSİN · BÖLÜM 14 · 06:40
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 5.650 ₺ → 5.400 ₺ (−250 ₺) · yol (mazot) −250 ₺
+- _Kasa videosu:_ 44.650 ₺ → 44.400 ₺ (−250 ₺) · yol (mazot) −250 ₺
 
 ```
 VISUAL STYLE:
@@ -10430,7 +10430,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 08:10 sabah · Erdemli, limon paketleme tesisi · KASA: 5.400 ₺
+### Sahne 2 · 08:10 sabah · Erdemli, limon paketleme tesisi · KASA: 44.400 ₺
 
 Satacak malları yoktur. Zehra Abla'nın ayarladığı Erdemli'deki limon paketleme tesisinde yarım gün işe başlarlar. Kaan banda hemen ısınır.
 
@@ -10521,7 +10521,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 12:10 öğle · Erdemli, limon paketleme tesisi · KASA: 7.800 ₺
+### Sahne 3 · 12:10 öğle · Erdemli, limon paketleme tesisi · KASA: 46.800 ₺
 
 Öğlen ustabaşı yarım günlük gündeliklerini elden öder: 2.400 ₺. Kaan hayatının en temiz parası olduğunu söyler.
 
@@ -10530,7 +10530,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **USTABAŞI YETER** (smiling): Yarın da gelin isterseniz. Mühendis bandı hızlandırdı, beğendim.
 - **KAAN** (grinning): Gelirsek gelirim usta, gelirsek!
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 5.400 ₺ → 7.800 ₺ (+2.400 ₺) · gündelik +2.400 ₺
+- _Kasa videosu:_ 44.400 ₺ → 46.800 ₺ (+2.400 ₺) · gündelik +2.400 ₺
 
 ```
 VISUAL STYLE:
@@ -10612,7 +10612,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:10 iç-gündüz · Mersin, tantuni büfesi · KASA: 7.600 ₺
+### Sahne 4 · 13:10 iç-gündüz · Mersin, tantuni büfesi · KASA: 46.600 ₺
 
 Öğle yemeğinde Mersin'in tantunisini yerler. Tantunici sacda eti doğrar, dürümü sarar. Hesap 200 ₺.
 
@@ -10621,7 +10621,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **TANTUNİCİ ERDEM** (laughing): O zaman limon bedava, tantuni iki yüz lira. Afiyet olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): MERSİN, TANTUNİ BÜFESİ · 13:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 7.800 ₺ → 7.600 ₺ (−200 ₺) · masraf (öğle yemeği) −200 ₺
+- _Kasa videosu:_ 46.800 ₺ → 46.600 ₺ (−200 ₺) · masraf (öğle yemeği) −200 ₺
 
 ```
 VISUAL STYLE:
@@ -10702,7 +10702,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:20 ikindi · Kızkalesi sahili · KASA: 7.600 ₺
+### Sahne 5 · 15:20 ikindi · Kızkalesi sahili · KASA: 46.600 ₺
 
 Kızkalesi sahilinde denizin içindeki kaleye bakarlar. Bilgi: Kızkalesi kıyıdan yaklaşık 200 metre açıkta, küçük bir adadadır.
 
@@ -10792,17 +10792,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:50 ikindi · Erdemli, limon bahçesi · KASA: 4.100 ₺
+### Sahne 6 · 16:50 ikindi · Erdemli, limon bahçesi · KASA: 6.600 ₺
 
-Gündelikle kasadaki parayı birleştirip küçük bir parti Mersin limonu alırlar. Bu kez ikisi de kasaları tek tek açar. Kasadan 3.500 ₺ çıkar.
+Gündelikle kasadaki parayı birleştirip küçük bir parti Mersin limonu alırlar. Bu kez ikisi de kasaları tek tek açar. Kasadan 40.000 ₺ çıkar.
 
-- **LİMON ÜRETİCİSİ SABRİ** (honest): Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Üç bin beş yüz lira.
+- **LİMON ÜRETİCİSİ SABRİ** (honest): Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Kırk bin lira.
 - **ELİF** (careful): Altına da baktık, ortasına da. İkimiz de onaylıyoruz.
 - **LİMON ÜRETİCİSİ SABRİ** (approving): Akıllısınız. Bu işte dikkatli olan kazanır.
-- **ELİF** (dry, counting): Dikkati pahalıya öğrendik. Üç bin beş yüz lira, buyurun.
+- **ELİF** (dry, counting): Dikkati pahalıya öğrendik. Kırk bin lira, buyurun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ERDEMLİ, LİMON BAHÇESİ · 16:50
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 7.600 ₺ → 4.100 ₺ (−3.500 ₺) · alış (mal) −3.500 ₺
+- _Kasa videosu:_ 46.600 ₺ → 6.600 ₺ (−40.000 ₺) · alış (mal) −40.000 ₺
 
 ```
 VISUAL STYLE:
@@ -10821,13 +10821,13 @@ CAMERA MOVEMENT:
 static medium shot beside the crates. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 3,500 Turkish lira to the grower. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 40,000 Turkish lira to the grower. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-LEMON GROWER [honest]: "Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Üç bin beş yüz lira."
+LEMON GROWER [honest]: "Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Kırk bin lira."
 ELIF [careful]: "Altına da baktık, ortasına da. İkimiz de onaylıyoruz."
 LEMON GROWER [approving]: "Akıllısınız. Bu işte dikkatli olan kazanır."
-ELIF [dry, counting]: "Dikkati pahalıya öğrendik. Üç bin beş yüz lira, buyurun."
+ELIF [dry, counting]: "Dikkati pahalıya öğrendik. Kırk bin lira, buyurun."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -10866,10 +10866,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 3,500 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 40,000 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-LEMON GROWER [honest]: "Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Üç bin beş yüz lira."
+LEMON GROWER [honest]: "Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Kırk bin lira."
 
 VOICE AND LIP SYNC:
 LEMON GROWER: real native Turkish male voice, easygoing, sounds about 62 years old, natural standard Turkish pronunciation.
@@ -10884,7 +10884,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Kızkalesi sahili · KASA: 4.100 ₺
+### Sahne 7 · 19:30 akşam · Kızkalesi sahili · KASA: 6.600 ₺
 
 Akşam sahilde Zehra Abla arar ve tek bir tavsiye verir: küçük al, çok sat. Elif yeni kuralı deftere yazar.
 
@@ -10976,7 +10976,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:30 gece · Toros yolu · KASA: 4.100 ₺
+### Sahne 8 · 22:30 gece · Toros yolu · KASA: 6.600 ₺
 
 Gece Toros yolunda arkadaki bir araç selektör yapar ve yanlarına yanaşır. Kaan aracı tanır: Tuncay'ın kamyoneti.
 
@@ -11075,7 +11075,7 @@ Satacak malımız yoktu. Biz de limon paketledik. 🍋
 
 Yarım günlük gündelik, hayatımızın en temiz parası oldu. Kızkalesi kıyıdan iki yüz metre açıkta, yüzyıllardır dalgaların ortasında ayakta. Zehra Abla'nın kuralı: küçük al, çok sat. Gece Toros yolunda arkamızdan bir araç selektör yaptı...
 
-Kasa: 4.100 ₺
+Kasa: 6.600 ₺
 
 #İkiDiplomaBirKasa #Mersin #Limon #81İl
 ```
@@ -11084,7 +11084,7 @@ Kasa: 4.100 ₺
 
 ## Bölüm 15 · Kayseri · Sabır Mayası
 
-**Kasa:** açılış 4.100 ₺ → kapanış 4.900 ₺ · **Hava:** açık
+**Kasa:** açılış 6.600 ₺ → kapanış 7.900 ₺ · **Hava:** açık
 
 **Hikâye:** Tuncay camdan 'Sabun nasıldı?' diye bağırıp geçer. Kaan peşine düşmek ister; Elif plakanın fotoğrafını çeker ve onu durdurur. Limonları Kayseri'de bir lokantaya satarlar. Erciyes'e bakarlar, mantı yerler. Bir pastırmacıdan küçük bir parti pastırma alırlar.
 
@@ -11133,7 +11133,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 05:40 şafak · Toros geçidi · KASA: 3.700 ₺
+### Sahne 1 · 05:40 şafak · Toros geçidi · KASA: 6.200 ₺
 
 Tuncay bütün gece peşlerinden gelmiştir. Şafakta geçitte camdan 'Sabun nasıldı?' diye bağırıp hızla uzaklaşır. Kaan peşine düşmek ister; Elif plakanın fotoğrafını çekip onu durdurur. Yol 400 ₺.
 
@@ -11143,7 +11143,7 @@ Tuncay bütün gece peşlerinden gelmiştir. Şafakta geçitte camdan 'Sabun nas
 - **ELİF** (quiet, steely): Görüşeceğiz. Ama mahkemede.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ · BÖLÜM 15 · 05:40
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 4.100 ₺ → 3.700 ₺ (−400 ₺) · yol (mazot) −400 ₺
+- _Kasa videosu:_ 6.600 ₺ → 6.200 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -11225,17 +11225,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:40 iç-gündüz · Kayseri, lokanta · KASA: 10.200 ₺
+### Sahne 2 · 09:40 iç-gündüz · Kayseri, lokanta · KASA: 78.200 ₺
 
-Kayseri'de bir lokantaya Mersin limonu satarlar. Necdet Bey limonu çorbaya sıkıp tadar, hepsini alır. Kasaya 6.500 ₺ girer.
+Kayseri'de bir lokantaya Mersin limonu satarlar. Necdet Bey limonu çorbaya sıkıp tadar, hepsini alır. Kasaya 72.000 ₺ girer.
 
 - **LOKANTACI NECDET** (tasting, pleased): Mersin limonu çorbanın ruhudur. Bak, bir tane sıktım, çorba güldü. Hepsini alıyorum.
-- **ELİF** (businesslike): Toplam altı bin beş yüz lira. Taze, bugün sabah toplandı.
-- **LOKANTACI NECDET** (decisive): Altı bin beş yüz lira, buyurun. Haftaya yine getirin.
+- **ELİF** (businesslike): Toplam yetmiş iki bin lira. Taze, bugün sabah toplandı.
+- **LOKANTACI NECDET** (decisive): Yetmiş iki bin lira, buyurun. Haftaya yine getirin.
 - **ELİF** (quietly satisfied): Kural bir işe yaradı: küçük al, çok sat.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ, LOKANTA · 09:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 3.700 ₺ → 10.200 ₺ (+6.500 ₺) · satış +6.500 ₺
+- _Kasa videosu:_ 6.200 ₺ → 78.200 ₺ (+72.000 ₺) · satış +72.000 ₺
 
 ```
 VISUAL STYLE:
@@ -11253,12 +11253,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 72,000 Turkish lira onto a white tablecloth for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 RESTAURANT OWNER [tasting, pleased]: "Mersin limonu çorbanın ruhudur. Bak, bir tane sıktım, çorba güldü. Hepsini alıyorum."
-ELIF [businesslike]: "Toplam altı bin beş yüz lira. Taze, bugün sabah toplandı."
-RESTAURANT OWNER [decisive]: "Altı bin beş yüz lira, buyurun. Haftaya yine getirin."
+ELIF [businesslike]: "Toplam yetmiş iki bin lira. Taze, bugün sabah toplandı."
+RESTAURANT OWNER [decisive]: "Yetmiş iki bin lira, buyurun. Haftaya yine getirin."
 ELIF [quietly satisfied]: "Kural bir işe yaradı: küçük al, çok sat."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -11298,7 +11298,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 72,000 Turkish lira onto a white tablecloth for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 RESTAURANT OWNER [tasting, pleased]: "Mersin limonu çorbanın ruhudur. Bak, bir tane sıktım, çorba güldü. Hepsini alıyorum."
@@ -11316,7 +11316,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:10 sabah · Erciyes Dağı manzarası · KASA: 10.200 ₺
+### Sahne 3 · 11:10 sabah · Erciyes Dağı manzarası · KASA: 78.200 ₺
 
 Erciyes Dağı'na karşı dururlar. Bilgi: Erciyes 3917 metreyle İç Anadolu'nun en yüksek dağıdır.
 
@@ -11364,7 +11364,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 72,000 Turkish lira onto a white tablecloth for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11406,7 +11406,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Kayseri, mantıcı · KASA: 9.900 ₺
+### Sahne 4 · 13:00 iç-gündüz · Kayseri, mantıcı · KASA: 77.900 ₺
 
 Öğle yemeğinde Kayseri mantısı yerler. Gülsüm Hanım bir kaşığa kırk mantı sığması gerektiğini söyler. Hesap 300 ₺.
 
@@ -11415,7 +11415,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **MANTICI GÜLSÜM** (laughing): Ohoo, damat olursun ancak. Hesap üç yüz lira, afiyet olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ, MANTICI · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 10.200 ₺ → 9.900 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
+- _Kasa videosu:_ 78.200 ₺ → 77.900 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
 
 ```
 VISUAL STYLE:
@@ -11496,7 +11496,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Kayseri, pastırmacı · KASA: 9.900 ₺
+### Sahne 5 · 15:00 iç-gündüz · Kayseri, pastırmacı · KASA: 77.900 ₺
 
 Pastırmacı Ahmet Usta pastırmanın çemenle kaplanıp nasıl kurutulduğunu anlatır, ince bir dilim keser.
 
@@ -11586,16 +11586,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:30 iç-gündüz · Kayseri, pastırmacı · KASA: 4.900 ₺
+### Sahne 6 · 16:30 iç-gündüz · Kayseri, pastırmacı · KASA: 7.900 ₺
 
-Küçük bir parti pastırma alırlar. Elif paketleri tek tek açtırıp bakar. Kasadan 5.000 ₺ çıkar.
+Küçük bir parti pastırma alırlar. Elif paketleri tek tek açtırıp bakar. Kasadan 70.000 ₺ çıkar.
 
-- **PASTIRMACI AHMET** (open, honest): Hangisini isterseniz açarım, içine bakın. Küçük parti, beş bin lira.
+- **PASTIRMACI AHMET** (open, honest): Hangisini isterseniz açarım, içine bakın. Küçük parti, yetmiş bin lira.
 - **ELİF** (precise): Şunu, şunu ve en alttakini açın lütfen.
 - **PASTIRMACI AHMET** (patient, opening packages): Buyur kızım. Hepsi aynı, hepsi helal.
-- **ELİF** (satisfied): Hepsi temiz. Alıyoruz, beş bin lira. Küçük al, çok sat.
+- **ELİF** (satisfied): Hepsi temiz. Alıyoruz, yetmiş bin lira. Küçük al, çok sat.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 9.900 ₺ → 4.900 ₺ (−5.000 ₺) · alış (mal) −5.000 ₺
+- _Kasa videosu:_ 77.900 ₺ → 7.900 ₺ (−70.000 ₺) · alış (mal) −70.000 ₺
 
 ```
 VISUAL STYLE:
@@ -11613,13 +11613,13 @@ CAMERA MOVEMENT:
 static medium shot across the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 5,000 Turkish lira onto the marble counter. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 70,000 Turkish lira onto the marble counter. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTIRMA MAKER [open, honest]: "Hangisini isterseniz açarım, içine bakın. Küçük parti, beş bin lira."
+PASTIRMA MAKER [open, honest]: "Hangisini isterseniz açarım, içine bakın. Küçük parti, yetmiş bin lira."
 ELIF [precise]: "Şunu, şunu ve en alttakini açın lütfen."
 PASTIRMA MAKER [patient, opening packages]: "Buyur kızım. Hepsi aynı, hepsi helal."
-ELIF [satisfied]: "Hepsi temiz. Alıyoruz, beş bin lira. Küçük al, çok sat."
+ELIF [satisfied]: "Hepsi temiz. Alıyoruz, yetmiş bin lira. Küçük al, çok sat."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -11658,10 +11658,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 5,000 Turkish lira onto the marble counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 70,000 Turkish lira onto the marble counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTIRMA MAKER [open, honest]: "Hangisini isterseniz açarım, içine bakın. Küçük parti, beş bin lira."
+PASTIRMA MAKER [open, honest]: "Hangisini isterseniz açarım, içine bakın. Küçük parti, yetmiş bin lira."
 
 VOICE AND LIP SYNC:
 PASTIRMA MAKER: real native Turkish male voice, precise, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -11676,7 +11676,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:40 iç-gece · Kayseri, otel odası · KASA: 4.900 ₺
+### Sahne 7 · 19:40 iç-gece · Kayseri, otel odası · KASA: 7.900 ₺
 
 Otel odasında Elif defterin ilk sayfasına kuralları yazar. Kaan bir kural ekletir: Tuncay'a cevap yok.
 
@@ -11766,7 +11766,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:20 iç-gece · Kayseri, otel odası · KASA: 4.900 ₺
+### Sahne 8 · 22:20 iç-gece · Kayseri, otel odası · KASA: 7.900 ₺
 
 Gece Elif defterin arka kapağının kabardığını fark eder. Astarı açınca Hamdi Amca'nın el yazısıyla bir zarf çıkar; ilk gün garajda gizlice koymuştur: 'İlk büyük batışta açın.'
 
@@ -11864,7 +11864,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Erciyes 3917 metreyle İç Anadolu'nun en yüksek dağı. Kayseri mantısında bir kaşığa kırk mantı sığmalıymış, Kaan saydı. Gece defterin astarından Hamdi Amca'nın yazısıyla bir zarf çıktı: 'İlk büyük batışta açın.'
 
-Kasa: 4.900 ₺
+Kasa: 7.900 ₺
 
 #İkiDiplomaBirKasa #Kayseri #Mantı #81İl
 ```
@@ -11873,7 +11873,7 @@ Kasa: 4.900 ₺
 
 ## Bölüm 16 · Nevşehir · Yerin Altındaki Şehir
 
-**Kasa:** açılış 4.900 ₺ → kapanış 6.750 ₺ · **Hava:** açık
+**Kasa:** açılış 7.900 ₺ → kapanış 27.250 ₺ · **Hava:** açık
 
 **Hikâye:** Şafakta balonların altında zarfı açarlar: içinde para yoktur; 1987'de yanan TIR'ının önünde genç Hamdi'nin fotoğrafı ve bir not vardır: 'Ertesi gün yine yola çıktım.' Pastırmayı Göreme'de bir otele satarlar. Derinkuyu Yeraltı Şehri'ne inerler, testi kebabı yerler. Avanos'tan çömlek alırlar.
 
@@ -11923,7 +11923,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 05:50 şafak · Göreme, vadi kenarı · KASA: 4.600 ₺
+### Sahne 1 · 05:50 şafak · Göreme, vadi kenarı · KASA: 7.600 ₺
 
 Kayseri'den gece yola çıkıp Göreme'ye varırlar, yol 300 ₺. Balonların altında zarfı açarlar: para yoktur. 1987'de yanan TIR'ının önünde genç Hamdi'nin fotoğrafı ve bir not vardır.
 
@@ -11933,7 +11933,7 @@ Kayseri'den gece yola çıkıp Göreme'ye varırlar, yol 300 ₺. Balonların al
 - **KAAN** (teary, smiling): Yol bırakmış. O zaman yola devam.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): NEVŞEHİR · BÖLÜM 16 · 05:50
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 4.900 ₺ → 4.600 ₺ (−300 ₺) · yol (mazot) −300 ₺
+- _Kasa videosu:_ 7.900 ₺ → 7.600 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
 VISUAL STYLE:
@@ -12014,17 +12014,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:30 sabah · Göreme, mağara otel · KASA: 12.600 ₺
+### Sahne 2 · 09:30 sabah · Göreme, mağara otel · KASA: 137.600 ₺
 
-Göreme'de bir mağara otelin kahvaltısına pastırma satarlar. Zeynep Hanım ince dilimleri tadar, hepsini alır. Kasaya 8.000 ₺ girer.
+Göreme'de bir mağara otelin kahvaltısına pastırma satarlar. Zeynep Hanım ince dilimleri tadar, hepsini alır. Kasaya 130.000 ₺ girer.
 
 - **MAĞARA OTELCİSİ ZEYNEP** (tasting, pleased): Misafirlerim kahvaltıda Kayseri pastırması ister. İnce dilim, tam kıvamında. Hepsini alıyorum.
-- **ELİF** (businesslike): Toplam sekiz bin lira. Paketleri isterseniz tek tek açarım.
-- **MAĞARA OTELCİSİ ZEYNEP** (warm): Gerek yok, tadı belli. Sekiz bin lira, buyurun.
+- **ELİF** (businesslike): Toplam yüz otuz bin lira. Paketleri isterseniz tek tek açarım.
+- **MAĞARA OTELCİSİ ZEYNEP** (warm): Gerek yok, tadı belli. Yüz otuz bin lira, buyurun.
 - **ELİF** (quietly proud): Kural bir yine çalıştı. Teşekkürler, Zeynep Hanım.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): GÖREME, MAĞARA OTEL · 09:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 4.600 ₺ → 12.600 ₺ (+8.000 ₺) · satış +8.000 ₺
+- _Kasa videosu:_ 7.600 ₺ → 137.600 ₺ (+130.000 ₺) · satış +130.000 ₺
 
 ```
 VISUAL STYLE:
@@ -12042,12 +12042,12 @@ CAMERA MOVEMENT:
 static medium shot on the terrace. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 130,000 Turkish lira into Elif's hand with the valley behind them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 CAVE HOTEL OWNER [tasting, pleased]: "Misafirlerim kahvaltıda Kayseri pastırması ister. İnce dilim, tam kıvamında. Hepsini alıyorum."
-ELIF [businesslike]: "Toplam sekiz bin lira. Paketleri isterseniz tek tek açarım."
-CAVE HOTEL OWNER [warm]: "Gerek yok, tadı belli. Sekiz bin lira, buyurun."
+ELIF [businesslike]: "Toplam yüz otuz bin lira. Paketleri isterseniz tek tek açarım."
+CAVE HOTEL OWNER [warm]: "Gerek yok, tadı belli. Yüz otuz bin lira, buyurun."
 ELIF [quietly proud]: "Kural bir yine çalıştı. Teşekkürler, Zeynep Hanım."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -12087,7 +12087,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 130,000 Turkish lira into Elif's hand with the valley behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 CAVE HOTEL OWNER [tasting, pleased]: "Misafirlerim kahvaltıda Kayseri pastırması ister. İnce dilim, tam kıvamında. Hepsini alıyorum."
@@ -12105,7 +12105,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:10 iç-gündüz · Derinkuyu Yeraltı Şehri · KASA: 12.600 ₺
+### Sahne 3 · 11:10 iç-gündüz · Derinkuyu Yeraltı Şehri · KASA: 137.600 ₺
 
 Derinkuyu Yeraltı Şehri'nin dar tünellerinde eğilerek yürürler. Bilgi: şehir yaklaşık 85 metre derinliğe iner, binlerce kişiyi barındırabilir.
 
@@ -12153,7 +12153,7 @@ LIGHTING:
 Interior during the day, around 11:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: the hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: the hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 130,000 Turkish lira into Elif's hand with the valley behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12195,7 +12195,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Nevşehir, testi kebapçısı · KASA: 12.250 ₺
+### Sahne 4 · 13:00 iç-gündüz · Nevşehir, testi kebapçısı · KASA: 137.250 ₺
 
 Öğle yemeğinde testi kebabı yerler. Garson testiyi çekiçle kırar. Kaan ilk kez bir şey kırılınca sevinir. Hesap 350 ₺.
 
@@ -12204,7 +12204,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **GARSON EMRE** (laughing): Afiyet olsun. Hesap üç yüz elli lira, testinin parçası hatıra.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): NEVŞEHİR, TESTİ KEBAPÇISI · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 12.600 ₺ → 12.250 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
+- _Kasa videosu:_ 137.600 ₺ → 137.250 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
 
 ```
 VISUAL STYLE:
@@ -12285,7 +12285,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Avanos, çömlek atölyesi · KASA: 12.250 ₺
+### Sahne 5 · 15:00 iç-gündüz · Avanos, çömlek atölyesi · KASA: 137.250 ₺
 
 Avanos'ta İsmail Usta Kızılırmak'ın kırmızı kiliyle çömlek yapar. Kaan çarkta dener, çömlek çöker. Elif ellerini Kaan'ın ellerinin üstüne koyar; ikinci deneme tutar.
 
@@ -12376,16 +12376,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 iç-gündüz · Avanos, çömlek atölyesi · KASA: 6.750 ₺
+### Sahne 6 · 16:40 iç-gündüz · Avanos, çömlek atölyesi · KASA: 27.250 ₺
 
-İsmail Usta'dan Avanos çömleği alırlar. Elif her birini parmağıyla tıklatıp sesini dinler. Kasadan 5.500 ₺ çıkar.
+İsmail Usta'dan Avanos çömleği alırlar. Elif her birini parmağıyla tıklatıp sesini dinler. Kasadan 110.000 ₺ çıkar.
 
-- **ÇÖMLEKÇİ İSMAİL USTA** (instructive): Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Otuz çömlek, beş bin beş yüz lira.
-- **ELİF** (satisfied, tapping a pot): Hepsini tıklattım. Hepsi çın dedi. Beş bin beş yüz lira, alıyoruz usta.
+- **ÇÖMLEKÇİ İSMAİL USTA** (instructive): Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Üç yüz çömlek, yüz on bin lira.
+- **ELİF** (satisfied, tapping a pot): Hepsini tıklattım. Hepsi çın dedi. Yüz on bin lira, alıyoruz usta.
 - **ÇÖMLEKÇİ İSMAİL USTA** (advising): Kırşehir'e götürün, orada Avanos çömleği aranır.
 - **ELİF** (smiling): Yarın Kırşehir. Çın çın satarız.
 - _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
-- _Kasa videosu:_ 12.250 ₺ → 6.750 ₺ (−5.500 ₺) · alış (mal) −5.500 ₺
+- _Kasa videosu:_ 137.250 ₺ → 27.250 ₺ (−110.000 ₺) · alış (mal) −110.000 ₺
 
 ```
 VISUAL STYLE:
@@ -12403,11 +12403,11 @@ CAMERA MOVEMENT:
 static medium shot beside the shelves. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 110,000 Turkish lira into the potter's clay-stained hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-POTTER [instructive]: "Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Otuz çömlek, beş bin beş yüz lira."
-ELIF [satisfied, tapping a pot]: "Hepsini tıklattım. Hepsi çın dedi. Beş bin beş yüz lira, alıyoruz usta."
+POTTER [instructive]: "Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Üç yüz çömlek, yüz on bin lira."
+ELIF [satisfied, tapping a pot]: "Hepsini tıklattım. Hepsi çın dedi. Yüz on bin lira, alıyoruz usta."
 POTTER [advising]: "Kırşehir'e götürün, orada Avanos çömleği aranır."
 ELIF [smiling]: "Yarın Kırşehir. Çın çın satarız."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -12448,10 +12448,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 110,000 Turkish lira into the potter's clay-stained hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-POTTER [instructive]: "Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Otuz çömlek, beş bin beş yüz lira."
+POTTER [instructive]: "Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Üç yüz çömlek, yüz on bin lira."
 
 VOICE AND LIP SYNC:
 POTTER: real native Turkish male voice, patient, humorous, sounds about 69 years old, natural standard Turkish pronunciation.
@@ -12466,7 +12466,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:20 akşam · Göreme, vadi kenarı · KASA: 6.750 ₺
+### Sahne 7 · 19:20 akşam · Göreme, vadi kenarı · KASA: 27.250 ₺
 
 Akşam vadi kenarında Hamdi Amca'nın fotoğrafını kamyonetin ön paneline sıkıştırırlar.
 
@@ -12514,7 +12514,7 @@ LIGHTING:
 Early evening, around 19:20. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 16:40 to 19:20, after the previous shot where: Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:20, after the previous shot where: Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 110,000 Turkish lira into the potter's clay-stained hand. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12556,7 +12556,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:00 gece · Göreme, sokak · KASA: 6.750 ₺
+### Sahne 8 · 22:00 gece · Göreme, sokak · KASA: 27.250 ₺
 
 Gece Göreme'de yürürken parlak siyah bir kamyonet görürler: Tuncay'ın. Kasasında Hakiki Hatay Defne Sabunu diye satılan, kendi kolilerinin aynısı vardır. Elif fotoğraf çeker.
 
@@ -12655,7 +12655,7 @@ Zarfın içinde para yoktu. Yanmış bir TIR'ın önünde genç Hamdi Amca vard�
 
 'Ertesi gün yine yola çıktım.' Derinkuyu Yeraltı Şehri yaklaşık 85 metre derinliğe iniyor; dipte bile şehir kurulabiliyormuş. Avanos'ta dört elle bir çömlek yaptık. Ama gece Göreme'de tanıdık koliler gördük.
 
-Kasa: 6.750 ₺
+Kasa: 27.250 ₺
 
 #İkiDiplomaBirKasa #Nevşehir #Kapadokya #81İl
 ```
@@ -12664,7 +12664,7 @@ Kasa: 6.750 ₺
 
 ## Bölüm 17 · Kırşehir · Bozkırın Sesi
 
-**Kasa:** açılış 6.750 ₺ → kapanış 8.150 ₺ · **Hava:** rüzgârlı
+**Kasa:** açılış 27.250 ₺ → kapanış 66.650 ₺ · **Hava:** rüzgârlı
 
 **Hikâye:** Sabah Elif fotoğrafları Zehra Abla'ya yollar; Zehra Abla 'Kanıt topla, savcılığa beraber gideriz' der. Çömlekleri bir hediyelik eşya dükkânına satarlar. Cacabey Medresesi'ni gezerler, çullama yerler. Bir bağlama atölyesinde Neşet Ertaş türküsü dinlerler. Kaman'dan ceviz alırlar.
 
@@ -12713,7 +12713,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:30 sabah · Kırşehir yolu, kamyonet içi · KASA: 6.450 ₺
+### Sahne 1 · 07:30 sabah · Kırşehir yolu, kamyonet içi · KASA: 26.950 ₺
 
 Yolda Elif Göreme fotoğraflarını Zehra Abla'ya yollar. Zehra Abla arar: kanıt toplasınlar, savcılığa beraber gideceklerdir. Yol 300 ₺.
 
@@ -12723,7 +12723,7 @@ Yolda Elif Göreme fotoğraflarını Zehra Abla'ya yollar. Zehra Abla arar: kan�
 - **ELİF** (quiet, resolute): Kazanmasak da dürüst kalacağız. Söz.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR · BÖLÜM 17 · 07:30
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 6.750 ₺ → 6.450 ₺ (−300 ₺) · yol (mazot) −300 ₺
+- _Kasa videosu:_ 27.250 ₺ → 26.950 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
 VISUAL STYLE:
@@ -12806,17 +12806,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:40 sabah · Kırşehir, hediyelik eşya dükkânı · KASA: 14.450 ₺
+### Sahne 2 · 09:40 sabah · Kırşehir, hediyelik eşya dükkânı · KASA: 226.950 ₺
 
-Kırşehir'de bir hediyelik eşya dükkânına Avanos çömleği satarlar. Serkan Bey çömleği tıklatıp sesini dinler. Kasaya 8.000 ₺ girer.
+Kırşehir'de bir hediyelik eşya dükkânına Avanos çömleği satarlar. Serkan Bey çömleği tıklatıp sesini dinler. Kasaya 200.000 ₺ girer.
 
 - **HEDİYELİKÇİ SERKAN** (tapping, pleased): Avanos'un çömleği sağlam öter. Bakın, çın çın. Hepsini alıyorum.
-- **ELİF** (businesslike): Otuz çömlek, toplam sekiz bin lira.
-- **HEDİYELİKÇİ SERKAN** (impressed): Sekiz bin lira, buyurun. Siz bu işi biliyorsunuz.
+- **ELİF** (businesslike): Üç yüz çömlek, toplam iki yüz bin lira.
+- **HEDİYELİKÇİ SERKAN** (impressed): İki yüz bin lira, buyurun. Siz bu işi biliyorsunuz.
 - **ELİF** (dry, smiling): Sağlam öğrendik: önce tıklat, sonra al.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR, HEDİYELİK EŞYA DÜKKÂNI · 09:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 6.450 ₺ → 14.450 ₺ (+8.000 ₺) · satış +8.000 ₺
+- _Kasa videosu:_ 26.950 ₺ → 226.950 ₺ (+200.000 ₺) · satış +200.000 ₺
 
 ```
 VISUAL STYLE:
@@ -12834,12 +12834,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The shop owner flicks a red clay pot, listens, smiles and counts 200,000 Turkish lira into Elif's hand at the front window. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 GIFT SHOP OWNER [tapping, pleased]: "Avanos'un çömleği sağlam öter. Bakın, çın çın. Hepsini alıyorum."
-ELIF [businesslike]: "Otuz çömlek, toplam sekiz bin lira."
-GIFT SHOP OWNER [impressed]: "Sekiz bin lira, buyurun. Siz bu işi biliyorsunuz."
+ELIF [businesslike]: "Üç yüz çömlek, toplam iki yüz bin lira."
+GIFT SHOP OWNER [impressed]: "İki yüz bin lira, buyurun. Siz bu işi biliyorsunuz."
 ELIF [dry, smiling]: "Sağlam öğrendik: önce tıklat, sonra al."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -12879,7 +12879,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The shop owner flicks a red clay pot, listens, smiles and counts 200,000 Turkish lira into Elif's hand at the front window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 GIFT SHOP OWNER [tapping, pleased]: "Avanos'un çömleği sağlam öter. Bakın, çın çın. Hepsini alıyorum."
@@ -12897,7 +12897,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:10 sabah · Cacabey Medresesi · KASA: 14.450 ₺
+### Sahne 3 · 11:10 sabah · Cacabey Medresesi · KASA: 226.950 ₺
 
 Cacabey Medresesi'nin önündedirler. Bilgi: medrese 1272'de gökbilim eğitimi için kurulmuş, Anadolu'nun ilk gözlemevlerinden biridir.
 
@@ -12945,7 +12945,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Windy, coats and hair moving gently in the breeze. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the shop owner flicks a red clay pot, listens, smiles and counts 200,000 Turkish lira into Elif's hand at the front window. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12987,7 +12987,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Kırşehir, ev yemekleri lokantası · KASA: 14.150 ₺
+### Sahne 4 · 13:00 iç-gündüz · Kırşehir, ev yemekleri lokantası · KASA: 226.650 ₺
 
 Öğle yemeğinde Kırşehir'in çullamasını yerler: ince yufka katları arasında tavuk. Hesap 300 ₺.
 
@@ -12996,7 +12996,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **AŞÇI MÜZEYYEN** (amused): Komplo değil evlat, tecrübe. Hesap üç yüz lira, afiyet olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR, EV YEMEKLERİ LOKANTASI · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 14.450 ₺ → 14.150 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
+- _Kasa videosu:_ 226.950 ₺ → 226.650 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
 
 ```
 VISUAL STYLE:
@@ -13077,7 +13077,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 iç-gündüz · Kırşehir, bağlama atölyesi · KASA: 14.150 ₺
+### Sahne 5 · 15:00 iç-gündüz · Kırşehir, bağlama atölyesi · KASA: 226.650 ₺
 
 Bağlama atölyesinde Veysel Usta, Kırşehirli ozan Neşet Ertaş'ın bir türküsünü çalar. Kaan sessizce dinler, gözleri dolar.
 
@@ -13167,17 +13167,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 ikindi · Kaman, ceviz deposu · KASA: 8.150 ₺
+### Sahne 6 · 16:40 ikindi · Kaman, ceviz deposu · KASA: 66.650 ₺
 
-Kaman'da Hasan Bey'den Kaman cevizi alırlar. Elif çuvalın en dibinden avuçla ceviz çıkarıp kırar. Kasadan 6.000 ₺ çıkar.
+Kaman'da Hasan Bey'den Kaman cevizi alırlar. Elif çuvalın en dibinden avuçla ceviz çıkarıp kırar. Kasadan 160.000 ₺ çıkar.
 
-- **KAMANLI CEVİZCİ HASAN** (proud, confident): Kaman cevizi, dibi de üstü de dolu. Çuvalın neresinden istersen al, kır. Altı bin lira.
+- **KAMANLI CEVİZCİ HASAN** (proud, confident): Kaman cevizi, dibi de üstü de dolu. İstediğin yerden kır. Yüz altmış bin lira.
 - **ELİF** (careful, cracking walnuts): En dibinden alıyorum. Kırdım... Dolu. Bir tane daha... O da dolu.
 - **KAMANLI CEVİZCİ HASAN** (laughing): Kırk yıllık ceviz işi kızım. Sahtesi bende olmaz.
-- **ELİF** (satisfied): Biliyorum. Altı bin lira, alıyoruz.
+- **ELİF** (satisfied): Biliyorum. Yüz altmış bin lira, alıyoruz.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAMAN, CEVİZ DEPOSU · 16:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 14.150 ₺ → 8.150 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
+- _Kasa videosu:_ 226.650 ₺ → 66.650 ₺ (−160.000 ₺) · alış (mal) −160.000 ₺
 
 ```
 VISUAL STYLE:
@@ -13195,13 +13195,13 @@ CAMERA MOVEMENT:
 static medium shot beside the sacks. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 160,000 Turkish lira onto the wooden scale. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT FARMER [proud, confident]: "Kaman cevizi, dibi de üstü de dolu. Çuvalın neresinden istersen al, kır. Altı bin lira."
+WALNUT FARMER [proud, confident]: "Kaman cevizi, dibi de üstü de dolu. İstediğin yerden kır. Yüz altmış bin lira."
 ELIF [careful, cracking walnuts]: "En dibinden alıyorum. Kırdım... Dolu. Bir tane daha... O da dolu."
 WALNUT FARMER [laughing]: "Kırk yıllık ceviz işi kızım. Sahtesi bende olmaz."
-ELIF [satisfied]: "Biliyorum. Altı bin lira, alıyoruz."
+ELIF [satisfied]: "Biliyorum. Yüz altmış bin lira, alıyoruz."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -13240,10 +13240,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 160,000 Turkish lira onto the wooden scale. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT FARMER [proud, confident]: "Kaman cevizi, dibi de üstü de dolu. Çuvalın neresinden istersen al, kır. Altı bin lira."
+WALNUT FARMER [proud, confident]: "Kaman cevizi, dibi de üstü de dolu. İstediğin yerden kır. Yüz altmış bin lira."
 
 VOICE AND LIP SYNC:
 WALNUT FARMER: real native Turkish male voice, plain, friendly, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -13258,7 +13258,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:40 iç-gece · Kırşehir, otel odası · KASA: 8.150 ₺
+### Sahne 7 · 19:40 iç-gece · Kırşehir, otel odası · KASA: 66.650 ₺
 
 Otel odasında Elif kanıt dosyasını düzenler: makbuz, kira sözleşmesi, plaka ve Göreme fotoğrafları. Kaan dosyayı kaldırıp tartar.
 
@@ -13306,7 +13306,7 @@ LIGHTING:
 Interior at night, around 19:40. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 160,000 Turkish lira onto the wooden scale. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13348,7 +13348,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:10 iç-gece · Kırşehir, otel odası · KASA: 8.150 ₺
+### Sahne 8 · 22:10 iç-gece · Kırşehir, otel odası · KASA: 66.650 ₺
 
 Gece Zehra Abla arar: Sedat yakalanmıştır ve ifadesinde bir isim vermiştir. Yarın Ankara'da olmaları gerekir.
 
@@ -13448,7 +13448,7 @@ Bozkırın sesi Neşet Ertaş'ın memleketindeyiz. 🎶
 
 Cacabey Medresesi 1272'de gökbilim için kurulmuş, Anadolu'nun ilk gözlemevlerinden. Bir bağlama ustası çaldı, Kaan ağladı. Kanıt dosyası artık bütün sabunlardan ağır. Gece Zehra Abla aradı: Sedat yakalandı ve bir isim verdi.
 
-Kasa: 8.150 ₺
+Kasa: 66.650 ₺
 
 #İkiDiplomaBirKasa #Kırşehir #NeşetErtaş #81İl
 ```
@@ -13457,7 +13457,7 @@ Kasa: 8.150 ₺
 
 ## Bölüm 18 · Ankara · Başkentte İfade
 
-**Kasa:** açılış 8.150 ₺ → kapanış 10.400 ₺ · **Hava:** açık
+**Kasa:** açılış 66.650 ₺ → kapanış 155.900 ₺ · **Hava:** açık
 
 **Hikâye:** Yolda Zehra Abla ismi söyler: Tuncay. Cevizi Ulus'ta bir kuruyemişçiye satarlar. Anıtkabir'i ziyaret ederler, Ankara tava yerler. Adliyede Zehra Abla'yla buluşup ifade verirler. Beypazarı kurusu alırlar. Adliye çıkışında Tuncay bekler: şikâyeti geri çekerlerse parayı ödeyecektir.
 
@@ -13507,7 +13507,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 06:30 şafak · Ankara yolu, kamyonet içi · KASA: 7.800 ₺
+### Sahne 1 · 06:30 şafak · Ankara yolu, kamyonet içi · KASA: 66.300 ₺
 
 Ankara yolunda Zehra Abla arar ve ismi söyler: Tuncay. Kaan'ın elleri direksiyonu sıkar. Yol 350 ₺.
 
@@ -13517,7 +13517,7 @@ Ankara yolunda Zehra Abla arar ve ismi söyler: Tuncay. Kaan'ın elleri direksiy
 - **KAAN** (tight-lipped, calm): Sakiniz abla. Dosya Elif'in kucağında, her şey hazır.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA · BÖLÜM 18 · 06:30
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 8.150 ₺ → 7.800 ₺ (−350 ₺) · yol (mazot) −350 ₺
+- _Kasa videosu:_ 66.650 ₺ → 66.300 ₺ (−350 ₺) · yol (mazot) −350 ₺
 
 ```
 VISUAL STYLE:
@@ -13600,17 +13600,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:00 sabah · Ulus, kuruyemişçi · KASA: 17.300 ₺
+### Sahne 2 · 09:00 sabah · Ulus, kuruyemişçi · KASA: 356.300 ₺
 
-Ulus'ta eski bir kuruyemişçiye Kaman cevizi satarlar. Tahsin Bey bir cevizi kırıp tadar, hepsini alır. Kasaya 9.500 ₺ girer.
+Ulus'ta eski bir kuruyemişçiye Kaman cevizi satarlar. Tahsin Bey bir cevizi kırıp tadar, hepsini alır. Kasaya 290.000 ₺ girer.
 
 - **ULUSLU KURUYEMİŞÇİ TAHSİN** (cracking a walnut, pleased): Kaman cevizi, içi dolu, yağlı. Elli yıllık dükkânıma layık. Hepsini alıyorum.
-- **ELİF** (businesslike): Kırk kilo, toplam dokuz bin beş yüz lira.
-- **ULUSLU KURUYEMİŞÇİ TAHSİN** (kind, noticing): Dokuz bin beş yüz lira, buyurun. Yüzünüz gergin, hayırdır gençler?
+- **ELİF** (businesslike): Bir ton ceviz, toplam iki yüz doksan bin lira.
+- **ULUSLU KURUYEMİŞÇİ TAHSİN** (kind, noticing): İki yüz doksan bin lira, buyurun. Yüzünüz gergin, hayırdır gençler?
 - **ELİF** (small smile): Bugün zor bir gün. Ama bu iyi başladı.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ULUS, KURUYEMİŞÇİ · 09:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 7.800 ₺ → 17.300 ₺ (+9.500 ₺) · satış +9.500 ₺
+- _Kasa videosu:_ 66.300 ₺ → 356.300 ₺ (+290.000 ₺) · satış +290.000 ₺
 
 ```
 VISUAL STYLE:
@@ -13628,12 +13628,12 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old shop owner cracks a walnut in his palm, tastes it, nods and counts 290,000 Turkish lira onto the brass scale for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 NUT SHOP OWNER [cracking a walnut, pleased]: "Kaman cevizi, içi dolu, yağlı. Elli yıllık dükkânıma layık. Hepsini alıyorum."
-ELIF [businesslike]: "Kırk kilo, toplam dokuz bin beş yüz lira."
-NUT SHOP OWNER [kind, noticing]: "Dokuz bin beş yüz lira, buyurun. Yüzünüz gergin, hayırdır gençler?"
+ELIF [businesslike]: "Bir ton ceviz, toplam iki yüz doksan bin lira."
+NUT SHOP OWNER [kind, noticing]: "İki yüz doksan bin lira, buyurun. Yüzünüz gergin, hayırdır gençler?"
 ELIF [small smile]: "Bugün zor bir gün. Ama bu iyi başladı."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -13673,7 +13673,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old shop owner cracks a walnut in his palm, tastes it, nods and counts 290,000 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 NUT SHOP OWNER [cracking a walnut, pleased]: "Kaman cevizi, içi dolu, yağlı. Elli yıllık dükkânıma layık. Hepsini alıyorum."
@@ -13691,7 +13691,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 10:40 sabah · Anıtkabir · KASA: 17.300 ₺
+### Sahne 3 · 10:40 sabah · Anıtkabir · KASA: 356.300 ₺
 
 Anıtkabir'i ziyaret ederler, Aslanlı Yol'da sessizce yürürler. Bilgi: Ankara 13 Ekim 1923'te Türkiye'nin başkenti oldu.
 
@@ -13739,7 +13739,7 @@ LIGHTING:
 Morning, around 10:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:00 to 10:40, after the previous shot where: the old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:00 to 10:40, after the previous shot where: the old shop owner cracks a walnut in his palm, tastes it, nods and counts 290,000 Turkish lira onto the brass scale for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13781,7 +13781,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 12:30 iç-gündüz · Ankara, lokanta · KASA: 16.900 ₺
+### Sahne 4 · 12:30 iç-gündüz · Ankara, lokanta · KASA: 355.900 ₺
 
 Öğle yemeğinde Ankara tava yerler: pirinç, et ve arpa şehriye. Hesap 400 ₺. Kaan ifadeden önce gergindir.
 
@@ -13790,7 +13790,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **LOKANTACI SEVDA** (kind): Hesap dört yüz lira. Bir çay da benden, sakinleştirir.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA, LOKANTA · 12:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 17.300 ₺ → 16.900 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
+- _Kasa videosu:_ 356.300 ₺ → 355.900 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -13871,7 +13871,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 14:30 ikindi · Ankara Adliyesi önü · KASA: 16.900 ₺
+### Sahne 5 · 14:30 ikindi · Ankara Adliyesi önü · KASA: 355.900 ₺
 
 Adliye önünde Zehra Abla'yla buluşurlar. Zehra Abla tanık olarak gelmiştir. Elif kanıt dosyasını teslim etmeye hazırdır.
 
@@ -13962,17 +13962,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 17:10 iç-gündüz · Ankara, Beypazarı kurusu dükkânı · KASA: 10.400 ₺
+### Sahne 6 · 17:10 iç-gündüz · Ankara, Beypazarı kurusu dükkânı · KASA: 155.900 ₺
 
-İfadeden sonra bir dükkândan Beypazarı kurusu alırlar. Kaan çuvalın dibinden bir paket çekip açtırır. Kasadan 6.500 ₺ çıkar.
+İfadeden sonra bir dükkândan Beypazarı kurusu alırlar. Kaan çuvalın dibinden bir paket çekip açtırır. Kasadan 200.000 ₺ çıkar.
 
-- **BEYPAZARILI FIRINCI ORHAN** (proud): Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. Altı bin beş yüz lira.
+- **BEYPAZARILI FIRINCI ORHAN** (proud): Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. İki yüz bin lira.
 - **KAAN** (checking, relieved): Dibinden bir paket çektim, açtım... Çıtır. Kural iki.
 - **BEYPAZARILI FIRINCI ORHAN** (amused): Kural mı? Siz kurallı tüccarsınız desene.
-- **KAAN** (wry smile): Pahalıya öğrendik usta. Altı bin beş yüz lira, buyurun.
+- **KAAN** (wry smile): Pahalıya öğrendik usta. İki yüz bin lira, buyurun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA, BEYPAZARI KURUSU DÜKKÂNI · 17:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 16.900 ₺ → 10.400 ₺ (−6.500 ₺) · alış (mal) −6.500 ₺
+- _Kasa videosu:_ 355.900 ₺ → 155.900 ₺ (−200.000 ₺) · alış (mal) −200.000 ₺
 
 ```
 VISUAL STYLE:
@@ -13990,13 +13990,13 @@ CAMERA MOVEMENT:
 static medium shot across the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 200,000 Turkish lira to the baker. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. Altı bin beş yüz lira."
+BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. İki yüz bin lira."
 KAAN [checking, relieved]: "Dibinden bir paket çektim, açtım... Çıtır. Kural iki."
 BAKER FROM BEYPAZARI [amused]: "Kural mı? Siz kurallı tüccarsınız desene."
-KAAN [wry smile]: "Pahalıya öğrendik usta. Altı bin beş yüz lira, buyurun."
+KAAN [wry smile]: "Pahalıya öğrendik usta. İki yüz bin lira, buyurun."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -14035,10 +14035,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 200,000 Turkish lira to the baker. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. Altı bin beş yüz lira."
+BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. İki yüz bin lira."
 
 VOICE AND LIP SYNC:
 BAKER FROM BEYPAZARI: real native Turkish male voice, proud, sounds about 46 years old, natural standard Turkish pronunciation.
@@ -14053,7 +14053,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Adliye otoparkı · KASA: 10.400 ₺
+### Sahne 7 · 19:30 akşam · Adliye otoparkı · KASA: 155.900 ₺
 
 Adliye otoparkında Tuncay kamyonetlerine yaslanmış bekler. Şikâyeti geri çekerlerse parayı ödeyeceğini söyler.
 
@@ -14102,7 +14102,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8. New location: time has moved on from 17:10 to 19:30, after the previous shot where: Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 7 of 8. New location: time has moved on from 17:10 to 19:30, after the previous shot where: Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 200,000 Turkish lira to the baker. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14144,7 +14144,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 20:40 gece · Adliye otoparkı · KASA: 10.400 ₺
+### Sahne 8 · 20:40 gece · Adliye otoparkı · KASA: 155.900 ₺
 
 Tuncay ceketinden kalın bir zarf çıkarır: içinde paralarının iki katı vardır. Kaan elini zarfa uzatır. Elif'in nefesi kesilir.
 
@@ -14245,7 +14245,7 @@ Ankara 13 Ekim 1923'te başkent oldu. Anıtkabir'de sessizce yürüdük, adliyed
 
 Sen olsan alır mıydın?
 
-Kasa: 10.400 ₺
+Kasa: 155.900 ₺
 
 #İkiDiplomaBirKasa #Ankara #Anıtkabir #81İl
 ```
@@ -14254,7 +14254,7 @@ Kasa: 10.400 ₺
 
 ## Bölüm 19 · Bolu · Abant Sisi
 
-**Kasa:** açılış 10.400 ₺ → kapanış 11.400 ₺ · **Hava:** sisli
+**Kasa:** açılış 155.900 ₺ → kapanış 363.900 ₺ · **Hava:** sisli
 
 **Hikâye:** Sabah ortaya çıkar: Kaan zarfı alıp doğrudan savcılığa teslim etmiştir; rüşvet teklifi tutanağa geçer. Beypazarı kurusunu bir yol üstü kafeye satarlar. Abant Gölü'ne giderler, Mengen pilavı yerler. Eskişehir'den gelen Nuri Usta kamyonetin frenini onarır, parça parasını alır. Bolu dağlarından ıhlamur alırlar.
 
@@ -14303,7 +14303,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 07:10 sabah · Ankara, savcılık önü · KASA: 10.000 ₺
+### Sahne 1 · 07:10 sabah · Ankara, savcılık önü · KASA: 155.500 ₺
 
 Sabah savcılığın önünde gerçek ortaya çıkar: Kaan dün gece zarfı alıp doğrudan savcılığa teslim etmiştir; rüşvet teklifi tutanağa geçmiştir. Sonra Bolu'ya yola çıkarlar, yol 400 ₺.
 
@@ -14313,7 +14313,7 @@ Sabah savcılığın önünde gerçek ortaya çıkar: Kaan dün gece zarfı alı
 - **KAAN** (sincere): Tuncay yüzümden anlamasın diye. Kural dört: senden bir daha bir şey saklamayacağım, bu son.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU · BÖLÜM 19 · 07:10
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 10.400 ₺ → 10.000 ₺ (−400 ₺) · yol (mazot) −400 ₺
+- _Kasa videosu:_ 155.900 ₺ → 155.500 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -14394,17 +14394,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 10:00 sabah · Bolu Dağı, yol üstü kafe · KASA: 19.000 ₺
+### Sahne 2 · 10:00 sabah · Bolu Dağı, yol üstü kafe · KASA: 515.500 ₺
 
-Bolu Dağı'ndaki yol üstü kafeye Beypazarı kurusu satarlar. Metin Bey bir kuruyu çaya batırıp tadar. Kasaya 9.000 ₺ girer.
+Bolu Dağı'ndaki yol üstü kafeye Beypazarı kurusu satarlar. Metin Bey bir kuruyu çaya batırıp tadar. Kasaya 360.000 ₺ girer.
 
 - **YOL ÜSTÜ KAFECİ METİN** (tasting, happy): Çayın yanına Beypazarı kurusu, yolcu bayılır. Hepsini alıyorum.
-- **ELİF** (businesslike): Toplam dokuz bin lira. Odun fırınından, dün çıktı.
-- **YOL ÜSTÜ KAFECİ METİN** (warm): Dokuz bin lira, buyurun. Siz de yolcusunuz, bir çay için.
+- **ELİF** (businesslike): Toplam üç yüz altmış bin lira. Odun fırınından, dün çıktı.
+- **YOL ÜSTÜ KAFECİ METİN** (warm): Üç yüz altmış bin lira, buyurun. Siz de yolcusunuz, bir çay için.
 - **ELİF** (relaxed, smiling): Yolcu biziz, biz de bayıldık. Teşekkürler.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU DAĞI, YOL ÜSTÜ KAFE · 10:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 10.000 ₺ → 19.000 ₺ (+9.000 ₺) · satış +9.000 ₺
+- _Kasa videosu:_ 155.500 ₺ → 515.500 ₺ (+360.000 ₺) · satış +360.000 ₺
 
 ```
 VISUAL STYLE:
@@ -14422,12 +14422,12 @@ CAMERA MOVEMENT:
 static medium shot on the terrace. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 360,000 Turkish lira onto the tray for Elif on the misty terrace. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ROADSIDE CAFE OWNER [tasting, happy]: "Çayın yanına Beypazarı kurusu, yolcu bayılır. Hepsini alıyorum."
-ELIF [businesslike]: "Toplam dokuz bin lira. Odun fırınından, dün çıktı."
-ROADSIDE CAFE OWNER [warm]: "Dokuz bin lira, buyurun. Siz de yolcusunuz, bir çay için."
+ELIF [businesslike]: "Toplam üç yüz altmış bin lira. Odun fırınından, dün çıktı."
+ROADSIDE CAFE OWNER [warm]: "Üç yüz altmış bin lira, buyurun. Siz de yolcusunuz, bir çay için."
 ELIF [relaxed, smiling]: "Yolcu biziz, biz de bayıldık. Teşekkürler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -14467,7 +14467,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 360,000 Turkish lira onto the tray for Elif on the misty terrace. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ROADSIDE CAFE OWNER [tasting, happy]: "Çayın yanına Beypazarı kurusu, yolcu bayılır. Hepsini alıyorum."
@@ -14485,7 +14485,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:30 sabah · Abant Gölü · KASA: 19.000 ₺
+### Sahne 3 · 11:30 sabah · Abant Gölü · KASA: 515.500 ₺
 
 Abant Gölü'nde sisin içinde iskeleye yürürler. Haftalardır ilk kez rahat nefes alırlar.
 
@@ -14533,7 +14533,7 @@ LIGHTING:
 Morning, around 11:30. Bright clean sunlight at a low angle from camera-left. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 10:00 to 11:30, after the previous shot where: the cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 10:00 to 11:30, after the previous shot where: the cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 360,000 Turkish lira onto the tray for Elif on the misty terrace. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14575,7 +14575,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Bolu, lokanta · KASA: 18.600 ₺
+### Sahne 4 · 13:00 iç-gündüz · Bolu, lokanta · KASA: 515.100 ₺
 
 Öğle yemeğinde Mengen pilavı yerler. Bilgi: Bolu'nun Mengen ilçesi yüzyıllardır aşçılarıyla ünlüdür, her yıl Aşçılar Festivali yapılır. Hesap 400 ₺.
 
@@ -14584,7 +14584,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 - **MENGENLİ AŞÇI KADİR USTA** (laughing): Ödülümüz sizin tabağınızın boş gelmesi. Hesap dört yüz lira.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, LOKANTA · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 19.000 ₺ → 18.600 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
+- _Kasa videosu:_ 515.500 ₺ → 515.100 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
 VISUAL STYLE:
@@ -14665,7 +14665,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:10 ikindi · Bolu, yol kenarı tamir · KASA: 17.400 ₺
+### Sahne 5 · 15:10 ikindi · Bolu, yol kenarı tamir · KASA: 513.900 ₺
 
 Hamdi Amca'nın gönderdiği Nuri Usta Eskişehir'den gelir, kamyonetin frenini onarır. İşçilik almaz, sadece balata parasını alır: 1.200 ₺.
 
@@ -14675,7 +14675,7 @@ Hamdi Amca'nın gönderdiği Nuri Usta Eskişehir'den gelir, kamyonetin frenini 
 - **KAAN** (smiling): Şoför yorulmadı usta. Yeni başlıyor.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, YOL KENARI TAMİR · 15:10
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 18.600 ₺ → 17.400 ₺ (−1.200 ₺) · parça −1.200 ₺
+- _Kasa videosu:_ 515.100 ₺ → 513.900 ₺ (−1.200 ₺) · parça −1.200 ₺
 
 ```
 VISUAL STYLE:
@@ -14757,17 +14757,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:50 ikindi · Bolu, dağ köyü · KASA: 11.400 ₺
+### Sahne 6 · 16:50 ikindi · Bolu, dağ köyü · KASA: 363.900 ₺
 
-Dağ köyünde Nazife Hanım'dan Bolu ıhlamuru alırlar. Elif kurumuş çiçekleri koklar. Kasadan 6.000 ₺ çıkar.
+Dağ köyünde Nazife Hanım'dan Bolu ıhlamuru alırlar. Elif kurumuş çiçekleri koklar. Kasadan 150.000 ₺ çıkar.
 
-- **IHLAMURCU NAZİFE** (warm): Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Altı bin lira.
-- **ELİF** (satisfied, smelling flowers): Kokusu yalan söylemiyor. Altı bin lira, alıyoruz.
+- **IHLAMURCU NAZİFE** (warm): Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Yüz elli bin lira.
+- **ELİF** (satisfied, smelling flowers): Kokusu yalan söylemiyor. Yüz elli bin lira, alıyoruz.
 - **IHLAMURCU NAZİFE** (curious): Kışın için ısıtır kızım. Sakarya'ya mı götürüyorsunuz?
 - **ELİF** (thoughtful): Sapanca'ya. Sezonun son satışı orada.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, DAĞ KÖYÜ · 16:50
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 17.400 ₺ → 11.400 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
+- _Kasa videosu:_ 513.900 ₺ → 363.900 ₺ (−150.000 ₺) · alış (mal) −150.000 ₺
 
 ```
 VISUAL STYLE:
@@ -14785,11 +14785,11 @@ CAMERA MOVEMENT:
 static medium shot beside the cloth of flowers. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 6,000 Turkish lira into her hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 150,000 Turkish lira into her hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-VILLAGE WOMAN [warm]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Altı bin lira."
-ELIF [satisfied, smelling flowers]: "Kokusu yalan söylemiyor. Altı bin lira, alıyoruz."
+VILLAGE WOMAN [warm]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Yüz elli bin lira."
+ELIF [satisfied, smelling flowers]: "Kokusu yalan söylemiyor. Yüz elli bin lira, alıyoruz."
 VILLAGE WOMAN [curious]: "Kışın için ısıtır kızım. Sakarya'ya mı götürüyorsunuz?"
 ELIF [thoughtful]: "Sapanca'ya. Sezonun son satışı orada."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -14830,10 +14830,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 6,000 Turkish lira into her hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 150,000 Turkish lira into her hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-VILLAGE WOMAN [warm]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Altı bin lira."
+VILLAGE WOMAN [warm]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Yüz elli bin lira."
 
 VOICE AND LIP SYNC:
 VILLAGE WOMAN: real native Turkish female voice, kind, quiet, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -14848,7 +14848,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:30 akşam · Bolu, pansiyon · KASA: 11.400 ₺
+### Sahne 7 · 19:30 akşam · Bolu, pansiyon · KASA: 363.900 ₺
 
 Pansiyonun verandasında üçü ıhlamur içer. Nuri Usta tek cümlelik dersini verir.
 
@@ -14939,7 +14939,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 22:00 iç-gece · Bolu, pansiyon · KASA: 11.400 ₺
+### Sahne 8 · 22:00 iç-gece · Bolu, pansiyon · KASA: 363.900 ₺
 
 Gece Elif'in telefonuna İstanbul'daki bir bankadan e-posta gelir: 'İş teklifimiz ektedir.' Kaan uyumaktadır.
 
@@ -15035,7 +15035,7 @@ Kaan zarfı aldı. Doğruca savcılığa götürmek için. 📄
 
 Abant'ta haftalardır ilk kez nefes aldık. Bolu'nun Mengen ilçesi yüzyıllardır aşçılarıyla ünlü, her yıl Aşçılar Festivali yapılıyor. Nuri Usta frenleri yaptı, işçilik almadı. Gece Elif'e İstanbul'dan bir e-posta geldi: 'İş teklifimiz ektedir.'
 
-Kasa: 11.400 ₺
+Kasa: 363.900 ₺
 
 #İkiDiplomaBirKasa #Bolu #Abant #81İl
 ```
@@ -15044,7 +15044,7 @@ Kasa: 11.400 ₺
 
 ## Bölüm 20 · Sakarya · Kasa Sayımı
 
-**Kasa:** açılış 11.400 ₺ → kapanış 14.050 ₺ · **Hava:** açık
+**Kasa:** açılış 363.900 ₺ → kapanış 500.000 ₺ · **Hava:** açık
 
 **Hikâye:** Şafakta Elif teklifi Kaan'a söyler; Kaan şakayla karşılar ama kırılır. Ihlamuru Sapanca'da bir kafeye satarlar. Justinianus Köprüsü'nü görürler, ıslama köfte yerler. Zehra Abla telefonda savcılığın Tuncay hakkında dava açtığını söyler. Sakarya fındığı alırlar. Hamdi Amca ve Nuri Usta Sapanca'ya gelir, sezon sonu kasası sayılır.
 
@@ -15093,7 +15093,7 @@ Premium animated movie poster, cinematic storytelling, adventure-comedy atmosphe
 All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. No additional text, no extra letters, no logos, no watermark, no borders, no distorted faces, no inconsistent character designs, no cartoon or caricature look.
 ```
 
-### Sahne 1 · 06:30 şafak · Sapanca Gölü kıyısı · KASA: 10.950 ₺
+### Sahne 1 · 06:30 şafak · Sapanca Gölü kıyısı · KASA: 363.450 ₺
 
 Bolu'dan Sapanca'ya varırlar, yol 450 ₺. Şafakta göl kıyısında Elif teklifi Kaan'a söyler. Kaan şakayla karşılar ama kırılmıştır.
 
@@ -15103,7 +15103,7 @@ Bolu'dan Sapanca'ya varırlar, yol 450 ₺. Şafakta göl kıyısında Elif tekl
 - **KAAN** (forced smile, looking at the lake): Kızmak mı? Gurur duydum. Biraz da üşüdüm, o kadar.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAKARYA · BÖLÜM 20 · 06:30
 - _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
-- _Kasa videosu:_ 11.400 ₺ → 10.950 ₺ (−450 ₺) · yol (mazot) −450 ₺
+- _Kasa videosu:_ 363.900 ₺ → 363.450 ₺ (−450 ₺) · yol (mazot) −450 ₺
 
 ```
 VISUAL STYLE:
@@ -15184,17 +15184,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 2 · 09:30 sabah · Sapanca, göl kenarı kafe · KASA: 20.450 ₺
+### Sahne 2 · 09:30 sabah · Sapanca, göl kenarı kafe · KASA: 633.450 ₺
 
-Sapanca'da göl kenarındaki bir kafeye Bolu ıhlamuru satarlar. Derya Hanım ıhlamuru demleyip tadar. Kasaya 9.500 ₺ girer.
+Sapanca'da göl kenarındaki bir kafeye Bolu ıhlamuru satarlar. Derya Hanım ıhlamuru demleyip tadar. Kasaya 270.000 ₺ girer.
 
 - **SAPANCALI KAFECİ DERYA** (tasting, pleased): Bolu ıhlamuru, gölün havasına çok yakışır. Hepsini alıyorum.
-- **ELİF** (businesslike): Kırk paket, toplam dokuz bin beş yüz lira.
-- **SAPANCALI KAFECİ DERYA** (friendly): Dokuz bin beş yüz lira, buyurun. Haftaya yine gelir misiniz?
+- **ELİF** (businesslike): Beş yüz paket, toplam iki yüz yetmiş bin lira.
+- **SAPANCALI KAFECİ DERYA** (friendly): İki yüz yetmiş bin lira, buyurun. Haftaya yine gelir misiniz?
 - **ELİF** (hesitant, quiet): Bilmiyorum. Son satış gibi gelmesin. Teşekkürler.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAPANCA, GÖL KENARI KAFE · 09:30
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 10.950 ₺ → 20.450 ₺ (+9.500 ₺) · satış +9.500 ₺
+- _Kasa videosu:_ 363.450 ₺ → 633.450 ₺ (+270.000 ₺) · satış +270.000 ₺
 
 ```
 VISUAL STYLE:
@@ -15212,12 +15212,12 @@ CAMERA MOVEMENT:
 static medium shot on the deck. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner pours linden tea from a teapot, sips, smiles and counts 270,000 Turkish lira onto the deck table for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 LAKESIDE CAFE OWNER [tasting, pleased]: "Bolu ıhlamuru, gölün havasına çok yakışır. Hepsini alıyorum."
-ELIF [businesslike]: "Kırk paket, toplam dokuz bin beş yüz lira."
-LAKESIDE CAFE OWNER [friendly]: "Dokuz bin beş yüz lira, buyurun. Haftaya yine gelir misiniz?"
+ELIF [businesslike]: "Beş yüz paket, toplam iki yüz yetmiş bin lira."
+LAKESIDE CAFE OWNER [friendly]: "İki yüz yetmiş bin lira, buyurun. Haftaya yine gelir misiniz?"
 ELIF [hesitant, quiet]: "Bilmiyorum. Son satış gibi gelmesin. Teşekkürler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
@@ -15257,7 +15257,7 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-The cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner pours linden tea from a teapot, sips, smiles and counts 270,000 Turkish lira onto the deck table for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 LAKESIDE CAFE OWNER [tasting, pleased]: "Bolu ıhlamuru, gölün havasına çok yakışır. Hepsini alıyorum."
@@ -15275,7 +15275,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 3 · 11:10 sabah · Justinianus Köprüsü · KASA: 20.450 ₺
+### Sahne 3 · 11:10 sabah · Justinianus Köprüsü · KASA: 633.450 ₺
 
 Justinianus Köprüsü'nün kemerleri altında yürürler. Bilgi: köprü yaklaşık 1500 yıl önce, 6. yüzyılda yapıldı. Kaan ciddileşir.
 
@@ -15323,7 +15323,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: the cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: the cafe owner pours linden tea from a teapot, sips, smiles and counts 270,000 Turkish lira onto the deck table for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -15365,16 +15365,16 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 4 · 13:00 iç-gündüz · Adapazarı, köfteci · KASA: 20.050 ₺
+### Sahne 4 · 13:00 iç-gündüz · Adapazarı, köfteci · KASA: 633.000 ₺
 
-Öğle yemeğinde Adapazarı'nın ıslama köftesini yerler: et suyuna batırılmış ekmeğin üstünde köfte. Hesap 400 ₺.
+Öğle yemeğinde Adapazarı'nın ıslama köftesini yerler: et suyuna batırılmış ekmeğin üstünde köfte. Hesap 450 ₺.
 
 - **ISLAMA KÖFTECİ ŞÜKRÜ** (proud): Islama köfte: ekmek et suyuna batar, köfte üstüne oturur. Sakarya'nın meşhuru.
 - **KAAN** (trying to cheer up): Ekmek bile ıslanınca güzelleşiyor. Moral bozmayalım, değil mi Elif?
-- **ISLAMA KÖFTECİ ŞÜKRÜ** (laughing): Hesap dört yüz lira. Moral bozan köfteyi yemez, gençler.
+- **ISLAMA KÖFTECİ ŞÜKRÜ** (laughing): Hesap dört yüz elli lira. Moral bozan köfteyi yemez, gençler.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADAPAZARI, KÖFTECİ · 13:00
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 20.450 ₺ → 20.050 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
+- _Kasa videosu:_ 633.450 ₺ → 633.000 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
 
 ```
 VISUAL STYLE:
@@ -15398,7 +15398,7 @@ The cook dips bread into hot broth, lays it on a plate and tops it with grilled 
 TURKISH DIALOGUE:
 MEATBALL COOK [proud]: "Islama köfte: ekmek et suyuna batar, köfte üstüne oturur. Sakarya'nın meşhuru."
 KAAN [trying to cheer up]: "Ekmek bile ıslanınca güzelleşiyor. Moral bozmayalım, değil mi Elif?"
-MEATBALL COOK [laughing]: "Hesap dört yüz lira. Moral bozan köfteyi yemez, gençler."
+MEATBALL COOK [laughing]: "Hesap dört yüz elli lira. Moral bozan köfteyi yemez, gençler."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
@@ -15455,7 +15455,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 5 · 15:00 ikindi · Sapanca, göl kenarı kafe · KASA: 20.050 ₺
+### Sahne 5 · 15:00 ikindi · Sapanca, göl kenarı kafe · KASA: 633.000 ₺
 
 Zehra Abla arar: savcılık Tuncay hakkında dava açmıştır. İkisi aynı anda sevinçle bağırır.
 
@@ -15547,17 +15547,17 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 6 · 16:40 ikindi · Sakarya, fındık bahçesi · KASA: 14.050 ₺
+### Sahne 6 · 16:40 ikindi · Sakarya, fındık bahçesi · KASA: 500.000 ₺
 
-Fındık bahçesinde Aynur Hanım'dan Sakarya fındığı alırlar. İkisi de çuvalın dibine bakar, başını sallar. Kasadan 6.000 ₺ çıkar.
+Fındık bahçesinde Aynur Hanım'dan Sakarya fındığı alırlar. İkisi de çuvalın dibine bakar, başını sallar. Kasadan 133.000 ₺ çıkar.
 
-- **FINDIK ÜRETİCİSİ AYNUR** (proud): Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Altı bin lira.
-- **KAAN** (calm, together with Elif): Dibine baktık. İkimiz de onaylıyoruz. Altı bin lira, buyurun.
+- **FINDIK ÜRETİCİSİ AYNUR** (proud): Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Yüz otuz üç bin lira.
+- **KAAN** (calm, together with Elif): Dibine baktık. İkimiz de onaylıyoruz. Yüz otuz üç bin lira, buyurun.
 - **FINDIK ÜRETİCİSİ AYNUR** (approving): İkiniz de bakıyorsunuz, ne güzel. İyi ortaksınız.
 - **KAAN** (bittersweet, glancing at Elif): Öyleyiz. Galiba.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAKARYA, FINDIK BAHÇESİ · 16:40
 - _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
-- _Kasa videosu:_ 20.050 ₺ → 14.050 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
+- _Kasa videosu:_ 633.000 ₺ → 500.000 ₺ (−133.000 ₺) · alış (mal) −133.000 ₺
 
 ```
 VISUAL STYLE:
@@ -15576,11 +15576,11 @@ CAMERA MOVEMENT:
 static medium shot beside the tarps. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 6,000 Turkish lira to the farmer. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 133,000 Turkish lira to the farmer. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAZELNUT FARMER [proud]: "Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Altı bin lira."
-KAAN [calm, together with Elif]: "Dibine baktık. İkimiz de onaylıyoruz. Altı bin lira, buyurun."
+HAZELNUT FARMER [proud]: "Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Yüz otuz üç bin lira."
+KAAN [calm, together with Elif]: "Dibine baktık. İkimiz de onaylıyoruz. Yüz otuz üç bin lira, buyurun."
 HAZELNUT FARMER [approving]: "İkiniz de bakıyorsunuz, ne güzel. İyi ortaksınız."
 KAAN [bittersweet, glancing at Elif]: "Öyleyiz. Galiba."
 Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
@@ -15621,10 +15621,10 @@ CAMERA MOVEMENT:
 Static locked-off medium shot at eye level on a tripod, no camera movement.
 
 CHARACTER ACTION:
-Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 6,000 Turkish lira to the farmer. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 133,000 Turkish lira to the farmer. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAZELNUT FARMER [proud]: "Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Altı bin lira."
+HAZELNUT FARMER [proud]: "Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Yüz otuz üç bin lira."
 
 VOICE AND LIP SYNC:
 HAZELNUT FARMER: real native Turkish female voice, cheerful, sounds about 49 years old, natural standard Turkish pronunciation.
@@ -15639,11 +15639,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 7 · 19:10 akşam · Sapanca Gölü kıyısı · KASA: 14.050 ₺
+### Sahne 7 · 19:10 akşam · Sapanca Gölü kıyısı · KASA: 500.000 ₺
 
-Akşam Hamdi Amca ve Nuri Usta Sapanca'ya gelir. Sezon sonu kasası sayılır: yirmi bin girdiler, 14.050 ₺ çıkıyorlar. Hamdi Amca kamyonetin anahtarını geri almaz.
+Akşam Hamdi Amca ve Nuri Usta Sapanca'ya gelir. Sezon sonu kasası sayılır: yirmi bin girdiler, 500.000 ₺ çıkıyorlar. Hamdi Amca kamyonetin anahtarını geri almaz.
 
-- **ELİF** (honest, steady): Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz. Sermayenin altındayız, ama ayaktayız.
+- **ELİF** (proud, emotional): Yirmi bin girdik amca. Beş yüz bin lira çıkıyoruz. Yarım milyon, amca!
 - **HAMDİ AMCA** (gruff, proud): Kasa sıfıra düşmedi. Kamyonet sizde kalıyor. Anahtarı geri almıyorum.
 - **ELİF** (protesting): Ama amca, Hatay'da...
 - **HAMDİ AMCA** (warm, firm): Hatay'da yolu öğrendiniz kızım. Ben seksen yedide TIR'ımı kaybedip öğrenmiştim.
@@ -15670,7 +15670,7 @@ CHARACTER ACTION:
 Hamdi Amca stands by the old white pickup in the blue evening light; Elif shows him the open notebook, and he pushes the truck key she offers back into Kaan's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [honest, steady]: "Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz. Sermayenin altındayız, ama ayaktayız."
+ELIF [proud, emotional]: "Yirmi bin girdik amca. Beş yüz bin lira çıkıyoruz. Yarım milyon, amca!"
 HAMDİ AMCA [gruff, proud]: "Kasa sıfıra düşmedi. Kamyonet sizde kalıyor. Anahtarı geri almıyorum."
 ELIF [protesting]: "Ama amca, Hatay'da..."
 HAMDİ AMCA [warm, firm]: "Hatay'da yolu öğrendiniz kızım. Ben seksen yedide TIR'ımı kaybedip öğrenmiştim."
@@ -15715,7 +15715,7 @@ CHARACTER ACTION:
 Hamdi Amca stands by the old white pickup in the blue evening light; Elif shows him the open notebook, and he pushes the truck key she offers back into Kaan's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [honest, steady]: "Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz. Sermayenin altındayız, ama ayaktayız."
+ELIF [proud, emotional]: "Yirmi bin girdik amca. Beş yüz bin lira çıkıyoruz. Yarım milyon, amca!"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -15730,7 +15730,7 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 </details>
 
-### Sahne 8 · 21:30 gece · Sapanca, gece göl kıyısı · KASA: 14.050 ₺
+### Sahne 8 · 21:30 gece · Sapanca, gece göl kıyısı · KASA: 500.000 ₺
 
 Gece Elif göl kıyısında yalnız durur, telefonu kulağına götürür. Uzakta Kaan onu izler. Ekran kararır.
 
@@ -15823,11 +15823,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 ```
 Sezon finali. Yirmi il, bir kamyonet, tek kasa. 🛻
 
-Justinianus Köprüsü 1500 yıldır iki yakayı bağlıyor. Savcılık Tuncay hakkında dava açtı, Hamdi Amca kamyoneti geri almadı. Yirmi bin liraya girdik, kasa sıfıra düşmedi. Ve Elif telefonu kulağına götürdü: 'Kararımı verdim...'
+Justinianus Köprüsü 1500 yıldır iki yakayı bağlıyor. Savcılık Tuncay hakkında dava açtı, Hamdi Amca kamyoneti geri almadı. Yirmi bin liraya girdik, yarım milyonla çıktık. Ve Elif telefonu kulağına götürdü: 'Kararımı verdim...'
 
 Sence ne dedi? Sezon 2'de görüşürüz. 👇
 
-Kasa: 14.050 ₺
+Kasa: 500.000 ₺
 
 #İkiDiplomaBirKasa #Sakarya #Sapanca #81İl
 ```

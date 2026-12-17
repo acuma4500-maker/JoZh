@@ -36,7 +36,7 @@ ACIKLAMA = {
         ["#İkiDiplomaBirKasa", "#Denizli", "#Pamukkale", "#81İl"]),
     6: ("Kaan yoruma kavgayla cevap vermek istedi. Elif ise sadece faturaları paylaştı. 🧾\n\n"
         "Dürüst esnaf dürüst esnafı buldu, peştemallar bir sabahta satıldı. Afrodisias adını Afrodit'ten alıyor, "
-        "Germencik'te kuru incir aldık. Kasa ilk kez sermayeyi geçti. Müjdeyi vermek için Hamdi Amca'yı aradık ama telefonu bir hemşire açtı...\n\n"
+        "Germencik'te kuru incir aldık. Kasa sermayenin neredeyse iki katına çıktı. Müjdeyi vermek için Hamdi Amca'yı aradık ama telefonu bir hemşire açtı...\n\n"
         "Kasa: {kasa}",
         ["#İkiDiplomaBirKasa", "#Aydın", "#İncir", "#81İl"]),
     7: ("'Ben ölmem oğlum, kamyonet ölür.' Hamdi Amca iyi, biz yola devam! ❤️\n\n"
@@ -58,7 +58,7 @@ ACIKLAMA = {
         ["#İkiDiplomaBirKasa", "#Isparta", "#Gül", "#81İl"]),
     10: ("Kaan notu kendi eliyle yırttı. Yeni kural: büyük alımı ikimiz onaylarız. 🤝\n\n"
          "Salda Gölü'nün beyaz kumunda barıştık. NASA burayı Mars'taki Jezero Krateri'ne benzediği için incelemiş! "
-         "Kasa sermayenin bir buçuk katı oldu. Ama gece telefon çaldı: 'Hatay'dan defne sabunu, piyasanın yarı fiyatına.'\n\n"
+         "Kasa sermayenin altı katını geçti. Ama gece telefon çaldı: 'Hatay'dan defne sabunu, piyasanın yarı fiyatına.'\n\n"
          "Kasa: {kasa}",
          ["#İkiDiplomaBirKasa", "#Burdur", "#SaldaGölü", "#81İl"]),
     11: ("Numuneyi Elif kendi eliyle kesti: içi yeşil, kokusu temiz. Hakiki. 🌿\n\n"
@@ -110,7 +110,7 @@ ACIKLAMA = {
          ["#İkiDiplomaBirKasa", "#Bolu", "#Abant", "#81İl"]),
     20: ("Sezon finali. Yirmi il, bir kamyonet, tek kasa. 🛻\n\n"
          "Justinianus Köprüsü 1500 yıldır iki yakayı bağlıyor. Savcılık Tuncay hakkında dava açtı, Hamdi Amca kamyoneti geri almadı. "
-         "Yirmi bin liraya girdik, kasa sıfıra düşmedi. Ve Elif telefonu kulağına götürdü: 'Kararımı verdim...'\n\n"
+         "Yirmi bin liraya girdik, yarım milyonla çıktık. Ve Elif telefonu kulağına götürdü: 'Kararımı verdim...'\n\n"
          "Sence ne dedi? Sezon 2'de görüşürüz. 👇\n\n"
          "Kasa: {kasa}",
          ["#İkiDiplomaBirKasa", "#Sakarya", "#Sapanca", "#81İl"]),
