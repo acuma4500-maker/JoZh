@@ -56,7 +56,7 @@ kar("kaan", "KAAN", 23, "Bölüm 1 · Eskişehir",
     "KAAN, a 23-year-old Turkish young man, 178 cm, slim athletic build, short wavy dark brown hair, light stubble, "
     "big expressive brown eyes, light olive skin; wears an olive green bomber jacket, a plain white t-shirt, blue jeans, "
     "white sneakers and a small backpack",
-    "young male voice, bright fast tenor, casual Eskişehir Turkish, joking and impatient",
+    "real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky",
     ref=KAAN_REF)
 
 kar("elif", "ELİF", 22, "Bölüm 1 · Eskişehir",
@@ -66,7 +66,7 @@ kar("elif", "ELİF", 22, "Bölüm 1 · Eskişehir",
     "ELIF, a 22-year-old Turkish young woman, 165 cm, proportional build, long wavy dark brown hair in a high ponytail, "
     "thin round glasses, expressive brown eyes, light skin; wears a cherry red cardigan, a cream t-shirt, black wide-leg trousers "
     "and cream sneakers, always holding a small brown notebook and pen",
-    "young female voice, clear calm alto, precise Izmir Turkish, dry and sarcastic",
+    "real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish",
     ref=ELIF_REF)
 
 kar("hamdi", "HAMDİ AMCA", 66, "Bölüm 1 · Eskişehir (çoğunlukla telefon)",
@@ -75,7 +75,7 @@ kar("hamdi", "HAMDİ AMCA", 66, "Bölüm 1 · Eskişehir (çoğunlukla telefon)"
     "Lacivert-yeşil ekose oduncu gömlek, kahverengi kumaş yelek, koyu kot pantolon, eski siyah bot. Göğüs cebinde katlanmış karayolları haritası.",
     "HAMDİ AMCA, a 66-year-old Turkish man, heavy-set, broad sun-tanned face, thick white mustache, short grey hair, bushy eyebrows; "
     "wears a navy-and-green plaid flannel shirt under a brown cloth vest, dark jeans, old black boots, a folded road map in his chest pocket",
-    "elderly male voice, deep gravelly bass, slow Eskişehir Turkish, teasing and warm")
+    "real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly")
 
 kar("nuri", "NURİ USTA", 60, "Bölüm 2 · Kütahya",
     "Eskişehirli oto tamircisi, Hamdi Amca'nın eski muavini. Az konuşur, elleri hızlıdır; her tamirde bir hayat dersi bırakır.",
@@ -83,7 +83,7 @@ kar("nuri", "NURİ USTA", 60, "Bölüm 2 · Kütahya",
     "Yağ lekeli gri iş tulumu, kolları dirseğe kadar sıvalı; göğüs cebinde tornavida, kulağının arkasında kurşun kalem.",
     "NURİ USTA, a 60-year-old Turkish man, short and wiry, long thin face, short salt-and-pepper beard, bald head under a navy knitted beanie; "
     "wears an oil-stained grey mechanic's coverall with sleeves rolled to the elbows, a screwdriver in the chest pocket, a pencil behind his ear",
-    "older male voice, dry low baritone, few words, calm Eskişehir Turkish")
+    "real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried")
 
 kar("zehra", "ZEHRA ABLA", 48, "Bölüm 13 · Adana",
     "Adanalı toptancı, sabun ve temizlik ürünleri deposu var. Dobra, sert ama adil; sahte sabunu ilk o fark eder, sonra gençlere sahip çıkar.",
@@ -92,7 +92,7 @@ kar("zehra", "ZEHRA ABLA", 48, "Bölüm 13 · Adana",
     "ZEHRA ABLA, a 48-year-old Turkish woman, full-figured, round face, sharp dark eyes, wavy auburn-brown hair tied at the nape, "
     "an orange-and-brown patterned silk scarf around her neck, a long dark-green cardigan, black trousers, comfortable black shoes, "
     "reading glasses hanging on a cord around her neck",
-    "middle-aged female voice, strong husky alto, blunt Adana-accented Turkish, motherly when it matters")
+    "real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly")
 
 kar("tuncay", "TUNCAY", 36, "Bölüm 3 · Afyonkarahisar",
     "Rakip tüccar, 'Tuncay Ticaret' sahibi. Gösterişli, gülümseyerek tehdit eder; fiyat kırar, tuzak kurar. Sahte sabun işinin arkasındadır.",
@@ -101,7 +101,7 @@ kar("tuncay", "TUNCAY", 36, "Bölüm 3 · Afyonkarahisar",
     "TUNCAY, a 36-year-old Turkish man, medium height, gym-built, bronzed skin, slicked-back black hair with gel, thin line beard, "
     "a wide bright-white smile; wears a black leather jacket over a white polo shirt, dark-blue slim jeans, white loafers, "
     "mirrored aviator sunglasses and a thin gold chain necklace",
-    "adult male voice, smooth confident baritone, flashy Istanbul Turkish, mocking")
+    "real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking")
 
 ARAC = ("an old faded white 1990s pickup truck with a dented tailgate, a canvas cover over its cargo bed "
         "and a hand-painted orange stripe along its doors")

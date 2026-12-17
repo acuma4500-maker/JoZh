@@ -332,8 +332,14 @@ PHYSICS = ("Natural human motion with realistic weight and balance, feet stay on
 AVOID = ("distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, "
          "characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, "
          "cartoon exaggeration, crowds of identical people")
-LIPSYNC = ("All speech is in Turkish with a natural accent. Lips sync exactly to the spoken words and only the speaking "
-           "character's mouth moves. Each line is short and clear")
+LIPSYNC = ("Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths "
+           "closed. Each line is short and clear")
+SES_KURALI = ("All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct "
+              "pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. "
+              "Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, "
+              "each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, "
+              "chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; "
+              "the words in square brackets are acting directions and are never said aloud")
 SURE = 15
 SON_SAHNE = ortak.SAHNE_SAYISI - 1
 EKSTRA_AD = dict(sermaye="sermaye", kaparo="kaparo", gundelik="gündelik", parca="parça")
@@ -375,7 +381,14 @@ def karakter_tarifi(c, ep):
     if c in K:
         return K[c]["en"], K[c]["ses"], K[c]["ad"]
     m = ep["misafir"][c]
-    return m[1], m[2], m[0]
+    return m[1], misafir_sesi(m), m[0]
+
+
+def misafir_sesi(m):
+    yas = re.search(r"(\d+)-year-old", m[1])
+    ses = m[2].replace("adult ", "").replace("older ", "").replace("elderly ", "").replace("young ", "")
+    return ("real native Turkish " + ses + (", sounds about %s years old" % yas.group(1) if yas else "")
+            + ", natural standard Turkish pronunciation")
 
 
 def arac_cumlesi(ep, s):
@@ -438,7 +451,10 @@ def canli(gor):
 
 
 NEGATIVE = (AVOID + ", cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, "
-            "rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots")
+            "rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, "
+            "robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, "
+            "sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, "
+            "extra spoken words, background music, echo")
 
 
 def dlg_satirlari(dlg):
@@ -454,7 +470,7 @@ def ses_satirlari(p):
     for d in p["dlg"]:
         if d[0] in [x[0] for x in sat]:
             continue
-        sat.append((d[0], "%s: %s%s." % (d[1], p["sesler"][d[0]].rstrip("."), ", heard from a phone speaker, the listener's lips stay closed" if d[4] else "")))
+        sat.append((d[0], "%s: %s%s." % (d[1], p["sesler"][d[0]].rstrip("."), ", heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed" if d[4] else "")))
     return [x[1] for x in sat]
 
 
@@ -472,7 +488,8 @@ def sure_akisi(i, no):
 
 def prompt_kur(no, ep, s, i):
     p = parcalar(no, ep, s)
-    ses = ("Clear Turkish speech over the natural room tone and ambient sound of the location, no background music"
+    ses = ("Clean, realistic on-set dialogue recording in Turkish over the natural room tone and quiet ambient sound of the location, "
+           "dialogue clearly louder than the ambience, no background music"
            if p["dlg"] else "No speech. Natural ambient sound of the location only, no background music")
     if i == SON_SAHNE:
         ses += ", and one single low suspense note in the final second"
@@ -483,7 +500,7 @@ def prompt_kur(no, ep, s, i):
         "CAMERA MOVEMENT:\n" + nok(p["kam"]) + " One single continuous %d-second shot, smooth and stable." % SURE,
         "CHARACTER ACTION:\n" + nok(p["en"]) + " " + nok(PHYSICS),
         "TURKISH DIALOGUE:\n" + (dlg_satirlari(p["dlg"]) if p["dlg"] else "None. Nobody speaks."),
-        "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(p)) + "\n" + nok(LIPSYNC) if p["dlg"]
+        "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(p)) + "\n" + nok(SES_KURALI) + " " + nok(LIPSYNC) if p["dlg"]
                                    else "No speech; mouths stay closed or move only naturally while breathing."),
         "SOUND DESIGN:\n" + nok(ses),
         "LIGHTING:\n" + p["isik"],
@@ -505,7 +522,7 @@ def basit_kur(s, p):
         "CAMERA MOVEMENT:\nStatic locked-off medium shot at eye level on a tripod, no camera movement.",
         "CHARACTER ACTION:\n" + nok(eylem) + " " + nok(PHYSICS),
         "TURKISH DIALOGUE:\n" + (dlg_satirlari(ilk) if ilk else "None. Nobody speaks."),
-        "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(q)) + "\n" + nok(LIPSYNC) if ilk else "No speech."),
+        "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(q)) + "\n" + nok(SES_KURALI) + " " + nok(LIPSYNC) if ilk else "No speech."),
         "LIGHTING:\n" + p["isik"],
         "NEGATIVE PROMPT:\n" + nok(NEGATIVE)])
 
