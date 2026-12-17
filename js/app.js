@@ -59,7 +59,6 @@ window.gotoPage = function(target) {
 };
 
 document.querySelectorAll(".dahasi-kart").forEach(function(kart) {
-  if (!kart.dataset.goto) return; // bağlantı kartı: tarayıcı kendisi açar
   kart.addEventListener("click", function() { gotoPage(kart.dataset.goto); });
 });
 
