@@ -104,6 +104,7 @@ KAMERA_DESEN = {
     "over-the-shoulder": r"over-the-shoulder",
 }
 YASAK_KAMERA = r"\b(tilt|zoom|crane|orbit|drone|whip)\b"
+DLG_EN_AZ, DLG_EN_COK = 26, 40   # 15 sn'de doğal Türkçe konuşma: yaklaşık 13 sn, 30-38 kelime
 TUR_ETIKET = dict(y="yol", s="satis", m="masraf", a="alis")
 
 
@@ -175,8 +176,11 @@ def denetle_bolum(no, ep):
         if re.search(YASAK_KAMERA, kam):
             uyari(yer, "listede olmayan kamera hareketi: %s" % s["kam"])
         # replik
-        if len(s["dlg"]) > 2:
-            hata(yer, "en çok 2 konuşma")
+        if len(s["dlg"]) > 4:
+            hata(yer, "en çok 4 replik")
+        for a_, b_ in zip(s["dlg"], s["dlg"][1:]):
+            if a_[0] == b_[0]:
+                uyari(yer, "aynı kişi üst üste konuşuyor, replikleri birleştir: %s" % a_[0])
         kelime = 0
         konusan = set()
         for d in s["dlg"]:
@@ -187,15 +191,17 @@ def denetle_bolum(no, ep):
             konusan.add(kim)
             if kim not in s["kim"]:
                 hata(yer, "konuşan '%s' kim listesinde yok" % kim)
-            kelime += len(rep.split())
+            kelime += len(ETIKET.sub(lambda m_: yazi(deg[m_.group(1)]) if m_.group(1) in deg else m_.group(0), rep).split())  # sesli okunuşu
             if re.search(r"\d", ETIKET.sub("", rep)):
                 uyari(yer, "replikte rakam var, etiket ya da yazı kullan: %s" % rep)
             if "₺" in rep:
                 uyari(yer, "replikte ₺ yerine 'lira' yaz: %s" % rep)
         if len(konusan) > 2:
             hata(yer, "en çok 2 konuşan")
-        if kelime > 28:
-            hata(yer, "replik toplamı %d kelime (en çok 28)" % kelime)
+        if kelime > DLG_EN_COK:
+            hata(yer, "replik toplamı %d kelime (en çok %d)" % (kelime, DLG_EN_COK))
+        elif kelime < DLG_EN_AZ:
+            uyari(yer, "replik toplamı %d kelime; 15 saniyeyi doldurmak için en az %d" % (kelime, DLG_EN_AZ))
         # etiketler
         for alan in ("tr", "en"):
             for e in ETIKET.findall(s[alan]):
@@ -474,16 +480,45 @@ def ses_satirlari(p):
     return [x[1] for x in sat]
 
 
+def ayni_yer(ep, i):
+    return i > 0 and ep["sahneler"][i - 1]["yer"] == ep["sahneler"][i]["yer"]
+
+
 def sure_akisi(i, no):
+    """SCENE CONTINUITY: sahnenin nasıl açılıp nasıl kapanacağı; ardışık klipler birbirine yumuşak bağlansın."""
     ep = EPS[no]
+    sh = ep["sahneler"]
+    saat = sh[i]["z"].split()[0]
     if i == 0:
-        sur = "Opening shot of the episode; it picks up the story right after the previous episode's ending."
+        sur = ("Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. "
+               "Open on a clear establishing frame of the place with the characters already in position, no fade-in.")
     else:
-        once = ep["sahneler"][i - 1]
+        once = sh[i - 1]
         ilk = re.split(r"(?<=[.!?;])\s+", bicim(once["en"], etiket_degerleri(no), "en"))[0].rstrip(";.")
-        sur = "Scene %d of 8 in the same day; it follows the previous shot where: %s." % (i + 1, ilk)
-    return sur + (" Same outfits, same hair and same props as in every other shot of the series. "
-                  "Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.")
+        if ilk.startswith(("The ", "A ", "An ")):
+            ilk = ilk[0].lower() + ilk[1:]
+        if ayni_yer(ep, i):
+            sur = ("Scene %d of 8. Same location as the previous shot, a little later (%s to %s); the previous shot was: %s. "
+                   "Start from the same place, the same lighting direction and the same character positions where the "
+                   "previous shot ended, so the cut feels seamless." % (i + 1, once["z"].split()[0], saat, ilk))
+        else:
+            sur = ("Scene %d of 8. New location: time has moved on from %s to %s, after the previous shot where: %s. "
+                   "Open on a clear establishing frame of this new place with the characters already settled in position, "
+                   "no walking in from black, no fade." % (i + 1, once["z"].split()[0], saat, ilk))
+    if i == len(sh) - 1:
+        son = "End on a held, tense final frame for about one second after the last line: the episode's cliffhanger."
+    elif sh[i + 1]["yer"] == sh[i]["yer"]:
+        son = ("End on a calm held frame for about one second after the last line; the next shot continues in this "
+               "same place, so keep the characters where they are.")
+    else:
+        son = ("End on a calm held frame for about one second after the last line, with the characters' attention turning "
+               "toward where they go next, so the next scene can cut in cleanly.")
+    return (sur + " " + son + " Same outfits, same hair and same props as in every other shot of the series. "
+            "Same weather as the rest of the day.")
+
+
+ZAMANLAMA = ("Timing: the first line starts at about 1 second, the lines follow each other naturally with short, "
+             "realistic pauses and reactions in between, and the last line ends by about 14 seconds")
 
 
 def prompt_kur(no, ep, s, i):
@@ -498,8 +533,10 @@ def prompt_kur(no, ep, s, i):
         "CHARACTER CONSISTENCY:\n" + "\n".join(p["satirlar"]) + "\n" + canli(p["gor"]),
         "SETTING:\n" + p["yer_en"] + " " + nok(BACKGROUND),
         "CAMERA MOVEMENT:\n" + nok(p["kam"]) + " One single continuous %d-second shot, smooth and stable." % SURE,
-        "CHARACTER ACTION:\n" + nok(p["en"]) + " " + nok(PHYSICS),
-        "TURKISH DIALOGUE:\n" + (dlg_satirlari(p["dlg"]) if p["dlg"] else "None. Nobody speaks."),
+        "CHARACTER ACTION:\n" + nok(p["en"]) + (" They play this action while they talk, with natural gestures, glances and small "
+                                                 "reactions between the lines; listeners react with their faces." if p["dlg"] else "")
+        + " " + nok(PHYSICS),
+        "TURKISH DIALOGUE:\n" + (dlg_satirlari(p["dlg"]) + "\n" + nok(ZAMANLAMA) if p["dlg"] else "None. Nobody speaks."),
         "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(p)) + "\n" + nok(SES_KURALI) + " " + nok(LIPSYNC) if p["dlg"]
                                    else "No speech; mouths stay closed or move only naturally while breathing."),
         "SOUND DESIGN:\n" + nok(ses),
@@ -590,11 +627,21 @@ def kasa_akisi(no):
 
 
 def kurgu_notlari(no, s, i):
+    ep = EPS[no]
     n = []
     saat = s["z"].split()[0]
-    if i == 0 or s["et"]:
-        ad = s["et"] or PLAN[no]["il"]
-        n.append("Ekrana yazı ekle (kurguda): " + buyuk(ad) + (" · BÖLÜM %d" % no if i == 0 else "") + " · " + saat)
+    yer_tr = ep["yerler"][s["yer"]][0]
+    if i == 0:
+        n.append("Ekrana yazı ekle (kurguda): " + buyuk(s["et"] or PLAN[no]["il"]) + " · BÖLÜM %d · %s" % (no, saat))
+        n.append("Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden "
+                 "sonra kısa bir kararma (0,5 sn) yeterli.")
+    elif ayni_yer(ep, i):
+        n.append("Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap "
+                 "(Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.")
+    else:
+        n.append("Ekrana yazı ekle (kurguda): " + buyuk(s["et"] or yer_tr) + " · " + saat)
+        n.append("Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), "
+                 "görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.")
     if s["kurgu"]:
         n.append(bicim(s["kurgu"], etiket_degerleri(no), "tr"))
     return n

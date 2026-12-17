@@ -74,9 +74,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Eskişehir'de Porsuk Çayı kıyısında bir bankta Kaan ve Elif telefonlarında yeni gelen ret e-postalarını okur. İkisi de aylardır iş arıyor.
 
-- **KAAN** (mock-proud, tired): Yirmi dördüncü ret. Artık ret mektuplarımı çerçeveletiyorum.
-- **ELİF** (dry, sarcastic): Benimki otuz bir. Çerçeveye ayıracak paramız yok.
+- **KAAN** (mock-proud, tired): Yirmi dördüncü ret. Artık ret mektuplarımı çerçeveletip sergi açacağım.
+- **ELİF** (dry, sarcastic): Benimki otuz bir. Çerçeveye ayıracak paramız yok, Kaan.
+- **KAAN** (suddenly excited): Dur, amcam yazdı! Garaja çağırıyor, sürprizi varmış.
+- **ELİF** (skeptical): Senin ailede sürpriz genelde borç demek. Yine de gidelim.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ESKİŞEHİR · BÖLÜM 1 · 07:40
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 
 ```
 VISUAL STYLE:
@@ -94,11 +97,14 @@ CAMERA MOVEMENT:
 slow dolly-in from a wide shot of the river to a medium two-shot of the bench. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif sit on a riverside bench, both scrolling their phones; Kaan reads, sighs dramatically and leans back, Elif keeps her eyes on her screen and shakes her head. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif sit on a riverside bench, both scrolling their phones; Kaan reads, sighs dramatically and leans back, Elif keeps her eyes on her screen and shakes her head. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [mock-proud, tired]: "Yirmi dördüncü ret. Artık ret mektuplarımı çerçeveletiyorum."
-ELIF [dry, sarcastic]: "Benimki otuz bir. Çerçeveye ayıracak paramız yok."
+KAAN [mock-proud, tired]: "Yirmi dördüncü ret. Artık ret mektuplarımı çerçeveletip sergi açacağım."
+ELIF [dry, sarcastic]: "Benimki otuz bir. Çerçeveye ayıracak paramız yok, Kaan."
+KAAN [suddenly excited]: "Dur, amcam yazdı! Garaja çağırıyor, sürprizi varmış."
+ELIF [skeptical]: "Senin ailede sürpriz genelde borç demek. Yine de gidelim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -112,7 +118,7 @@ LIGHTING:
 Morning, around 07:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -139,7 +145,7 @@ CHARACTER ACTION:
 Kaan and Elif sit on a riverside bench, both scrolling their phones; Kaan reads, sighs dramatically and leans back, Elif keeps her eyes on her screen and shakes her head. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [mock-proud, tired]: "Yirmi dördüncü ret. Artık ret mektuplarımı çerçeveletiyorum."
+KAAN [mock-proud, tired]: "Yirmi dördüncü ret. Artık ret mektuplarımı çerçeveletip sergi açacağım."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -158,8 +164,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Hamdi Amca garajda eski kamyonetin anahtarını ve bir zarf sermayeyi uzatır. Elif zarfı açıp sayar: 20.000 ₺. Tek şart: kasa sıfırlanırsa kamyonet geri gelir.
 
-- **HAMDİ AMCA** (gruff, warm): Kamyonet de bu yirmi bin lira da sizin. Kasa sıfırlanırsa kamyonet bana döner.
-- **KAAN** (overjoyed): Amca, sen efsanesin!
+- **HAMDİ AMCA** (gruff, warm): Bu kamyonet otuz yıl benimle yol yaptı. Anahtarı da bu yirmi bin lira da artık sizin.
+- **KAAN** (overjoyed): Amca, sen efsanesin! Ciddi misin?
+- **HAMDİ AMCA** (stern, teasing): Tek şartım var: kasa sıfırlanırsa kamyonet bana döner. Elif kızım, hesabı sen tut.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ESKİŞEHİR, HAMDİ AMCA'NIN GARAJI · 09:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 0 ₺ → 20.000 ₺ (+20.000 ₺) · sermaye +20.000 ₺
 
 ```
@@ -179,11 +188,13 @@ CAMERA MOVEMENT:
 static medium wide shot at workbench height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Hamdi Amca holds out a key and a thick envelope beside the old white pickup truck; Kaan grabs the key, Elif takes the envelope, opens it and counts 20,000 Turkish lira in banknotes on the workbench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Hamdi Amca holds out a key and a thick envelope beside the old white pickup truck; Kaan grabs the key, Elif takes the envelope, opens it and counts 20,000 Turkish lira in banknotes on the workbench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA [gruff, warm]: "Kamyonet de bu yirmi bin lira da sizin. Kasa sıfırlanırsa kamyonet bana döner."
-KAAN [overjoyed]: "Amca, sen efsanesin!"
+HAMDİ AMCA [gruff, warm]: "Bu kamyonet otuz yıl benimle yol yaptı. Anahtarı da bu yirmi bin lira da artık sizin."
+KAAN [overjoyed]: "Amca, sen efsanesin! Ciddi misin?"
+HAMDİ AMCA [stern, teasing]: "Tek şartım var: kasa sıfırlanırsa kamyonet bana döner. Elif kızım, hesabı sen tut."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly.
@@ -197,7 +208,7 @@ LIGHTING:
 Morning, around 09:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan and Elif sit on a riverside bench, both scrolling their phones. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:40 to 09:30, after the previous shot where: Kaan and Elif sit on a riverside bench, both scrolling their phones. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -224,7 +235,7 @@ CHARACTER ACTION:
 Hamdi Amca holds out a key and a thick envelope beside the old white pickup truck; Kaan grabs the key, Elif takes the envelope, opens it and counts 20,000 Turkish lira in banknotes on the workbench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA [gruff, warm]: "Kamyonet de bu yirmi bin lira da sizin. Kasa sıfırlanırsa kamyonet bana döner."
+HAMDİ AMCA [gruff, warm]: "Bu kamyonet otuz yıl benimle yol yaptı. Anahtarı da bu yirmi bin lira da artık sizin."
 
 VOICE AND LIP SYNC:
 HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly.
@@ -243,8 +254,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Odunpazarı'nın renkli Osmanlı evleri arasında yürürken plan yaparlar. Kaan'ın planı basit, Elif'in yorumu daha da basit.
 
-- **KAAN** (excited, fast): Plan şu: ucuza al, pahalıya sat, zengin ol.
-- **ELİF** (deadpan): Bu plan değil Kaan. Bu bir dilek.
+- **KAAN** (confident, gesturing): Plan basit: ucuza al, öbür ilde pahalıya sat, zengin ol.
+- **ELİF** (deadpan): Bu plan değil, Kaan. Bu bir dilek. Önce ne alacağımızı bilelim.
+- **KAAN** (pointing, excited): Odunpazarı'nın her vitrininde lületaşı var. Cevap gözümüzün önünde!
+- **ELİF** (half-smiling): Önce yemek. Aç karnına pazarlık olmaz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ESKİŞEHİR, ODUNPAZARI EVLERİ · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -262,11 +277,14 @@ CAMERA MOVEMENT:
 slow tracking shot moving backward in front of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk side by side up the cobblestone street between colorful old houses; Kaan gestures big with both hands while Elif writes in her small brown notebook as she walks. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk side by side up the cobblestone street between colorful old houses; Kaan gestures big with both hands while Elif writes in her small brown notebook as she walks. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited, fast]: "Plan şu: ucuza al, pahalıya sat, zengin ol."
-ELIF [deadpan]: "Bu plan değil Kaan. Bu bir dilek."
+KAAN [confident, gesturing]: "Plan basit: ucuza al, öbür ilde pahalıya sat, zengin ol."
+ELIF [deadpan]: "Bu plan değil, Kaan. Bu bir dilek. Önce ne alacağımızı bilelim."
+KAAN [pointing, excited]: "Odunpazarı'nın her vitrininde lületaşı var. Cevap gözümüzün önünde!"
+ELIF [half-smiling]: "Önce yemek. Aç karnına pazarlık olmaz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -280,7 +298,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: Hamdi Amca holds out a key and a thick envelope beside the old white pickup truck. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: Hamdi Amca holds out a key and a thick envelope beside the old white pickup truck. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -307,7 +325,7 @@ CHARACTER ACTION:
 Kaan and Elif walk side by side up the cobblestone street between colorful old houses; Kaan gestures big with both hands while Elif writes in her small brown notebook as she walks. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited, fast]: "Plan şu: ucuza al, pahalıya sat, zengin ol."
+KAAN [confident, gesturing]: "Plan basit: ucuza al, öbür ilde pahalıya sat, zengin ol."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -326,8 +344,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Eskişehir'in meşhur yemeği çibörek yerler. Kaan ilk ısırıkta suyunu üstüne fışkırtır. Hesap 300 ₺.
 
-- **KAAN** (surprised, laughing): Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!
-- **ELİF** (dry): Hesap üç yüz lira. Peçete bedava, kullan.
+- **KAAN** (shocked, wiping his face): Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!
+- **ELİF** (dry, instructive): Çibörek böyle yenir: önce küçük bir ısırık, sonra suyunu iç. Hesap üç yüz lira.
+- **KAAN** (sheepish): Peki, ikinciyi doğru yiyeceğim. Söz veriyorum.
+- **ELİF** (amused): Peçete bedava, kullan. Sonra Erdal Usta'nın atölyesine geçiyoruz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ESKİŞEHİR, ÇİBÖREK SALONU · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 20.000 ₺ → 19.700 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
 
 ```
@@ -347,11 +369,14 @@ CAMERA MOVEMENT:
 static medium shot across the table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his white t-shirt; Elif hands him a napkin without looking up, and the cook sets the bill on the table smiling. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his white t-shirt; Elif hands him a napkin without looking up, and the cook sets the bill on the table smiling. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [surprised, laughing]: "Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!"
-ELIF [dry]: "Hesap üç yüz lira. Peçete bedava, kullan."
+KAAN [shocked, wiping his face]: "Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!"
+ELIF [dry, instructive]: "Çibörek böyle yenir: önce küçük bir ısırık, sonra suyunu iç. Hesap üç yüz lira."
+KAAN [sheepish]: "Peki, ikinciyi doğru yiyeceğim. Söz veriyorum."
+ELIF [amused]: "Peçete bedava, kullan. Sonra Erdal Usta'nın atölyesine geçiyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -365,7 +390,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk side by side up the cobblestone street between colorful old houses. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:00, after the previous shot where: Kaan and Elif walk side by side up the cobblestone street between colorful old houses. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -392,7 +417,7 @@ CHARACTER ACTION:
 Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his white t-shirt; Elif hands him a napkin without looking up, and the cook sets the bill on the table smiling. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [surprised, laughing]: "Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!"
+KAAN [shocked, wiping his face]: "Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -411,8 +436,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Odunpazarı'ndaki lületaşı atölyesinde Erdal Usta ham taşı gösterir: dünyada çıkarılan lületaşının neredeyse tamamı Eskişehir'den çıkar.
 
-- **LÜLETAŞI USTASI ERDAL** (proud, soft): Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar.
-- **KAAN** (amazed): Yani bu taşın dünyada başka adresi yok.
+- **LÜLETAŞI USTASI ERDAL** (proud, gentle): Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar. Islakken yumuşaktır, kuruyunca sertleşir.
+- **KAAN** (amazed): Yani bu taşın dünyada başka adresi yok. Elif, altın madeninin üstündeyiz!
+- **LÜLETAŞI USTASI ERDAL** (smiling): Altın değil evlat, sabır madeni. Her biblo bir haftalık emek.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ESKİŞEHİR, LÜLETAŞI ATÖLYESİ · 14:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -431,11 +459,13 @@ CAMERA MOVEMENT:
 slow dolly-in to the stone in the carver's hand. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly; Kaan leans in close, Elif writes in her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly; Kaan leans in close, Elif writes in her small brown notebook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEERSCHAUM CARVER [proud, soft]: "Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar."
-KAAN [amazed]: "Yani bu taşın dünyada başka adresi yok."
+MEERSCHAUM CARVER [proud, gentle]: "Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar. Islakken yumuşaktır, kuruyunca sertleşir."
+KAAN [amazed]: "Yani bu taşın dünyada başka adresi yok. Elif, altın madeninin üstündeyiz!"
+MEERSCHAUM CARVER [smiling]: "Altın değil evlat, sabır madeni. Her biblo bir haftalık emek."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 MEERSCHAUM CARVER: real native Turkish male voice, soft and patient, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -449,7 +479,7 @@ LIGHTING:
 Interior during the day, around 14:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his white t-shirt. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 14:40, after the previous shot where: Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his white t-shirt. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -476,7 +506,7 @@ CHARACTER ACTION:
 The carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly; Kaan leans in close, Elif writes in her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEERSCHAUM CARVER [proud, soft]: "Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar."
+MEERSCHAUM CARVER [proud, gentle]: "Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar. Islakken yumuşaktır, kuruyunca sertleşir."
 
 VOICE AND LIP SYNC:
 MEERSCHAUM CARVER: real native Turkish male voice, soft and patient, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -495,8 +525,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 İlk mallarını alırlar: yirmi el oyması lületaşı biblo. Elif pazarlığı çoktan yapmıştır. Kasadan 6.000 ₺ çıkar.
 
-- **LÜLETAŞI USTASI ERDAL** (fair): Yirmi biblo, hepsi el oyması. Altı bin lira.
-- **ELİF** (polite, satisfied): Anlaştık. İlk fiyatınızın yarısı, ama sizin de hakkınız.
+- **LÜLETAŞI USTASI ERDAL** (fair, calm): Yirmi biblo, hepsi el oyması. Taşı kendim seçtim. Altı bin lira.
+- **ELİF** (firm, polite): İlk fiyatınızın yarısı, ama emeğinize haksızlık yok.
+- **LÜLETAŞI USTASI ERDAL** (laughing): Sen pazarlığı benden iyi biliyorsun kızım. Hayırlı olsun, uğurlu gelsin.
+- **ELİF** (warm): Amin. Kutuları akşam garaja götürüyoruz.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 19.700 ₺ → 13.700 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
 
 ```
@@ -515,11 +548,14 @@ CAMERA MOVEMENT:
 static medium shot over the workbench. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The carver wraps small white carved figurines in newspaper and places them in a box; Elif counts 6,000 Turkish lira onto the dusty workbench and slides it toward him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The carver wraps small white carved figurines in newspaper and places them in a box; Elif counts 6,000 Turkish lira onto the dusty workbench and slides it toward him. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEERSCHAUM CARVER [fair]: "Yirmi biblo, hepsi el oyması. Altı bin lira."
-ELIF [polite, satisfied]: "Anlaştık. İlk fiyatınızın yarısı, ama sizin de hakkınız."
+MEERSCHAUM CARVER [fair, calm]: "Yirmi biblo, hepsi el oyması. Taşı kendim seçtim. Altı bin lira."
+ELIF [firm, polite]: "İlk fiyatınızın yarısı, ama emeğinize haksızlık yok."
+MEERSCHAUM CARVER [laughing]: "Sen pazarlığı benden iyi biliyorsun kızım. Hayırlı olsun, uğurlu gelsin."
+ELIF [warm]: "Amin. Kutuları akşam garaja götürüyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 MEERSCHAUM CARVER: real native Turkish male voice, soft and patient, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -533,7 +569,7 @@ LIGHTING:
 Interior during the day, around 16:20. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (14:40 to 16:20); the previous shot was: the carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -560,7 +596,7 @@ CHARACTER ACTION:
 The carver wraps small white carved figurines in newspaper and places them in a box; Elif counts 6,000 Turkish lira onto the dusty workbench and slides it toward him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEERSCHAUM CARVER [fair]: "Yirmi biblo, hepsi el oyması. Altı bin lira."
+MEERSCHAUM CARVER [fair, calm]: "Yirmi biblo, hepsi el oyması. Taşı kendim seçtim. Altı bin lira."
 
 VOICE AND LIP SYNC:
 MEERSCHAUM CARVER: real native Turkish male voice, soft and patient, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -579,8 +615,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Garajda biblo kolisini kamyonete yüklerler. Elif küçük kahverengi defterinin ilk sayfasına yazar: kasa 13.700 ₺.
 
-- **ELİF** (serious): Birinci sayfa. Kasa: on üç bin yedi yüz lira. Bunu büyüteceğiz.
-- **KAAN** (teasing): Büyüteceğiz! Yanına bir kalp çizeyim mi?
+- **ELİF** (proud, quiet): Birinci sayfa. Kasa: on üç bin yedi yüz lira. Bunu büyüteceğiz.
+- **KAAN** (excited): Büyüteceğiz! Yanına bir kalp çizeyim mi?
+- **ELİF** (dry): Kalp değil, kâr çiz. Yarın sabah Kütahya'dayız, biblolar orada satılacak.
+- **KAAN** (eager): O zaman bu gece yola çıkalım, sabaha oradayız!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ESKİŞEHİR, HAMDİ AMCA'NIN GARAJI · 19:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -598,11 +638,14 @@ CAMERA MOVEMENT:
 slow pan from Kaan at the truck to Elif on the tailgate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan slides a box into the cargo bed of the old white pickup truck; Elif sits on the tailgate, opens her small brown notebook and writes a single number on the first page. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan slides a box into the cargo bed of the old white pickup truck; Elif sits on the tailgate, opens her small brown notebook and writes a single number on the first page. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [serious]: "Birinci sayfa. Kasa: on üç bin yedi yüz lira. Bunu büyüteceğiz."
-KAAN [teasing]: "Büyüteceğiz! Yanına bir kalp çizeyim mi?"
+ELIF [proud, quiet]: "Birinci sayfa. Kasa: on üç bin yedi yüz lira. Bunu büyüteceğiz."
+KAAN [excited]: "Büyüteceğiz! Yanına bir kalp çizeyim mi?"
+ELIF [dry]: "Kalp değil, kâr çiz. Yarın sabah Kütahya'dayız, biblolar orada satılacak."
+KAAN [eager]: "O zaman bu gece yola çıkalım, sabaha oradayız!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -616,7 +659,7 @@ LIGHTING:
 Early evening, around 19:10. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The carver wraps small white carved figurines in newspaper and places them in a box. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:20 to 19:10, after the previous shot where: the carver wraps small white carved figurines in newspaper and places them in a box. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -643,7 +686,7 @@ CHARACTER ACTION:
 Kaan slides a box into the cargo bed of the old white pickup truck; Elif sits on the tailgate, opens her small brown notebook and writes a single number on the first page. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [serious]: "Birinci sayfa. Kasa: on üç bin yedi yüz lira. Bunu büyüteceğiz."
+ELIF [proud, quiet]: "Birinci sayfa. Kasa: on üç bin yedi yüz lira. Bunu büyüteceğiz."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -662,8 +705,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece yola çıkmak için kamyonete binerler. Motor öksürür, susar; kaputun altından duman yükselir.
 
-- **KAAN** (nervous joke): Yola çıkmadan batan ilk şirket olabiliriz.
-- **ELİF** (flat): Tebrikler. Tarihe geçtik.
+- **KAAN** (excited, then panicked): Kemerler bağlı. Kütahya, geliyoruz! Hadi güzelim... Hayır, öksürme, bugün olmaz!
+- **ELİF** (deadpan): Yola çıkmadan batan ilk şirket olabiliriz, Kaan.
+- **KAAN** (defeated): Kaputtan duman çıkıyor... Amcam bizi öldürecek.
+- **ELİF** (calm, tired): Önce kamyonet ölmesin. Sabah tamirci lazım.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -681,11 +727,14 @@ CAMERA MOVEMENT:
 static shot through the windshield, smoke rising in the foreground. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan turns the key, the old white pickup truck coughs and dies, and grey smoke curls up from under the hood; Kaan and Elif slowly turn to look at each other in the dark cab. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan turns the key, the old white pickup truck coughs and dies, and grey smoke curls up from under the hood; Kaan and Elif slowly turn to look at each other in the dark cab. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [nervous joke]: "Yola çıkmadan batan ilk şirket olabiliriz."
-ELIF [flat]: "Tebrikler. Tarihe geçtik."
+KAAN [excited, then panicked]: "Kemerler bağlı. Kütahya, geliyoruz! Hadi güzelim... Hayır, öksürme, bugün olmaz!"
+ELIF [deadpan]: "Yola çıkmadan batan ilk şirket olabiliriz, Kaan."
+KAAN [defeated]: "Kaputtan duman çıkıyor... Amcam bizi öldürecek."
+ELIF [calm, tired]: "Önce kamyonet ölmesin. Sabah tamirci lazım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -699,7 +748,7 @@ LIGHTING:
 Night, around 22:30. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan slides a box into the cargo bed of the old white pickup truck. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:10 to 22:30); the previous shot was: Kaan slides a box into the cargo bed of the old white pickup truck. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -726,7 +775,7 @@ CHARACTER ACTION:
 Kaan turns the key, the old white pickup truck coughs and dies, and grey smoke curls up from under the hood; Kaan and Elif slowly turn to look at each other in the dark cab. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [nervous joke]: "Yola çıkmadan batan ilk şirket olabiliriz."
+KAAN [excited, then panicked]: "Kemerler bağlı. Kütahya, geliyoruz! Hadi güzelim... Hayır, öksürme, bugün olmaz!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -815,9 +864,11 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Şafakta Hamdi Amca'nın eski muavini Nuri Usta radyatör hortumunu değiştirir; motor çalışır. Depoyu doldurup Kütahya'ya çıkarlar, yol 500 ₺.
 
-- **NURİ USTA** (dry, calm): Hortum çürümüş. Kamyonet değil, siz yorulmayın.
-- **KAAN** (relieved): Usta, ellerine sağlık! Ödeme ne kadar?
+- **NURİ USTA** (dry, calm): Hortum çürümüş, motor ondan öksürüyormuş. Kamyonet değil, siz yorulmayın.
+- **KAAN** (relieved): Usta, ellerine sağlık! Ödeme ne kadar? Bugün Kütahya'ya yetişmemiz lazım.
+- **NURİ USTA** (gruff, kind): Hamdi'nin kamyonetinden para alınmaz. Mazotunuzu doldurun, yolunuz açık olsun.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA · BÖLÜM 2 · 06:20
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 13.700 ₺ → 13.200 ₺ (−500 ₺) · yol (mazot) −500 ₺
 
 ```
@@ -837,11 +888,13 @@ CAMERA MOVEMENT:
 static medium wide shot from the garage door. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it; Kaan, inside the cab, turns the key and the engine starts, Elif writes in her small brown notebook by the door. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it; Kaan, inside the cab, turns the key and the engine starts, Elif writes in her small brown notebook by the door. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURİ USTA [dry, calm]: "Hortum çürümüş. Kamyonet değil, siz yorulmayın."
-KAAN [relieved]: "Usta, ellerine sağlık! Ödeme ne kadar?"
+NURİ USTA [dry, calm]: "Hortum çürümüş, motor ondan öksürüyormuş. Kamyonet değil, siz yorulmayın."
+KAAN [relieved]: "Usta, ellerine sağlık! Ödeme ne kadar? Bugün Kütahya'ya yetişmemiz lazım."
+NURİ USTA [gruff, kind]: "Hamdi'nin kamyonetinden para alınmaz. Mazotunuzu doldurun, yolunuz açık olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 NURİ USTA: real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried.
@@ -855,7 +908,7 @@ LIGHTING:
 Dawn, around 06:20. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -882,7 +935,7 @@ CHARACTER ACTION:
 Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it; Kaan, inside the cab, turns the key and the engine starts, Elif writes in her small brown notebook by the door. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURİ USTA [dry, calm]: "Hortum çürümüş. Kamyonet değil, siz yorulmayın."
+NURİ USTA [dry, calm]: "Hortum çürümüş, motor ondan öksürüyormuş. Kamyonet değil, siz yorulmayın."
 
 VOICE AND LIP SYNC:
 NURİ USTA: real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried.
@@ -901,8 +954,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kütahya'da bir hediyelik eşya dükkânına lületaşı biblolarını satarlar. Elif bibloyu ışığa tutup gösterir. Kasaya 9.000 ₺ girer.
 
-- **HEDİYELİKÇİ SEVGİ** (pleased): Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Dokuz bin lira.
-- **ELİF** (crisp): Anlaştık. Faturası da hazır.
+- **HEDİYELİKÇİ SEVGİ** (pleased): Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Turistler buna bayılır.
+- **ELİF** (crisp, businesslike): Yirmi biblo, hepsi el oyması. Hepsini alırsanız fiyat dokuz bin lira.
+- **HEDİYELİKÇİ SEVGİ** (decisive): Anlaştık, dokuz bin lira. Paranız burada, sayın isterseniz.
+- **ELİF** (satisfied): Saydım. Faturası da hazır. İlk satışımız hayırlı olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA, HEDİYELİK EŞYA DÜKKÂNI · 09:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 13.200 ₺ → 22.200 ₺ (+9.000 ₺) · satış +9.000 ₺
 
 ```
@@ -921,11 +978,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GIFT SHOP OWNER [pleased]: "Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Dokuz bin lira."
-ELIF [crisp]: "Anlaştık. Faturası da hazır."
+GIFT SHOP OWNER [pleased]: "Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Turistler buna bayılır."
+ELIF [crisp, businesslike]: "Yirmi biblo, hepsi el oyması. Hepsini alırsanız fiyat dokuz bin lira."
+GIFT SHOP OWNER [decisive]: "Anlaştık, dokuz bin lira. Paranız burada, sayın isterseniz."
+ELIF [satisfied]: "Saydım. Faturası da hazır. İlk satışımız hayırlı olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 GIFT SHOP OWNER: real native Turkish female voice, friendly, businesslike, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -939,7 +999,7 @@ LIGHTING:
 Morning, around 09:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 06:20 to 09:40, after the previous shot where: Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -966,7 +1026,7 @@ CHARACTER ACTION:
 Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GIFT SHOP OWNER [pleased]: "Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Dokuz bin lira."
+GIFT SHOP OWNER [pleased]: "Eskişehir'in taşı, Kütahya'nın rafında güzel durur. Turistler buna bayılır."
 
 VOICE AND LIP SYNC:
 GIFT SHOP OWNER: real native Turkish female voice, friendly, businesslike, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -985,8 +1045,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kütahya Kalesi'nin surlarından şehre bakarlar. Elif bilgiyi verir: Kütahya, İznik'le birlikte Türk çiniciliğinin iki büyük merkezinden biridir.
 
-- **ELİF** (informative): Kütahya, İznik'le birlikte çiniciliğin iki büyük merkezinden biri.
-- **KAAN** (half-joking): Yani bugün tabak alıyoruz. Kırmadan.
+- **ELİF** (informative, calm): Kütahya, İznik'le birlikte Türk çiniciliğinin iki büyük merkezinden biri. Buradan alacağımız mal belli.
+- **KAAN** (excited): O zaman bugün tabak alıyoruz! Hem de en güzelinden.
+- **ELİF** (warning): Ve kırmadan, Kaan. Kırmadan.
+- **KAAN** (cheeky): Kırmam. Önce öğle yemeği, aç adam tabak kırar.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA KALESİ · 11:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -1004,11 +1068,14 @@ CAMERA MOVEMENT:
 slow pan from the castle towers to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stand on the old castle wall looking down at the red rooftops; Elif points at the town, Kaan shades his eyes with his hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stand on the old castle wall looking down at the red rooftops; Elif points at the town, Kaan shades his eyes with his hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Kütahya, İznik'le birlikte çiniciliğin iki büyük merkezinden biri."
-KAAN [half-joking]: "Yani bugün tabak alıyoruz. Kırmadan."
+ELIF [informative, calm]: "Kütahya, İznik'le birlikte Türk çiniciliğinin iki büyük merkezinden biri. Buradan alacağımız mal belli."
+KAAN [excited]: "O zaman bugün tabak alıyoruz! Hem de en güzelinden."
+ELIF [warning]: "Ve kırmadan, Kaan. Kırmadan."
+KAAN [cheeky]: "Kırmam. Önce öğle yemeği, aç adam tabak kırar."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -1022,7 +1089,7 @@ LIGHTING:
 Morning, around 11:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:20, after the previous shot where: Elif holds a small white carved figurine up to the window light, the shop owner turns another one in her fingers, nods and counts 9,000 Turkish lira onto the glass counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1049,7 +1116,7 @@ CHARACTER ACTION:
 Kaan and Elif stand on the old castle wall looking down at the red rooftops; Elif points at the town, Kaan shades his eyes with his hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Kütahya, İznik'le birlikte çiniciliğin iki büyük merkezinden biri."
+ELIF [informative, calm]: "Kütahya, İznik'le birlikte Türk çiniciliğinin iki büyük merkezinden biri. Buradan alacağımız mal belli."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -1068,8 +1135,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Kütahya'nın cimcik mantısını yerler; lokantacı üstüne sarımsaklı yoğurdu döker. Hesap 350 ₺.
 
-- **LOKANTACI YUSUF** (warm): Cimcik bu, mantının küçük kardeşi. Afiyet olsun.
-- **KAAN** (mouth full, happy): Küçük kardeş ama büyük lezzet!
+- **LOKANTACI YUSUF** (warm): Cimcik bu, mantının küçük kardeşi. Üstüne sarımsaklı yoğurt, biraz da tereyağı. Afiyet olsun.
+- **KAAN** (delighted): Küçük kardeş ama büyük lezzet! Usta, bunun tarifini verir misin?
+- **LOKANTACI YUSUF** (laughing): Tarif bizde sır evlat. Hesap üç yüz elli lira, tatlısı benden.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA, LOKANTA · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 22.200 ₺ → 21.850 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
 
 ```
@@ -1089,11 +1159,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The restaurant owner pours garlic yogurt over a plate of tiny dumplings in front of Kaan; Kaan digs in with a spoon, Elif lays banknotes on the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The restaurant owner pours garlic yogurt over a plate of tiny dumplings in front of Kaan; Kaan digs in with a spoon, Elif lays banknotes on the table. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [warm]: "Cimcik bu, mantının küçük kardeşi. Afiyet olsun."
-KAAN [mouth full, happy]: "Küçük kardeş ama büyük lezzet!"
+RESTAURANT OWNER [warm]: "Cimcik bu, mantının küçük kardeşi. Üstüne sarımsaklı yoğurt, biraz da tereyağı. Afiyet olsun."
+KAAN [delighted]: "Küçük kardeş ama büyük lezzet! Usta, bunun tarifini verir misin?"
+RESTAURANT OWNER [laughing]: "Tarif bizde sır evlat. Hesap üç yüz elli lira, tatlısı benden."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish male voice, warm, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -1107,7 +1179,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif stand on the old castle wall looking down at the red rooftops. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:20 to 13:00, after the previous shot where: Kaan and Elif stand on the old castle wall looking down at the red rooftops. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1134,7 +1206,7 @@ CHARACTER ACTION:
 The restaurant owner pours garlic yogurt over a plate of tiny dumplings in front of Kaan; Kaan digs in with a spoon, Elif lays banknotes on the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [warm]: "Cimcik bu, mantının küçük kardeşi. Afiyet olsun."
+RESTAURANT OWNER [warm]: "Cimcik bu, mantının küçük kardeşi. Üstüne sarımsaklı yoğurt, biraz da tereyağı. Afiyet olsun."
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish male voice, warm, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -1153,8 +1225,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Çini atölyesinde Ayten Usta tabağa kobalt mavisi lale çizer. Kaan denemek ister, fırçayı bastırınca mavi bir leke bırakır.
 
-- **ÇİNİ USTASI AYTEN** (patient): Fırçayı bastırma, akıt. Çini sabır ister.
-- **KAAN** (embarrassed joke): Ben mühendisim, sabrı hesaplayamıyorum.
+- **ÇİNİ USTASI AYTEN** (patient): Fırçayı bastırma, akıt. Laleyi tek nefeste çizeceksin. Çini sabır ister.
+- **KAAN** (concentrating, then dismayed): Tamam, tek nefes... Ay! Lale değil, mavi bir bulut oldu.
+- **ÇİNİ USTASI AYTEN** (gently amused): İlk tabağım da böyleydi. Ama ben mühendis değildim tabii.
+- **KAAN** (grinning): Ben mühendisim usta, sabrı hesaplayamıyorum. Satışı Elif'e bırakalım.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA, ÇİNİ ATÖLYESİ · 14:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -1172,11 +1248,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the two plates side by side. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The tile painter draws a thin cobalt tulip on a white plate with one smooth brushstroke; Kaan copies her on another plate, presses too hard and leaves a big blue blot. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The tile painter draws a thin cobalt tulip on a white plate with one smooth brushstroke; Kaan copies her on another plate, presses too hard and leaves a big blue blot. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TILE PAINTER [patient]: "Fırçayı bastırma, akıt. Çini sabır ister."
-KAAN [embarrassed joke]: "Ben mühendisim, sabrı hesaplayamıyorum."
+TILE PAINTER [patient]: "Fırçayı bastırma, akıt. Laleyi tek nefeste çizeceksin. Çini sabır ister."
+KAAN [concentrating, then dismayed]: "Tamam, tek nefes... Ay! Lale değil, mavi bir bulut oldu."
+TILE PAINTER [gently amused]: "İlk tabağım da böyleydi. Ama ben mühendis değildim tabii."
+KAAN [grinning]: "Ben mühendisim usta, sabrı hesaplayamıyorum. Satışı Elif'e bırakalım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TILE PAINTER: real native Turkish female voice, calm, precise, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1190,7 +1269,7 @@ LIGHTING:
 Interior during the day, around 14:50. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The restaurant owner pours garlic yogurt over a plate of tiny dumplings in front of Kaan. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 14:50, after the previous shot where: the restaurant owner pours garlic yogurt over a plate of tiny dumplings in front of Kaan. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1217,7 +1296,7 @@ CHARACTER ACTION:
 The tile painter draws a thin cobalt tulip on a white plate with one smooth brushstroke; Kaan copies her on another plate, presses too hard and leaves a big blue blot. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TILE PAINTER [patient]: "Fırçayı bastırma, akıt. Çini sabır ister."
+TILE PAINTER [patient]: "Fırçayı bastırma, akıt. Laleyi tek nefeste çizeceksin. Çini sabır ister."
 
 VOICE AND LIP SYNC:
 TILE PAINTER: real native Turkish female voice, calm, precise, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1236,8 +1315,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 El boyaması otuz çini tabak alırlar. Elif tabakları tek tek kontrol eder, parayı sayar. Kasadan 7.000 ₺ çıkar.
 
-- **ÇİNİ USTASI AYTEN** (proud): Otuz tabak, hepsi elde boyandı. Yedi bin lira.
-- **ELİF** (dry): Kenarları kusursuz. Kaan'ınki hariç, onu almıyoruz.
+- **ÇİNİ USTASI AYTEN** (proud): Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. Yedi bin lira.
+- **ELİF** (checking, dry): Kenarları kusursuz. Kaan'ınki hariç, onu almıyoruz.
+- **ÇİNİ USTASI AYTEN** (laughing): Onu ben hediye ederim. Hatıra olsun, kamyonette dursun.
+- **ELİF** (smiling slightly): Teşekkürler. Yedi bin lira, sayın lütfen.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 21.850 ₺ → 14.850 ₺ (−7.000 ₺) · alış (mal) −7.000 ₺
 
 ```
@@ -1256,11 +1338,14 @@ CAMERA MOVEMENT:
 static medium shot across the worktable. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Yedi bin lira."
-ELIF [dry]: "Kenarları kusursuz. Kaan'ınki hariç, onu almıyoruz."
+TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. Yedi bin lira."
+ELIF [checking, dry]: "Kenarları kusursuz. Kaan'ınki hariç, onu almıyoruz."
+TILE PAINTER [laughing]: "Onu ben hediye ederim. Hatıra olsun, kamyonette dursun."
+ELIF [smiling slightly]: "Teşekkürler. Yedi bin lira, sayın lütfen."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TILE PAINTER: real native Turkish female voice, calm, precise, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1274,7 +1359,7 @@ LIGHTING:
 Interior during the day, around 16:30. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The tile painter draws a thin cobalt tulip on a white plate with one smooth brushstroke. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (14:50 to 16:30); the previous shot was: the tile painter draws a thin cobalt tulip on a white plate with one smooth brushstroke. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1301,7 +1386,7 @@ CHARACTER ACTION:
 Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Yedi bin lira."
+TILE PAINTER [proud]: "Otuz tabak, hepsi elde boyandı. Kenarlarına bakın, tek leke yok. Yedi bin lira."
 
 VOICE AND LIP SYNC:
 TILE PAINTER: real native Turkish female voice, calm, precise, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1320,8 +1405,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Atölyenin kapısında Kaan kolileri aceleyle kamyonete atar. Elif uyarır: çini koli, patates çuvalı değil.
 
-- **ELİF** (sharp): Kaan, bu çini. Patates çuvalı değil.
-- **KAAN** (cheeky): Hızlı yükleme, hızlı zenginlik!
+- **ELİF** (alarmed): Kaan, bu çini. Patates çuvalı değil!
+- **KAAN** (hurrying): Hızlı yükleme, hızlı zenginlik! Gece yola çıkarsak sabah Afyon'dayız.
+- **ELİF** (firm): Yavaş yükleme, sağlam tabak. Her koliye battaniye koy.
+- **KAAN** (sighing): Peki patron. Battaniyeli zenginlik.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -1339,11 +1427,14 @@ CAMERA MOVEMENT:
 static medium shot from inside the cargo bed looking out. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-At the workshop door Kaan swings a cardboard box up into the pickup's cargo bed in one quick move; Elif catches his arm and points at the 'fragile' cup symbol drawn on the box. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+At the workshop door Kaan swings a cardboard box up into the pickup's cargo bed in one quick move; Elif catches his arm and points at the 'fragile' cup symbol drawn on the box. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [sharp]: "Kaan, bu çini. Patates çuvalı değil."
-KAAN [cheeky]: "Hızlı yükleme, hızlı zenginlik!"
+ELIF [alarmed]: "Kaan, bu çini. Patates çuvalı değil!"
+KAAN [hurrying]: "Hızlı yükleme, hızlı zenginlik! Gece yola çıkarsak sabah Afyon'dayız."
+ELIF [firm]: "Yavaş yükleme, sağlam tabak. Her koliye battaniye koy."
+KAAN [sighing]: "Peki patron. Battaniyeli zenginlik."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -1357,7 +1448,7 @@ LIGHTING:
 Early evening, around 18:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. Same location as the previous shot, a little later (16:30 to 18:40); the previous shot was: Elif lifts a blue-and-white painted plate, checks its edge with her thumb, puts it down, then counts 7,000 Turkish lira into the tile painter's open hand. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1384,7 +1475,7 @@ CHARACTER ACTION:
 At the workshop door Kaan swings a cardboard box up into the pickup's cargo bed in one quick move; Elif catches his arm and points at the 'fragile' cup symbol drawn on the box. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [sharp]: "Kaan, bu çini. Patates çuvalı değil."
+ELIF [alarmed]: "Kaan, bu çini. Patates çuvalı değil!"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -1403,8 +1494,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Afyon yolunda kamyonet bir çukura girer, sarsılır. Kasadan bir çatırtı gelir: bir çini kırılmıştır.
 
-- **ELİF** (cold, quiet): Bu ses kasadan geldi.
-- **KAAN** (pleading): Belki yoldandır. Lütfen yoldan olsun.
+- **KAAN** (relaxed, humming): Gördün mü? Gece yolu bomboş, Afyon'a iki saat kaldı.
+- **ELİF** (frozen): Bu ses kasadan geldi, Kaan.
+- **KAAN** (hopeful, nervous): Belki yoldandır. Lütfen yoldan olsun.
+- **ELİF** (grim): Yoldan gelen ses çatırdamaz. Sabah ilk iş kolileri açıyoruz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KÜTAHYA–AFYON YOLU · 22:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -1422,15 +1517,18 @@ CAMERA MOVEMENT:
 static shot from the dashboard toward both of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Inside the dark cab the old pickup jolts hard over a pothole; a sharp crack sounds from the back, Kaan grips the wheel and Elif slowly turns her head toward the rear window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Inside the dark cab the old pickup jolts hard over a pothole; a sharp crack sounds from the back, Kaan grips the wheel and Elif slowly turns her head toward the rear window. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [cold, quiet]: "Bu ses kasadan geldi."
-KAAN [pleading]: "Belki yoldandır. Lütfen yoldan olsun."
+KAAN [relaxed, humming]: "Gördün mü? Gece yolu bomboş, Afyon'a iki saat kaldı."
+ELIF [frozen]: "Bu ses kasadan geldi, Kaan."
+KAAN [hopeful, nervous]: "Belki yoldandır. Lütfen yoldan olsun."
+ELIF [grim]: "Yoldan gelen ses çatırdamaz. Sabah ilk iş kolileri açıyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
-ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
+ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 SOUND DESIGN:
@@ -1440,7 +1538,7 @@ LIGHTING:
 Night, around 22:10. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: At the workshop door Kaan swings a cardboard box up into the pickup's cargo bed in one quick move. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. New location: time has moved on from 18:40 to 22:10, after the previous shot where: At the workshop door Kaan swings a cardboard box up into the pickup's cargo bed in one quick move. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1467,10 +1565,10 @@ CHARACTER ACTION:
 Inside the dark cab the old pickup jolts hard over a pothole; a sharp crack sounds from the back, Kaan grips the wheel and Elif slowly turns her head toward the rear window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [cold, quiet]: "Bu ses kasadan geldi."
+KAAN [relaxed, humming]: "Gördün mü? Gece yolu bomboş, Afyon'a iki saat kaldı."
 
 VOICE AND LIP SYNC:
-ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
+KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 LIGHTING:
@@ -1557,9 +1655,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Sabah yol kenarında koliyi açarlar: otuz tabaktan yalnızca biri kırık. Kaan şaka yapar, Elif zararı deftere yazar. Yakıt ve yol 600 ₺.
 
-- **KAAN** (joking): Bir tabak gitti. Kırık tabak indirimi yaparız!
-- **ELİF** (dry): Zarar hanesine yazıldı. Senin adınla.
+- **KAAN** (forced cheer): Otuz tabaktan biri gitti. Kırık tabak indirimi yaparız, moda olur!
+- **ELİF** (writing, dry): Zarar hanesine yazıldı. Senin adınla.
+- **KAAN** (pleading): Ama yirmi dokuzu sapasağlam! Bence bu bir başarı.
+- **ELİF** (dry): Başarı, Afyon'a yakıtın yetmesi. Hadi, restoran sahibi bizi bekliyor.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR · BÖLÜM 3 · 07:20
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 14.850 ₺ → 14.250 ₺ (−600 ₺) · yol (mazot) −600 ₺
 
 ```
@@ -1578,11 +1679,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the broken plate in Kaan's hands. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin; Elif writes in her small brown notebook without smiling. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin; Elif writes in her small brown notebook without smiling. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [joking]: "Bir tabak gitti. Kırık tabak indirimi yaparız!"
-ELIF [dry]: "Zarar hanesine yazıldı. Senin adınla."
+KAAN [forced cheer]: "Otuz tabaktan biri gitti. Kırık tabak indirimi yaparız, moda olur!"
+ELIF [writing, dry]: "Zarar hanesine yazıldı. Senin adınla."
+KAAN [pleading]: "Ama yirmi dokuzu sapasağlam! Bence bu bir başarı."
+ELIF [dry]: "Başarı, Afyon'a yakıtın yetmesi. Hadi, restoran sahibi bizi bekliyor."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -1596,7 +1700,7 @@ LIGHTING:
 Morning, around 07:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1623,7 +1727,7 @@ CHARACTER ACTION:
 On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin; Elif writes in her small brown notebook without smiling. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [joking]: "Bir tabak gitti. Kırık tabak indirimi yaparız!"
+KAAN [forced cheer]: "Otuz tabaktan biri gitti. Kırık tabak indirimi yaparız, moda olur!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -1642,8 +1746,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Sağlam yirmi dokuz çini tabak, tarihi bir konak restorana satılır. Restoran sahibi tabakları duvara asacaktır. Kasaya 8.500 ₺ girer.
 
-- **KONAK RESTORAN SAHİBİ HAKAN** (satisfied): Kütahya çinisi bu duvarlara çok yakışır. Sekiz bin beş yüz lira.
-- **ELİF** (honest): Kırık olanı saymadık, merak etmeyin.
+- **KONAK RESTORAN SAHİBİ HAKAN** (admiring): Kütahya çinisi bu taş duvarlara çok yakışır. Yirmi dokuz tabağın hepsini alıyorum.
+- **ELİF** (businesslike): Hepsi el boyaması, fiyatı sekiz bin beş yüz lira. Kırık olanı saymadık, merak etmeyin.
+- **KONAK RESTORAN SAHİBİ HAKAN** (pleased): Dürüst esnafla iş yapmak güzel. Sekiz bin beş yüz lira, buyurun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR, KONAK RESTORAN · 09:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 14.250 ₺ → 22.750 ₺ (+8.500 ₺) · satış +8.500 ₺
 
 ```
@@ -1662,11 +1769,13 @@ CAMERA MOVEMENT:
 static medium shot in the courtyard. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [satisfied]: "Kütahya çinisi bu duvarlara çok yakışır. Sekiz bin beş yüz lira."
-ELIF [honest]: "Kırık olanı saymadık, merak etmeyin."
+RESTAURANT OWNER [admiring]: "Kütahya çinisi bu taş duvarlara çok yakışır. Yirmi dokuz tabağın hepsini alıyorum."
+ELIF [businesslike]: "Hepsi el boyaması, fiyatı sekiz bin beş yüz lira. Kırık olanı saymadık, merak etmeyin."
+RESTAURANT OWNER [pleased]: "Dürüst esnafla iş yapmak güzel. Sekiz bin beş yüz lira, buyurun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish male voice, polite, measured, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1680,7 +1789,7 @@ LIGHTING:
 Morning, around 09:50. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:20 to 09:50, after the previous shot where: On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1707,7 +1816,7 @@ CHARACTER ACTION:
 In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [satisfied]: "Kütahya çinisi bu duvarlara çok yakışır. Sekiz bin beş yüz lira."
+RESTAURANT OWNER [admiring]: "Kütahya çinisi bu taş duvarlara çok yakışır. Yirmi dokuz tabağın hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish male voice, polite, measured, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -1726,8 +1835,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Afyon Kalesi'nin oturduğu kara kayaya bakarlar. Elif bilgiyi verir: şehrin adındaki Karahisar, bu kara volkanik kayadan gelir.
 
-- **ELİF** (informative): Karahisar, kara hisar demek. Adını bu kara volkanik kayadan alıyor.
-- **KAAN** (enthusiastic): Ben de bizim kasayı kara hisar yapacağım. Sağlam!
+- **ELİF** (informative): Karahisar, kara hisar demek. Şehir adını şu kara volkanik kayadan alıyor.
+- **KAAN** (determined): Ben de bizim kasayı kara hisar yapacağım. Kimse yıkamayacak!
+- **ELİF** (dry): Önce kasaya bir şey koy. Sonra kale yaparız.
+- **KAAN** (grinning): Önce pide. Afyon'da sucuk yemeden kale olmaz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYON KALESİ MANZARASI · 11:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -1745,11 +1858,14 @@ CAMERA MOVEMENT:
 slow pan from the black rock down to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stand at a railing looking up at the huge black rock with the castle on top; Elif points up at it, Kaan tilts his head back with his mouth open. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stand at a railing looking up at the huge black rock with the castle on top; Elif points up at it, Kaan tilts his head back with his mouth open. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Karahisar, kara hisar demek. Adını bu kara volkanik kayadan alıyor."
-KAAN [enthusiastic]: "Ben de bizim kasayı kara hisar yapacağım. Sağlam!"
+ELIF [informative]: "Karahisar, kara hisar demek. Şehir adını şu kara volkanik kayadan alıyor."
+KAAN [determined]: "Ben de bizim kasayı kara hisar yapacağım. Kimse yıkamayacak!"
+ELIF [dry]: "Önce kasaya bir şey koy. Sonra kale yaparız."
+KAAN [grinning]: "Önce pide. Afyon'da sucuk yemeden kale olmaz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -1763,7 +1879,7 @@ LIGHTING:
 Morning, around 11:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:50 to 11:30, after the previous shot where: In the wooden courtyard the restaurant owner lifts a blue painted plate toward a carved balcony as if hanging it, nods, and counts 8,500 Turkish lira into Elif's hand. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1790,7 +1906,7 @@ CHARACTER ACTION:
 Kaan and Elif stand at a railing looking up at the huge black rock with the castle on top; Elif points up at it, Kaan tilts his head back with his mouth open. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Karahisar, kara hisar demek. Adını bu kara volkanik kayadan alıyor."
+ELIF [informative]: "Karahisar, kara hisar demek. Şehir adını şu kara volkanik kayadan alıyor."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -1809,8 +1925,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Afyon sucuğuyla yapılmış sucuklu pide yerler. Pideci fırından sıcak pideyi çıkarır. Hesap 400 ₺.
 
-- **PİDECİ MURAT** (proud): Afyon sucuğu, taş fırın. Buyurun.
-- **KAAN** (blissful): Bu pideyle kırık tabağı unuttum bile.
+- **PİDECİ MURAT** (proud): Afyon sucuğu, taş fırın, ince hamur. Sıcak sıcak yiyin. Hesap dört yüz lira.
+- **KAAN** (mouth full, happy): Bu pideyle kırık tabağı unuttum bile. Usta, eline sağlık!
+- **PİDECİ MURAT** (friendly): Afiyet olsun. Lokum alacaksanız Nesrin Hanım'a gidin, en tazesi onda.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR, PİDECİ · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 22.750 ₺ → 22.350 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
@@ -1830,11 +1949,13 @@ CAMERA MOVEMENT:
 static medium shot at counter height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The baker slides a long sucuk pide out of the stone oven on a wooden peel onto the counter; Kaan pulls off a steaming piece, Elif puts banknotes beside the plate. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The baker slides a long sucuk pide out of the stone oven on a wooden peel onto the counter; Kaan pulls off a steaming piece, Elif puts banknotes beside the plate. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PIDE BAKER [proud]: "Afyon sucuğu, taş fırın. Buyurun."
-KAAN [blissful]: "Bu pideyle kırık tabağı unuttum bile."
+PIDE BAKER [proud]: "Afyon sucuğu, taş fırın, ince hamur. Sıcak sıcak yiyin. Hesap dört yüz lira."
+KAAN [mouth full, happy]: "Bu pideyle kırık tabağı unuttum bile. Usta, eline sağlık!"
+PIDE BAKER [friendly]: "Afiyet olsun. Lokum alacaksanız Nesrin Hanım'a gidin, en tazesi onda."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 PIDE BAKER: real native Turkish male voice, cheerful, sounds about 35 years old, natural standard Turkish pronunciation.
@@ -1848,7 +1969,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif stand at a railing looking up at the huge black rock with the castle on top. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:30 to 13:00, after the previous shot where: Kaan and Elif stand at a railing looking up at the huge black rock with the castle on top. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1875,7 +1996,7 @@ CHARACTER ACTION:
 The baker slides a long sucuk pide out of the stone oven on a wooden peel onto the counter; Kaan pulls off a steaming piece, Elif puts banknotes beside the plate. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PIDE BAKER [proud]: "Afyon sucuğu, taş fırın. Buyurun."
+PIDE BAKER [proud]: "Afyon sucuğu, taş fırın, ince hamur. Sıcak sıcak yiyin. Hesap dört yüz lira."
 
 VOICE AND LIP SYNC:
 PIDE BAKER: real native Turkish male voice, cheerful, sounds about 35 years old, natural standard Turkish pronunciation.
@@ -1894,8 +2015,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Lokum imalathanesinde Nesrin Hanım kaymaklı lokumu tattırır. Kaan bir tane yerken pudra şekeri yüzüne bulaşır.
 
-- **LOKUMCU NESRİN** (warm): İçindeki kaymak Afyon'un. Taze yenir.
-- **KAAN** (laughing): Taze yedim, yüzüme de sürdüm.
+- **LOKUMCU NESRİN** (proud): İçindeki kaymak Afyon'un manda sütünden. Taze yenir, bekletilmez.
+- **KAAN** (chewing, laughing): Taze yedim, yüzüme de sürdüm. Pudra şekeri her yerde!
+- **LOKUMCU NESRİN** (laughing): Kaymaklı lokum yiyenin yüzü güler derler. Seninki bembeyaz da oldu.
+- **KAAN** (grinning): O zaman alıyoruz. Elif fiyatı konuşur, ben gülerim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR, LOKUM İMALATHANESİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -1913,11 +2038,14 @@ CAMERA MOVEMENT:
 slow dolly-in to Kaan's sugar-dusted face. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The sweets maker holds out a cube of cream-filled Turkish delight; Kaan bites it, powdered sugar puffs onto his nose and stubble, and she laughs. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The sweets maker holds out a cube of cream-filled Turkish delight; Kaan bites it, powdered sugar puffs onto his nose and stubble, and she laughs. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TURKISH DELIGHT MAKER [warm]: "İçindeki kaymak Afyon'un. Taze yenir."
-KAAN [laughing]: "Taze yedim, yüzüme de sürdüm."
+TURKISH DELIGHT MAKER [proud]: "İçindeki kaymak Afyon'un manda sütünden. Taze yenir, bekletilmez."
+KAAN [chewing, laughing]: "Taze yedim, yüzüme de sürdüm. Pudra şekeri her yerde!"
+TURKISH DELIGHT MAKER [laughing]: "Kaymaklı lokum yiyenin yüzü güler derler. Seninki bembeyaz da oldu."
+KAAN [grinning]: "O zaman alıyoruz. Elif fiyatı konuşur, ben gülerim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TURKISH DELIGHT MAKER: real native Turkish female voice, warm, proud, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -1931,7 +2059,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The baker slides a long sucuk pide out of the stone oven on a wooden peel onto the counter. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:00, after the previous shot where: the baker slides a long sucuk pide out of the stone oven on a wooden peel onto the counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -1958,7 +2086,7 @@ CHARACTER ACTION:
 The sweets maker holds out a cube of cream-filled Turkish delight; Kaan bites it, powdered sugar puffs onto his nose and stubble, and she laughs. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TURKISH DELIGHT MAKER [warm]: "İçindeki kaymak Afyon'un. Taze yenir."
+TURKISH DELIGHT MAKER [proud]: "İçindeki kaymak Afyon'un manda sütünden. Taze yenir, bekletilmez."
 
 VOICE AND LIP SYNC:
 TURKISH DELIGHT MAKER: real native Turkish female voice, warm, proud, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -1977,8 +2105,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kaymaklı lokum alırlar; kolileri soğuk tutmaları gerekecektir. Elif parayı sayar, kasadan 6.500 ₺ çıkar.
 
-- **LOKUMCU NESRİN** (caring): Kaymaklı lokum, iki gün içinde satılsın. Altı bin beş yüz lira.
-- **ELİF** (confident): Yarın Uşak'ta biter. Söz.
+- **LOKUMCU NESRİN** (serious): Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi altı bin beş yüz lira.
+- **ELİF** (decisive): Yarın Uşak'ta biter, söz. Altı bin beş yüz lira, sayıyorum.
+- **LOKUMCU NESRİN** (warm): Sağlıcakla gidin. Kolileri sakın güneşe koymayın.
+- **ELİF** (dry, joking): Gölgeye koyarız. Kaan'ı güneşe koyarız.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 22.350 ₺ → 15.850 ₺ (−6.500 ₺) · alış (mal) −6.500 ₺
 
 ```
@@ -1997,11 +2128,14 @@ CAMERA MOVEMENT:
 static medium shot over the steel table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 6,500 Turkish lira onto the steel table and slides it across. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 6,500 Turkish lira onto the steel table and slides it across. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TURKISH DELIGHT MAKER [caring]: "Kaymaklı lokum, iki gün içinde satılsın. Altı bin beş yüz lira."
-ELIF [confident]: "Yarın Uşak'ta biter. Söz."
+TURKISH DELIGHT MAKER [serious]: "Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi altı bin beş yüz lira."
+ELIF [decisive]: "Yarın Uşak'ta biter, söz. Altı bin beş yüz lira, sayıyorum."
+TURKISH DELIGHT MAKER [warm]: "Sağlıcakla gidin. Kolileri sakın güneşe koymayın."
+ELIF [dry, joking]: "Gölgeye koyarız. Kaan'ı güneşe koyarız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TURKISH DELIGHT MAKER: real native Turkish female voice, warm, proud, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -2015,7 +2149,7 @@ LIGHTING:
 Interior during the day, around 16:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The sweets maker holds out a cube of cream-filled Turkish delight. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:00 to 16:40); the previous shot was: the sweets maker holds out a cube of cream-filled Turkish delight. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2042,7 +2176,7 @@ CHARACTER ACTION:
 The sweets maker presses lids onto white boxes of Turkish delight and stacks them; Elif counts 6,500 Turkish lira onto the steel table and slides it across. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TURKISH DELIGHT MAKER [caring]: "Kaymaklı lokum, iki gün içinde satılsın. Altı bin beş yüz lira."
+TURKISH DELIGHT MAKER [serious]: "Kaymaklı lokum, iki gün içinde satılsın. Serin yerde dursun. Hepsi altı bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 TURKISH DELIGHT MAKER: real native Turkish female voice, warm, proud, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -2061,8 +2195,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Otel otoparkında lokum kolilerini kamyonetin gölgeli köşesine dizerler. Elif yarının satış planını anlatır.
 
-- **ELİF** (planning): Yarın Uşak pazarı. Sabah yedide tezgâh.
-- **KAAN** (groaning): Yedide mi? Lokum da uyanmaz o saatte.
+- **ELİF** (planning): Yarın Uşak pazarı. Sabah yedide tezgâh kuruyoruz, öğleden önce lokum biter.
+- **KAAN** (groaning): Yedide mi? Lokum bile uyanmaz o saatte.
+- **ELİF** (firm): Lokum uyanmaz, ama müşteri uyanır. Alarmı ben kuruyorum.
+- **KAAN** (resigned): Tamam. Ama kahvaltı da senden.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFYONKARAHİSAR, OTEL OTOPARKI · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -2080,11 +2218,14 @@ CAMERA MOVEMENT:
 static medium shot from the side of the truck. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan lifts the canvas cover of the cargo bed while Elif sets the white boxes into the shaded corner one by one, checking each with a flashlight. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan lifts the canvas cover of the cargo bed while Elif sets the white boxes into the shaded corner one by one, checking each with a flashlight. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [planning]: "Yarın Uşak pazarı. Sabah yedide tezgâh."
-KAAN [groaning]: "Yedide mi? Lokum da uyanmaz o saatte."
+ELIF [planning]: "Yarın Uşak pazarı. Sabah yedide tezgâh kuruyoruz, öğleden önce lokum biter."
+KAAN [groaning]: "Yedide mi? Lokum bile uyanmaz o saatte."
+ELIF [firm]: "Lokum uyanmaz, ama müşteri uyanır. Alarmı ben kuruyorum."
+KAAN [resigned]: "Tamam. Ama kahvaltı da senden."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -2098,7 +2239,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The sweets maker presses lids onto white boxes of Turkish delight and stacks them. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:30, after the previous shot where: the sweets maker presses lids onto white boxes of Turkish delight and stacks them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2125,7 +2266,7 @@ CHARACTER ACTION:
 Kaan lifts the canvas cover of the cargo bed while Elif sets the white boxes into the shaded corner one by one, checking each with a flashlight. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [planning]: "Yarın Uşak pazarı. Sabah yedide tezgâh."
+ELIF [planning]: "Yarın Uşak pazarı. Sabah yedide tezgâh kuruyoruz, öğleden önce lokum biter."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -2144,8 +2285,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Parlak siyah bir kamyonet yanlarına yanaşır. Şoför Tuncay camı indirir, lokum kolilerine bakıp güler.
 
-- **TUNCAY** (smug, smiling): Lokum mu aldınız? Lokumu benden ucuza kimse satamaz.
+- **TUNCAY** (smug): Lokum mu aldınız? Lokumu benden ucuza kimse satamaz, çocuklar.
 - **KAAN** (defiant): Biz de pahalıya satarız. Kalite farkı!
+- **TUNCAY** (mocking smile): Kalite mi? Yarın Uşak pazarında görüşürüz. Fiyatı ben koyarım.
+- **KAAN** (uneasy, half to himself): Bu adam kim ya? Neden bizim yolumuzda?
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -2164,11 +2308,14 @@ CAMERA MOVEMENT:
 slow dolly-in toward Tuncay's open car window. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-A shiny black pickup truck with chrome details rolls up beside them and stops; the window slides down, Tuncay lowers his mirrored sunglasses and smiles at the white boxes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+A shiny black pickup truck with chrome details rolls up beside them and stops; the window slides down, Tuncay lowers his mirrored sunglasses and smiles at the white boxes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [smug, smiling]: "Lokum mu aldınız? Lokumu benden ucuza kimse satamaz."
+TUNCAY [smug]: "Lokum mu aldınız? Lokumu benden ucuza kimse satamaz, çocuklar."
 KAAN [defiant]: "Biz de pahalıya satarız. Kalite farkı!"
+TUNCAY [mocking smile]: "Kalite mi? Yarın Uşak pazarında görüşürüz. Fiyatı ben koyarım."
+KAAN [uneasy, half to himself]: "Bu adam kim ya? Neden bizim yolumuzda?"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -2182,7 +2329,7 @@ LIGHTING:
 Night, around 21:40. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan lifts the canvas cover of the cargo bed while Elif sets the white boxes into the shaded corner one by one, checking each with a flashlight. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:30 to 21:40); the previous shot was: Kaan lifts the canvas cover of the cargo bed while Elif sets the white boxes into the shaded corner one by one, checking each with a flashlight. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2209,7 +2356,7 @@ CHARACTER ACTION:
 A shiny black pickup truck with chrome details rolls up beside them and stops; the window slides down, Tuncay lowers his mirrored sunglasses and smiles at the white boxes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [smug, smiling]: "Lokum mu aldınız? Lokumu benden ucuza kimse satamaz."
+TUNCAY [smug]: "Lokum mu aldınız? Lokumu benden ucuza kimse satamaz, çocuklar."
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -2297,9 +2444,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Uşak pazarına vardıklarında Tuncay'ın tezgâhında lokum yarı fiyatına satılmaktadır. Elif yol masrafını deftere yazar: 450 ₺.
 
-- **KAAN** (outraged): Yarı fiyat mı? Bu adam lokumu bedavaya mı buluyor?
-- **ELİF** (cool, thinking): Ya da bizimle değil, kendi fiyatıyla yarışıyor.
+- **KAAN** (shocked): Yarı fiyat mı? Bu adam lokumu bedavaya mı buluyor?
+- **ELİF** (thinking): Ya da bizimle değil, kendi fiyatıyla yarışıyor. Burada ona yetişemeyiz.
+- **KAAN** (anxious): Lokumlar iki gün dayanıyor, Elif. Ne yapacağız?
+- **ELİF** (sudden idea): Pazarda değil, pastanede satacağız. Kaymaklı lokumu tadan anlar.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK · BÖLÜM 4 · 07:10
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 15.850 ₺ → 15.400 ₺ (−450 ₺) · yol (mazot) −450 ₺
 
 ```
@@ -2318,11 +2468,14 @@ CAMERA MOVEMENT:
 slow tracking shot following them into the market. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif carry a white box between them into the market and stop dead; across the aisle a shiny black pickup is parked behind a stall stacked with cheap Turkish delight, and Kaan's jaw drops. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif carry a white box between them into the market and stop dead; across the aisle a shiny black pickup is parked behind a stall stacked with cheap Turkish delight, and Kaan's jaw drops. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [outraged]: "Yarı fiyat mı? Bu adam lokumu bedavaya mı buluyor?"
-ELIF [cool, thinking]: "Ya da bizimle değil, kendi fiyatıyla yarışıyor."
+KAAN [shocked]: "Yarı fiyat mı? Bu adam lokumu bedavaya mı buluyor?"
+ELIF [thinking]: "Ya da bizimle değil, kendi fiyatıyla yarışıyor. Burada ona yetişemeyiz."
+KAAN [anxious]: "Lokumlar iki gün dayanıyor, Elif. Ne yapacağız?"
+ELIF [sudden idea]: "Pazarda değil, pastanede satacağız. Kaymaklı lokumu tadan anlar."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -2336,7 +2489,7 @@ LIGHTING:
 Morning, around 07:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2363,7 +2516,7 @@ CHARACTER ACTION:
 Kaan and Elif carry a white box between them into the market and stop dead; across the aisle a shiny black pickup is parked behind a stall stacked with cheap Turkish delight, and Kaan's jaw drops. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [outraged]: "Yarı fiyat mı? Bu adam lokumu bedavaya mı buluyor?"
+KAAN [shocked]: "Yarı fiyat mı? Bu adam lokumu bedavaya mı buluyor?"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -2382,8 +2535,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Elif pazarı bırakıp kaymaklı lokumu bir pastaneye satma fikrini bulur. Pastaneci tadar, hepsini alır. Kasaya 9.500 ₺ girer.
 
-- **PASTANECİ KEMAL** (impressed): Kaymağı gerçek. Pazardakiyle bir değil. Dokuz bin beş yüz lira.
-- **ELİF** (satisfied): Pazarda fiyat, pastanede lezzet konuşur.
+- **PASTANECİ KEMAL** (tasting, impressed): Kaymağı gerçek. Pazardakiyle bir değil, ağızda dağılıyor.
+- **ELİF** (confident): Afyon'dan dün geldi. Hepsini alırsanız dokuz bin beş yüz lira.
+- **PASTANECİ KEMAL** (decisive): Hepsini alıyorum, dokuz bin beş yüz lira. Çay yanında müşterilerime ikram edeceğim.
+- **ELİF** (satisfied): Pazarda fiyat konuşur, pastanede lezzet. Hayırlı işler.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK, PASTANE · 09:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 15.400 ₺ → 24.900 ₺ (+9.500 ₺) · satış +9.500 ₺
 
 ```
@@ -2402,11 +2559,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTRY SHOP OWNER [impressed]: "Kaymağı gerçek. Pazardakiyle bir değil. Dokuz bin beş yüz lira."
-ELIF [satisfied]: "Pazarda fiyat, pastanede lezzet konuşur."
+PASTRY SHOP OWNER [tasting, impressed]: "Kaymağı gerçek. Pazardakiyle bir değil, ağızda dağılıyor."
+ELIF [confident]: "Afyon'dan dün geldi. Hepsini alırsanız dokuz bin beş yüz lira."
+PASTRY SHOP OWNER [decisive]: "Hepsini alıyorum, dokuz bin beş yüz lira. Çay yanında müşterilerime ikram edeceğim."
+ELIF [satisfied]: "Pazarda fiyat konuşur, pastanede lezzet. Hayırlı işler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 PASTRY SHOP OWNER: real native Turkish male voice, jovial, sounds about 62 years old, natural standard Turkish pronunciation.
@@ -2420,7 +2580,7 @@ LIGHTING:
 Morning, around 09:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan and Elif carry a white box between them into the market and stop dead. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:10 to 09:30, after the previous shot where: Kaan and Elif carry a white box between them into the market and stop dead. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2447,7 +2607,7 @@ CHARACTER ACTION:
 The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTRY SHOP OWNER [impressed]: "Kaymağı gerçek. Pazardakiyle bir değil. Dokuz bin beş yüz lira."
+PASTRY SHOP OWNER [tasting, impressed]: "Kaymağı gerçek. Pazardakiyle bir değil, ağızda dağılıyor."
 
 VOICE AND LIP SYNC:
 PASTRY SHOP OWNER: real native Turkish male voice, jovial, sounds about 62 years old, natural standard Turkish pronunciation.
@@ -2466,8 +2626,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Uşak Arkeoloji Müzesi'nde Karun Hazinesi'ne bakarlar. Bilgi: hazine yurt dışına kaçırılmış, 1993'te geri getirilmiştir.
 
-- **ELİF** (quietly informative): Karun Hazinesi kaçırılmıştı. Bin dokuz yüz doksan üçte geri getirildi.
-- **KAAN** (dreamy joke): Bizim kasa da bir gün buraya girer.
+- **ELİF** (quiet, museum voice): Karun Hazinesi yurt dışına kaçırılmıştı. Bin dokuz yüz doksan üçte geri getirildi.
+- **KAAN** (whispering, awed): Bu altınlar bir ara başka ülkede miydi? Yani geri dönüş mümkün.
+- **ELİF** (soft): Mümkün, ama yıllar sürdü.
+- **KAAN** (grinning): Bizim kasa da bir gün buraya girer, görürsün.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK ARKEOLOJİ MÜZESİ · 11:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -2485,11 +2649,14 @@ CAMERA MOVEMENT:
 slow dolly-in toward the glowing gold in the case. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stand before a softly lit glass case of ancient gold vessels; Kaan leans close until his breath fogs the glass, Elif pulls him back by the sleeve. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stand before a softly lit glass case of ancient gold vessels; Kaan leans close until his breath fogs the glass, Elif pulls him back by the sleeve. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly informative]: "Karun Hazinesi kaçırılmıştı. Bin dokuz yüz doksan üçte geri getirildi."
-KAAN [dreamy joke]: "Bizim kasa da bir gün buraya girer."
+ELIF [quiet, museum voice]: "Karun Hazinesi yurt dışına kaçırılmıştı. Bin dokuz yüz doksan üçte geri getirildi."
+KAAN [whispering, awed]: "Bu altınlar bir ara başka ülkede miydi? Yani geri dönüş mümkün."
+ELIF [soft]: "Mümkün, ama yıllar sürdü."
+KAAN [grinning]: "Bizim kasa da bir gün buraya girer, görürsün."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -2503,7 +2670,7 @@ LIGHTING:
 Interior during the day, around 11:20. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the pastry shop owner tastes a cube of cream Turkish delight, closes his eyes, nods, and counts 9,500 Turkish lira onto the marble counter for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2530,7 +2697,7 @@ CHARACTER ACTION:
 Kaan and Elif stand before a softly lit glass case of ancient gold vessels; Kaan leans close until his breath fogs the glass, Elif pulls him back by the sleeve. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly informative]: "Karun Hazinesi kaçırılmıştı. Bin dokuz yüz doksan üçte geri getirildi."
+ELIF [quiet, museum voice]: "Karun Hazinesi yurt dışına kaçırılmıştı. Bin dokuz yüz doksan üçte geri getirildi."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -2549,8 +2716,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Uşak'ın tarhana çorbasını içerler. Aşçı Hatice Hanım tarhanayı evde kuruttuğunu söyler. Hesap 380 ₺.
 
-- **AŞÇI HATİCE** (motherly): Tarhanayı yazın damda kuruttum. Şifadır.
-- **KAAN** (warm): Şifa değil, sarılmak gibi bir şey bu.
+- **AŞÇI HATİCE** (motherly): Tarhanayı yazın damda kuruttum, kışın içine nane koyarım. Şifadır.
+- **KAAN** (comforted): Şifa değil, sarılmak gibi bir şey bu. Teyze, bir kase daha olur mu?
+- **AŞÇI HATİCE** (smiling): Olur oğlum. İkisi de üç yüz seksen lira, ikinci kase benden.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK, EV YEMEKLERİ LOKANTASI · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 24.900 ₺ → 24.520 ₺ (−380 ₺) · masraf (öğle yemeği) −380 ₺
 
 ```
@@ -2570,11 +2740,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook ladles thick red tarhana soup into two bowls; Kaan blows on his spoon and sips, Elif breaks bread into her bowl and leaves banknotes by the tray. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook ladles thick red tarhana soup into two bowls; Kaan blows on his spoon and sips, Elif breaks bread into her bowl and leaves banknotes by the tray. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [motherly]: "Tarhanayı yazın damda kuruttum. Şifadır."
-KAAN [warm]: "Şifa değil, sarılmak gibi bir şey bu."
+COOK [motherly]: "Tarhanayı yazın damda kuruttum, kışın içine nane koyarım. Şifadır."
+KAAN [comforted]: "Şifa değil, sarılmak gibi bir şey bu. Teyze, bir kase daha olur mu?"
+COOK [smiling]: "Olur oğlum. İkisi de üç yüz seksen lira, ikinci kase benden."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish female voice, motherly, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -2588,7 +2760,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif stand before a softly lit glass case of ancient gold vessels. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:20 to 13:00, after the previous shot where: Kaan and Elif stand before a softly lit glass case of ancient gold vessels. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2615,7 +2787,7 @@ CHARACTER ACTION:
 The cook ladles thick red tarhana soup into two bowls; Kaan blows on his spoon and sips, Elif breaks bread into her bowl and leaves banknotes by the tray. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [motherly]: "Tarhanayı yazın damda kuruttum. Şifadır."
+COOK [motherly]: "Tarhanayı yazın damda kuruttum, kışın içine nane koyarım. Şifadır."
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish female voice, motherly, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -2634,8 +2806,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Dokuma atölyesinde Semra Hanım tezgâhta düğüm atar. Uşak yüzyıllardır halı ve kilimiyle bilinir. Kaan saymaya çalışır, şaşırır.
 
-- **DOKUMACI SEMRA** (proud): Bir yastık için binlerce düğüm atarım.
-- **KAAN** (self-mocking): Ben ayakkabı bağcığımı zor bağlıyorum.
+- **DOKUMACI SEMRA** (calm, working): Uşak yüzyıllardır halısıyla, kilimiyle bilinir. Bir yastık için binlerce düğüm atarım.
+- **KAAN** (counting, lost): Bir, iki, üç... Pes ediyorum. Ben ayakkabı bağcığımı zor bağlıyorum.
+- **DOKUMACI SEMRA** (amused): Her düğüm bir dua gibi. Acele edersen desen kayar.
+- **KAAN** (sheepish): Acele benim göbek adım.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK, DOKUMA ATÖLYESİ · 14:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -2653,11 +2829,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the weaver's hands on the loom. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The weaver ties a knot on the big wooden loom with quick fingers and pulls it tight with a comb; Kaan tries to count her knots with his finger and gives up. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The weaver ties a knot on the big wooden loom with quick fingers and pulls it tight with a comb; Kaan tries to count her knots with his finger and gives up. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [proud]: "Bir yastık için binlerce düğüm atarım."
-KAAN [self-mocking]: "Ben ayakkabı bağcığımı zor bağlıyorum."
+WEAVER [calm, working]: "Uşak yüzyıllardır halısıyla, kilimiyle bilinir. Bir yastık için binlerce düğüm atarım."
+KAAN [counting, lost]: "Bir, iki, üç... Pes ediyorum. Ben ayakkabı bağcığımı zor bağlıyorum."
+WEAVER [amused]: "Her düğüm bir dua gibi. Acele edersen desen kayar."
+KAAN [sheepish]: "Acele benim göbek adım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, quiet, proud, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -2671,7 +2850,7 @@ LIGHTING:
 Interior during the day, around 14:50. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook ladles thick red tarhana soup into two bowls. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 14:50, after the previous shot where: the cook ladles thick red tarhana soup into two bowls. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2698,7 +2877,7 @@ CHARACTER ACTION:
 The weaver ties a knot on the big wooden loom with quick fingers and pulls it tight with a comb; Kaan tries to count her knots with his finger and gives up. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [proud]: "Bir yastık için binlerce düğüm atarım."
+WEAVER [calm, working]: "Uşak yüzyıllardır halısıyla, kilimiyle bilinir. Bir yastık için binlerce düğüm atarım."
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, quiet, proud, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -2717,8 +2896,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 El dokuması kilim yastık alırlar. Elif yastıkların arkasını çevirip dikişlere bakar, parayı sayar. Kasadan 7.200 ₺ çıkar.
 
-- **DOKUMACI SEMRA** (fair): Yirmi kilim yastık, hepsi elde dokundu. Yedi bin iki yüz lira.
-- **ELİF** (approving): Arkası da önü kadar düzgün. Alıyoruz.
+- **DOKUMACI SEMRA** (proud): Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yedi bin iki yüz lira.
+- **ELİF** (inspecting, respectful): Arkası da önü kadar düzgün. Bu emeğe pazarlık yakışmaz.
+- **DOKUMACI SEMRA** (touched): Sağ ol kızım. Sözün yüreğime iyi geldi.
+- **ELİF** (warm, handing over the money): Buyurun. Bu yastıklar Pamukkale'de yer bulur.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 24.520 ₺ → 17.320 ₺ (−7.200 ₺) · alış (mal) −7.200 ₺
 
 ```
@@ -2737,11 +2919,14 @@ CAMERA MOVEMENT:
 static medium shot across the bench. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [fair]: "Yirmi kilim yastık, hepsi elde dokundu. Yedi bin iki yüz lira."
-ELIF [approving]: "Arkası da önü kadar düzgün. Alıyoruz."
+WEAVER [proud]: "Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yedi bin iki yüz lira."
+ELIF [inspecting, respectful]: "Arkası da önü kadar düzgün. Bu emeğe pazarlık yakışmaz."
+WEAVER [touched]: "Sağ ol kızım. Sözün yüreğime iyi geldi."
+ELIF [warm, handing over the money]: "Buyurun. Bu yastıklar Pamukkale'de yer bulur."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, quiet, proud, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -2755,7 +2940,7 @@ LIGHTING:
 Interior during the day, around 16:30. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The weaver ties a knot on the big wooden loom with quick fingers and pulls it tight with a comb. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (14:50 to 16:30); the previous shot was: the weaver ties a knot on the big wooden loom with quick fingers and pulls it tight with a comb. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2782,7 +2967,7 @@ CHARACTER ACTION:
 Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [fair]: "Yirmi kilim yastık, hepsi elde dokundu. Yedi bin iki yüz lira."
+WEAVER [proud]: "Yirmi kilim yastık, hepsi elde dokundu. Desenleri Uşak'ın eski halılarından. Yedi bin iki yüz lira."
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, quiet, proud, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -2801,8 +2986,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyonun önünde Kaan, Tuncay'ı yendiklerini söyleyip sevinir. Elif onu yere indirir: yenmediler, sadece kaçtılar.
 
-- **KAAN** (triumphant): Tuncay'ı yendik! Pastane hamlesi efsaneydi!
-- **ELİF** (sharp): Yenmedik. Ondan kaçtık. Fark büyük.
+- **KAAN** (celebrating): Tuncay'ı yendik! Pastane hamlesi efsaneydi!
+- **ELİF** (calm): Yenmedik, ondan kaçtık. Fark büyük, Kaan.
+- **KAAN** (deflating): Tamam ama kasa arttı, değil mi? Bunu sevinmeme izin ver.
+- **ELİF** (softening): Beş dakika sevin. Sonra yarın nereye gideceğimizi düşünelim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): UŞAK, PANSİYON OTOPARKI · 19:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -2820,11 +3009,14 @@ CAMERA MOVEMENT:
 static medium wide shot from the guesthouse door. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her small brown notebook, then looks up at him over her glasses. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her small brown notebook, then looks up at him over her glasses. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [triumphant]: "Tuncay'ı yendik! Pastane hamlesi efsaneydi!"
-ELIF [sharp]: "Yenmedik. Ondan kaçtık. Fark büyük."
+KAAN [celebrating]: "Tuncay'ı yendik! Pastane hamlesi efsaneydi!"
+ELIF [calm]: "Yenmedik, ondan kaçtık. Fark büyük, Kaan."
+KAAN [deflating]: "Tamam ama kasa arttı, değil mi? Bunu sevinmeme izin ver."
+ELIF [softening]: "Beş dakika sevin. Sonra yarın nereye gideceğimizi düşünelim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -2838,7 +3030,7 @@ LIGHTING:
 Early evening, around 19:20. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:30 to 19:20, after the previous shot where: Elif flips a red and blue kilim cushion over to check the stitching, then counts 7,200 Turkish lira into the weaver's hand while a stack of cushions sits on the bench. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2865,7 +3057,7 @@ CHARACTER ACTION:
 Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her small brown notebook, then looks up at him over her glasses. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [triumphant]: "Tuncay'ı yendik! Pastane hamlesi efsaneydi!"
+KAAN [celebrating]: "Tuncay'ı yendik! Pastane hamlesi efsaneydi!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -2884,8 +3076,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Hamdi Amca arar: Pamukkale'de bir tanıdığı vardır. Ama yeğeni olduğunu söylememesini tembihler ve kapatır.
 
-- **HAMDİ AMCA (telefon)** (mysterious, gruff): Pamukkale'de bir tanıdığım var. Ama sakın Hamdi'nin yeğeniyim deme.
-- **KAAN** (confused): Neden ki? Amca? Alo?
+- **HAMDİ AMCA (telefon)** (mysterious, gruff): Kaan, oğlum, yastıkları Pamukkale'ye götürün. Orada bir tanıdığım var, iyi fiyat verir.
+- **KAAN** (happy): Süper amca! Adı ne, ne diyeyim?
+- **HAMDİ AMCA (telefon)** (lowering his voice): Ama sakın Hamdi'nin yeğeniyim deme. Sakın!
+- **KAAN** (confused): Neden ki? Amca? Alo? Kapattı...
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -2903,11 +3098,14 @@ CAMERA MOVEMENT:
 slow dolly-in to Kaan's puzzled face. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan sits alone on the tailgate with his phone on speaker in his palm; he frowns at the phone as the call ends and stares at the dark screen. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan sits alone on the tailgate with his phone on speaker in his palm; he frowns at the phone as the call ends and stares at the dark screen. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA (off-screen, from the phone speaker) [mysterious, gruff]: "Pamukkale'de bir tanıdığım var. Ama sakın Hamdi'nin yeğeniyim deme."
-KAAN [confused]: "Neden ki? Amca? Alo?"
+HAMDİ AMCA (off-screen, from the phone speaker) [mysterious, gruff]: "Kaan, oğlum, yastıkları Pamukkale'ye götürün. Orada bir tanıdığım var, iyi fiyat verir."
+KAAN [happy]: "Süper amca! Adı ne, ne diyeyim?"
+HAMDİ AMCA (off-screen, from the phone speaker) [lowering his voice]: "Ama sakın Hamdi'nin yeğeniyim deme. Sakın!"
+KAAN [confused]: "Neden ki? Amca? Alo? Kapattı..."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -2921,7 +3119,7 @@ LIGHTING:
 Night, around 22:00. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her small brown notebook, then looks up at him over her glasses. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:20 to 22:00); the previous shot was: Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her small brown notebook, then looks up at him over her glasses. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -2948,7 +3146,7 @@ CHARACTER ACTION:
 Kaan sits alone on the tailgate with his phone on speaker in his palm; he frowns at the phone as the call ends and stares at the dark screen. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA (off-screen, from the phone speaker) [mysterious, gruff]: "Pamukkale'de bir tanıdığım var. Ama sakın Hamdi'nin yeğeniyim deme."
+HAMDİ AMCA (off-screen, from the phone speaker) [mysterious, gruff]: "Kaan, oğlum, yastıkları Pamukkale'ye götürün. Orada bir tanıdığım var, iyi fiyat verir."
 
 VOICE AND LIP SYNC:
 HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -3034,9 +3232,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Yolda Kaan amcasını arar. Hamdi Amca itiraf eder: o tanıdığa otuz yıllık bir tavla borcu vardır. Yol 400 ₺.
 
-- **HAMDİ AMCA (telefon)** (embarrassed, gruff): Otuz yıl önce Rıfat'a tavlada kaybettim. Borcu hâlâ ödemedim.
-- **KAAN** (laughing): Yani yeğenin olarak borcu ben mi ödeyeceğim?
+- **KAAN** (suspicious): Amca, açık konuş. Neden yeğenin olduğumu söylemeyeceğim?
+- **HAMDİ AMCA (telefon)** (embarrassed, chuckling): Otuz yıl önce Rıfat'a tavlada kaybettim. Borcu hâlâ ödemedim, vallahi unuttum.
+- **KAAN** (exasperated): Yani yeğenin olarak borcu ben mi ödeyeceğim?
+- **HAMDİ AMCA (telefon)** (laughing): Sen yastık sat, borcu ben hallederim. Kamyoneti tanımazsa tabii.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): DENİZLİ · BÖLÜM 5 · 08:10
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 17.320 ₺ → 16.920 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
@@ -3055,15 +3256,18 @@ CAMERA MOVEMENT:
 static shot from the passenger side toward Kaan. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan drives the old pickup with his phone in a dashboard holder; he laughs so hard he has to wipe his eye with the back of his hand while keeping the other on the wheel. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan drives the old pickup with his phone in a dashboard holder; he laughs so hard he has to wipe his eye with the back of his hand while keeping the other on the wheel. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA (off-screen, from the phone speaker) [embarrassed, gruff]: "Otuz yıl önce Rıfat'a tavlada kaybettim. Borcu hâlâ ödemedim."
-KAAN [laughing]: "Yani yeğenin olarak borcu ben mi ödeyeceğim?"
+KAAN [suspicious]: "Amca, açık konuş. Neden yeğenin olduğumu söylemeyeceğim?"
+HAMDİ AMCA (off-screen, from the phone speaker) [embarrassed, chuckling]: "Otuz yıl önce Rıfat'a tavlada kaybettim. Borcu hâlâ ödemedim, vallahi unuttum."
+KAAN [exasperated]: "Yani yeğenin olarak borcu ben mi ödeyeceğim?"
+HAMDİ AMCA (off-screen, from the phone speaker) [laughing]: "Sen yastık sat, borcu ben hallederim. Kamyoneti tanımazsa tabii."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
-HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
+HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 SOUND DESIGN:
@@ -3073,7 +3277,7 @@ LIGHTING:
 Morning, around 08:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3087,7 +3291,6 @@ Vertical 9:16 video, 15 seconds, one continuous shot. High-end cinematic 3D anim
 
 CHARACTER CONSISTENCY (at most two visible):
 - KAAN, a 23-year-old Turkish young man, 178 cm, slim athletic build, short wavy dark brown hair, light stubble, big expressive brown eyes, light olive skin; wears an olive green bomber jacket, a plain white t-shirt, blue jeans, white sneakers and a small backpack.
-- HAMDİ AMCA: off-screen voice only, NOT visible in the shot (heard from a phone speaker or from outside the frame). Voice: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly.
 Every visible character looks exactly as described above in every shot: same face, same hair, same body, same outfit, no costume changes. Kaan must match his fixed character reference sheet exactly. They look like real living people, not cartoons: realistic proportions, natural skin texture, believable eyes, natural blinking and breathing, subtle micro-expressions.
 
 SETTING:
@@ -3100,10 +3303,10 @@ CHARACTER ACTION:
 Kaan drives the old pickup with his phone in a dashboard holder; he laughs so hard he has to wipe his eye with the back of his hand while keeping the other on the wheel. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA (off-screen, from the phone speaker) [embarrassed, gruff]: "Otuz yıl önce Rıfat'a tavlada kaybettim. Borcu hâlâ ödemedim."
+KAAN [suspicious]: "Amca, açık konuş. Neden yeğenin olduğumu söylemeyeceğim?"
 
 VOICE AND LIP SYNC:
-HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
+KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 LIGHTING:
@@ -3119,8 +3322,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pamukkale'deki pansiyoncu Rıfat kamyoneti görünce tanır ve kahkahayı basar. Kilim yastıkların hepsini alır. Kasaya 10.500 ₺ girer.
 
-- **PANSİYONCU RIFAT** (booming laugh): Bu Hamdi'nin kamyoneti! Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı!
-- **KAAN** (unconvincing): Ben kimsenin yeğeni değilim.
+- **PANSİYONCU RIFAT** (bursting out laughing): Bu Hamdi'nin kamyoneti! O turuncu çizgiyi nerede görsem tanırım!
+- **KAAN** (stammering): Ben kimsenin yeğeni değilim, efendim. Biz sadece kilim yastık satıyoruz.
+- **PANSİYONCU RIFAT** (grinning): Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı, amcana selam söyle!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): PAMUKKALE, PANSİYON BAHÇESİ · 10:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 16.920 ₺ → 27.420 ₺ (+10.500 ₺) · satış +10.500 ₺
 
 ```
@@ -3140,11 +3346,13 @@ CAMERA MOVEMENT:
 static medium wide shot under the vine arbor. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GUESTHOUSE OWNER [booming laugh]: "Bu Hamdi'nin kamyoneti! Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı!"
-KAAN [unconvincing]: "Ben kimsenin yeğeni değilim."
+GUESTHOUSE OWNER [bursting out laughing]: "Bu Hamdi'nin kamyoneti! O turuncu çizgiyi nerede görsem tanırım!"
+KAAN [stammering]: "Ben kimsenin yeğeni değilim, efendim. Biz sadece kilim yastık satıyoruz."
+GUESTHOUSE OWNER [grinning]: "Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı, amcana selam söyle!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 GUESTHOUSE OWNER: real native Turkish male voice, loud laugh, sounds about 67 years old, natural standard Turkish pronunciation.
@@ -3158,7 +3366,7 @@ LIGHTING:
 Morning, around 10:00. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan drives the old pickup with his phone in a dashboard holder. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 08:10 to 10:00, after the previous shot where: Kaan drives the old pickup with his phone in a dashboard holder. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3185,7 +3393,7 @@ CHARACTER ACTION:
 The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GUESTHOUSE OWNER [booming laugh]: "Bu Hamdi'nin kamyoneti! Yastıkları alıyorum, on bin beş yüz lira. Tavla borcu ayrı!"
+GUESTHOUSE OWNER [bursting out laughing]: "Bu Hamdi'nin kamyoneti! O turuncu çizgiyi nerede görsem tanırım!"
 
 VOICE AND LIP SYNC:
 GUESTHOUSE OWNER: real native Turkish male voice, loud laugh, sounds about 67 years old, natural standard Turkish pronunciation.
@@ -3204,8 +3412,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pamukkale travertenlerinde yalınayak yürürler. Elif bilgiyi verir: Pamukkale ve Hierapolis 1988'de UNESCO Dünya Mirası Listesi'ne girdi, travertenlere ayakkabıyla çıkılmaz.
 
-- **ELİF** (informative): Bin dokuz yüz seksen sekizden beri UNESCO listesinde. Ayakkabıyla basılmaz.
-- **KAAN** (delighted): Ayaklarım ilk kez bu kadar kıymetli.
+- **ELİF** (informative): Pamukkale ve Hierapolis bin dokuz yüz seksen sekizden beri UNESCO listesinde. Travertene ayakkabıyla basılmaz.
+- **KAAN** (wincing, careful): Ayaklarım ilk kez bu kadar kıymetli.
+- **ELİF** (smirking): Kayma sakın. Bu taşlar bizden yaşlı.
+- **KAAN** (excited): Akşamüstü burada video çekeceğim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): PAMUKKALE TRAVERTENLERİ · 11:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -3223,11 +3435,14 @@ CAMERA MOVEMENT:
 slow tracking shot alongside them on the white terrace. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk barefoot along a white terrace, holding their shoes in their hands; Kaan steps into a shallow turquoise pool and lifts his foot from the cool water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk barefoot along a white terrace, holding their shoes in their hands; Kaan steps into a shallow turquoise pool and lifts his foot from the cool water. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Bin dokuz yüz seksen sekizden beri UNESCO listesinde. Ayakkabıyla basılmaz."
-KAAN [delighted]: "Ayaklarım ilk kez bu kadar kıymetli."
+ELIF [informative]: "Pamukkale ve Hierapolis bin dokuz yüz seksen sekizden beri UNESCO listesinde. Travertene ayakkabıyla basılmaz."
+KAAN [wincing, careful]: "Ayaklarım ilk kez bu kadar kıymetli."
+ELIF [smirking]: "Kayma sakın. Bu taşlar bizden yaşlı."
+KAAN [excited]: "Akşamüstü burada video çekeceğim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -3241,7 +3456,7 @@ LIGHTING:
 Morning, around 11:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 10:00 to 11:30, after the previous shot where: the old guesthouse owner squints at the white pickup parked outside the gate, bursts out laughing, then counts 10,500 Turkish lira into Elif's hand while Kaan hugs a kilim cushion. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3268,7 +3483,7 @@ CHARACTER ACTION:
 Kaan and Elif walk barefoot along a white terrace, holding their shoes in their hands; Kaan steps into a shallow turquoise pool and lifts his foot from the cool water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Bin dokuz yüz seksen sekizden beri UNESCO listesinde. Ayakkabıyla basılmaz."
+ELIF [informative]: "Pamukkale ve Hierapolis bin dokuz yüz seksen sekizden beri UNESCO listesinde. Travertene ayakkabıyla basılmaz."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -3287,8 +3502,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde fırından çıkan Denizli kebabını yerler; kuzu eti pidenin üstünde gelir. Hesap 420 ₺.
 
-- **KEBAPÇI SELİM** (energetic): Denizli kebabı, kuyu fırında pişer. Buyrun.
-- **ELİF** (dry): Kaan, peçete. Pamukkale'de değiliz artık.
+- **KEBAPÇI SELİM** (proud): Denizli kebabı, kuyu fırında pişer. Kuzu eti, pidenin üstünde. Buyrun.
+- **ELİF** (dry, handing a napkin): Kaan, peçete. Pamukkale'de değiliz artık, ayak değil ağız lazım.
+- **KEBAPÇI SELİM** (friendly): Hesap dört yüz yirmi lira. Bir de ayran ikramımız olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): DENİZLİ, KEBAPÇI · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 27.420 ₺ → 27.000 ₺ (−420 ₺) · masraf (öğle yemeği) −420 ₺
 
 ```
@@ -3308,11 +3526,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook slides a plate of oven-roasted lamb on thin bread onto the table; Kaan tears a piece with his fingers, Elif places banknotes under her glass. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook slides a plate of oven-roasted lamb on thin bread onto the table; Kaan tears a piece with his fingers, Elif places banknotes under her glass. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KEBAB COOK [energetic]: "Denizli kebabı, kuyu fırında pişer. Buyrun."
-ELIF [dry]: "Kaan, peçete. Pamukkale'de değiliz artık."
+KEBAB COOK [proud]: "Denizli kebabı, kuyu fırında pişer. Kuzu eti, pidenin üstünde. Buyrun."
+ELIF [dry, handing a napkin]: "Kaan, peçete. Pamukkale'de değiliz artık, ayak değil ağız lazım."
+KEBAB COOK [friendly]: "Hesap dört yüz yirmi lira. Bir de ayran ikramımız olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KEBAB COOK: real native Turkish male voice, energetic, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -3326,7 +3546,7 @@ LIGHTING:
 Interior during the day, around 13:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk barefoot along a white terrace, holding their shoes in their hands. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:30 to 13:10, after the previous shot where: Kaan and Elif walk barefoot along a white terrace, holding their shoes in their hands. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3353,7 +3573,7 @@ CHARACTER ACTION:
 The cook slides a plate of oven-roasted lamb on thin bread onto the table; Kaan tears a piece with his fingers, Elif places banknotes under her glass. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KEBAB COOK [energetic]: "Denizli kebabı, kuyu fırında pişer. Buyrun."
+KEBAB COOK [proud]: "Denizli kebabı, kuyu fırında pişer. Kuzu eti, pidenin üstünde. Buyrun."
 
 VOICE AND LIP SYNC:
 KEBAB COOK: real native Turkish male voice, energetic, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -3372,8 +3592,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 İkindi ışığında Kaan travertenlerde video çeker. Elif kameraya girmek istemez ama sonunda tek kaşını kaldırıp gülümser.
 
-- **KAAN** (vlogger voice): Selam takipçiler! Bugün kasaya yastık parası girdi.
-- **ELİF** (deadpan to camera): Ve yarın çıkacak. Bu işin özeti bu.
+- **KAAN** (to camera, energetic): Selam takipçiler! Pamukkale'deyiz ve bugün kasaya yastık parası girdi!
+- **ELİF** (reluctant): Ve yarın çıkacak. Bu işin özeti bu.
+- **KAAN** (turning the camera to her): Bu Elif, şirketimizin kasası. Gülümse, bir kere.
+- **ELİF** (raising an eyebrow, then smiling): Tamam, gülümsedim. Şimdi Buldan'a, peştemal almaya gidiyoruz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): PAMUKKALE TRAVERTENLERİ · 15:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -3391,11 +3615,14 @@ CAMERA MOVEMENT:
 slow pan following Kaan's phone from him to Elif. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan holds his phone up to film himself with the white terraces behind him, then swings the phone toward Elif; she raises one eyebrow at the lens and finally smiles. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan holds his phone up to film himself with the white terraces behind him, then swings the phone toward Elif; she raises one eyebrow at the lens and finally smiles. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [vlogger voice]: "Selam takipçiler! Bugün kasaya yastık parası girdi."
-ELIF [deadpan to camera]: "Ve yarın çıkacak. Bu işin özeti bu."
+KAAN [to camera, energetic]: "Selam takipçiler! Pamukkale'deyiz ve bugün kasaya yastık parası girdi!"
+ELIF [reluctant]: "Ve yarın çıkacak. Bu işin özeti bu."
+KAAN [turning the camera to her]: "Bu Elif, şirketimizin kasası. Gülümse, bir kere."
+ELIF [raising an eyebrow, then smiling]: "Tamam, gülümsedim. Şimdi Buldan'a, peştemal almaya gidiyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3409,7 +3636,7 @@ LIGHTING:
 Afternoon, around 15:20. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook slides a plate of oven-roasted lamb on thin bread onto the table. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:20, after the previous shot where: the cook slides a plate of oven-roasted lamb on thin bread onto the table. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3436,7 +3663,7 @@ CHARACTER ACTION:
 Kaan holds his phone up to film himself with the white terraces behind him, then swings the phone toward Elif; she raises one eyebrow at the lens and finally smiles. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [vlogger voice]: "Selam takipçiler! Bugün kasaya yastık parası girdi."
+KAAN [to camera, energetic]: "Selam takipçiler! Pamukkale'deyiz ve bugün kasaya yastık parası girdi!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3455,8 +3682,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Buldan'daki dokuma atölyesinden çizgili Buldan peştemalı alırlar. Fatma Hanım pamuğun yumuşaklığını gösterir. Kasadan 7.800 ₺ çıkar.
 
-- **BULDANLI DOKUMACI FATMA** (gentle): Buldan bezi yıkadıkça yumuşar. Kırk peştemal, yedi bin sekiz yüz lira.
-- **ELİF** (wry): Kasamız da yıkandıkça yumuşamasın da.
+- **BULDANLI DOKUMACI FATMA** (warm): Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Kırk peştemal, yedi bin sekiz yüz lira.
+- **ELİF** (dry humor): Kasamız da yıkandıkça yumuşamasın da. Peki, yedi bin sekiz yüz lira.
+- **BULDANLI DOKUMACI FATMA** (laughing): Kasa yumuşamaz kızım, bu peştemaller satılır. Sahile götürün, kapışırlar.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BULDAN, DOKUMA ATÖLYESİ · 17:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 27.000 ₺ → 19.200 ₺ (−7.800 ₺) · alış (mal) −7.800 ₺
 
 ```
@@ -3475,11 +3705,13 @@ CAMERA MOVEMENT:
 static medium shot beside the loom. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 7,800 Turkish lira onto the loom bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 7,800 Turkish lira onto the loom bench. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [gentle]: "Buldan bezi yıkadıkça yumuşar. Kırk peştemal, yedi bin sekiz yüz lira."
-ELIF [wry]: "Kasamız da yıkandıkça yumuşamasın da."
+WEAVER [warm]: "Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Kırk peştemal, yedi bin sekiz yüz lira."
+ELIF [dry humor]: "Kasamız da yıkandıkça yumuşamasın da. Peki, yedi bin sekiz yüz lira."
+WEAVER [laughing]: "Kasa yumuşamaz kızım, bu peştemaller satılır. Sahile götürün, kapışırlar."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, gentle, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -3493,7 +3725,7 @@ LIGHTING:
 Interior during the day, around 17:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Kaan holds his phone up to film himself with the white terraces behind him, then swings the phone toward Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:20 to 17:00, after the previous shot where: Kaan holds his phone up to film himself with the white terraces behind him, then swings the phone toward Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3520,7 +3752,7 @@ CHARACTER ACTION:
 The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm; Elif rubs the fabric between her fingers, nods, and counts 7,800 Turkish lira onto the loom bench. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WEAVER [gentle]: "Buldan bezi yıkadıkça yumuşar. Kırk peştemal, yedi bin sekiz yüz lira."
+WEAVER [warm]: "Buldan bezi yıkadıkça yumuşar. Pamuğu bizim, tezgâhı bizim. Kırk peştemal, yedi bin sekiz yüz lira."
 
 VOICE AND LIP SYNC:
 WEAVER: real native Turkish female voice, gentle, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -3539,8 +3771,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyon bahçesinde Kaan videoyu paylaşır. Elif kasayı sayar: kasa ilk sermayeye yaklaşmıştır.
 
-- **KAAN** (excited): Paylaştım! Yarın ünlüyüz.
-- **ELİF** (dry): Ünlü olmak kasaya girmiyor. Kasa on dokuz bin iki yüz lira.
+- **KAAN** (proud): Paylaştım! Yarın ünlüyüz, bak gör.
+- **ELİF** (counting): Ünlü olmak kasaya girmiyor. Kasa on dokuz bin iki yüz lira, ilk sermayeye yaklaştık.
+- **KAAN** (excited): Gördün mü? Ünlü ve zengin, aynı gün!
+- **ELİF** (tired, amused): Zenginliği bilmem. Uyu, yarın Aydın yolu var.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): PAMUKKALE, PANSİYON BAHÇESİ · 19:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -3558,11 +3794,14 @@ CAMERA MOVEMENT:
 static medium shot across the garden table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Under the vine arbor Kaan taps 'share' on his phone with a flourish; across the table Elif counts banknotes into neat piles and writes in her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Under the vine arbor Kaan taps 'share' on his phone with a flourish; across the table Elif counts banknotes into neat piles and writes in her small brown notebook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited]: "Paylaştım! Yarın ünlüyüz."
-ELIF [dry]: "Ünlü olmak kasaya girmiyor. Kasa on dokuz bin iki yüz lira."
+KAAN [proud]: "Paylaştım! Yarın ünlüyüz, bak gör."
+ELIF [counting]: "Ünlü olmak kasaya girmiyor. Kasa on dokuz bin iki yüz lira, ilk sermayeye yaklaştık."
+KAAN [excited]: "Gördün mü? Ünlü ve zengin, aynı gün!"
+ELIF [tired, amused]: "Zenginliği bilmem. Uyu, yarın Aydın yolu var."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3576,7 +3815,7 @@ LIGHTING:
 Early evening, around 19:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 17:00 to 19:40, after the previous shot where: the weaver unfolds a striped cotton peshtemal towel and lays it over Elif's arm. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3603,7 +3842,7 @@ CHARACTER ACTION:
 Under the vine arbor Kaan taps 'share' on his phone with a flourish; across the table Elif counts banknotes into neat piles and writes in her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited]: "Paylaştım! Yarın ünlüyüz."
+KAAN [proud]: "Paylaştım! Yarın ünlüyüz, bak gör."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3622,8 +3861,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece video patlar. Kaan sevinçle yorumları okurken birine takılır: 'Bu ikisi dolandırıcı.' Yazan hesap: tuncayticaret.
 
-- **KAAN** (excited, then shocked): Yüz bin izlenme! Dur... 'Bu ikisi dolandırıcı' mı?
-- **ELİF** (cold): Hesabın adına bak: tuncayticaret.
+- **KAAN** (excited, then stunned): Yüz bin izlenme! Dur... 'Bu ikisi dolandırıcı' mı? Kim yazar bunu?
+- **ELİF** (cold): Hesabın adına bak, Kaan: tuncayticaret.
+- **KAAN** (angry): Yine o! Lokumla yetmedi, şimdi de adımızı mı karalıyor?
+- **ELİF** (calm, steely): Ekran görüntüsünü al. Cevabını yarın kasayla veririz.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -3641,11 +3883,14 @@ CAMERA MOVEMENT:
 slow dolly-in to their faces lit by the phone. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the dark garden Kaan's face is lit by his phone, grinning, then the grin freezes; Elif leans over his shoulder, reads the screen and her eyes narrow. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the dark garden Kaan's face is lit by his phone, grinning, then the grin freezes; Elif leans over his shoulder, reads the screen and her eyes narrow. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited, then shocked]: "Yüz bin izlenme! Dur... 'Bu ikisi dolandırıcı' mı?"
-ELIF [cold]: "Hesabın adına bak: tuncayticaret."
+KAAN [excited, then stunned]: "Yüz bin izlenme! Dur... 'Bu ikisi dolandırıcı' mı? Kim yazar bunu?"
+ELIF [cold]: "Hesabın adına bak, Kaan: tuncayticaret."
+KAAN [angry]: "Yine o! Lokumla yetmedi, şimdi de adımızı mı karalıyor?"
+ELIF [calm, steely]: "Ekran görüntüsünü al. Cevabını yarın kasayla veririz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3659,7 +3904,7 @@ LIGHTING:
 Night, around 22:30. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Under the vine arbor Kaan taps 'share' on his phone with a flourish. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:40 to 22:30); the previous shot was: Under the vine arbor Kaan taps 'share' on his phone with a flourish. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3686,7 +3931,7 @@ CHARACTER ACTION:
 In the dark garden Kaan's face is lit by his phone, grinning, then the grin freezes; Elif leans over his shoulder, reads the screen and her eyes narrow. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited, then shocked]: "Yüz bin izlenme! Dur... 'Bu ikisi dolandırıcı' mı?"
+KAAN [excited, then stunned]: "Yüz bin izlenme! Dur... 'Bu ikisi dolandırıcı' mı? Kim yazar bunu?"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3772,9 +4017,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Yolda Kaan yoruma kavgayla cevap yazmak ister. Elif telefonu alır, faturaların fotoğrafını paylaşır. Yol 350 ₺.
 
-- **KAAN** (furious): Cevap yazıyorum: 'Asıl dolandırıcı sensin!'
-- **ELİF** (calm, firm): Kavga değil, fatura paylaşıyoruz. Rakamla kavga edilmez.
+- **KAAN** (angry, typing): Cevap yazıyorum: 'Asıl dolandırıcı sensin!' Gönder tuşuna basıyorum...
+- **ELİF** (calm, taking the phone): Ver şunu. Kavga değil, fatura paylaşıyoruz. Rakamla kavga edilmez.
+- **KAAN** (skeptical): Fatura mı? Kimse faturaya bakmaz ki!
+- **ELİF** (confident): Dürüst esnaf bakar. Kuşadası'na varınca görürsün.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): AYDIN · BÖLÜM 6 · 07:50
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 19.200 ₺ → 18.850 ₺ (−350 ₺) · yol (mazot) −350 ₺
 
 ```
@@ -3793,11 +4041,14 @@ CAMERA MOVEMENT:
 static shot from the back seat between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the moving cab Kaan types furiously on his phone at a red light; Elif calmly takes the phone from his hand, deletes his text and attaches photos of receipts from her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the moving cab Kaan types furiously on his phone at a red light; Elif calmly takes the phone from his hand, deletes his text and attaches photos of receipts from her small brown notebook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [furious]: "Cevap yazıyorum: 'Asıl dolandırıcı sensin!'"
-ELIF [calm, firm]: "Kavga değil, fatura paylaşıyoruz. Rakamla kavga edilmez."
+KAAN [angry, typing]: "Cevap yazıyorum: 'Asıl dolandırıcı sensin!' Gönder tuşuna basıyorum..."
+ELIF [calm, taking the phone]: "Ver şunu. Kavga değil, fatura paylaşıyoruz. Rakamla kavga edilmez."
+KAAN [skeptical]: "Fatura mı? Kimse faturaya bakmaz ki!"
+ELIF [confident]: "Dürüst esnaf bakar. Kuşadası'na varınca görürsün."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3811,7 +4062,7 @@ LIGHTING:
 Morning, around 07:50. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3838,7 +4089,7 @@ CHARACTER ACTION:
 In the moving cab Kaan types furiously on his phone at a red light; Elif calmly takes the phone from his hand, deletes his text and attaches photos of receipts from her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [furious]: "Cevap yazıyorum: 'Asıl dolandırıcı sensin!'"
+KAAN [angry, typing]: "Cevap yazıyorum: 'Asıl dolandırıcı sensin!' Gönder tuşuna basıyorum..."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -3857,8 +4108,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kuşadası'nda bir plaj dükkânı sahibi videoyu ve faturaları görmüştür. Buldan peştemalı kolisinin hepsini alır. Kasaya 11.000 ₺ girer.
 
-- **PLAJ DÜKKÂNI SAHİBİ DENİZ** (warm): Faturalarınızı gördüm. Dürüst esnafla çalışırım. On bir bin lira.
-- **ELİF** (amused): Faturalar işe yaradı. Kaan'a söylemeyin, şımarır.
+- **PLAJ DÜKKÂNI SAHİBİ DENİZ** (friendly, decisive): Videonuzu da faturalarınızı da gördüm. Dürüst esnafla çalışırım. Peştemallerin hepsi benim.
+- **ELİF** (businesslike): Kırk Buldan peştemalı, hepsi el dokuması. Toplam on bir bin lira.
+- **PLAJ DÜKKÂNI SAHİBİ DENİZ** (pleased): On bir bin lira, buyurun. Yaz bitmeden biter bunlar.
+- **ELİF** (dry, half-smiling): Faturalar işe yaradı. Kaan'a söylemeyin, şımarır.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KUŞADASI, PLAJ DÜKKÂNI · 10:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 18.850 ₺ → 29.850 ₺ (+11.000 ₺) · satış +11.000 ₺
 
 ```
@@ -3877,11 +4132,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEACH SHOP OWNER [warm]: "Faturalarınızı gördüm. Dürüst esnafla çalışırım. On bir bin lira."
-ELIF [amused]: "Faturalar işe yaradı. Kaan'a söylemeyin, şımarır."
+BEACH SHOP OWNER [friendly, decisive]: "Videonuzu da faturalarınızı da gördüm. Dürüst esnafla çalışırım. Peştemallerin hepsi benim."
+ELIF [businesslike]: "Kırk Buldan peştemalı, hepsi el dokuması. Toplam on bir bin lira."
+BEACH SHOP OWNER [pleased]: "On bir bin lira, buyurun. Yaz bitmeden biter bunlar."
+ELIF [dry, half-smiling]: "Faturalar işe yaradı. Kaan'a söylemeyin, şımarır."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 BEACH SHOP OWNER: real native Turkish female voice, relaxed, friendly, sounds about 38 years old, natural standard Turkish pronunciation.
@@ -3895,7 +4153,7 @@ LIGHTING:
 Morning, around 10:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: In the moving cab Kaan types furiously on his phone at a red light. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:50 to 10:10, after the previous shot where: In the moving cab Kaan types furiously on his phone at a red light. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -3922,7 +4180,7 @@ CHARACTER ACTION:
 The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEACH SHOP OWNER [warm]: "Faturalarınızı gördüm. Dürüst esnafla çalışırım. On bir bin lira."
+BEACH SHOP OWNER [friendly, decisive]: "Videonuzu da faturalarınızı da gördüm. Dürüst esnafla çalışırım. Peştemallerin hepsi benim."
 
 VOICE AND LIP SYNC:
 BEACH SHOP OWNER: real native Turkish female voice, relaxed, friendly, sounds about 38 years old, natural standard Turkish pronunciation.
@@ -3942,7 +4200,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 Afrodisias antik kentinde Tetrapylon kapısının önündedirler. Bilgi: kent adını Afrodit'ten alır, 2017'de UNESCO listesine girmiştir.
 
 - **ELİF** (informative): Afrodisias, adını Afrodit'ten alıyor. İki bin on yedide UNESCO listesine girdi.
-- **KAAN** (thoughtful): Bu mermer, bizim yorum kavgasından çok daha eski.
+- **KAAN** (amazed, joking): Bu mermer, bizim yorum kavgamızdan çok daha eski.
+- **ELİF** (thoughtful): İki bin yıldır ayakta duruyor. Bizim de ayakta durmamız lazım.
+- **KAAN** (grinning): Ayakta durmak için önce yemek lazım. Çöp şiş!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AFRODİSİAS ANTİK KENTİ · 11:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -3960,11 +4222,14 @@ CAMERA MOVEMENT:
 slow dolly-in toward the marble gate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk slowly toward the tall marble gate with carved columns; Kaan stops, looks up at the carvings and places his palm flat against the warm marble. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk slowly toward the tall marble gate with carved columns; Kaan stops, looks up at the carvings and places his palm flat against the warm marble. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ELIF [informative]: "Afrodisias, adını Afrodit'ten alıyor. İki bin on yedide UNESCO listesine girdi."
-KAAN [thoughtful]: "Bu mermer, bizim yorum kavgasından çok daha eski."
+KAAN [amazed, joking]: "Bu mermer, bizim yorum kavgamızdan çok daha eski."
+ELIF [thoughtful]: "İki bin yıldır ayakta duruyor. Bizim de ayakta durmamız lazım."
+KAAN [grinning]: "Ayakta durmak için önce yemek lazım. Çöp şiş!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -3978,7 +4243,7 @@ LIGHTING:
 Morning, around 11:50. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 10:10 to 11:50, after the previous shot where: the shop owner unfolds a striped peshtemal towel and hangs it on her rack, then counts 11,000 Turkish lira into Elif's hand with the sea sparkling behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4024,8 +4289,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Aydın'ın küçük şişlere dizilmiş çöp şiş kebabını yerler. Kaan şişleri sayarak yer. Hesap 400 ₺.
 
-- **ÇÖP ŞİŞÇİ RAMAZAN** (hearty): Çöp şiş küçük olur ama on tane yenir.
-- **KAAN** (proud, mouth full): Ben on beşteyim, sayıyorum.
+- **ÇÖP ŞİŞÇİ RAMAZAN** (proud, friendly): Çöp şiş küçük olur ama on tane yenir. Lavaşın arasına sar, soğanla ye.
+- **KAAN** (mouth full, counting): Ben on beşteyim, sayıyorum. On altı, on yedi...
+- **ÇÖP ŞİŞÇİ RAMAZAN** (laughing): Hesap dört yüz lira. On yedinci şiş benden olsun, delikanlı.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AYDIN, ÇÖP ŞİŞÇİ · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 29.850 ₺ → 29.450 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
@@ -4045,11 +4313,13 @@ CAMERA MOVEMENT:
 static medium shot at the terrace table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The grill cook fans the charcoal and lays a bundle of tiny skewers on a plate of flatbread; Kaan pulls meat off two skewers at once, Elif leaves banknotes on the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The grill cook fans the charcoal and lays a bundle of tiny skewers on a plate of flatbread; Kaan pulls meat off two skewers at once, Elif leaves banknotes on the table. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GRILL COOK [hearty]: "Çöp şiş küçük olur ama on tane yenir."
-KAAN [proud, mouth full]: "Ben on beşteyim, sayıyorum."
+GRILL COOK [proud, friendly]: "Çöp şiş küçük olur ama on tane yenir. Lavaşın arasına sar, soğanla ye."
+KAAN [mouth full, counting]: "Ben on beşteyim, sayıyorum. On altı, on yedi..."
+GRILL COOK [laughing]: "Hesap dört yüz lira. On yedinci şiş benden olsun, delikanlı."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 GRILL COOK: real native Turkish male voice, hearty, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -4063,7 +4333,7 @@ LIGHTING:
 Midday, around 13:10. High sun, bright even light, short crisp shadows. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk slowly toward the tall marble gate with carved columns. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:50 to 13:10, after the previous shot where: Kaan and Elif walk slowly toward the tall marble gate with carved columns. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4090,7 +4360,7 @@ CHARACTER ACTION:
 The grill cook fans the charcoal and lays a bundle of tiny skewers on a plate of flatbread; Kaan pulls meat off two skewers at once, Elif leaves banknotes on the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GRILL COOK [hearty]: "Çöp şiş küçük olur ama on tane yenir."
+GRILL COOK [proud, friendly]: "Çöp şiş küçük olur ama on tane yenir. Lavaşın arasına sar, soğanla ye."
 
 VOICE AND LIP SYNC:
 GRILL COOK: real native Turkish male voice, hearty, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -4109,8 +4379,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Germencik'te Mehmet Amca hasırlarda kuruyan incirleri gösterir. Aydın, kuru incirin Türkiye'deki merkezidir. Kaan bir tane tadar.
 
-- **İNCİR ÜRETİCİSİ MEHMET AMCA** (slow, kind): Güneşte kurur, rüzgârda tatlanır. Acele etmez.
-- **KAAN** (surprised): Acele etmeyen bir şey bu kadar güzel olabiliyormuş.
+- **İNCİR ÜRETİCİSİ MEHMET AMCA** (calm, proud): Aydın, kuru incirin memleketi. Güneşte kurur, rüzgârda tatlanır. Acele etmez.
+- **KAAN** (tasting, surprised): Acele etmeyen bir şey bu kadar güzel olabiliyormuş. Ben hep acele ediyorum.
+- **İNCİR ÜRETİCİSİ MEHMET AMCA** (fatherly smile): Sen de incir gibi ol evlat. Yavaş, ama tatlı.
+- **KAAN** (amused): Yavaş ama tatlı. Elif'e söyleyeceğim, çok sevecek.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): GERMENCİK, İNCİR BAHÇESİ · 15:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -4128,11 +4402,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the figs on the mat. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old farmer kneels by a reed mat covered with drying figs, picks one up and hands it to Kaan; Kaan bites it and closes his eyes in the sun. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old farmer kneels by a reed mat covered with drying figs, picks one up and hands it to Kaan; Kaan bites it and closes his eyes in the sun. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FIG FARMER [slow, kind]: "Güneşte kurur, rüzgârda tatlanır. Acele etmez."
-KAAN [surprised]: "Acele etmeyen bir şey bu kadar güzel olabiliyormuş."
+FIG FARMER [calm, proud]: "Aydın, kuru incirin memleketi. Güneşte kurur, rüzgârda tatlanır. Acele etmez."
+KAAN [tasting, surprised]: "Acele etmeyen bir şey bu kadar güzel olabiliyormuş. Ben hep acele ediyorum."
+FIG FARMER [fatherly smile]: "Sen de incir gibi ol evlat. Yavaş, ama tatlı."
+KAAN [amused]: "Yavaş ama tatlı. Elif'e söyleyeceğim, çok sevecek."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 FIG FARMER: real native Turkish male voice, slow, kind, sounds about 70 years old, natural standard Turkish pronunciation.
@@ -4146,7 +4423,7 @@ LIGHTING:
 Afternoon, around 15:20. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The grill cook fans the charcoal and lays a bundle of tiny skewers on a plate of flatbread. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:20, after the previous shot where: the grill cook fans the charcoal and lays a bundle of tiny skewers on a plate of flatbread. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4173,7 +4450,7 @@ CHARACTER ACTION:
 The old farmer kneels by a reed mat covered with drying figs, picks one up and hands it to Kaan; Kaan bites it and closes his eyes in the sun. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FIG FARMER [slow, kind]: "Güneşte kurur, rüzgârda tatlanır. Acele etmez."
+FIG FARMER [calm, proud]: "Aydın, kuru incirin memleketi. Güneşte kurur, rüzgârda tatlanır. Acele etmez."
 
 VOICE AND LIP SYNC:
 FIG FARMER: real native Turkish male voice, slow, kind, sounds about 70 years old, natural standard Turkish pronunciation.
@@ -4192,8 +4469,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Mehmet Amca'dan kuru incir alırlar. Elif çuvalların ağzını açıp kontrol eder, parayı sayar. Kasadan 8.000 ₺ çıkar.
 
-- **İNCİR ÜRETİCİSİ MEHMET AMCA** (fair): Kuru incir, hepsi bu yılın. Sekiz bin lira.
-- **ELİF** (respectful): Çuvalları açtım, hepsi temiz. Teşekkürler amca.
+- **İNCİR ÜRETİCİSİ MEHMET AMCA** (fair): Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Sekiz bin lira.
+- **ELİF** (satisfied): Çuvalları açtım, hepsi temiz, hepsi iri. Sekiz bin lira, buyurun.
+- **İNCİR ÜRETİCİSİ MEHMET AMCA** (advising): Bodrum'a götürün. Kahvaltıda incir tutar.
+- **ELİF** (warm): Teşekkürler amca. Yarın ilk durak Bodrum.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 29.450 ₺ → 21.450 ₺ (−8.000 ₺) · alış (mal) −8.000 ₺
 
 ```
@@ -4212,11 +4492,14 @@ CAMERA MOVEMENT:
 static medium shot beside the shed. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The farmer ties the mouth of a burlap sack of dried figs; Elif counts 8,000 Turkish lira into his rough palm beside the stone shed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The farmer ties the mouth of a burlap sack of dried figs; Elif counts 8,000 Turkish lira into his rough palm beside the stone shed. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FIG FARMER [fair]: "Kuru incir, hepsi bu yılın. Sekiz bin lira."
-ELIF [respectful]: "Çuvalları açtım, hepsi temiz. Teşekkürler amca."
+FIG FARMER [fair]: "Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Sekiz bin lira."
+ELIF [satisfied]: "Çuvalları açtım, hepsi temiz, hepsi iri. Sekiz bin lira, buyurun."
+FIG FARMER [advising]: "Bodrum'a götürün. Kahvaltıda incir tutar."
+ELIF [warm]: "Teşekkürler amca. Yarın ilk durak Bodrum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 FIG FARMER: real native Turkish male voice, slow, kind, sounds about 70 years old, natural standard Turkish pronunciation.
@@ -4230,7 +4513,7 @@ LIGHTING:
 Afternoon, around 16:40. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The old farmer kneels by a reed mat covered with drying figs, picks one up and hands it to Kaan. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:20 to 16:40); the previous shot was: the old farmer kneels by a reed mat covered with drying figs, picks one up and hands it to Kaan. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4257,7 +4540,7 @@ CHARACTER ACTION:
 The farmer ties the mouth of a burlap sack of dried figs; Elif counts 8,000 Turkish lira into his rough palm beside the stone shed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FIG FARMER [fair]: "Kuru incir, hepsi bu yılın. Sekiz bin lira."
+FIG FARMER [fair]: "Kuru incir, hepsi bu yılın, hepsi bu bahçenin. Çuvalların ağzını aç, bak. Sekiz bin lira."
 
 VOICE AND LIP SYNC:
 FIG FARMER: real native Turkish male voice, slow, kind, sounds about 70 years old, natural standard Turkish pronunciation.
@@ -4276,8 +4559,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyon odasında Elif kasayı sayar: kasa ilk kez Hamdi Amca'nın verdiği sermayeyi geçmiştir. Kaan amcasına müjde vermek ister.
 
-- **ELİF** (quietly proud): Kasa yirmi bir bin dört yüz elli lira. İlk kez sermayeyi geçtik.
-- **KAAN** (thrilled): Amcamı arıyorum! Bu müjde bekletilmez!
+- **ELİF** (quietly proud): Kasa yirmi bir bin dört yüz elli lira. Kaan, ilk kez Hamdi Amca'nın sermayesini geçtik.
+- **KAAN** (overjoyed): Ciddi misin? Amcamı arıyorum! Bu müjde bekletilmez!
+- **ELİF** (smiling): Gece yarısı olmadan ara bari. Uyuyordur.
+- **KAAN** (laughing, dialing): Amcam uyumaz, kamyonet gibi gece de çalışır.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AYDIN, PANSİYON ODASI · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -4295,11 +4582,14 @@ CAMERA MOVEMENT:
 static medium shot from the doorway. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook; Kaan jumps up from the bed and grabs his phone. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook; Kaan jumps up from the bed and grabs his phone. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly proud]: "Kasa yirmi bir bin dört yüz elli lira. İlk kez sermayeyi geçtik."
-KAAN [thrilled]: "Amcamı arıyorum! Bu müjde bekletilmez!"
+ELIF [quietly proud]: "Kasa yirmi bir bin dört yüz elli lira. Kaan, ilk kez Hamdi Amca'nın sermayesini geçtik."
+KAAN [overjoyed]: "Ciddi misin? Amcamı arıyorum! Bu müjde bekletilmez!"
+ELIF [smiling]: "Gece yarısı olmadan ara bari. Uyuyordur."
+KAAN [laughing, dialing]: "Amcam uyumaz, kamyonet gibi gece de çalışır."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -4313,7 +4603,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The farmer ties the mouth of a burlap sack of dried figs. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:30, after the previous shot where: the farmer ties the mouth of a burlap sack of dried figs. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4340,7 +4630,7 @@ CHARACTER ACTION:
 Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook; Kaan jumps up from the bed and grabs his phone. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly proud]: "Kasa yirmi bir bin dört yüz elli lira. İlk kez sermayeyi geçtik."
+ELIF [quietly proud]: "Kasa yirmi bir bin dört yüz elli lira. Kaan, ilk kez Hamdi Amca'nın sermayesini geçtik."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -4359,8 +4649,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Kaan amcasını arar. Telefonu bir hemşire açar: Hamdi Bey serviste yatmaktadır.
 
-- **HEMŞİRE (telefon)** (calm, professional): Hamdi Bey şu an serviste. Tansiyonu yükseldi.
-- **KAAN** (panicked): Serviste mi? Hangi hastane? Alo?
+- **HEMŞİRE (telefon)** (calm, professional): İyi akşamlar. Hamdi Bey şu an serviste, tansiyonu yükseldi. Siz yakını mısınız?
+- **KAAN** (panicked): Serviste mi? Evet, yeğeniyim! Hangi hastane? Durumu nasıl?
+- **HEMŞİRE (telefon)** (reassuring): Şu an dinleniyor. Sabah doktor bilgi verecek, merak etmeyin.
+- **KAAN** (shaken): Alo? Alo! Elif... amcam hastanede.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -4379,11 +4672,14 @@ CAMERA MOVEMENT:
 slow dolly-in to Kaan's face. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan holds the phone to his ear, smiling, and the smile drops; he slowly sits down on the bed while Elif stops writing and looks at him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan holds the phone to his ear, smiling, and the smile drops; he slowly sits down on the bed while Elif stops writing and looks at him. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURSE (off-screen, from the phone speaker) [calm, professional]: "Hamdi Bey şu an serviste. Tansiyonu yükseldi."
-KAAN [panicked]: "Serviste mi? Hangi hastane? Alo?"
+NURSE (off-screen, from the phone speaker) [calm, professional]: "İyi akşamlar. Hamdi Bey şu an serviste, tansiyonu yükseldi. Siz yakını mısınız?"
+KAAN [panicked]: "Serviste mi? Evet, yeğeniyim! Hangi hastane? Durumu nasıl?"
+NURSE (off-screen, from the phone speaker) [reassuring]: "Şu an dinleniyor. Sabah doktor bilgi verecek, merak etmeyin."
+KAAN [shaken]: "Alo? Alo! Elif... amcam hastanede."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 NURSE: real native Turkish female voice, calm, professional, natural standard Turkish pronunciation, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -4397,7 +4693,7 @@ LIGHTING:
 Interior at night, around 21:50. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:30 to 21:50); the previous shot was: Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4425,7 +4721,7 @@ CHARACTER ACTION:
 Kaan holds the phone to his ear, smiling, and the smile drops; he slowly sits down on the bed while Elif stops writing and looks at him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURSE (off-screen, from the phone speaker) [calm, professional]: "Hamdi Bey şu an serviste. Tansiyonu yükseldi."
+NURSE (off-screen, from the phone speaker) [calm, professional]: "İyi akşamlar. Hamdi Bey şu an serviste, tansiyonu yükseldi. Siz yakını mısınız?"
 
 VOICE AND LIP SYNC:
 NURSE: real native Turkish female voice, calm, professional, natural standard Turkish pronunciation, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -4511,9 +4807,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Şafakta Hamdi Amca hastaneden arar, güler: sadece tansiyondur, bugün taburcu olacaktır. Bodrum'a girerken yol 500 ₺.
 
-- **HAMDİ AMCA (telefon)** (laughing, raspy): Ben ölmem oğlum, kamyonet ölür. Bugün taburcuyum, yola devam.
-- **KAAN** (relieved, emotional): Amca, bir daha böyle korkutma!
+- **HAMDİ AMCA (telefon)** (laughing, hoarse): Ben ölmem oğlum, kamyonet ölür. Sadece tansiyon, bugün taburcuyum.
+- **KAAN** (relieved, emotional): Amca, bir daha böyle korkutma! Bütün gece uyumadım.
+- **HAMDİ AMCA (telefon)** (gruff, warm): Uyumadıysan iyi sür. Bodrum'a incir götürüyorsunuz, yola devam.
+- **KAAN** (softening): Tamam amca. Ama ilacını içeceksin, söz ver.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): MUĞLA · BÖLÜM 7 · 06:50
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 21.450 ₺ → 20.950 ₺ (−500 ₺) · yol (mazot) −500 ₺
 
 ```
@@ -4533,11 +4832,14 @@ CAMERA MOVEMENT:
 slow dolly-in from a wide shot of the sea to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan leans on the pickup by the sea at dawn holding the phone on speaker; Elif stands beside him, and both let out a long breath and laugh with relief. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan leans on the pickup by the sea at dawn holding the phone on speaker; Elif stands beside him, and both let out a long breath and laugh with relief. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA (off-screen, from the phone speaker) [laughing, raspy]: "Ben ölmem oğlum, kamyonet ölür. Bugün taburcuyum, yola devam."
-KAAN [relieved, emotional]: "Amca, bir daha böyle korkutma!"
+HAMDİ AMCA (off-screen, from the phone speaker) [laughing, hoarse]: "Ben ölmem oğlum, kamyonet ölür. Sadece tansiyon, bugün taburcuyum."
+KAAN [relieved, emotional]: "Amca, bir daha böyle korkutma! Bütün gece uyumadım."
+HAMDİ AMCA (off-screen, from the phone speaker) [gruff, warm]: "Uyumadıysan iyi sür. Bodrum'a incir götürüyorsunuz, yola devam."
+KAAN [softening]: "Tamam amca. Ama ilacını içeceksin, söz ver."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -4551,7 +4853,7 @@ LIGHTING:
 Dawn, around 06:50. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4579,7 +4881,7 @@ CHARACTER ACTION:
 Kaan leans on the pickup by the sea at dawn holding the phone on speaker; Elif stands beside him, and both let out a long breath and laugh with relief. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAMDİ AMCA (off-screen, from the phone speaker) [laughing, raspy]: "Ben ölmem oğlum, kamyonet ölür. Bugün taburcuyum, yola devam."
+HAMDİ AMCA (off-screen, from the phone speaker) [laughing, hoarse]: "Ben ölmem oğlum, kamyonet ölür. Sadece tansiyon, bugün taburcuyum."
 
 VOICE AND LIP SYNC:
 HAMDİ AMCA: real elderly Turkish man's voice, sounds 66, deep slightly gravelly natural voice, native Turkish with a light Central Anatolian warmth, slow, teasing and fatherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -4598,8 +4900,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Bodrum'da bir kahvaltı salonuna kuru incir satarlar. Ayla Hanım inciri kahvaltı tabağına koyar. Kasaya 12.000 ₺ girer.
 
-- **KAHVALTICI AYLA** (brisk, pleased): Germencik inciri kahvaltının yıldızı olur. On iki bin lira.
-- **ELİF** (businesslike): Haftaya yine gelebiliriz, kayıt tutuyorum.
+- **KAHVALTICI AYLA** (delighted): Germencik inciri kahvaltının yıldızı olur. Kaymakla, cevizle... Hepsini alıyorum.
+- **ELİF** (businesslike): Hepsi bu yılın inciri. Toplam on iki bin lira.
+- **KAHVALTICI AYLA** (eager): On iki bin lira, buyurun. Haftaya yine getirir misiniz?
+- **ELİF** (pleased, writing): Getiririz. Haftaya yine gelebiliriz, kayıt tutuyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BODRUM, KAHVALTI SALONU · 09:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 20.950 ₺ → 32.950 ₺ (+12.000 ₺) · satış +12.000 ₺
 
 ```
@@ -4618,11 +4924,14 @@ CAMERA MOVEMENT:
 static medium shot at the garden table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BREAKFAST CAFE OWNER [brisk, pleased]: "Germencik inciri kahvaltının yıldızı olur. On iki bin lira."
-ELIF [businesslike]: "Haftaya yine gelebiliriz, kayıt tutuyorum."
+BREAKFAST CAFE OWNER [delighted]: "Germencik inciri kahvaltının yıldızı olur. Kaymakla, cevizle... Hepsini alıyorum."
+ELIF [businesslike]: "Hepsi bu yılın inciri. Toplam on iki bin lira."
+BREAKFAST CAFE OWNER [eager]: "On iki bin lira, buyurun. Haftaya yine getirir misiniz?"
+ELIF [pleased, writing]: "Getiririz. Haftaya yine gelebiliriz, kayıt tutuyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 BREAKFAST CAFE OWNER: real native Turkish female voice, brisk, kind, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -4636,7 +4945,7 @@ LIGHTING:
 Morning, around 09:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan leans on the pickup by the sea at dawn holding the phone on speaker. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 06:50 to 09:30, after the previous shot where: Kaan leans on the pickup by the sea at dawn holding the phone on speaker. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4663,7 +4972,7 @@ CHARACTER ACTION:
 The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BREAKFAST CAFE OWNER [brisk, pleased]: "Germencik inciri kahvaltının yıldızı olur. On iki bin lira."
+BREAKFAST CAFE OWNER [delighted]: "Germencik inciri kahvaltının yıldızı olur. Kaymakla, cevizle... Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 BREAKFAST CAFE OWNER: real native Turkish female voice, brisk, kind, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -4682,8 +4991,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Bodrum Kalesi'nin surlarında yürürler. Kalede sualtından çıkarılmış eski gemi kalıntılarının sergilendiği bir müze vardır.
 
-- **ELİF** (informative): Kalede bir sualtı arkeoloji müzesi var. Batık gemiler burada.
-- **KAAN** (joking): Batık gemiler müzede, batık girişimler bizde değil.
+- **ELİF** (informative): Kalede bir sualtı arkeoloji müzesi var. Denizden çıkarılan batık gemiler burada sergileniyor.
+- **KAAN** (proud): Batık gemiler müzede, batık girişimler bizde değil. Biz yüzüyoruz!
+- **ELİF** (serious): Yüzüyoruz, ama dalga büyük. Tuncay hâlâ peşimizde.
+- **KAAN** (grinning): O zaman önce karnımızı doyuralım. Çökertme!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BODRUM KALESİ · 11:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -4701,11 +5014,14 @@ CAMERA MOVEMENT:
 slow tracking shot along the rampart. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk along the castle's stone rampart with the harbor below; Kaan leans over the wall to look at the sailboats, Elif reads from a museum leaflet. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk along the castle's stone rampart with the harbor below; Kaan leans over the wall to look at the sailboats, Elif reads from a museum leaflet. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Kalede bir sualtı arkeoloji müzesi var. Batık gemiler burada."
-KAAN [joking]: "Batık gemiler müzede, batık girişimler bizde değil."
+ELIF [informative]: "Kalede bir sualtı arkeoloji müzesi var. Denizden çıkarılan batık gemiler burada sergileniyor."
+KAAN [proud]: "Batık gemiler müzede, batık girişimler bizde değil. Biz yüzüyoruz!"
+ELIF [serious]: "Yüzüyoruz, ama dalga büyük. Tuncay hâlâ peşimizde."
+KAAN [grinning]: "O zaman önce karnımızı doyuralım. Çökertme!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -4719,7 +5035,7 @@ LIGHTING:
 Morning, around 11:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the cafe owner places a dried fig on a small breakfast plate, tastes one, nods, and counts 12,000 Turkish lira into Elif's hand under the bougainvillea. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4746,7 +5062,7 @@ CHARACTER ACTION:
 Kaan and Elif walk along the castle's stone rampart with the harbor below; Kaan leans over the wall to look at the sailboats, Elif reads from a museum leaflet. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Kalede bir sualtı arkeoloji müzesi var. Batık gemiler burada."
+ELIF [informative]: "Kalede bir sualtı arkeoloji müzesi var. Denizden çıkarılan batık gemiler burada sergileniyor."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -4765,8 +5081,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Bodrum'un çökertme kebabını yerler: kibrit patates, yoğurt ve et. Hesap 600 ₺.
 
-- **AŞÇI CEMAL** (cheerful): Çökertme kebabı: patatesi ince, yoğurdu bol.
-- **KAAN** (hopeful joke): Patates bu kadar ince olunca diyet sayılır mı?
+- **AŞÇI CEMAL** (proud): Çökertme kebabı: patatesi kibrit gibi ince, yoğurdu bol, eti tereyağında. Afiyet olsun.
+- **KAAN** (hopeful, joking): Patates bu kadar ince olunca diyet sayılır mı, usta?
+- **AŞÇI CEMAL** (laughing): Sayılmaz evlat, ama mutluluk sayılır. Hesap altı yüz lira.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BODRUM, LOKANTA · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 32.950 ₺ → 32.350 ₺ (−600 ₺) · masraf (öğle yemeği) −600 ₺
 
 ```
@@ -4786,11 +5105,13 @@ CAMERA MOVEMENT:
 static medium shot at the terrace table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook sets down a plate of thin fried potato sticks topped with yogurt and strips of beef; Kaan scoops a forkful, Elif pays the cook with banknotes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook sets down a plate of thin fried potato sticks topped with yogurt and strips of beef; Kaan scoops a forkful, Elif pays the cook with banknotes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [cheerful]: "Çökertme kebabı: patatesi ince, yoğurdu bol."
-KAAN [hopeful joke]: "Patates bu kadar ince olunca diyet sayılır mı?"
+COOK [proud]: "Çökertme kebabı: patatesi kibrit gibi ince, yoğurdu bol, eti tereyağında. Afiyet olsun."
+KAAN [hopeful, joking]: "Patates bu kadar ince olunca diyet sayılır mı, usta?"
+COOK [laughing]: "Sayılmaz evlat, ama mutluluk sayılır. Hesap altı yüz lira."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish male voice, cheerful, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -4804,7 +5125,7 @@ LIGHTING:
 Midday, around 13:10. High sun, bright even light, short crisp shadows. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk along the castle's stone rampart with the harbor below. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:20 to 13:10, after the previous shot where: Kaan and Elif walk along the castle's stone rampart with the harbor below. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4831,7 +5152,7 @@ CHARACTER ACTION:
 The cook sets down a plate of thin fried potato sticks topped with yogurt and strips of beef; Kaan scoops a forkful, Elif pays the cook with banknotes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [cheerful]: "Çökertme kebabı: patatesi ince, yoğurdu bol."
+COOK [proud]: "Çökertme kebabı: patatesi kibrit gibi ince, yoğurdu bol, eti tereyağında. Afiyet olsun."
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish male voice, cheerful, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -4850,8 +5171,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Marmaris'teki çam ormanında arıcı Hüsnü kovanları gösterir. Bilgi: dünyadaki çam balının büyük bölümü Muğla'da üretilir.
 
-- **ARICI HÜSNÜ** (steady): Dünyadaki çam balının büyük kısmı bu ormanlardan çıkar.
-- **KAAN** (nervous): Arılar beni sevmedi usta. Ben uzaktan seveyim.
+- **ARICI HÜSNÜ** (calm): Dünyadaki çam balının büyük kısmı bu ormanlardan, Muğla'dan çıkar. Arı, çamın özünü toplar.
+- **KAAN** (nervous, flinching): Arılar beni sevmedi usta. Bak, biri kulağımın dibinde!
+- **ARICI HÜSNÜ** (patient): Korkma, sen korkunca o da korkar. Yavaş nefes al.
+- **KAAN** (backing away, laughing): Yavaş nefes... Ben uzaktan seveyim, siz yakından.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): MARMARİS, ÇAM ORMANI ARILIĞI · 15:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -4869,11 +5194,14 @@ CAMERA MOVEMENT:
 static medium shot between the hives. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The beekeeper lifts a wooden frame heavy with dark honeycomb out of a hive; Kaan stands well back, flinching each time a bee passes his ear. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The beekeeper lifts a wooden frame heavy with dark honeycomb out of a hive; Kaan stands well back, flinching each time a bee passes his ear. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEEKEEPER [steady]: "Dünyadaki çam balının büyük kısmı bu ormanlardan çıkar."
-KAAN [nervous]: "Arılar beni sevmedi usta. Ben uzaktan seveyim."
+BEEKEEPER [calm]: "Dünyadaki çam balının büyük kısmı bu ormanlardan, Muğla'dan çıkar. Arı, çamın özünü toplar."
+KAAN [nervous, flinching]: "Arılar beni sevmedi usta. Bak, biri kulağımın dibinde!"
+BEEKEEPER [patient]: "Korkma, sen korkunca o da korkar. Yavaş nefes al."
+KAAN [backing away, laughing]: "Yavaş nefes... Ben uzaktan seveyim, siz yakından."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 BEEKEEPER: real native Turkish male voice, quiet, steady, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -4887,7 +5215,7 @@ LIGHTING:
 Afternoon, around 15:30. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook sets down a plate of thin fried potato sticks topped with yogurt and strips of beef. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:30, after the previous shot where: the cook sets down a plate of thin fried potato sticks topped with yogurt and strips of beef. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4914,7 +5242,7 @@ CHARACTER ACTION:
 The beekeeper lifts a wooden frame heavy with dark honeycomb out of a hive; Kaan stands well back, flinching each time a bee passes his ear. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEEKEEPER [steady]: "Dünyadaki çam balının büyük kısmı bu ormanlardan çıkar."
+BEEKEEPER [calm]: "Dünyadaki çam balının büyük kısmı bu ormanlardan, Muğla'dan çıkar. Arı, çamın özünü toplar."
 
 VOICE AND LIP SYNC:
 BEEKEEPER: real native Turkish male voice, quiet, steady, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -4933,8 +5261,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Hüsnü Usta'dan çam balı alırlar. Elif kavanozların mühürlerine bakar, parayı sayar. Kasadan 9.000 ₺ çıkar.
 
-- **ARICI HÜSNÜ** (proud): Hakiki çam balı, analizi yanında. Dokuz bin lira.
-- **ELİF** (dry, pleased): Analiz raporu, en sevdiğim tatlı.
+- **ARICI HÜSNÜ** (proud): Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Dokuz bin lira.
+- **ELİF** (dry, pleased): Analiz raporu, en sevdiğim tatlı. Mühürler sağlam, dokuz bin lira.
+- **ARICI HÜSNÜ** (advising): Antalya'da otellere götürün, kahvaltıda bal çok aranır.
+- **ELİF** (writing): Not ettim. Otellere.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 32.350 ₺ → 23.350 ₺ (−9.000 ₺) · alış (mal) −9.000 ₺
 
 ```
@@ -4953,11 +5284,14 @@ CAMERA MOVEMENT:
 static medium shot beside the crate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 9,000 Turkish lira into his gloved hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 9,000 Turkish lira into his gloved hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEEKEEPER [proud]: "Hakiki çam balı, analizi yanında. Dokuz bin lira."
-ELIF [dry, pleased]: "Analiz raporu, en sevdiğim tatlı."
+BEEKEEPER [proud]: "Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Dokuz bin lira."
+ELIF [dry, pleased]: "Analiz raporu, en sevdiğim tatlı. Mühürler sağlam, dokuz bin lira."
+BEEKEEPER [advising]: "Antalya'da otellere götürün, kahvaltıda bal çok aranır."
+ELIF [writing]: "Not ettim. Otellere."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 BEEKEEPER: real native Turkish male voice, quiet, steady, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -4971,7 +5305,7 @@ LIGHTING:
 Afternoon, around 17:00. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The beekeeper lifts a wooden frame heavy with dark honeycomb out of a hive. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:30 to 17:00); the previous shot was: the beekeeper lifts a wooden frame heavy with dark honeycomb out of a hive. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -4998,7 +5332,7 @@ CHARACTER ACTION:
 The beekeeper sets glass jars of dark pine honey into a crate; Elif turns one jar in the light to check the seal and counts 9,000 Turkish lira into his gloved hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BEEKEEPER [proud]: "Hakiki çam balı, analizi yanında. Dokuz bin lira."
+BEEKEEPER [proud]: "Hakiki çam balı, analiz raporu yanında. Her kavanozun mührü sağlam. Dokuz bin lira."
 
 VOICE AND LIP SYNC:
 BEEKEEPER: real native Turkish male voice, quiet, steady, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -5017,8 +5351,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Marmaris limanında kamyonetin kasasına oturup simit yerler. Kaan günü özetler, Elif kasayı.
 
-- **KAAN** (content): Amcam iyi, bal aldık. Bal gibi bir gün.
-- **ELİF** (warm): Kasa da bal gibi. Yirmi üç bin üç yüz elli lira.
+- **KAAN** (content, chewing a simit): Amcam iyi, bal aldık, deniz güzel. Bal gibi bir gün!
+- **ELİF** (satisfied): Kasa da bal gibi. Yirmi üç bin üç yüz elli lira.
+- **KAAN** (dreamy): Yarın Antalya. Ben bu işi sevmeye başladım, Elif.
+- **ELİF** (softly, smiling): Ben de. Ama kimseye söyleme.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): MARMARİS LİMANI · 19:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -5036,11 +5374,14 @@ CAMERA MOVEMENT:
 slow pan from the moored boats to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel; Kaan swings his legs, Elif holds the notebook on her knee. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel; Kaan swings his legs, Elif holds the notebook on her knee. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [content]: "Amcam iyi, bal aldık. Bal gibi bir gün."
-ELIF [warm]: "Kasa da bal gibi. Yirmi üç bin üç yüz elli lira."
+KAAN [content, chewing a simit]: "Amcam iyi, bal aldık, deniz güzel. Bal gibi bir gün!"
+ELIF [satisfied]: "Kasa da bal gibi. Yirmi üç bin üç yüz elli lira."
+KAAN [dreamy]: "Yarın Antalya. Ben bu işi sevmeye başladım, Elif."
+ELIF [softly, smiling]: "Ben de. Ama kimseye söyleme."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5054,7 +5395,7 @@ LIGHTING:
 Early evening, around 19:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The beekeeper sets glass jars of dark pine honey into a crate. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 17:00 to 19:40, after the previous shot where: the beekeeper sets glass jars of dark pine honey into a crate. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5081,7 +5422,7 @@ CHARACTER ACTION:
 Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel; Kaan swings his legs, Elif holds the notebook on her knee. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [content]: "Amcam iyi, bal aldık. Bal gibi bir gün."
+KAAN [content, chewing a simit]: "Amcam iyi, bal aldık, deniz güzel. Bal gibi bir gün!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5100,8 +5441,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece limanda Tuncay kamyonetin yanına gelir. Antalya'da bal fiyatını yarıya indireceğini söyler, gülümseyerek uzaklaşır.
 
-- **TUNCAY** (smug, smiling): Antalya'da bal fiyatını yarıya indireceğim. Kolay gelsin.
-- **ELİF** (low, firm): Otur Kaan. Fiyatla değil, akılla yarışacağız.
+- **TUNCAY** (smiling, threatening): Antalya'da bal fiyatını yarıya indireceğim. Bakalım kavanozlarınız kime satılacak. Kolay gelsin.
+- **ELİF** (cool, unimpressed): Sen bal fiyatını indir, Tuncay. Biz balın değerini anlatırız.
+- **TUNCAY** (mocking, walking away): Değer kasada görünür, kızım. Antalya'da görüşürüz.
+- **ELİF** (calm, holding Kaan's arm): Otur Kaan. Fiyatla değil, akılla yarışacağız.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -5120,11 +5464,14 @@ CAMERA MOVEMENT:
 static medium shot from the quay. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Tuncay strolls up to the tailgate in his leather jacket, taps a honey jar with one finger, smiles and walks away; Kaan half-rises and Elif puts a hand on his arm. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Tuncay strolls up to the tailgate in his leather jacket, taps a honey jar with one finger, smiles and walks away; Kaan half-rises and Elif puts a hand on his arm. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [smug, smiling]: "Antalya'da bal fiyatını yarıya indireceğim. Kolay gelsin."
-ELIF [low, firm]: "Otur Kaan. Fiyatla değil, akılla yarışacağız."
+TUNCAY [smiling, threatening]: "Antalya'da bal fiyatını yarıya indireceğim. Bakalım kavanozlarınız kime satılacak. Kolay gelsin."
+ELIF [cool, unimpressed]: "Sen bal fiyatını indir, Tuncay. Biz balın değerini anlatırız."
+TUNCAY [mocking, walking away]: "Değer kasada görünür, kızım. Antalya'da görüşürüz."
+ELIF [calm, holding Kaan's arm]: "Otur Kaan. Fiyatla değil, akılla yarışacağız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -5138,7 +5485,7 @@ LIGHTING:
 Night, around 21:50. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:40 to 21:50); the previous shot was: Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5165,7 +5512,7 @@ CHARACTER ACTION:
 Tuncay strolls up to the tailgate in his leather jacket, taps a honey jar with one finger, smiles and walks away; Kaan half-rises and Elif puts a hand on his arm. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [smug, smiling]: "Antalya'da bal fiyatını yarıya indireceğim. Kolay gelsin."
+TUNCAY [smiling, threatening]: "Antalya'da bal fiyatını yarıya indireceğim. Bakalım kavanozlarınız kime satılacak. Kolay gelsin."
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -5251,9 +5598,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Yolda Elif planını anlatır: balı pazara değil, butik otellerin kahvaltısına satacaklar. Tuncay'ın indirimi otelde işlemez. Yol 600 ₺.
 
-- **ELİF** (decisive): Balı pazara değil, butik otellerin kahvaltısına satacağız.
-- **KAAN** (grinning): Tuncay pazarda fiyat kırsın, biz otelde kahvaltı ederiz!
+- **ELİF** (explaining): Balı pazara değil, butik otellerin kahvaltısına satacağız. Tuncay'ın indirimi otelde işlemez.
+- **KAAN** (delighted): Tuncay pazarda fiyat kırsın, biz otelde kahvaltı ederiz!
+- **ELİF** (dry): Kahvaltı etmeyeceğiz, satacağız. Kaleiçi'nde ilk otel dokuzda bizi bekliyor.
+- **KAAN** (excited): Dokuzda mı? Bas o zaman, Antalya!
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTALYA · BÖLÜM 8 · 07:40
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 23.350 ₺ → 22.750 ₺ (−600 ₺) · yol (mazot) −600 ₺
 
 ```
@@ -5272,11 +5622,14 @@ CAMERA MOVEMENT:
 static shot from the back seat between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan drives along the coast while Elif opens her small brown notebook on her knees and taps a handwritten list of hotel names with her pen. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan drives along the coast while Elif opens her small brown notebook on her knees and taps a handwritten list of hotel names with her pen. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [decisive]: "Balı pazara değil, butik otellerin kahvaltısına satacağız."
-KAAN [grinning]: "Tuncay pazarda fiyat kırsın, biz otelde kahvaltı ederiz!"
+ELIF [explaining]: "Balı pazara değil, butik otellerin kahvaltısına satacağız. Tuncay'ın indirimi otelde işlemez."
+KAAN [delighted]: "Tuncay pazarda fiyat kırsın, biz otelde kahvaltı ederiz!"
+ELIF [dry]: "Kahvaltı etmeyeceğiz, satacağız. Kaleiçi'nde ilk otel dokuzda bizi bekliyor."
+KAAN [excited]: "Dokuzda mı? Bas o zaman, Antalya!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -5290,7 +5643,7 @@ LIGHTING:
 Morning, around 07:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5317,7 +5670,7 @@ CHARACTER ACTION:
 Kaan drives along the coast while Elif opens her small brown notebook on her knees and taps a handwritten list of hotel names with her pen. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [decisive]: "Balı pazara değil, butik otellerin kahvaltısına satacağız."
+ELIF [explaining]: "Balı pazara değil, butik otellerin kahvaltısına satacağız. Tuncay'ın indirimi otelde işlemez."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -5336,8 +5689,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kaleiçi'nde butik bir otelin sahibi Sibel Hanım çam balını kahvaltıda tadar, bütün kavanozları alır. Kasaya 13.000 ₺ girer.
 
-- **BUTİK OTELCİ SİBEL** (decisive): Misafirlerim bunu soracak. Hepsi benim. On üç bin lira.
-- **ELİF** (pleased): Analiz raporu da sizde kalsın.
+- **BUTİK OTELCİ SİBEL** (tasting, delighted): Misafirlerim bunu soracak. Çam balı, analizli... Kavanozların hepsi benim.
+- **ELİF** (businesslike): Muğla'dan geldi, hepsi mühürlü. Toplam on üç bin lira.
+- **BUTİK OTELCİ SİBEL** (decisive): On üç bin lira, buyurun. Pazardaki ucuz baldan çok farklı.
+- **ELİF** (pleased): Analiz raporu da sizde kalsın. Misafirleriniz okusun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KALEİÇİ, BUTİK OTEL AVLUSU · 09:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 22.750 ₺ → 35.750 ₺ (+13.000 ₺) · satış +13.000 ₺
 
 ```
@@ -5356,11 +5713,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the hotel owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BOUTIQUE HOTEL OWNER [decisive]: "Misafirlerim bunu soracak. Hepsi benim. On üç bin lira."
-ELIF [pleased]: "Analiz raporu da sizde kalsın."
+BOUTIQUE HOTEL OWNER [tasting, delighted]: "Misafirlerim bunu soracak. Çam balı, analizli... Kavanozların hepsi benim."
+ELIF [businesslike]: "Muğla'dan geldi, hepsi mühürlü. Toplam on üç bin lira."
+BOUTIQUE HOTEL OWNER [decisive]: "On üç bin lira, buyurun. Pazardaki ucuz baldan çok farklı."
+ELIF [pleased]: "Analiz raporu da sizde kalsın. Misafirleriniz okusun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 BOUTIQUE HOTEL OWNER: real native Turkish female voice, elegant, decisive, sounds about 42 years old, natural standard Turkish pronunciation.
@@ -5374,7 +5734,7 @@ LIGHTING:
 Morning, around 09:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan drives along the coast while Elif opens her small brown notebook on her knees and taps a handwritten list of hotel names with her pen. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:40 to 09:20, after the previous shot where: Kaan drives along the coast while Elif opens her small brown notebook on her knees and taps a handwritten list of hotel names with her pen. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5401,7 +5761,7 @@ CHARACTER ACTION:
 The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BOUTIQUE HOTEL OWNER [decisive]: "Misafirlerim bunu soracak. Hepsi benim. On üç bin lira."
+BOUTIQUE HOTEL OWNER [tasting, delighted]: "Misafirlerim bunu soracak. Çam balı, analizli... Kavanozların hepsi benim."
 
 VOICE AND LIP SYNC:
 BOUTIQUE HOTEL OWNER: real native Turkish female voice, elegant, decisive, sounds about 42 years old, natural standard Turkish pronunciation.
@@ -5422,6 +5782,10 @@ Hadrian Kapısı'ndan Kaleiçi'ne girerler. Bilgi: kapı MS 130'da İmparator Ha
 
 - **ELİF** (informative): Hadrianus gelince bu kapıyı yapmışlar. Milattan sonra yüz otuz.
 - **KAAN** (joking): Biz gelince en fazla otopark ücreti alıyorlar.
+- **ELİF** (amused): İmparator değilsin, Kaan. Ama bugün imparator gibi sattık.
+- **KAAN** (cheerful): O zaman imparator öğle yemeği! Tahinli piyaz!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): HADRİAN KAPISI · 11:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -5439,11 +5803,14 @@ CAMERA MOVEMENT:
 slow tracking shot following them through the arch. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk through the central marble arch of the Roman gate; Kaan runs his hand along a column and looks up at the carved ceiling. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk through the central marble arch of the Roman gate; Kaan runs his hand along a column and looks up at the carved ceiling. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ELIF [informative]: "Hadrianus gelince bu kapıyı yapmışlar. Milattan sonra yüz otuz."
 KAAN [joking]: "Biz gelince en fazla otopark ücreti alıyorlar."
+ELIF [amused]: "İmparator değilsin, Kaan. Ama bugün imparator gibi sattık."
+KAAN [cheerful]: "O zaman imparator öğle yemeği! Tahinli piyaz!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -5457,7 +5824,7 @@ LIGHTING:
 Morning, around 11:00. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:20 to 11:00, after the previous shot where: the hotel owner dips a spoon into a jar of dark pine honey at a breakfast table, tastes it, smiles and counts 13,000 Turkish lira into Elif's hand under the lemon tree. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5503,8 +5870,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Antalya'nın tahinli piyazını şiş köfteyle yerler. Kaan tahini ilk kez fasulyede görür. Hesap 500 ₺.
 
-- **PİYAZCI RECEP** (friendly): Antalya'da piyaz tahinli olur. Köfteyle yenir.
-- **KAAN** (delighted joke): Fasulye ile tahin evlenmiş, ben de nikâh şahidiyim.
+- **PİYAZCI RECEP** (proud): Antalya'da piyaz tahinli olur, sirkesi, yumurtası da üstünde. Köfteyle yenir.
+- **KAAN** (amazed, mouth full): Fasulye ile tahin evlenmiş, ben de nikâh şahidiyim!
+- **PİYAZCI RECEP** (laughing): Şahide hesap yok derdim ama beş yüz lira. Afiyet olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTALYA, PİYAZCI · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 35.750 ₺ → 35.250 ₺ (−500 ₺) · masraf (öğle yemeği) −500 ₺
 
 ```
@@ -5524,11 +5894,13 @@ CAMERA MOVEMENT:
 static medium shot at the marble table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook sets a plate of white bean salad dressed with tahini and a plate of grilled meatballs on the marble table; Kaan pokes the beans curiously, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook sets a plate of white bean salad dressed with tahini and a plate of grilled meatballs on the marble table; Kaan pokes the beans curiously, Elif pays. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT COOK [friendly]: "Antalya'da piyaz tahinli olur. Köfteyle yenir."
-KAAN [delighted joke]: "Fasulye ile tahin evlenmiş, ben de nikâh şahidiyim."
+RESTAURANT COOK [proud]: "Antalya'da piyaz tahinli olur, sirkesi, yumurtası da üstünde. Köfteyle yenir."
+KAAN [amazed, mouth full]: "Fasulye ile tahin evlenmiş, ben de nikâh şahidiyim!"
+RESTAURANT COOK [laughing]: "Şahide hesap yok derdim ama beş yüz lira. Afiyet olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 RESTAURANT COOK: real native Turkish male voice, friendly, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -5542,7 +5914,7 @@ LIGHTING:
 Midday, around 13:00. High sun, bright even light, short crisp shadows. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk through the central marble arch of the Roman gate. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:00 to 13:00, after the previous shot where: Kaan and Elif walk through the central marble arch of the Roman gate. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5569,7 +5941,7 @@ CHARACTER ACTION:
 The cook sets a plate of white bean salad dressed with tahini and a plate of grilled meatballs on the marble table; Kaan pokes the beans curiously, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT COOK [friendly]: "Antalya'da piyaz tahinli olur. Köfteyle yenir."
+RESTAURANT COOK [proud]: "Antalya'da piyaz tahinli olur, sirkesi, yumurtası da üstünde. Köfteyle yenir."
 
 VOICE AND LIP SYNC:
 RESTAURANT COOK: real native Turkish male voice, friendly, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -5588,8 +5960,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kaleiçi Yat Limanı'nda Kaan tekne turuyla kutlamak ister. Elif masrafı reddeder, manzarayı önerir.
 
-- **KAAN** (eager): Kutlama yapalım! Tekne turu?
-- **ELİF** (dry, kind): Tekne turu masraf. Manzara bedava. Otur.
+- **KAAN** (excited, pointing): Kutlama yapalım! Tekne turu? Bak, şu tekne bize göz kırpıyor.
+- **ELİF** (flat): Tekne turu masraf. Manzara bedava. Otur.
+- **KAAN** (pleading): Sen hep böyle misin? Bir kere çılgınlık yap.
+- **ELİF** (dry, then smiling): Çılgınlık şu: oturuyorum ve sana bedava gün batımı ısmarlıyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KALEİÇİ YAT LİMANI · 14:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -5607,11 +5983,14 @@ CAMERA MOVEMENT:
 slow pan from the boat to Elif on the quay. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan points eagerly at a wooden tour boat at the quay; Elif shakes her head, sits down on the stone quay edge and pats the spot beside her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan points eagerly at a wooden tour boat at the quay; Elif shakes her head, sits down on the stone quay edge and pats the spot beside her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [eager]: "Kutlama yapalım! Tekne turu?"
-ELIF [dry, kind]: "Tekne turu masraf. Manzara bedava. Otur."
+KAAN [excited, pointing]: "Kutlama yapalım! Tekne turu? Bak, şu tekne bize göz kırpıyor."
+ELIF [flat]: "Tekne turu masraf. Manzara bedava. Otur."
+KAAN [pleading]: "Sen hep böyle misin? Bir kere çılgınlık yap."
+ELIF [dry, then smiling]: "Çılgınlık şu: oturuyorum ve sana bedava gün batımı ısmarlıyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5625,7 +6004,7 @@ LIGHTING:
 Afternoon, around 14:40. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook sets a plate of white bean salad dressed with tahini and a plate of grilled meatballs on the marble table. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 14:40, after the previous shot where: the cook sets a plate of white bean salad dressed with tahini and a plate of grilled meatballs on the marble table. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5652,7 +6031,7 @@ CHARACTER ACTION:
 Kaan points eagerly at a wooden tour boat at the quay; Elif shakes her head, sits down on the stone quay edge and pats the spot beside her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [eager]: "Kutlama yapalım! Tekne turu?"
+KAAN [excited, pointing]: "Kutlama yapalım! Tekne turu? Bak, şu tekne bize göz kırpıyor."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5671,8 +6050,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Finike'deki bahçede Halil Bey'den Finike portakalı alırlar. Kaan kasaları kendisi doldurur. Kasadan 8.500 ₺ çıkar.
 
-- **PORTAKAL ÜRETİCİSİ HALİL** (easygoing): Finike portakalı, ağaçtan bugün kesildi. Sekiz bin beş yüz lira.
-- **KAAN** (cheerful): Kokusu kasaya da sinsin, iyi olur.
+- **PORTAKAL ÜRETİCİSİ HALİL** (proud): Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Sekiz bin beş yüz lira.
+- **KAAN** (happy): Kokusu kasaya da sinsin, iyi olur. Sekiz bin beş yüz lira, buyurun usta.
+- **PORTAKAL ÜRETİCİSİ HALİL** (advising): Isparta'ya götürün, meyve suyucular bayılır.
+- **KAAN** (energetic): Isparta, yarın! Kasaları ben dolduruyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): FİNİKE, PORTAKAL BAHÇESİ · 16:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 35.250 ₺ → 26.750 ₺ (−8.500 ₺) · alış (mal) −8.500 ₺
 
 ```
@@ -5691,11 +6074,14 @@ CAMERA MOVEMENT:
 static medium shot between the orange trees. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 8,500 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 8,500 Turkish lira to the grower. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ORANGE GROWER [easygoing]: "Finike portakalı, ağaçtan bugün kesildi. Sekiz bin beş yüz lira."
-KAAN [cheerful]: "Kokusu kasaya da sinsin, iyi olur."
+ORANGE GROWER [proud]: "Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Sekiz bin beş yüz lira."
+KAAN [happy]: "Kokusu kasaya da sinsin, iyi olur. Sekiz bin beş yüz lira, buyurun usta."
+ORANGE GROWER [advising]: "Isparta'ya götürün, meyve suyucular bayılır."
+KAAN [energetic]: "Isparta, yarın! Kasaları ben dolduruyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ORANGE GROWER: real native Turkish male voice, easygoing, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -5709,7 +6095,7 @@ LIGHTING:
 Afternoon, around 16:40. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Kaan points eagerly at a wooden tour boat at the quay. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 14:40 to 16:40, after the previous shot where: Kaan points eagerly at a wooden tour boat at the quay. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5736,7 +6122,7 @@ CHARACTER ACTION:
 The grower drops a bright orange into a wooden crate; Kaan lifts the full crate onto the pickup and hands 8,500 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ORANGE GROWER [easygoing]: "Finike portakalı, ağaçtan bugün kesildi. Sekiz bin beş yüz lira."
+ORANGE GROWER [proud]: "Finike portakalı, ağaçtan bugün kesildi. Kabuğu ince, suyu bol. Sekiz bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 ORANGE GROWER: real native Turkish male voice, easygoing, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -5755,8 +6141,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Otoparkta Kaan portakallarla hokkabazlık yapmaya çalışır, düşürür. Elif ilk kez kahkaha atar.
 
-- **KAAN** (showing off): Bak, üç portakal! Sirk geliri de ekleriz.
-- **ELİF** (laughing): Fire hanesine üç portakal yazıyorum.
+- **KAAN** (showing off): Bak, üç portakal! Hokkabazlık yapıyorum, sirk geliri de ekleriz!
+- **ELİF** (laughing for the first time): Fire hanesine üç portakal yazıyorum.
+- **KAAN** (triumphant): Güldün! Elif güldü! Bunu deftere yaz.
+- **ELİF** (amused): Yazdım: bir kahkaha, üç portakal. Pahalı kahkaha.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTALYA, OTOPARK · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -5774,11 +6164,14 @@ CAMERA MOVEMENT:
 static medium wide shot from the lamp post. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan tries to juggle three oranges beside the pickup, loses them, and they roll across the asphalt; Elif bursts out laughing and picks one up. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan tries to juggle three oranges beside the pickup, loses them, and they roll across the asphalt; Elif bursts out laughing and picks one up. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [showing off]: "Bak, üç portakal! Sirk geliri de ekleriz."
-ELIF [laughing]: "Fire hanesine üç portakal yazıyorum."
+KAAN [showing off]: "Bak, üç portakal! Hokkabazlık yapıyorum, sirk geliri de ekleriz!"
+ELIF [laughing for the first time]: "Fire hanesine üç portakal yazıyorum."
+KAAN [triumphant]: "Güldün! Elif güldü! Bunu deftere yaz."
+ELIF [amused]: "Yazdım: bir kahkaha, üç portakal. Pahalı kahkaha."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5792,7 +6185,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The grower drops a bright orange into a wooden crate. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:30, after the previous shot where: the grower drops a bright orange into a wooden crate. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5819,7 +6212,7 @@ CHARACTER ACTION:
 Kaan tries to juggle three oranges beside the pickup, loses them, and they roll across the asphalt; Elif bursts out laughing and picks one up. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [showing off]: "Bak, üç portakal! Sirk geliri de ekleriz."
+KAAN [showing off]: "Bak, üç portakal! Hokkabazlık yapıyorum, sirk geliri de ekleriz!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5838,8 +6231,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece kamyonete döndüklerinde camda bir not bulurlar: 'Isparta'da büyük iş var. Büyük para. T.'
 
-- **KAAN** (reading slowly, intrigued): Isparta'da büyük iş var. Büyük para. T.
+- **KAAN** (reading aloud, curious): Camda bir not var. 'Isparta'da büyük iş var. Büyük para. T.'
 - **ELİF** (cold): T. Tuncay. Büyük para, büyük tuzak demek.
+- **KAAN** (tempted): Belki de değildir. Belki gerçekten büyük bir iştir?
+- **ELİF** (firm): Kaan, bu adam bizi üç ildir batırmaya çalışıyor. At onu.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -5857,11 +6253,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the note in Kaan's hands. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan pulls a folded note from under the pickup's windshield wiper and opens it under the lamp light; Elif reads it over his shoulder and her smile disappears. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan pulls a folded note from under the pickup's windshield wiper and opens it under the lamp light; Elif reads it over his shoulder and her smile disappears. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [reading slowly, intrigued]: "Isparta'da büyük iş var. Büyük para. T."
+KAAN [reading aloud, curious]: "Camda bir not var. 'Isparta'da büyük iş var. Büyük para. T.'"
 ELIF [cold]: "T. Tuncay. Büyük para, büyük tuzak demek."
+KAAN [tempted]: "Belki de değildir. Belki gerçekten büyük bir iştir?"
+ELIF [firm]: "Kaan, bu adam bizi üç ildir batırmaya çalışıyor. At onu."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5875,7 +6274,7 @@ LIGHTING:
 Night, around 21:40. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan tries to juggle three oranges beside the pickup, loses them, and they roll across the asphalt. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:30 to 21:40); the previous shot was: Kaan tries to juggle three oranges beside the pickup, loses them, and they roll across the asphalt. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -5902,7 +6301,7 @@ CHARACTER ACTION:
 Kaan pulls a folded note from under the pickup's windshield wiper and opens it under the lamp light; Elif reads it over his shoulder and her smile disappears. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [reading slowly, intrigued]: "Isparta'da büyük iş var. Büyük para. T."
+KAAN [reading aloud, curious]: "Camda bir not var. 'Isparta'da büyük iş var. Büyük para. T.'"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -5990,9 +6389,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Benzinlikte Elif notu buruşturup çöpe atar ve yol parasını ödemeye gider: 300 ₺. Kaan, Elif görmeden notu çöpten alıp cebine koyar.
 
-- **ELİF** (firm): Tuncay'ın büyük işi, bizim büyük derdimiz olur.
+- **ELİF** (firm, throwing the note away): Tuncay'ın büyük işi, bizim büyük derdimiz olur. Not çöpe gitti, konu kapandı, tamam mı?
 - **KAAN** (too quickly): Haklısın. Tamamen haklısın.
+- **ELİF** (walking away): Ben yol parasını ödüyorum. Sen depoyu kapat.
+- **KAAN** (quietly, glancing at the bin): Tamam... depoyu kapatıyorum.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA · BÖLÜM 9 · 07:30
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 26.750 ₺ → 26.450 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
@@ -6011,11 +6413,14 @@ CAMERA MOVEMENT:
 static medium shot from beside the fuel pump. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif crumples the note and drops it into the trash bin, then walks toward the station shop; Kaan glances after her, fishes the crumpled note out and slips it into his olive green bomber jacket pocket. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif crumples the note and drops it into the trash bin, then walks toward the station shop; Kaan glances after her, fishes the crumpled note out and slips it into his olive green bomber jacket pocket. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [firm]: "Tuncay'ın büyük işi, bizim büyük derdimiz olur."
+ELIF [firm, throwing the note away]: "Tuncay'ın büyük işi, bizim büyük derdimiz olur. Not çöpe gitti, konu kapandı, tamam mı?"
 KAAN [too quickly]: "Haklısın. Tamamen haklısın."
+ELIF [walking away]: "Ben yol parasını ödüyorum. Sen depoyu kapat."
+KAAN [quietly, glancing at the bin]: "Tamam... depoyu kapatıyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6029,7 +6434,7 @@ LIGHTING:
 Morning, around 07:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6056,7 +6461,7 @@ CHARACTER ACTION:
 Elif crumples the note and drops it into the trash bin, then walks toward the station shop; Kaan glances after her, fishes the crumpled note out and slips it into his olive green bomber jacket pocket. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [firm]: "Tuncay'ın büyük işi, bizim büyük derdimiz olur."
+ELIF [firm, throwing the note away]: "Tuncay'ın büyük işi, bizim büyük derdimiz olur. Not çöpe gitti, konu kapandı, tamam mı?"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6075,8 +6480,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Isparta'da bir meyve suyu dükkânına Finike portakalı satarlar. Onur Bey bir portakal sıkıp tadar. Kasaya 11.500 ₺ girer.
 
-- **MEYVE SUYUCU ONUR** (upbeat): Finike'nin suyu bambaşka. Hepsini alıyorum. On bir bin beş yüz lira.
-- **ELİF** (dry): Kaan'ın düşürdüğü üçü hariç.
+- **MEYVE SUYUCU ONUR** (tasting, impressed): Finike'nin suyu bambaşka. Bak, tek portakaldan bir bardak çıktı. Hepsini alıyorum.
+- **ELİF** (dry, businesslike): Toplam on bir bin beş yüz lira. Kaan'ın düşürdüğü üçü hariç.
+- **MEYVE SUYUCU ONUR** (laughing): On bir bin beş yüz lira, buyurun. Düşenleri de getirin, onlar da sıkılır.
+- **ELİF** (half-smiling): Onları Kaan'ın cezası olarak saklıyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA, MEYVE SUYU DÜKKÂNI · 09:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 26.450 ₺ → 37.950 ₺ (+11.500 ₺) · satış +11.500 ₺
 
 ```
@@ -6095,11 +6504,14 @@ CAMERA MOVEMENT:
 static medium shot across the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-JUICE BAR OWNER [upbeat]: "Finike'nin suyu bambaşka. Hepsini alıyorum. On bir bin beş yüz lira."
-ELIF [dry]: "Kaan'ın düşürdüğü üçü hariç."
+JUICE BAR OWNER [tasting, impressed]: "Finike'nin suyu bambaşka. Bak, tek portakaldan bir bardak çıktı. Hepsini alıyorum."
+ELIF [dry, businesslike]: "Toplam on bir bin beş yüz lira. Kaan'ın düşürdüğü üçü hariç."
+JUICE BAR OWNER [laughing]: "On bir bin beş yüz lira, buyurun. Düşenleri de getirin, onlar da sıkılır."
+ELIF [half-smiling]: "Onları Kaan'ın cezası olarak saklıyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 JUICE BAR OWNER: real native Turkish male voice, upbeat, sounds about 33 years old, natural standard Turkish pronunciation.
@@ -6113,7 +6525,7 @@ LIGHTING:
 Morning, around 09:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Elif crumples the note and drops it into the trash bin, then walks toward the station shop. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:30 to 09:30, after the previous shot where: Elif crumples the note and drops it into the trash bin, then walks toward the station shop. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6140,7 +6552,7 @@ CHARACTER ACTION:
 The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-JUICE BAR OWNER [upbeat]: "Finike'nin suyu bambaşka. Hepsini alıyorum. On bir bin beş yüz lira."
+JUICE BAR OWNER [tasting, impressed]: "Finike'nin suyu bambaşka. Bak, tek portakaldan bir bardak çıktı. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 JUICE BAR OWNER: real native Turkish male voice, upbeat, sounds about 33 years old, natural standard Turkish pronunciation.
@@ -6159,8 +6571,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Eğirdir Gölü'nde Yeşilada'ya giden dar yolda yürürler. Eğirdir, Türkiye'nin en büyük tatlı su göllerinden biridir. Kaan dalgındır.
 
-- **ELİF** (noticing): Eğirdir, en büyük tatlı su göllerimizden biri. Kaan, dinliyor musun?
+- **ELİF** (informative, then suspicious): Eğirdir, Türkiye'nin en büyük tatlı su göllerinden biri. Kaan, dinliyor musun?
 - **KAAN** (distracted): Dinliyorum. Göl. Tatlı. Büyük.
+- **ELİF** (narrowing her eyes): Bütün sabah telefona bakıyorsun. Bir şey mi saklıyorsun?
+- **KAAN** (evasive): Saklamıyorum! Sadece acıktım. Fırın kebabı yiyelim mi?
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): EĞİRDİR GÖLÜ, YEŞİLADA YOLU · 11:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -6178,11 +6594,14 @@ CAMERA MOVEMENT:
 slow tracking shot moving backward in front of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk along the narrow causeway over turquoise water; Elif looks at the lake, Kaan's hand keeps drifting to his jacket pocket. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk along the narrow causeway over turquoise water; Elif looks at the lake, Kaan's hand keeps drifting to his jacket pocket. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [noticing]: "Eğirdir, en büyük tatlı su göllerimizden biri. Kaan, dinliyor musun?"
+ELIF [informative, then suspicious]: "Eğirdir, Türkiye'nin en büyük tatlı su göllerinden biri. Kaan, dinliyor musun?"
 KAAN [distracted]: "Dinliyorum. Göl. Tatlı. Büyük."
+ELIF [narrowing her eyes]: "Bütün sabah telefona bakıyorsun. Bir şey mi saklıyorsun?"
+KAAN [evasive]: "Saklamıyorum! Sadece acıktım. Fırın kebabı yiyelim mi?"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6196,7 +6615,7 @@ LIGHTING:
 Morning, around 11:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:20, after the previous shot where: the juice bar owner presses an orange on the steel juicer, tastes the juice, nods and counts 11,500 Turkish lira onto the counter for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6223,7 +6642,7 @@ CHARACTER ACTION:
 Kaan and Elif walk along the narrow causeway over turquoise water; Elif looks at the lake, Kaan's hand keeps drifting to his jacket pocket. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [noticing]: "Eğirdir, en büyük tatlı su göllerimizden biri. Kaan, dinliyor musun?"
+ELIF [informative, then suspicious]: "Eğirdir, Türkiye'nin en büyük tatlı su göllerinden biri. Kaan, dinliyor musun?"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6242,8 +6661,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Isparta'nın taş fırında saatlerce pişen fırın kebabını yerler. Hesap 450 ₺.
 
-- **FIRIN KEBAPÇISI ŞERİFE** (warm): Fırın kebabı sabahtan beri fırında. Sabırla pişer.
-- **ELİF** (suspicious): Kaan sessiz yiyor. Hasta mısın?
+- **FIRIN KEBAPÇISI ŞERİFE** (proud): Fırın kebabı sabahtan beri taş fırında. Sabırla pişer, kemiğinden ayrılır.
+- **ELİF** (worried): Kaan sessiz yiyor. Hasta mısın? Normalde üç fıkra anlatırdın.
+- **FIRIN KEBAPÇISI ŞERİFE** (wise, smiling): Hesap dört yüz elli lira. Sessiz yiyen ya çok acıkmıştır ya çok düşünüyordur.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA, FIRIN KEBAPÇISI · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 37.950 ₺ → 37.500 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
 
 ```
@@ -6263,11 +6685,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook lifts a tray of tender slow-roasted lamb out of the stone oven and serves two plates; Kaan eats quietly, Elif watches him and slides banknotes across the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook lifts a tray of tender slow-roasted lamb out of the stone oven and serves two plates; Kaan eats quietly, Elif watches him and slides banknotes across the table. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [warm]: "Fırın kebabı sabahtan beri fırında. Sabırla pişer."
-ELIF [suspicious]: "Kaan sessiz yiyor. Hasta mısın?"
+COOK [proud]: "Fırın kebabı sabahtan beri taş fırında. Sabırla pişer, kemiğinden ayrılır."
+ELIF [worried]: "Kaan sessiz yiyor. Hasta mısın? Normalde üç fıkra anlatırdın."
+COOK [wise, smiling]: "Hesap dört yüz elli lira. Sessiz yiyen ya çok acıkmıştır ya çok düşünüyordur."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish female voice, warm, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -6281,7 +6705,7 @@ LIGHTING:
 Interior during the day, around 13:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk along the narrow causeway over turquoise water. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:20 to 13:10, after the previous shot where: Kaan and Elif walk along the narrow causeway over turquoise water. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6308,7 +6732,7 @@ CHARACTER ACTION:
 The cook lifts a tray of tender slow-roasted lamb out of the stone oven and serves two plates; Kaan eats quietly, Elif watches him and slides banknotes across the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [warm]: "Fırın kebabı sabahtan beri fırında. Sabırla pişer."
+COOK [proud]: "Fırın kebabı sabahtan beri taş fırında. Sabırla pişer, kemiğinden ayrılır."
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish female voice, warm, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -6327,8 +6751,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gül kooperatifinde Sultan Hanım bakır imbikleri gösterir. Bilgi: bir kilo gül yağı için yaklaşık üç-dört ton gül yaprağı gerekir.
 
-- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (proud): Bir kilo gül yağı için üç dört ton yaprak gider.
-- **ELİF** (impressed): Dünyanın en pahalı hesabı bu olabilir.
+- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (proud, gentle): Bir kilo gül yağı için üç dört ton gül yaprağı gider. Hepsi sabah elle toplanır.
+- **ELİF** (amazed): Dünyanın en pahalı hesabı bu olabilir. Üç ton yaprak, bir kilo yağ.
+- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (warm): Pahalı değil kızım, kıymetli. Emeğin kokusu bu.
+- **ELİF** (moved, writing): Kıymetli. Bunu deftere yazıyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA, GÜL KOOPERATİFİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -6346,11 +6774,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the petals pouring into the still. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cooperative head scoops a basket of pink rose petals and pours them into a copper still; Elif breathes in the scent and writes in her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cooperative head scoops a basket of pink rose petals and pours them into a copper still; Elif breathes in the scent and writes in her small brown notebook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROSE COOPERATIVE HEAD [proud]: "Bir kilo gül yağı için üç dört ton yaprak gider."
-ELIF [impressed]: "Dünyanın en pahalı hesabı bu olabilir."
+ROSE COOPERATIVE HEAD [proud, gentle]: "Bir kilo gül yağı için üç dört ton gül yaprağı gider. Hepsi sabah elle toplanır."
+ELIF [amazed]: "Dünyanın en pahalı hesabı bu olabilir. Üç ton yaprak, bir kilo yağ."
+ROSE COOPERATIVE HEAD [warm]: "Pahalı değil kızım, kıymetli. Emeğin kokusu bu."
+ELIF [moved, writing]: "Kıymetli. Bunu deftere yazıyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ROSE COOPERATIVE HEAD: real native Turkish female voice, proud, gentle, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -6364,7 +6795,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook lifts a tray of tender slow-roasted lamb out of the stone oven and serves two plates. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:00, after the previous shot where: the cook lifts a tray of tender slow-roasted lamb out of the stone oven and serves two plates. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6391,7 +6822,7 @@ CHARACTER ACTION:
 The cooperative head scoops a basket of pink rose petals and pours them into a copper still; Elif breathes in the scent and writes in her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROSE COOPERATIVE HEAD [proud]: "Bir kilo gül yağı için üç dört ton yaprak gider."
+ROSE COOPERATIVE HEAD [proud, gentle]: "Bir kilo gül yağı için üç dört ton gül yaprağı gider. Hepsi sabah elle toplanır."
 
 VOICE AND LIP SYNC:
 ROSE COOPERATIVE HEAD: real native Turkish female voice, proud, gentle, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -6410,8 +6841,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kooperatiften gül suyu alırlar. Kaan şişeleri kasaya dizerken Sultan Hanım'a parayı uzatır. Kasadan 9.500 ₺ çıkar.
 
-- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (gentle): Hakiki gül suyu, kooperatif kadınlarının emeği. Dokuz bin beş yüz lira.
-- **KAAN** (sincere): Emeğe sağlık. Şişeleri bebek gibi taşıyacağım.
+- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (proud): Hakiki gül suyu, kooperatif kadınlarının emeği. Kırk şişe, dokuz bin beş yüz lira.
+- **KAAN** (gentle): Emeğe sağlık. Dokuz bin beş yüz lira, buyurun. Şişeleri bebek gibi taşıyacağım.
+- **GÜL KOOPERATİFİ BAŞKANI SULTAN** (advising): Burdur'a götürün, aktarlar hakikisini bilir.
+- **KAAN** (distracted, glancing at his pocket): Burdur. Peki. Teşekkürler.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 37.500 ₺ → 28.000 ₺ (−9.500 ₺) · alış (mal) −9.500 ₺
 
 ```
@@ -6430,11 +6864,14 @@ CAMERA MOVEMENT:
 static medium shot beside the crate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROSE COOPERATIVE HEAD [gentle]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Dokuz bin beş yüz lira."
-KAAN [sincere]: "Emeğe sağlık. Şişeleri bebek gibi taşıyacağım."
+ROSE COOPERATIVE HEAD [proud]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Kırk şişe, dokuz bin beş yüz lira."
+KAAN [gentle]: "Emeğe sağlık. Dokuz bin beş yüz lira, buyurun. Şişeleri bebek gibi taşıyacağım."
+ROSE COOPERATIVE HEAD [advising]: "Burdur'a götürün, aktarlar hakikisini bilir."
+KAAN [distracted, glancing at his pocket]: "Burdur. Peki. Teşekkürler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ROSE COOPERATIVE HEAD: real native Turkish female voice, proud, gentle, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -6448,7 +6885,7 @@ LIGHTING:
 Interior during the day, around 16:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The cooperative head scoops a basket of pink rose petals and pours them into a copper still. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:00 to 16:40); the previous shot was: the cooperative head scoops a basket of pink rose petals and pours them into a copper still. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6475,7 +6912,7 @@ CHARACTER ACTION:
 Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROSE COOPERATIVE HEAD [gentle]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Dokuz bin beş yüz lira."
+ROSE COOPERATIVE HEAD [proud]: "Hakiki gül suyu, kooperatif kadınlarının emeği. Kırk şişe, dokuz bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 ROSE COOPERATIVE HEAD: real native Turkish female voice, proud, gentle, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -6494,8 +6931,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Göl kıyısında gün kararırken Elif, Kaan'ın bütün gün dalgın olduğunu söyler. Kaan geçiştirir.
 
-- **ELİF** (concerned): Bütün gün başka yerdeydin. Bir şey mi var?
-- **KAAN** (evasive): Yok. Gölü düşünüyorum sadece.
+- **ELİF** (concerned): Bütün gün başka yerdeydin. Bir şey mi var, Kaan?
+- **KAAN** (evasive): Yok. Gölü düşünüyorum sadece. Ne kadar büyük, ne kadar sakin.
+- **ELİF** (unconvinced): Sen hiç sakin şeyler düşünmezsin.
+- **KAAN** (forced smile): Belki büyüyorum. Hadi, hava soğudu, pansiyona dönelim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): EĞİRDİR GÖLÜ, YEŞİLADA YOLU · 19:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -6513,11 +6954,14 @@ CAMERA MOVEMENT:
 slow pan along the lake to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif lean on the low stone wall by the darkening lake; Elif turns to look at him, Kaan keeps staring at the water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif lean on the low stone wall by the darkening lake; Elif turns to look at him, Kaan keeps staring at the water. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [concerned]: "Bütün gün başka yerdeydin. Bir şey mi var?"
-KAAN [evasive]: "Yok. Gölü düşünüyorum sadece."
+ELIF [concerned]: "Bütün gün başka yerdeydin. Bir şey mi var, Kaan?"
+KAAN [evasive]: "Yok. Gölü düşünüyorum sadece. Ne kadar büyük, ne kadar sakin."
+ELIF [unconvinced]: "Sen hiç sakin şeyler düşünmezsin."
+KAAN [forced smile]: "Belki büyüyorum. Hadi, hava soğudu, pansiyona dönelim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6531,7 +6975,7 @@ LIGHTING:
 Early evening, around 19:20. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:20, after the previous shot where: Kaan places glass bottles of rose water into a padded crate, then hands 9,500 Turkish lira to the cooperative head, who counts it with a smile. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6558,7 +7002,7 @@ CHARACTER ACTION:
 Kaan and Elif lean on the low stone wall by the darkening lake; Elif turns to look at him, Kaan keeps staring at the water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [concerned]: "Bütün gün başka yerdeydin. Bir şey mi var?"
+ELIF [concerned]: "Bütün gün başka yerdeydin. Bir şey mi var, Kaan?"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6577,8 +7021,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyon odasında Kaan'ın sandalyeye astığı ceket düşer; cebinden buruşuk not çıkar. Elif notu açar. Kaan kapıda donup kalır.
 
-- **ELİF** (quiet, hurt): Kaan. Bu not neden senin cebinde?
-- **KAAN** (caught): Elif, dur. Açıklayabilirim.
+- **ELİF** (hurt, quiet): Kaan. Bu not neden senin cebinde? Hani çöpe gitmişti?
+- **KAAN** (panicked): Elif, dur. Açıklayabilirim. Aramadım, sadece sakladım.
+- **ELİF** (cold, disappointed): Söz vermiştik. Kasa ikimizin. Sakladığın şey de ikimizin olmalıydı.
+- **KAAN** (ashamed): Haklısın. Özür dilerim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ISPARTA, PANSİYON ODASI · 22:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -6596,11 +7044,14 @@ CAMERA MOVEMENT:
 slow dolly-in to Elif holding the crumpled note. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The olive green bomber jacket slips off the chair and a crumpled note falls out; Elif picks it up, smooths it open, and slowly looks up at Kaan, who has just stepped into the doorway. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The olive green bomber jacket slips off the chair and a crumpled note falls out; Elif picks it up, smooths it open, and slowly looks up at Kaan, who has just stepped into the doorway. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet, hurt]: "Kaan. Bu not neden senin cebinde?"
-KAAN [caught]: "Elif, dur. Açıklayabilirim."
+ELIF [hurt, quiet]: "Kaan. Bu not neden senin cebinde? Hani çöpe gitmişti?"
+KAAN [panicked]: "Elif, dur. Açıklayabilirim. Aramadım, sadece sakladım."
+ELIF [cold, disappointed]: "Söz vermiştik. Kasa ikimizin. Sakladığın şey de ikimizin olmalıydı."
+KAAN [ashamed]: "Haklısın. Özür dilerim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6614,7 +7065,7 @@ LIGHTING:
 Interior at night, around 22:10. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan and Elif lean on the low stone wall by the darkening lake. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. New location: time has moved on from 19:20 to 22:10, after the previous shot where: Kaan and Elif lean on the low stone wall by the darkening lake. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6641,7 +7092,7 @@ CHARACTER ACTION:
 The olive green bomber jacket slips off the chair and a crumpled note falls out; Elif picks it up, smooths it open, and slowly looks up at Kaan, who has just stepped into the doorway. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet, hurt]: "Kaan. Bu not neden senin cebinde?"
+ELIF [hurt, quiet]: "Kaan. Bu not neden senin cebinde? Hani çöpe gitmişti?"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6729,9 +7180,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Sabah kamyonette Kaan notu kendisi yırtar. Söz verirler: büyük alımlar ikisinin onayıyla yapılacak. Yola çıkarlar, yol 350 ₺.
 
-- **KAAN** (ashamed, sincere): Aramadım, sadece sakladım. İşte, yırttım.
-- **ELİF** (firm): Söz ver: büyük alımı ikimiz onaylarız.
+- **KAAN** (sincere, tearing the note): Aramadım, sadece sakladım. İşte, yırttım. Bitti.
+- **ELİF** (serious): Söz ver: büyük alımı ikimiz onaylarız. Tek başına hiçbir şey yok.
+- **KAAN** (solemn): Söz. Büyük alım ikimizin onayıyla.
+- **ELİF** (softening): Tamam. Şimdi Burdur'a sür. Gül suyunu satalım.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR · BÖLÜM 10 · 07:30
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 28.000 ₺ → 27.650 ₺ (−350 ₺) · yol (mazot) −350 ₺
 
 ```
@@ -6750,11 +7204,14 @@ CAMERA MOVEMENT:
 slow dolly-in to their hooked pinky fingers. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the parked cab Kaan pulls out the crumpled note, tears it into small pieces and drops them into a paper cup; Elif watches, then holds out her pinky finger and he hooks his around it. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the parked cab Kaan pulls out the crumpled note, tears it into small pieces and drops them into a paper cup; Elif watches, then holds out her pinky finger and he hooks his around it. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [ashamed, sincere]: "Aramadım, sadece sakladım. İşte, yırttım."
-ELIF [firm]: "Söz ver: büyük alımı ikimiz onaylarız."
+KAAN [sincere, tearing the note]: "Aramadım, sadece sakladım. İşte, yırttım. Bitti."
+ELIF [serious]: "Söz ver: büyük alımı ikimiz onaylarız. Tek başına hiçbir şey yok."
+KAAN [solemn]: "Söz. Büyük alım ikimizin onayıyla."
+ELIF [softening]: "Tamam. Şimdi Burdur'a sür. Gül suyunu satalım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -6768,7 +7225,7 @@ LIGHTING:
 Morning, around 07:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6795,7 +7252,7 @@ CHARACTER ACTION:
 In the parked cab Kaan pulls out the crumpled note, tears it into small pieces and drops them into a paper cup; Elif watches, then holds out her pinky finger and he hooks his around it. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [ashamed, sincere]: "Aramadım, sadece sakladım. İşte, yırttım."
+KAAN [sincere, tearing the note]: "Aramadım, sadece sakladım. İşte, yırttım. Bitti."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -6814,8 +7271,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Burdur'da eski bir aktara gül suyu satarlar. Nazım Bey şişeyi koklar, gülümser. Kasaya 10.000 ₺ girer.
 
-- **AKTAR NAZIM** (wise): Hakiki gül bu. Kokusu yalan söylemez. On bin lira.
-- **ELİF** (thoughtful): Kokusu yalan söylemez. Bunu not ediyorum.
+- **AKTAR NAZIM** (sniffing, smiling): Hakiki gül bu. Kokusu yalan söylemez. Isparta kooperatifinden, değil mi?
+- **ELİF** (businesslike): Evet. Kırk şişe, toplam on bin lira.
+- **AKTAR NAZIM** (warm): On bin lira, buyurun. Hakikisini satana pazarlık yapmam.
+- **ELİF** (pleased, writing): Kokusu yalan söylemez. Bunu not ediyorum, çok güzel bir cümle.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, AKTAR DÜKKÂNI · 09:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 27.650 ₺ → 37.650 ₺ (+10.000 ₺) · satış +10.000 ₺
 
 ```
@@ -6834,11 +7295,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the herbalist. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HERBALIST [wise]: "Hakiki gül bu. Kokusu yalan söylemez. On bin lira."
-ELIF [thoughtful]: "Kokusu yalan söylemez. Bunu not ediyorum."
+HERBALIST [sniffing, smiling]: "Hakiki gül bu. Kokusu yalan söylemez. Isparta kooperatifinden, değil mi?"
+ELIF [businesslike]: "Evet. Kırk şişe, toplam on bin lira."
+HERBALIST [warm]: "On bin lira, buyurun. Hakikisini satana pazarlık yapmam."
+ELIF [pleased, writing]: "Kokusu yalan söylemez. Bunu not ediyorum, çok güzel bir cümle."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 HERBALIST: real native Turkish male voice, soft, wise, sounds about 64 years old, natural standard Turkish pronunciation.
@@ -6852,7 +7316,7 @@ LIGHTING:
 Morning, around 09:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: In the parked cab Kaan pulls out the crumpled note, tears it into small pieces and drops them into a paper cup. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:30 to 09:40, after the previous shot where: In the parked cab Kaan pulls out the crumpled note, tears it into small pieces and drops them into a paper cup. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6879,7 +7343,7 @@ CHARACTER ACTION:
 The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HERBALIST [wise]: "Hakiki gül bu. Kokusu yalan söylemez. On bin lira."
+HERBALIST [sniffing, smiling]: "Hakiki gül bu. Kokusu yalan söylemez. Isparta kooperatifinden, değil mi?"
 
 VOICE AND LIP SYNC:
 HERBALIST: real native Turkish male voice, soft, wise, sounds about 64 years old, natural standard Turkish pronunciation.
@@ -6898,8 +7362,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Salda Gölü'nün beyaz kıyısında yürürler. Bilgi: NASA, Mars'taki Jezero Krateri'ne benzediği için Salda Gölü'nü inceledi.
 
-- **ELİF** (informative): NASA burayı Mars'taki Jezero Krateri'ne benzediği için inceledi.
-- **KAAN** (amazed): Yani şu an Mars'ta yürüyoruz. Bedavaya!
+- **ELİF** (informative): NASA burayı Mars'taki Jezero Krateri'ne benzediği için inceledi. Bu beyaz kıyı, oradaki tortulara benziyor.
+- **KAAN** (delighted): Yani şu an Mars'ta yürüyoruz. Bedavaya! Uzay ajansı bizi kıskansın.
+- **ELİF** (dry): Mars'ta da kasa tutardım, biliyorsun.
+- **KAAN** (sincere): Biliyorum. Ve ben de sana bir daha yalan söylemezdim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SALDA GÖLÜ · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -6917,11 +7385,14 @@ CAMERA MOVEMENT:
 slow tracking shot along the white shore. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk along the bright white shore of the turquoise lake; Kaan crouches, scoops up white sand and lets it run through his fingers. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk along the bright white shore of the turquoise lake; Kaan crouches, scoops up white sand and lets it run through his fingers. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "NASA burayı Mars'taki Jezero Krateri'ne benzediği için inceledi."
-KAAN [amazed]: "Yani şu an Mars'ta yürüyoruz. Bedavaya!"
+ELIF [informative]: "NASA burayı Mars'taki Jezero Krateri'ne benzediği için inceledi. Bu beyaz kıyı, oradaki tortulara benziyor."
+KAAN [delighted]: "Yani şu an Mars'ta yürüyoruz. Bedavaya! Uzay ajansı bizi kıskansın."
+ELIF [dry]: "Mars'ta da kasa tutardım, biliyorsun."
+KAAN [sincere]: "Biliyorum. Ve ben de sana bir daha yalan söylemezdim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6935,7 +7406,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the herbalist opens a bottle of rose water, sniffs it with his eyes closed, and counts 10,000 Turkish lira onto the brass scale tray for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -6962,7 +7433,7 @@ CHARACTER ACTION:
 Kaan and Elif walk along the bright white shore of the turquoise lake; Kaan crouches, scoops up white sand and lets it run through his fingers. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "NASA burayı Mars'taki Jezero Krateri'ne benzediği için inceledi."
+ELIF [informative]: "NASA burayı Mars'taki Jezero Krateri'ne benzediği için inceledi. Bu beyaz kıyı, oradaki tortulara benziyor."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -6981,8 +7452,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde uzun şişlerde pişen Burdur şiş köftesi yerler. Hesap 400 ₺.
 
-- **KÖFTECİ ERKAN** (proud): Burdur şiş köftesi. Kıymayı elde yoğururum.
-- **KAAN** (smiling at Elif): Barıştığımız günün yemeği bu. Unutulmaz.
+- **KÖFTECİ ERKAN** (proud): Burdur şiş köftesi. Kıymayı elde yoğururum, uzun şişte közde pişer.
+- **KAAN** (happy, glancing at Elif): Barıştığımız günün yemeği bu. Unutulmaz, usta. Elif, bir şiş daha?
+- **KÖFTECİ ERKAN** (laughing): Barış yemeğine indirim yaparım. Hesap dört yüz lira, afiyet olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, KÖFTECİ · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 37.650 ₺ → 37.250 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
@@ -7002,11 +7476,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook slides long flat meatballs off a skewer onto a plate with roasted peppers; Kaan grabs bread, Elif pays the cook with banknotes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook slides long flat meatballs off a skewer onto a plate with roasted peppers; Kaan grabs bread, Elif pays the cook with banknotes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEATBALL COOK [proud]: "Burdur şiş köftesi. Kıymayı elde yoğururum."
-KAAN [smiling at Elif]: "Barıştığımız günün yemeği bu. Unutulmaz."
+MEATBALL COOK [proud]: "Burdur şiş köftesi. Kıymayı elde yoğururum, uzun şişte közde pişer."
+KAAN [happy, glancing at Elif]: "Barıştığımız günün yemeği bu. Unutulmaz, usta. Elif, bir şiş daha?"
+MEATBALL COOK [laughing]: "Barış yemeğine indirim yaparım. Hesap dört yüz lira, afiyet olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 MEATBALL COOK: real native Turkish male voice, proud, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -7020,7 +7496,7 @@ LIGHTING:
 Interior during the day, around 13:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk along the bright white shore of the turquoise lake. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:10, after the previous shot where: Kaan and Elif walk along the bright white shore of the turquoise lake. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7047,7 +7523,7 @@ CHARACTER ACTION:
 The cook slides long flat meatballs off a skewer onto a plate with roasted peppers; Kaan grabs bread, Elif pays the cook with banknotes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEATBALL COOK [proud]: "Burdur şiş köftesi. Kıymayı elde yoğururum."
+MEATBALL COOK [proud]: "Burdur şiş köftesi. Kıymayı elde yoğururum, uzun şişte közde pişer."
 
 VOICE AND LIP SYNC:
 MEATBALL COOK: real native Turkish male voice, proud, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -7066,8 +7542,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 İmalathanede Hülya Hanım cevizi şerbetle yoğurup ezme yapar. Kaan bir parça tadar, gözleri parlar.
 
-- **CEVİZ EZMECİSİ HÜLYA** (friendly): Ceviz, şeker, sabır. Burdur'un ceviz ezmesi böyle olur.
-- **KAAN** (happy joke): Sabrı ben getirmedim ama yemeyi bilirim.
+- **CEVİZ EZMECİSİ HÜLYA** (calm, stirring): Ceviz, şeker, sabır. Burdur'un ceviz ezmesi böyle olur. Ateşte yavaş yavaş.
+- **KAAN** (eyes lighting up): Sabrı ben getirmedim ama yemeyi bilirim. Bu inanılmaz!
+- **CEVİZ EZMECİSİ HÜLYA** (teasing): Sabır da öğrenilir. Önce ezmeden başla.
+- **KAAN** (eager): Başladım bile. Elif, bunu alıyor muyuz? Sana soruyorum!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, CEVİZ EZMESİ İMALATHANESİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -7085,11 +7565,14 @@ CAMERA MOVEMENT:
 slow dolly-in to her hands kneading the paste. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The walnut paste maker kneads ground walnuts and syrup into a thick paste with her hands and rolls it out; Kaan tastes a small piece and his eyes light up. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The walnut paste maker kneads ground walnuts and syrup into a thick paste with her hands and rolls it out; Kaan tastes a small piece and his eyes light up. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT PASTE MAKER [friendly]: "Ceviz, şeker, sabır. Burdur'un ceviz ezmesi böyle olur."
-KAAN [happy joke]: "Sabrı ben getirmedim ama yemeyi bilirim."
+WALNUT PASTE MAKER [calm, stirring]: "Ceviz, şeker, sabır. Burdur'un ceviz ezmesi böyle olur. Ateşte yavaş yavaş."
+KAAN [eyes lighting up]: "Sabrı ben getirmedim ama yemeyi bilirim. Bu inanılmaz!"
+WALNUT PASTE MAKER [teasing]: "Sabır da öğrenilir. Önce ezmeden başla."
+KAAN [eager]: "Başladım bile. Elif, bunu alıyor muyuz? Sana soruyorum!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WALNUT PASTE MAKER: real native Turkish female voice, friendly, sounds about 47 years old, natural standard Turkish pronunciation.
@@ -7103,7 +7586,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook slides long flat meatballs off a skewer onto a plate with roasted peppers. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:00, after the previous shot where: the cook slides long flat meatballs off a skewer onto a plate with roasted peppers. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7130,7 +7613,7 @@ CHARACTER ACTION:
 The walnut paste maker kneads ground walnuts and syrup into a thick paste with her hands and rolls it out; Kaan tastes a small piece and his eyes light up. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT PASTE MAKER [friendly]: "Ceviz, şeker, sabır. Burdur'un ceviz ezmesi böyle olur."
+WALNUT PASTE MAKER [calm, stirring]: "Ceviz, şeker, sabır. Burdur'un ceviz ezmesi böyle olur. Ateşte yavaş yavaş."
 
 VOICE AND LIP SYNC:
 WALNUT PASTE MAKER: real native Turkish female voice, friendly, sounds about 47 years old, natural standard Turkish pronunciation.
@@ -7149,8 +7632,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Ceviz ezmesi alırlar. Elif bu kez Kaan'a dönüp onay ister, Kaan başını sallar. Kasadan 7.000 ₺ çıkar.
 
-- **CEVİZ EZMECİSİ HÜLYA** (friendly): Ceviz ezmesi, taze yapıldı. Yedi bin lira.
-- **ELİF** (pointed, smiling): Kaan onayladı, ben onayladım. Alıyoruz.
+- **CEVİZ EZMECİSİ HÜLYA** (fair): Ceviz ezmesi, bugün taze yapıldı. Kırk kutu, yedi bin lira.
+- **ELİF** (turning to him, serious): Kaan, onaylıyor musun?
+- **CEVİZ EZMECİSİ HÜLYA** (amused, patient): Gençler, ikiniz de bakın. Ezme kaçmaz.
+- **ELİF** (satisfied): Kaan onayladı, ben onayladım. Yedi bin lira, alıyoruz. Teşekkürler Hülya Hanım.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 37.250 ₺ → 30.250 ₺ (−7.000 ₺) · alış (mal) −7.000 ₺
 
 ```
@@ -7169,11 +7655,14 @@ CAMERA MOVEMENT:
 static medium shot across the worktable. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT PASTE MAKER [friendly]: "Ceviz ezmesi, taze yapıldı. Yedi bin lira."
-ELIF [pointed, smiling]: "Kaan onayladı, ben onayladım. Alıyoruz."
+WALNUT PASTE MAKER [fair]: "Ceviz ezmesi, bugün taze yapıldı. Kırk kutu, yedi bin lira."
+ELIF [turning to him, serious]: "Kaan, onaylıyor musun?"
+WALNUT PASTE MAKER [amused, patient]: "Gençler, ikiniz de bakın. Ezme kaçmaz."
+ELIF [satisfied]: "Kaan onayladı, ben onayladım. Yedi bin lira, alıyoruz. Teşekkürler Hülya Hanım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WALNUT PASTE MAKER: real native Turkish female voice, friendly, sounds about 47 years old, natural standard Turkish pronunciation.
@@ -7187,7 +7676,7 @@ LIGHTING:
 Interior during the day, around 16:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The walnut paste maker kneads ground walnuts and syrup into a thick paste with her hands and rolls it out. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:00 to 16:40); the previous shot was: the walnut paste maker kneads ground walnuts and syrup into a thick paste with her hands and rolls it out. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7214,7 +7703,7 @@ CHARACTER ACTION:
 Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT PASTE MAKER [friendly]: "Ceviz ezmesi, taze yapıldı. Yedi bin lira."
+WALNUT PASTE MAKER [fair]: "Ceviz ezmesi, bugün taze yapıldı. Kırk kutu, yedi bin lira."
 
 VOICE AND LIP SYNC:
 WALNUT PASTE MAKER: real native Turkish female voice, friendly, sounds about 47 years old, natural standard Turkish pronunciation.
@@ -7233,8 +7722,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyon terasında ayranla kadeh kaldırırlar. Elif kasayı söyler: sermayenin bir buçuk katı.
 
-- **ELİF** (quietly proud): Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı.
-- **KAAN** (toasting): Söz tuttu, kasa büyüdü. Ayranla şerefe!
+- **ELİF** (proud): Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı.
+- **KAAN** (raising his glass): Söz tuttu, kasa büyüdü. Ayranla şerefe!
+- **ELİF** (smiling): Şerefe. On ilde bu kadar. Kötü değil.
+- **KAAN** (excited): Kötü değil mi? Efsane! Yarın Konya, kimse tutamaz bizi.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BURDUR, PANSİYON TERASI · 19:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -7252,11 +7745,14 @@ CAMERA MOVEMENT:
 static medium two-shot across the table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her small brown notebook and turns it toward Kaan. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her small brown notebook and turns it toward Kaan. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly proud]: "Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı."
-KAAN [toasting]: "Söz tuttu, kasa büyüdü. Ayranla şerefe!"
+ELIF [proud]: "Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı."
+KAAN [raising his glass]: "Söz tuttu, kasa büyüdü. Ayranla şerefe!"
+ELIF [smiling]: "Şerefe. On ilde bu kadar. Kötü değil."
+KAAN [excited]: "Kötü değil mi? Efsane! Yarın Konya, kimse tutamaz bizi."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7270,7 +7766,7 @@ LIGHTING:
 Early evening, around 19:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: Elif glances at Kaan off-screen, nods, then counts 7,000 Turkish lira into the maker's hand as she stacks wrapped walnut paste rolls into a box. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7297,7 +7793,7 @@ CHARACTER ACTION:
 Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her small brown notebook and turns it toward Kaan. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quietly proud]: "Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı."
+ELIF [proud]: "Kasa otuz bin iki yüz elli lira. Sermayenin bir buçuk katı."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7316,8 +7812,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Kaan'ın telefonu çalar: Tuncay. Bu kez Kaan açar ve hoparlöre verir. Tuncay Hatay'dan yarı fiyatına defne sabunu teklif eder.
 
-- **TUNCAY (telefon)** (smooth, tempting): Hatay'dan defne sabunu, piyasanın yarı fiyatına. Kaparo yarın Konya'da.
-- **KAAN** (hooked, whispering): Yarı fiyat mı?
+- **TUNCAY (telefon)** (smooth, persuasive): Kaan Bey, size iş getirdim. Hatay'dan defne sabunu, piyasanın yarı fiyatına. Kaparo yarın Konya'da.
+- **KAAN** (tempted, looking at Elif): Yarı fiyat mı? Ne kadar sabun?
+- **TUNCAY (telefon)** (smiling voice): Bir kamyon dolusu. Düşünün, yarın akşama kadar.
+- **KAAN** (serious): Elif... Bu kez ikimiz karar veriyoruz.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -7336,11 +7835,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the phone between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan's phone buzzes on the table; he looks at Elif, answers and sets it on speaker in the middle of the table, and both lean in toward it. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan's phone buzzes on the table; he looks at Elif, answers and sets it on speaker in the middle of the table, and both lean in toward it. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY (off-screen, from the phone speaker) [smooth, tempting]: "Hatay'dan defne sabunu, piyasanın yarı fiyatına. Kaparo yarın Konya'da."
-KAAN [hooked, whispering]: "Yarı fiyat mı?"
+TUNCAY (off-screen, from the phone speaker) [smooth, persuasive]: "Kaan Bey, size iş getirdim. Hatay'dan defne sabunu, piyasanın yarı fiyatına. Kaparo yarın Konya'da."
+KAAN [tempted, looking at Elif]: "Yarı fiyat mı? Ne kadar sabun?"
+TUNCAY (off-screen, from the phone speaker) [smiling voice]: "Bir kamyon dolusu. Düşünün, yarın akşama kadar."
+KAAN [serious]: "Elif... Bu kez ikimiz karar veriyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -7354,7 +7856,7 @@ LIGHTING:
 Night, around 22:00. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan and Elif clink two glasses of ayran on the terrace under warm string lights. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:40 to 22:00); the previous shot was: Kaan and Elif clink two glasses of ayran on the terrace under warm string lights. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7382,7 +7884,7 @@ CHARACTER ACTION:
 Kaan's phone buzzes on the table; he looks at Elif, answers and sets it on speaker in the middle of the table, and both lean in toward it. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY (off-screen, from the phone speaker) [smooth, tempting]: "Hatay'dan defne sabunu, piyasanın yarı fiyatına. Kaparo yarın Konya'da."
+TUNCAY (off-screen, from the phone speaker) [smooth, persuasive]: "Kaan Bey, size iş getirdim. Hatay'dan defne sabunu, piyasanın yarı fiyatına. Kaparo yarın Konya'da."
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -7469,9 +7971,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Burdur'dan Konya'ya giderken tartışırlar. Kaan teklife heyecanlıdır; Elif, Tuncay'ın neden iyilik yaptığını sorar. Kaan, Tuncay'ın sadece numara verdiğini söyler. Yol 400 ₺.
 
-- **ELİF** (suspicious, sharp): Tuncay neden bize iyilik yapsın Kaan?
-- **KAAN** (eager, defensive): İyilik değil. Sadece numara verdi. Aracı başkası, Sedat diye biri.
+- **ELİF** (suspicious): Tuncay neden bize iyilik yapsın, Kaan? Üç ildir ayağımızı kaydırmaya çalışıyor.
+- **KAAN** (defensive): İyilik değil. Sadece numara verdi. Aracı başkası, Sedat diye biri.
+- **ELİF** (firm): Önce numuneyi görürüz. Kendi gözümle görmeden tek kuruş yok.
+- **KAAN** (relieved, smiling): Anlaştık. Senin gözün, benim heyecanım. Konya'ya!
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA · BÖLÜM 11 · 07:20
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 30.250 ₺ → 29.850 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
@@ -7490,11 +7995,14 @@ CAMERA MOVEMENT:
 static shot from the back seat between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan drives with one hand and gestures excitedly with the other; Elif sits with her arms crossed over her small brown notebook, staring at him over her glasses. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan drives with one hand and gestures excitedly with the other; Elif sits with her arms crossed over her small brown notebook, staring at him over her glasses. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [suspicious, sharp]: "Tuncay neden bize iyilik yapsın Kaan?"
-KAAN [eager, defensive]: "İyilik değil. Sadece numara verdi. Aracı başkası, Sedat diye biri."
+ELIF [suspicious]: "Tuncay neden bize iyilik yapsın, Kaan? Üç ildir ayağımızı kaydırmaya çalışıyor."
+KAAN [defensive]: "İyilik değil. Sadece numara verdi. Aracı başkası, Sedat diye biri."
+ELIF [firm]: "Önce numuneyi görürüz. Kendi gözümle görmeden tek kuruş yok."
+KAAN [relieved, smiling]: "Anlaştık. Senin gözün, benim heyecanım. Konya'ya!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7508,7 +8016,7 @@ LIGHTING:
 Morning, around 07:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7535,7 +8043,7 @@ CHARACTER ACTION:
 Kaan drives with one hand and gestures excitedly with the other; Elif sits with her arms crossed over her small brown notebook, staring at him over her glasses. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [suspicious, sharp]: "Tuncay neden bize iyilik yapsın Kaan?"
+ELIF [suspicious]: "Tuncay neden bize iyilik yapsın, Kaan? Üç ildir ayağımızı kaydırmaya çalışıyor."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7554,8 +8062,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Konya'da eski bir kuruyemişçiye ceviz ezmesi satarlar. Abdullah Bey bir dilim keser, tadar, hepsini alır. Kasaya 9.500 ₺ girer.
 
-- **KURUYEMİŞÇİ ABDULLAH** (calm, kind): Burdur'un ezmesi Konya'da da sevilir. Dokuz bin beş yüz lira.
-- **ELİF** (distracted, polite): Teşekkürler. Bugün kafam başka yerde ama hesabım burada.
+- **KURUYEMİŞÇİ ABDULLAH** (tasting, satisfied): Burdur'un ezmesi Konya'da da sevilir. Cevizi bol, şekeri kararında. Hepsini alıyorum.
+- **ELİF** (businesslike): Kırk kutu, toplam dokuz bin beş yüz lira.
+- **KURUYEMİŞÇİ ABDULLAH** (kind, noticing): Dokuz bin beş yüz lira, buyurun kızım. Yüzün düşük, hayırdır?
+- **ELİF** (forced smile): Bugün kafam başka yerde ama hesabım burada. Teşekkürler.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, KURUYEMİŞÇİ · 09:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 29.850 ₺ → 39.350 ₺ (+9.500 ₺) · satış +9.500 ₺
 
 ```
@@ -7574,11 +8086,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NUT SHOP OWNER [calm, kind]: "Burdur'un ezmesi Konya'da da sevilir. Dokuz bin beş yüz lira."
-ELIF [distracted, polite]: "Teşekkürler. Bugün kafam başka yerde ama hesabım burada."
+NUT SHOP OWNER [tasting, satisfied]: "Burdur'un ezmesi Konya'da da sevilir. Cevizi bol, şekeri kararında. Hepsini alıyorum."
+ELIF [businesslike]: "Kırk kutu, toplam dokuz bin beş yüz lira."
+NUT SHOP OWNER [kind, noticing]: "Dokuz bin beş yüz lira, buyurun kızım. Yüzün düşük, hayırdır?"
+ELIF [forced smile]: "Bugün kafam başka yerde ama hesabım burada. Teşekkürler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 NUT SHOP OWNER: real native Turkish male voice, calm, kind, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -7592,7 +8107,7 @@ LIGHTING:
 Morning, around 09:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan drives with one hand and gestures excitedly with the other. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:20 to 09:40, after the previous shot where: Kaan drives with one hand and gestures excitedly with the other. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7619,7 +8134,7 @@ CHARACTER ACTION:
 The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NUT SHOP OWNER [calm, kind]: "Burdur'un ezmesi Konya'da da sevilir. Dokuz bin beş yüz lira."
+NUT SHOP OWNER [tasting, satisfied]: "Burdur'un ezmesi Konya'da da sevilir. Cevizi bol, şekeri kararında. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 NUT SHOP OWNER: real native Turkish male voice, calm, kind, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -7638,8 +8153,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Mevlana Müzesi'nin avlusunda yeşil kubbeye bakarlar. Bilgi: bu kubbeye Kubbe-i Hadra, yani Yeşil Kubbe denir.
 
-- **ELİF** (quiet, respectful): Bu kubbenin adı Kubbe-i Hadra. Yeşil Kubbe demek.
-- **KAAN** (softly): Burada acele etmek bile ayıp gibi.
+- **ELİF** (quiet, informative): Bu kubbenin adı Kubbe-i Hadra. Yeşil Kubbe demek. Yüzyıllardır buraya insanlar sükûnet için geliyor.
+- **KAAN** (whispering): Burada acele etmek bile ayıp gibi. Sesim kendiliğinden kısıldı.
+- **ELİF** (thoughtful): Belki bize de biraz sükûnet lazım. Bu sabun işinde.
+- **KAAN** (softly, smiling): Sakin olacağım. Söz. Ama önce etli ekmek.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): MEVLANA MÜZESİ · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -7657,11 +8176,14 @@ CAMERA MOVEMENT:
 slow dolly-in from the fountain toward the green dome. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stand by the marble fountain in the quiet courtyard, both looking up at the turquoise-green tiled dome; Elif lowers her voice, Kaan nods quietly. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stand by the marble fountain in the quiet courtyard, both looking up at the turquoise-green tiled dome; Elif lowers her voice, Kaan nods quietly. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet, respectful]: "Bu kubbenin adı Kubbe-i Hadra. Yeşil Kubbe demek."
-KAAN [softly]: "Burada acele etmek bile ayıp gibi."
+ELIF [quiet, informative]: "Bu kubbenin adı Kubbe-i Hadra. Yeşil Kubbe demek. Yüzyıllardır buraya insanlar sükûnet için geliyor."
+KAAN [whispering]: "Burada acele etmek bile ayıp gibi. Sesim kendiliğinden kısıldı."
+ELIF [thoughtful]: "Belki bize de biraz sükûnet lazım. Bu sabun işinde."
+KAAN [softly, smiling]: "Sakin olacağım. Söz. Ama önce etli ekmek."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7675,7 +8197,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the nut shop owner slices a piece of walnut paste, tastes it, nods slowly and counts 9,500 Turkish lira onto the brass scale for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7702,7 +8224,7 @@ CHARACTER ACTION:
 Kaan and Elif stand by the marble fountain in the quiet courtyard, both looking up at the turquoise-green tiled dome; Elif lowers her voice, Kaan nods quietly. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet, respectful]: "Bu kubbenin adı Kubbe-i Hadra. Yeşil Kubbe demek."
+ELIF [quiet, informative]: "Bu kubbenin adı Kubbe-i Hadra. Yeşil Kubbe demek. Yüzyıllardır buraya insanlar sükûnet için geliyor."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -7721,8 +8243,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Konya'nın upuzun etli ekmek pidesini yerler. Fırıncı ekmeği kürekle masaya uzatır. Hesap 350 ₺.
 
-- **ETLİ EKMEKÇİ BURAK** (energetic): Etli ekmek, bir metre. İkiye bölün, kavga etmeyin.
-- **KAAN** (grinning): Biz hep bölüşürüz usta. Kasa dahil.
+- **ETLİ EKMEKÇİ BURAK** (laughing, sliding the bread over): Etli ekmek, bir metre. İnce hamur, kıymalı, taş fırından. İkiye bölün, kavga etmeyin.
+- **KAAN** (warm): Biz hep bölüşürüz usta. Kasa dahil, dert dahil.
+- **ETLİ EKMEKÇİ BURAK** (approving): Öyle ortaklık uzun sürer. Hesap üç yüz elli lira, ayranlar benden.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, ETLİ EKMEK FIRINI · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 39.350 ₺ → 39.000 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
 
 ```
@@ -7742,11 +8267,13 @@ CAMERA MOVEMENT:
 static medium shot along the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The baker slides a very long thin flatbread topped with minced meat off his wooden peel onto the counter; Kaan holds one end, Elif the other, and the baker laughs. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The baker slides a very long thin flatbread topped with minced meat off his wooden peel onto the counter; Kaan holds one end, Elif the other, and the baker laughs. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FLATBREAD BAKER [energetic]: "Etli ekmek, bir metre. İkiye bölün, kavga etmeyin."
-KAAN [grinning]: "Biz hep bölüşürüz usta. Kasa dahil."
+FLATBREAD BAKER [laughing, sliding the bread over]: "Etli ekmek, bir metre. İnce hamur, kıymalı, taş fırından. İkiye bölün, kavga etmeyin."
+KAAN [warm]: "Biz hep bölüşürüz usta. Kasa dahil, dert dahil."
+FLATBREAD BAKER [approving]: "Öyle ortaklık uzun sürer. Hesap üç yüz elli lira, ayranlar benden."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 FLATBREAD BAKER: real native Turkish male voice, energetic, sounds about 32 years old, natural standard Turkish pronunciation.
@@ -7760,7 +8287,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif stand by the marble fountain in the quiet courtyard, both looking up at the turquoise-green tiled dome. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:00, after the previous shot where: Kaan and Elif stand by the marble fountain in the quiet courtyard, both looking up at the turquoise-green tiled dome. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7787,7 +8314,7 @@ CHARACTER ACTION:
 The baker slides a very long thin flatbread topped with minced meat off his wooden peel onto the counter; Kaan holds one end, Elif the other, and the baker laughs. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-FLATBREAD BAKER [energetic]: "Etli ekmek, bir metre. İkiye bölün, kavga etmeyin."
+FLATBREAD BAKER [laughing, sliding the bread over]: "Etli ekmek, bir metre. İnce hamur, kıymalı, taş fırından. İkiye bölün, kavga etmeyin."
 
 VOICE AND LIP SYNC:
 FLATBREAD BAKER: real native Turkish male voice, energetic, sounds about 32 years old, natural standard Turkish pronunciation.
@@ -7806,8 +8333,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Çay bahçesinde aracı Sedat numune defne sabunu getirir. Elif sabunu ikiye keser: içi yeşildir, kokusu temizdir. Numune hakikidir.
 
-- **ARACI SEDAT** (fast, friendly): Hakiki Hatay defnesi. Depoda yüzlerce koli var.
-- **ELİF** (surprised, cautious): İçi yeşil. Kokusu temiz. Bu hakiki.
+- **ARACI SEDAT** (smooth, confident): Hakiki Hatay defnesi. Kesin, koklayın. Depoda yüzlerce koli var, piyasanın yarı fiyatına.
+- **ELİF** (surprised, cutting the soap): İçi yeşil. Kokusu temiz. Bu hakiki.
+- **ARACI SEDAT** (smiling): Size yalan söyleyecek değilim. Akşam kaparoyu verirseniz mal sizin.
+- **ELİF** (guarded): Akşama kadar düşüneceğiz. İkimiz birlikte.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, ÇAY BAHÇESİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -7826,11 +8357,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the halved soap in Elif's hands. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Sedat sets a brown bar of soap on the table; Elif cuts it in half with a small knife, sniffs the green inside and shows it to Kaan, who grins at her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Sedat sets a brown bar of soap on the table; Elif cuts it in half with a small knife, sniffs the green inside and shows it to Kaan, who grins at her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [fast, friendly]: "Hakiki Hatay defnesi. Depoda yüzlerce koli var."
-ELIF [surprised, cautious]: "İçi yeşil. Kokusu temiz. Bu hakiki."
+MIDDLEMAN [smooth, confident]: "Hakiki Hatay defnesi. Kesin, koklayın. Depoda yüzlerce koli var, piyasanın yarı fiyatına."
+ELIF [surprised, cutting the soap]: "İçi yeşil. Kokusu temiz. Bu hakiki."
+MIDDLEMAN [smiling]: "Size yalan söyleyecek değilim. Akşam kaparoyu verirseniz mal sizin."
+ELIF [guarded]: "Akşama kadar düşüneceğiz. İkimiz birlikte."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -7844,7 +8378,7 @@ LIGHTING:
 Afternoon, around 15:00. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The baker slides a very long thin flatbread topped with minced meat off his wooden peel onto the counter. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:00, after the previous shot where: the baker slides a very long thin flatbread topped with minced meat off his wooden peel onto the counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7871,7 +8405,7 @@ CHARACTER ACTION:
 Sedat sets a brown bar of soap on the table; Elif cuts it in half with a small knife, sniffs the green inside and shows it to Kaan, who grins at her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [fast, friendly]: "Hakiki Hatay defnesi. Depoda yüzlerce koli var."
+MIDDLEMAN [smooth, confident]: "Hakiki Hatay defnesi. Kesin, koklayın. Depoda yüzlerce koli var, piyasanın yarı fiyatına."
 
 VOICE AND LIP SYNC:
 MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -7890,8 +8424,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Sille'deki atölyeden el yapımı Sille seramik kupa alırlar. Kaan kupaları gazeteye sararken Gönül Hanım'a parayı uzatır. Kasadan 5.000 ₺ çıkar.
 
-- **SİLLELİ SERAMİKÇİ GÖNÜL** (warm): Sille kupası, hepsi tornada elde yapıldı. Beş bin lira.
-- **KAAN** (remembering, smiling): Bu sefer çini gibi taşıyacağım. Söz.
+- **SİLLELİ SERAMİKÇİ GÖNÜL** (proud): Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Beş bin lira.
+- **KAAN** (careful, wrapping cups): Beş bin lira, buyurun. Bu sefer çini gibi taşıyacağım, söz.
+- **SİLLELİ SERAMİKÇİ GÖNÜL** (motherly): Gazeteye iki kat sar. Yolun uzun, toprak hassastır.
+- **KAAN** (determined): İki kat. Hatay'a kadar tek çizik olmayacak.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SİLLE, SERAMİK ATÖLYESİ · 16:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 39.000 ₺ → 34.000 ₺ (−5.000 ₺) · alış (mal) −5.000 ₺
 
 ```
@@ -7910,11 +8448,14 @@ CAMERA MOVEMENT:
 static medium shot beside the potter's wheel. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 5,000 Turkish lira to her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 5,000 Turkish lira to her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CERAMICIST [warm]: "Sille kupası, hepsi tornada elde yapıldı. Beş bin lira."
-KAAN [remembering, smiling]: "Bu sefer çini gibi taşıyacağım. Söz."
+CERAMICIST [proud]: "Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Beş bin lira."
+KAAN [careful, wrapping cups]: "Beş bin lira, buyurun. Bu sefer çini gibi taşıyacağım, söz."
+CERAMICIST [motherly]: "Gazeteye iki kat sar. Yolun uzun, toprak hassastır."
+KAAN [determined]: "İki kat. Hatay'a kadar tek çizik olmayacak."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 CERAMICIST: real native Turkish female voice, warm, sounds about 44 years old, natural standard Turkish pronunciation.
@@ -7928,7 +8469,7 @@ LIGHTING:
 Interior during the day, around 16:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Sedat sets a brown bar of soap on the table. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:00 to 16:40, after the previous shot where: Sedat sets a brown bar of soap on the table. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -7955,7 +8496,7 @@ CHARACTER ACTION:
 The ceramicist hands Kaan a glazed hand-thrown mug; he wraps it in newspaper, sets it in a box with others and hands 5,000 Turkish lira to her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CERAMICIST [warm]: "Sille kupası, hepsi tornada elde yapıldı. Beş bin lira."
+CERAMICIST [proud]: "Sille kupası, hepsi tornada elde yapıldı. Sırrı Sille toprağında. Beş bin lira."
 
 VOICE AND LIP SYNC:
 CERAMICIST: real native Turkish female voice, warm, sounds about 44 years old, natural standard Turkish pronunciation.
@@ -7974,8 +8515,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Otel otoparkında ikisi de başını sallar, söz yerine gelir. Elif kaparoyu Sedat'ın eline sayar: 15.000 ₺. Sedat makbuz yazar.
 
-- **ARACI SEDAT** (smooth): Kaparo on beş bin lira. Mal Hatay'da, kalanı teslimde.
-- **ELİF** (careful): İkimiz de onaylıyoruz. Makbuz lütfen.
+- **ARACI SEDAT** (businesslike): Kaparo on beş bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz.
+- **ELİF** (careful, counting): İkimiz de onaylıyoruz. On beş bin lira, sayın. Makbuz lütfen.
+- **ARACI SEDAT** (quick, smiling): Makbuz burada, imzalı. Hatay'da görüşürüz, hayırlı olsun.
+- **ELİF** (folding it into her notebook): Makbuzu ben saklıyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KONYA, OTEL OTOPARKI · 19:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 34.000 ₺ → 19.000 ₺ (−15.000 ₺) · kaparo −15.000 ₺
 
 ```
@@ -7995,11 +8540,14 @@ CAMERA MOVEMENT:
 static medium shot beside the pickup's tailgate. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif exchange a look and both nod; Elif counts 15,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif exchange a look and both nod; Elif counts 15,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [smooth]: "Kaparo on beş bin lira. Mal Hatay'da, kalanı teslimde."
-ELIF [careful]: "İkimiz de onaylıyoruz. Makbuz lütfen."
+MIDDLEMAN [businesslike]: "Kaparo on beş bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz."
+ELIF [careful, counting]: "İkimiz de onaylıyoruz. On beş bin lira, sayın. Makbuz lütfen."
+MIDDLEMAN [quick, smiling]: "Makbuz burada, imzalı. Hatay'da görüşürüz, hayırlı olsun."
+ELIF [folding it into her notebook]: "Makbuzu ben saklıyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -8013,7 +8561,7 @@ LIGHTING:
 Early evening, around 19:40. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The ceramicist hands Kaan a glazed hand-thrown mug. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: the ceramicist hands Kaan a glazed hand-thrown mug. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8040,7 +8588,7 @@ CHARACTER ACTION:
 Kaan and Elif exchange a look and both nod; Elif counts 15,000 Turkish lira in banknotes into Sedat's open hand while he scribbles a receipt on a small pad. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [smooth]: "Kaparo on beş bin lira. Mal Hatay'da, kalanı teslimde."
+MIDDLEMAN [businesslike]: "Kaparo on beş bin lira. Mal Hatay'da, depoda. Kalanı teslimde ödersiniz."
 
 VOICE AND LIP SYNC:
 MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
@@ -8060,6 +8608,10 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 Gece kamyonetin içinde Elif makbuzu, Uşak pazarında Tuncay'ın tezgâhından aldığı kartvizitin yanına koyar. İmzalar birbirine çok benzemektedir. Kaan uyumaktadır.
 
 - **ELİF** (whispering, alarmed): Bu imza... Tuncay'ın kartvizitindeki imzanın aynısı gibi.
+- **KAAN** (half asleep): Elif? Uyumadın mı? Yarın Hatay'a erken çıkacağız.
+- **ELİF** (quiet, hiding her worry): Uyu sen. Ben biraz daha bakacağım.
+- **KAAN** (sleepy): Çok bakma. Numune hakikiydi, gördün... İyi geceler.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -8077,13 +8629,18 @@ CAMERA MOVEMENT:
 slow dolly-in to the receipt and the card in Elif's hands. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the dark cab Elif holds a receipt and a business card side by side under a small flashlight, looking from one signature to the other; Kaan sleeps against the window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the dark cab Elif holds a receipt and a business card side by side under a small flashlight, looking from one signature to the other; Kaan sleeps against the window. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
 ELIF [whispering, alarmed]: "Bu imza... Tuncay'ın kartvizitindeki imzanın aynısı gibi."
+KAAN [half asleep]: "Elif? Uyumadın mı? Yarın Hatay'a erken çıkacağız."
+ELIF [quiet, hiding her worry]: "Uyu sen. Ben biraz daha bakacağım."
+KAAN [sleepy]: "Çok bakma. Numune hakikiydi, gördün... İyi geceler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
+KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 SOUND DESIGN:
@@ -8093,7 +8650,7 @@ LIGHTING:
 Interior at night, around 22:30. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan and Elif exchange a look and both nod. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:40 to 22:30); the previous shot was: Kaan and Elif exchange a look and both nod. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8206,9 +8763,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Hatay yolunda Elif makbuzla kartviziti gösterir. Kaan 'benzer imza çok' der. Elif şartını koyar: mal açılmadan para yok. Yol uzundur, 900 ₺.
 
-- **KAAN** (dismissive): Benzer imza çok Elif. Numune hakikiydi, gördün.
-- **ELİF** (firm): Tamam. Ama şartım var: mal açılmadan para yok.
+- **KAAN** (reassuring): Benzer imza çok, Elif. Numune hakikiydi, kendin kestin, gördün.
+- **ELİF** (uneasy): Gördüm. Ama bir imzayı unutamıyorum.
+- **KAAN** (pleading): Ne yapalım? Kaparoyu verdik, geri dönemeyiz.
+- **ELİF** (firm): Tamam. Ama şartım var: mal açılmadan para yok. Tek bir kuruş bile.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): HATAY · BÖLÜM 12 · 06:40
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 19.000 ₺ → 18.100 ₺ (−900 ₺) · yol (mazot) −900 ₺
 
 ```
@@ -8227,11 +8787,14 @@ CAMERA MOVEMENT:
 static shot from the back seat between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the cab at dawn Elif holds the receipt and the business card up beside Kaan's face; Kaan glances at them, shrugs and keeps his eyes on the winding road. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the cab at dawn Elif holds the receipt and the business card up beside Kaan's face; Kaan glances at them, shrugs and keeps his eyes on the winding road. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [dismissive]: "Benzer imza çok Elif. Numune hakikiydi, gördün."
-ELIF [firm]: "Tamam. Ama şartım var: mal açılmadan para yok."
+KAAN [reassuring]: "Benzer imza çok, Elif. Numune hakikiydi, kendin kestin, gördün."
+ELIF [uneasy]: "Gördüm. Ama bir imzayı unutamıyorum."
+KAAN [pleading]: "Ne yapalım? Kaparoyu verdik, geri dönemeyiz."
+ELIF [firm]: "Tamam. Ama şartım var: mal açılmadan para yok. Tek bir kuruş bile."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -8245,7 +8808,7 @@ LIGHTING:
 Dawn, around 06:40. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8272,7 +8835,7 @@ CHARACTER ACTION:
 In the cab at dawn Elif holds the receipt and the business card up beside Kaan's face; Kaan glances at them, shrugs and keeps his eyes on the winding road. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [dismissive]: "Benzer imza çok Elif. Numune hakikiydi, gördün."
+KAAN [reassuring]: "Benzer imza çok, Elif. Numune hakikiydi, kendin kestin, gördün."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -8291,8 +8854,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Antakya'da taş avlulu bir kafeye Sille seramik kupa satarlar. Rojda Hanım kupaya kahve koyup dener. Kasaya 7.000 ₺ girer.
 
-- **ANTAKYALI KAFECİ ROJDA** (lively): Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Yedi bin lira.
-- **ELİF** (smiling politely): Kahveniz kupaya yakıştı, biz değil.
+- **ANTAKYALI KAFECİ ROJDA** (delighted, sipping): Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Hepsini alıyorum.
+- **ELİF** (businesslike): Yirmi kupa, toplam yedi bin lira.
+- **ANTAKYALI KAFECİ ROJDA** (warm): Yedi bin lira, buyurun. Kahveniz de benden.
+- **ELİF** (dry, small smile): Kahveniz kupaya yakıştı, biz değil. Ama teşekkürler.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, KAFE · 10:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 18.100 ₺ → 25.100 ₺ (+7.000 ₺) · satış +7.000 ₺
 
 ```
@@ -8311,11 +8878,14 @@ CAMERA MOVEMENT:
 static medium shot at the courtyard table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAFE OWNER [lively]: "Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Yedi bin lira."
-ELIF [smiling politely]: "Kahveniz kupaya yakıştı, biz değil."
+CAFE OWNER [delighted, sipping]: "Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Hepsini alıyorum."
+ELIF [businesslike]: "Yirmi kupa, toplam yedi bin lira."
+CAFE OWNER [warm]: "Yedi bin lira, buyurun. Kahveniz de benden."
+ELIF [dry, small smile]: "Kahveniz kupaya yakıştı, biz değil. Ama teşekkürler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 CAFE OWNER: real native Turkish female voice, warm, lively, sounds about 36 years old, natural standard Turkish pronunciation.
@@ -8329,7 +8899,7 @@ LIGHTING:
 Morning, around 10:20. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: In the cab at dawn Elif holds the receipt and the business card up beside Kaan's face. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 06:40 to 10:20, after the previous shot where: In the cab at dawn Elif holds the receipt and the business card up beside Kaan's face. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8356,7 +8926,7 @@ CHARACTER ACTION:
 The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAFE OWNER [lively]: "Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Yedi bin lira."
+CAFE OWNER [delighted, sipping]: "Konya'nın kupası, Antakya'nın kahvesi. Çok yakıştı. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 CAFE OWNER: real native Turkish female voice, warm, lively, sounds about 36 years old, natural standard Turkish pronunciation.
@@ -8375,8 +8945,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Hatay Arkeoloji Müzesi'nde mozaiklerin üstündeki cam yolda yürürler. Bilgi: müze, dünyanın en zengin Roma dönemi mozaik koleksiyonlarından birine sahiptir.
 
-- **ELİF** (awed, quiet): Dünyanın en zengin mozaik koleksiyonlarından biri burada.
-- **KAAN** (thoughtful): Binlerce küçük taş, tek bir yüz. Sabır işi.
+- **ELİF** (quiet, informative): Dünyanın en zengin mozaik koleksiyonlarından biri burada. Her biri binlerce küçük taştan.
+- **KAAN** (awed): Binlerce küçük taş, tek bir yüz. Bir taş eksik olsa yüz bozulur.
+- **ELİF** (meaningful): Bir taş eksik olsa... Bunu unutma, Kaan.
+- **KAAN** (serious): Unutmam. Akşam depoda her koliye tek tek bakarız.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): HATAY ARKEOLOJİ MÜZESİ · 11:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -8394,11 +8968,14 @@ CAMERA MOVEMENT:
 slow tracking shot along the glass walkway. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk slowly along a glass walkway above a huge colorful Roman floor mosaic; Kaan crouches to look down at a mosaic face, Elif stands beside him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk slowly along a glass walkway above a huge colorful Roman floor mosaic; Kaan crouches to look down at a mosaic face, Elif stands beside him. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [awed, quiet]: "Dünyanın en zengin mozaik koleksiyonlarından biri burada."
-KAAN [thoughtful]: "Binlerce küçük taş, tek bir yüz. Sabır işi."
+ELIF [quiet, informative]: "Dünyanın en zengin mozaik koleksiyonlarından biri burada. Her biri binlerce küçük taştan."
+KAAN [awed]: "Binlerce küçük taş, tek bir yüz. Bir taş eksik olsa yüz bozulur."
+ELIF [meaningful]: "Bir taş eksik olsa... Bunu unutma, Kaan."
+KAAN [serious]: "Unutmam. Akşam depoda her koliye tek tek bakarız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -8412,7 +8989,7 @@ LIGHTING:
 Interior during the day, around 11:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 10:20 to 11:40, after the previous shot where: the cafe owner pours coffee into a glazed Sille mug, holds it in both hands, smiles and counts 7,000 Turkish lira onto the table for Elif under the fig tree. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8439,7 +9016,7 @@ CHARACTER ACTION:
 Kaan and Elif walk slowly along a glass walkway above a huge colorful Roman floor mosaic; Kaan crouches to look down at a mosaic face, Elif stands beside him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [awed, quiet]: "Dünyanın en zengin mozaik koleksiyonlarından biri burada."
+ELIF [quiet, informative]: "Dünyanın en zengin mozaik koleksiyonlarından biri burada. Her biri binlerce küçük taştan."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -8458,8 +9035,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Antakya'nın tepsi kebabını yerler. Yakup Usta bakır tepsiyi masaya koyar. Hesap 450 ₺.
 
-- **TEPSİ KEBAPÇISI YAKUP** (generous): Tepsi kebabı, taş fırından. Hatay sofrası cömerttir.
-- **KAAN** (excited): Bu akşamdan sonra biz de cömert olacağız.
+- **TEPSİ KEBAPÇISI YAKUP** (proud): Tepsi kebabı, taş fırından. Hatay sofrası cömerttir, doymadan kalkılmaz.
+- **KAAN** (excited): Bu akşamdan sonra biz de cömert olacağız usta. Büyük iş bağladık!
+- **TEPSİ KEBAPÇISI YAKUP** (cautious, kind): Hayırlısı olsun. Hesap dört yüz elli lira. Büyük işe dikkat, evlat.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, TEPSİ KEBAPÇISI · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 25.100 ₺ → 24.650 ₺ (−450 ₺) · masraf (öğle yemeği) −450 ₺
 
 ```
@@ -8479,11 +9059,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook sets a round copper tray of flat minced-meat kebab with roasted tomatoes between them; Kaan cuts a wedge with a spoon edge, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook sets a round copper tray of flat minced-meat kebab with roasted tomatoes between them; Kaan cuts a wedge with a spoon edge, Elif pays. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KEBAB COOK [generous]: "Tepsi kebabı, taş fırından. Hatay sofrası cömerttir."
-KAAN [excited]: "Bu akşamdan sonra biz de cömert olacağız."
+KEBAB COOK [proud]: "Tepsi kebabı, taş fırından. Hatay sofrası cömerttir, doymadan kalkılmaz."
+KAAN [excited]: "Bu akşamdan sonra biz de cömert olacağız usta. Büyük iş bağladık!"
+KEBAB COOK [cautious, kind]: "Hayırlısı olsun. Hesap dört yüz elli lira. Büyük işe dikkat, evlat."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KEBAB COOK: real native Turkish male voice, generous, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -8497,7 +9079,7 @@ LIGHTING:
 Interior during the day, around 13:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk slowly along a glass walkway above a huge colorful Roman floor mosaic. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:40 to 13:10, after the previous shot where: Kaan and Elif walk slowly along a glass walkway above a huge colorful Roman floor mosaic. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8524,7 +9106,7 @@ CHARACTER ACTION:
 The cook sets a round copper tray of flat minced-meat kebab with roasted tomatoes between them; Kaan cuts a wedge with a spoon edge, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KEBAB COOK [generous]: "Tepsi kebabı, taş fırından. Hatay sofrası cömerttir."
+KEBAB COOK [proud]: "Tepsi kebabı, taş fırından. Hatay sofrası cömerttir, doymadan kalkılmaz."
 
 VOICE AND LIP SYNC:
 KEBAB COOK: real native Turkish male voice, generous, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -8543,8 +9125,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Eski bir sabun atölyesinde Halil Dede hakiki defne sabununun nasıl anlaşıldığını anlatır. Kaan saatine bakıp acele eder, sözü yarıda keser.
 
-- **SABUN USTASI HALİL DEDE** (slow, gentle): Hakiki defne en az bir yıl kurur. İçine bakmadan...
-- **KAAN** (rushed): Sağ olun dede, depo kapanıyor! Koşmamız lazım.
+- **SABUN USTASI HALİL DEDE** (wise, unhurried): Hakiki defne en az bir yıl kurur. Dışı sararır, içi yeşil kalır. İçine bakmadan...
+- **KAAN** (impatient, checking his watch): Sağ olun dede, depo kapanıyor! Koşmamız lazım.
+- **SABUN USTASI HALİL DEDE** (calling after him): Dur evlat! Alttakine bak, alttakine!
+- **KAAN** (already leaving): Bakarız dede, bakarız!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, SABUN ATÖLYESİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -8562,11 +9148,14 @@ CAMERA MOVEMENT:
 static medium shot from inside the workshop toward the door. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old soap master slowly lifts a green-brown bar from a drying tower and begins to cut it; Kaan checks his phone clock, thanks him quickly and backs toward the door. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old soap master slowly lifts a green-brown bar from a drying tower and begins to cut it; Kaan checks his phone clock, thanks him quickly and backs toward the door. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-SOAP MASTER [slow, gentle]: "Hakiki defne en az bir yıl kurur. İçine bakmadan..."
-KAAN [rushed]: "Sağ olun dede, depo kapanıyor! Koşmamız lazım."
+SOAP MASTER [wise, unhurried]: "Hakiki defne en az bir yıl kurur. Dışı sararır, içi yeşil kalır. İçine bakmadan..."
+KAAN [impatient, checking his watch]: "Sağ olun dede, depo kapanıyor! Koşmamız lazım."
+SOAP MASTER [calling after him]: "Dur evlat! Alttakine bak, alttakine!"
+KAAN [already leaving]: "Bakarız dede, bakarız!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 SOAP MASTER: real native Turkish male voice, slow, gentle, sounds about 82 years old, natural standard Turkish pronunciation.
@@ -8580,7 +9169,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook sets a round copper tray of flat minced-meat kebab with roasted tomatoes between them. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:00, after the previous shot where: the cook sets a round copper tray of flat minced-meat kebab with roasted tomatoes between them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8607,7 +9196,7 @@ CHARACTER ACTION:
 The old soap master slowly lifts a green-brown bar from a drying tower and begins to cut it; Kaan checks his phone clock, thanks him quickly and backs toward the door. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-SOAP MASTER [slow, gentle]: "Hakiki defne en az bir yıl kurur. İçine bakmadan..."
+SOAP MASTER [wise, unhurried]: "Hakiki defne en az bir yıl kurur. Dışı sararır, içi yeşil kalır. İçine bakmadan..."
 
 VOICE AND LIP SYNC:
 SOAP MASTER: real native Turkish male voice, slow, gentle, sounds about 82 years old, natural standard Turkish pronunciation.
@@ -8626,8 +9215,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Sedat'ın deposunda defne sabunu kolilerinin üsttekilerini açarlar, hepsi hakiki görünür. Sedat depoyu kapatmak için acele ettirir. Elif alttakilere bakmak isterken Kaan onay verir, kalan parayı sayarlar: 22.000 ₺.
 
-- **ARACI SEDAT** (pushy, smiling): Kalan yirmi iki bin lira. Acele edin, depo kapanıyor.
-- **KAAN** (impatient): Üsttekiler hakiki Elif. Hadi, say.
+- **ELİF** (insistent): Alttaki kolileri de açalım, Kaan. Bir tanesine bakmak istiyorum.
+- **KAAN** (impatient, waving her on): Üsttekiler hakiki, Elif. Sedat acele ediyor, depo kapanıyor. Hadi, say.
+- **ELİF** (reluctant, counting): Peki. Kalan yirmi iki bin lira... Ama içime hiç sinmedi.
+- **KAAN** (confident, smiling): Sinecek. Yarın bu saatte gülüyor olacağız.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA DIŞI, DEPO · 16:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 24.650 ₺ → 2.650 ₺ (−22.000 ₺) · alış (mal) −22.000 ₺
 
 ```
@@ -8647,14 +9240,17 @@ CAMERA MOVEMENT:
 static medium wide shot from the warehouse door. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 22,000 Turkish lira into Sedat's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 22,000 Turkish lira into Sedat's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [pushy, smiling]: "Kalan yirmi iki bin lira. Acele edin, depo kapanıyor."
-KAAN [impatient]: "Üsttekiler hakiki Elif. Hadi, say."
+ELIF [insistent]: "Alttaki kolileri de açalım, Kaan. Bir tanesine bakmak istiyorum."
+KAAN [impatient, waving her on]: "Üsttekiler hakiki, Elif. Sedat acele ediyor, depo kapanıyor. Hadi, say."
+ELIF [reluctant, counting]: "Peki. Kalan yirmi iki bin lira... Ama içime hiç sinmedi."
+KAAN [confident, smiling]: "Sinecek. Yarın bu saatte gülüyor olacağız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
-MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
+ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
@@ -8665,7 +9261,7 @@ LIGHTING:
 Interior during the day, around 16:50. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The old soap master slowly lifts a green-brown bar from a drying tower and begins to cut it. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:00 to 16:50, after the previous shot where: the old soap master slowly lifts a green-brown bar from a drying tower and begins to cut it. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8692,10 +9288,10 @@ CHARACTER ACTION:
 Elif opens a top box of green-brown soap bars and glances at the lower stacks; Sedat taps his watch, Kaan nods hard, and Elif counts 22,000 Turkish lira into Sedat's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MIDDLEMAN [pushy, smiling]: "Kalan yirmi iki bin lira. Acele edin, depo kapanıyor."
+ELIF [insistent]: "Alttaki kolileri de açalım, Kaan. Bir tanesine bakmak istiyorum."
 
 VOICE AND LIP SYNC:
-MIDDLEMAN: real native Turkish male voice, fast, overly friendly Istanbul Turkish, sounds about 40 years old, natural standard Turkish pronunciation.
+ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 LIGHTING:
@@ -8711,8 +9307,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyon avlusunda defne sabunu kolilerini kamyonete yüklerler. Kaan kârı hesaplar. Elif kasada sadece 2.650 ₺ kaldığını söyler.
 
-- **KAAN** (excited): Bunlar satılınca kasa ikiye katlanır!
-- **ELİF** (quiet, uneasy): Kasada iki bin altı yüz elli lira kaldı Kaan. Her şeyimiz bu kolilerde.
+- **KAAN** (excited, stacking boxes): Bunlar satılınca kasa ikiye katlanır! Adana'da Zehra Abla hepsini alacak!
+- **ELİF** (quiet, worried): Kasada iki bin altı yüz elli lira kaldı, Kaan. Her şeyimiz bu kolilerde.
+- **KAAN** (hopeful): Biliyorum. Ama bu sefer kazanacağız, hissediyorum.
+- **ELİF** (soft, tired): Hislerle değil, kasayla yaşıyoruz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANTAKYA, PANSİYON · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -8730,11 +9330,14 @@ CAMERA MOVEMENT:
 slow pan across the stacked boxes to Elif. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan stacks the last box onto the overloaded pickup and pats it proudly; Elif sits on the tailgate with her small brown notebook open, staring at the boxes instead of at him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan stacks the last box onto the overloaded pickup and pats it proudly; Elif sits on the tailgate with her small brown notebook open, staring at the boxes instead of at him. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited]: "Bunlar satılınca kasa ikiye katlanır!"
-ELIF [quiet, uneasy]: "Kasada iki bin altı yüz elli lira kaldı Kaan. Her şeyimiz bu kolilerde."
+KAAN [excited, stacking boxes]: "Bunlar satılınca kasa ikiye katlanır! Adana'da Zehra Abla hepsini alacak!"
+ELIF [quiet, worried]: "Kasada iki bin altı yüz elli lira kaldı, Kaan. Her şeyimiz bu kolilerde."
+KAAN [hopeful]: "Biliyorum. Ama bu sefer kazanacağız, hissediyorum."
+ELIF [soft, tired]: "Hislerle değil, kasayla yaşıyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -8748,7 +9351,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif opens a top box of green-brown soap bars and glances at the lower stacks. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:50 to 19:30, after the previous shot where: Elif opens a top box of green-brown soap bars and glances at the lower stacks. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8775,7 +9378,7 @@ CHARACTER ACTION:
 Kaan stacks the last box onto the overloaded pickup and pats it proudly; Elif sits on the tailgate with her small brown notebook open, staring at the boxes instead of at him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [excited]: "Bunlar satılınca kasa ikiye katlanır!"
+KAAN [excited, stacking boxes]: "Bunlar satılınca kasa ikiye katlanır! Adana'da Zehra Abla hepsini alacak!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -8794,8 +9397,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Elif uyuyamaz, alt sıradaki bir koliden sabun alıp ikiye keser: içi bembeyazdır, odaya ağır bir parfüm kokusu yayılır.
 
-- **ELİF** (barely a whisper): Kaan. Uyan. İçi yeşil değil.
-- **KAAN** (waking, afraid): Ne demek yeşil değil?
+- **ELİF** (trembling whisper): Kaan. Uyan. İçi yeşil değil. Bembeyaz.
+- **KAAN** (waking, panicking): Ne demek yeşil değil? Belki o koli bozuktur... Başka birini kes!
+- **ELİF** (broken, voice cracking): Üç tane kestim. Hepsi aynı. Bu koku parfüm, defne değil.
+- **KAAN** (devastated): Hayır... hayır, hayır. Her şeyimizi verdik.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -8813,11 +9419,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the white inside of the cut soap. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-At the desk under a lamp Elif cuts a soap bar in half; the inside is bright white, she lifts it to her nose and recoils, then turns toward Kaan sitting up in bed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+At the desk under a lamp Elif cuts a soap bar in half; the inside is bright white, she lifts it to her nose and recoils, then turns toward Kaan sitting up in bed. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [barely a whisper]: "Kaan. Uyan. İçi yeşil değil."
-KAAN [waking, afraid]: "Ne demek yeşil değil?"
+ELIF [trembling whisper]: "Kaan. Uyan. İçi yeşil değil. Bembeyaz."
+KAAN [waking, panicking]: "Ne demek yeşil değil? Belki o koli bozuktur... Başka birini kes!"
+ELIF [broken, voice cracking]: "Üç tane kestim. Hepsi aynı. Bu koku parfüm, defne değil."
+KAAN [devastated]: "Hayır... hayır, hayır. Her şeyimizi verdik."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -8831,7 +9440,7 @@ LIGHTING:
 Interior at night, around 22:40. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan stacks the last box onto the overloaded pickup and pats it proudly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:30 to 22:40); the previous shot was: Kaan stacks the last box onto the overloaded pickup and pats it proudly. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -8858,7 +9467,7 @@ CHARACTER ACTION:
 At the desk under a lamp Elif cuts a soap bar in half; the inside is bright white, she lifts it to her nose and recoils, then turns toward Kaan sitting up in bed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [barely a whisper]: "Kaan. Uyan. İçi yeşil değil."
+ELIF [trembling whisper]: "Kaan. Uyan. İçi yeşil değil. Bembeyaz."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -8944,9 +9553,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Şafakta bir benzinlikte bütün kolileri açarlar: üst sıra dışında hepsi sahtedir. Kaan Sedat'ı arar, numara kullanılmıyor. Elif sessizce yakıt parasını öder: 300 ₺.
 
-- **KAAN** (hollow): Kapalı. Numara... kullanılmıyor.
-- **ELİF** (flat, exhausted): Hepsine baktım. Sadece en üst sıra hakiki.
+- **KAAN** (numb, phone at his ear): Kapalı. Numara... kullanılmıyor. Sedat diye biri hiç yokmuş gibi.
+- **ELİF** (hollow, exhausted): Hepsine baktım. Sadece en üst sıra hakiki. Altındaki her şey sahte.
+- **KAAN** (barely audible): Elif, ben ne yaptım?
+- **ELİF** (quiet, holding herself together): Bin. Adana'ya gidiyoruz. Zehra Abla'ya gösterelim.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA · BÖLÜM 13 · 05:50
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 2.650 ₺ → 2.350 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
@@ -8965,11 +9577,14 @@ CAMERA MOVEMENT:
 slow dolly-in from a wide shot of the gas station to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Opened boxes lie all over the pickup bed; Kaan stands among them holding his phone to his ear, then slowly lowers it, while Elif sits on the curb holding a white soap bar in her lap. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Opened boxes lie all over the pickup bed; Kaan stands among them holding his phone to his ear, then slowly lowers it, while Elif sits on the curb holding a white soap bar in her lap. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [hollow]: "Kapalı. Numara... kullanılmıyor."
-ELIF [flat, exhausted]: "Hepsine baktım. Sadece en üst sıra hakiki."
+KAAN [numb, phone at his ear]: "Kapalı. Numara... kullanılmıyor. Sedat diye biri hiç yokmuş gibi."
+ELIF [hollow, exhausted]: "Hepsine baktım. Sadece en üst sıra hakiki. Altındaki her şey sahte."
+KAAN [barely audible]: "Elif, ben ne yaptım?"
+ELIF [quiet, holding herself together]: "Bin. Adana'ya gidiyoruz. Zehra Abla'ya gösterelim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -8983,7 +9598,7 @@ LIGHTING:
 Dawn, around 05:50. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Overcast sky, soft diffused light, no hard shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9010,7 +9625,7 @@ CHARACTER ACTION:
 Opened boxes lie all over the pickup bed; Kaan stands among them holding his phone to his ear, then slowly lowers it, while Elif sits on the curb holding a white soap bar in her lap. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [hollow]: "Kapalı. Numara... kullanılmıyor."
+KAAN [numb, phone at his ear]: "Kapalı. Numara... kullanılmıyor. Sedat diye biri hiç yokmuş gibi."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9029,8 +9644,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Adana'da alıcıları Zehra Abla'nın deposuna gelirler. Zehra Abla sabunu keser, koklar, başını sallar: bu defne değildir.
 
-- **ZEHRA ABLA** (blunt, sorry): Bu defne değil kızım. Parfüm, boya, ucuz yağ.
-- **ELİF** (cracking voice): Biliyorum. Yine de bir umut getirdik.
+- **ZEHRA ABLA** (blunt, sniffing the soap): Bu defne değil kızım. Parfüm, boya, ucuz yağ. Kim sattı size bunu?
+- **ELİF** (holding back tears): Biliyorum abla. Yine de bir umut getirdik.
+- **ZEHRA ABLA** (softening, motherly): Umut iyi, ama sabun bu değil. Gel otur, bir çay iç.
+- **ELİF** (looking around, worried): Teşekkürler. Kaan nerede? Az önce buradaydı.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, ZEHRA ABLA'NIN DEPOSU · 09:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -9049,11 +9668,14 @@ CAMERA MOVEMENT:
 static medium shot across the steel table. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Zehra Abla puts on her reading glasses, cuts a soap bar on the steel table, smells it and sets the white halves down gently; Elif stares at the table, Kaan looks away. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Zehra Abla puts on her reading glasses, cuts a soap bar on the steel table, smells it and sets the white halves down gently; Elif stares at the table, Kaan looks away. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA [blunt, sorry]: "Bu defne değil kızım. Parfüm, boya, ucuz yağ."
-ELIF [cracking voice]: "Biliyorum. Yine de bir umut getirdik."
+ZEHRA ABLA [blunt, sniffing the soap]: "Bu defne değil kızım. Parfüm, boya, ucuz yağ. Kim sattı size bunu?"
+ELIF [holding back tears]: "Biliyorum abla. Yine de bir umut getirdik."
+ZEHRA ABLA [softening, motherly]: "Umut iyi, ama sabun bu değil. Gel otur, bir çay iç."
+ELIF [looking around, worried]: "Teşekkürler. Kaan nerede? Az önce buradaydı."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly.
@@ -9067,7 +9689,7 @@ LIGHTING:
 Interior during the day, around 09:20. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Opened boxes lie all over the pickup bed. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 05:50 to 09:20, after the previous shot where: Opened boxes lie all over the pickup bed. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9094,7 +9716,7 @@ CHARACTER ACTION:
 Zehra Abla puts on her reading glasses, cuts a soap bar on the steel table, smells it and sets the white halves down gently; Elif stares at the table, Kaan looks away. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA [blunt, sorry]: "Bu defne değil kızım. Parfüm, boya, ucuz yağ."
+ZEHRA ABLA [blunt, sniffing the soap]: "Bu defne değil kızım. Parfüm, boya, ucuz yağ. Kim sattı size bunu?"
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly.
@@ -9113,8 +9735,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kaan Taşköprü'nün ortasında korkuluğa yaslanıp yere çöker. Elif onu bulur. Bilgi: Taşköprü yaklaşık 1900 yıllık bir Roma köprüsüdür ve hâlâ kullanılır.
 
-- **ELİF** (soft, fighting tears): Bu köprü bin dokuz yüz yıldır ayakta. Bir sabunla mı yıkılacağız?
-- **KAAN** (broken): Ben yıktım Elif. Acele eden bendim.
+- **ELİF** (gentle, sitting beside him): Bu köprü bin dokuz yüz yıldır ayakta, Kaan. Bir sabunla mı yıkılacağız?
+- **KAAN** (crying, head in his hands): Ben yıktım, Elif. Acele eden bendim. Sen alttakine bakmak istedin, ben izin vermedim.
+- **ELİF** (firm, offering her hand): Ben de imzayı görüp sustum. Kalk. Köprü gibi, ikimiz birden.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): TAŞKÖPRÜ · 11:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -9132,11 +9757,13 @@ CAMERA MOVEMENT:
 slow tracking shot along the bridge toward them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan sits on the stone deck of the old bridge with his back against the parapet and his head in his hands; Elif walks up slowly and sits down beside him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan sits on the stone deck of the old bridge with his back against the parapet and his head in his hands; Elif walks up slowly and sits down beside him. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [soft, fighting tears]: "Bu köprü bin dokuz yüz yıldır ayakta. Bir sabunla mı yıkılacağız?"
-KAAN [broken]: "Ben yıktım Elif. Acele eden bendim."
+ELIF [gentle, sitting beside him]: "Bu köprü bin dokuz yüz yıldır ayakta, Kaan. Bir sabunla mı yıkılacağız?"
+KAAN [crying, head in his hands]: "Ben yıktım, Elif. Acele eden bendim. Sen alttakine bakmak istedin, ben izin vermedim."
+ELIF [firm, offering her hand]: "Ben de imzayı görüp sustum. Kalk. Köprü gibi, ikimiz birden."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -9150,7 +9777,7 @@ LIGHTING:
 Morning, around 11:00. Bright clean sunlight at a low angle from camera-left. Overcast sky, soft diffused light, no hard shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: Zehra Abla puts on her reading glasses, cuts a soap bar on the steel table, smells it and sets the white halves down gently. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:20 to 11:00, after the previous shot where: Zehra Abla puts on her reading glasses, cuts a soap bar on the steel table, smells it and sets the white halves down gently. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9177,7 +9804,7 @@ CHARACTER ACTION:
 Kaan sits on the stone deck of the old bridge with his back against the parapet and his head in his hands; Elif walks up slowly and sits down beside him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [soft, fighting tears]: "Bu köprü bin dokuz yüz yıldır ayakta. Bir sabunla mı yıkılacağız?"
+ELIF [gentle, sitting beside him]: "Bu köprü bin dokuz yüz yıldır ayakta, Kaan. Bir sabunla mı yıkılacağız?"
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -9196,8 +9823,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde bir porsiyon Adana kebabı söyleyip iki çatalla paylaşırlar. Usta durumu anlar, salata ve lavaşı ikram eder. Hesap 200 ₺.
 
-- **ELİF** (quiet): Bir porsiyon, iki çatal. Kasamız bu kadar.
-- **ADANALI KEBAPÇI SÜLEYMAN** (deep, kind): Salata, lavaş bizden. Sakın itiraz etme kızım.
+- **ELİF** (flat, quiet): Bir porsiyon, iki çatal. Kasamız bu kadar.
+- **ADANALI KEBAPÇI SÜLEYMAN** (kind, firm): Salata, lavaş, ayran bizden. Sakın itiraz etme kızım, bu sofrada kimse aç kalkmaz.
+- **ELİF** (moved): Hesap iki yüz lira, değil mi? Teşekkür ederiz usta, gerçekten.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, KEBAPÇI · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 2.350 ₺ → 2.150 ₺ (−200 ₺) · masraf (öğle yemeği) −200 ₺
 
 ```
@@ -9217,11 +9847,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-A single plate of long minced-meat kebab sits between Kaan and Elif with two forks; the kebab master quietly sets down extra lavash and a bowl of sumac onions and waves away Elif's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+A single plate of long minced-meat kebab sits between Kaan and Elif with two forks; the kebab master quietly sets down extra lavash and a bowl of sumac onions and waves away Elif's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet]: "Bir porsiyon, iki çatal. Kasamız bu kadar."
-KEBAB MASTER [deep, kind]: "Salata, lavaş bizden. Sakın itiraz etme kızım."
+ELIF [flat, quiet]: "Bir porsiyon, iki çatal. Kasamız bu kadar."
+KEBAB MASTER [kind, firm]: "Salata, lavaş, ayran bizden. Sakın itiraz etme kızım, bu sofrada kimse aç kalkmaz."
+ELIF [moved]: "Hesap iki yüz lira, değil mi? Teşekkür ederiz usta, gerçekten."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -9235,7 +9867,7 @@ LIGHTING:
 Interior during the day, around 13:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan sits on the stone deck of the old bridge with his back against the parapet and his head in his hands. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:00 to 13:10, after the previous shot where: Kaan sits on the stone deck of the old bridge with his back against the parapet and his head in his hands. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9262,7 +9894,7 @@ CHARACTER ACTION:
 A single plate of long minced-meat kebab sits between Kaan and Elif with two forks; the kebab master quietly sets down extra lavash and a bowl of sumac onions and waves away Elif's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet]: "Bir porsiyon, iki çatal. Kasamız bu kadar."
+ELIF [flat, quiet]: "Bir porsiyon, iki çatal. Kasamız bu kadar."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -9281,8 +9913,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Seyhan kıyısında Kaan amcasını arar ve her şeyi anlatır. Hamdi Amca kızmaz: kasa daha sıfıra düşmemiştir.
 
-- **KAAN** (crying): Amca, batırdım. Kasayı da, güvenini de.
-- **HAMDİ AMCA (telefon)** (steady, warm): Kasa sıfıra düşmedi oğlum. Düşmeden batmış sayılmazsın.
+- **KAAN** (breaking, voice shaking): Amca, batırdım. Kasayı da, güvenini de. Kamyoneti geri getireceğim.
+- **HAMDİ AMCA (telefon)** (calm, steady): Kasa sıfıra düşmedi oğlum. Düşmeden batmış sayılmazsın.
+- **KAAN** (desperate): Ama nasıl çıkacağım bu çukurdan?
+- **HAMDİ AMCA (telefon)** (warm, fatherly): Ben otuz yıl yolda kaç kere battım. Kalk, yüzünü yıka, Elif'in yanına git.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SEYHAN KIYISI · 15:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -9300,11 +9936,14 @@ CAMERA MOVEMENT:
 slow dolly-in to Kaan's face. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan stands alone by the river holding his phone to his ear, eyes red; he wipes his face with his sleeve and nods slowly as he listens. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan stands alone by the river holding his phone to his ear, eyes red; he wipes his face with his sleeve and nods slowly as he listens. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [crying]: "Amca, batırdım. Kasayı da, güvenini de."
-HAMDİ AMCA (off-screen, from the phone speaker) [steady, warm]: "Kasa sıfıra düşmedi oğlum. Düşmeden batmış sayılmazsın."
+KAAN [breaking, voice shaking]: "Amca, batırdım. Kasayı da, güvenini de. Kamyoneti geri getireceğim."
+HAMDİ AMCA (off-screen, from the phone speaker) [calm, steady]: "Kasa sıfıra düşmedi oğlum. Düşmeden batmış sayılmazsın."
+KAAN [desperate]: "Ama nasıl çıkacağım bu çukurdan?"
+HAMDİ AMCA (off-screen, from the phone speaker) [warm, fatherly]: "Ben otuz yıl yolda kaç kere battım. Kalk, yüzünü yıka, Elif'in yanına git."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9318,7 +9957,7 @@ LIGHTING:
 Afternoon, around 15:10. Warm sunlight at a lowering angle from camera-right. Overcast sky, soft diffused light, no hard shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: A single plate of long minced-meat kebab sits between Kaan and Elif with two forks. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:10, after the previous shot where: a single plate of long minced-meat kebab sits between Kaan and Elif with two forks. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9344,7 +9983,7 @@ CHARACTER ACTION:
 Kaan stands alone by the river holding his phone to his ear, eyes red; he wipes his face with his sleeve and nods slowly as he listens. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [crying]: "Amca, batırdım. Kasayı da, güvenini de."
+KAAN [breaking, voice shaking]: "Amca, batırdım. Kasayı da, güvenini de. Kamyoneti geri getireceğim."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9363,8 +10002,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Zehra Abla'nın bulduğu oto yıkamacıya sahte defne sabunu kolilerini, defne olmadığını açıkça söyleyerek sıradan sabun diye kilo hesabı satarlar. Kasaya 3.500 ₺ girer.
 
-- **OTO YIKAMACI CEMİL** (plain): Defne olmasın, köpürsün yeter. Kilosu belli, üç bin beş yüz lira.
-- **ELİF** (honest, tired): Defne değil, baştan söyledik. Teşekkürler.
+- **OTO YIKAMACI CEMİL** (practical, friendly): Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, üç bin beş yüz lira.
+- **ELİF** (honest, tired): Defne değil, baştan söyledik. Sizi kandırmak istemeyiz.
+- **OTO YIKAMACI CEMİL** (approving): Dürüstsünüz, o yüzden aldım. Üç bin beş yüz lira, buyurun.
+- **ELİF** (quiet relief): Teşekkürler. Bu para kirli değil, en azından.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, OTO YIKAMA · 17:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 2.150 ₺ → 5.650 ₺ (+3.500 ₺) · satış +3.500 ₺
 
 ```
@@ -9383,11 +10026,14 @@ CAMERA MOVEMENT:
 static medium shot beside the pickup. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAR WASH OWNER [plain]: "Defne olmasın, köpürsün yeter. Kilosu belli, üç bin beş yüz lira."
-ELIF [honest, tired]: "Defne değil, baştan söyledik. Teşekkürler."
+CAR WASH OWNER [practical, friendly]: "Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, üç bin beş yüz lira."
+ELIF [honest, tired]: "Defne değil, baştan söyledik. Sizi kandırmak istemeyiz."
+CAR WASH OWNER [approving]: "Dürüstsünüz, o yüzden aldım. Üç bin beş yüz lira, buyurun."
+ELIF [quiet relief]: "Teşekkürler. Bu para kirli değil, en azından."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 CAR WASH OWNER: real native Turkish male voice, plain, honest, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -9401,7 +10047,7 @@ LIGHTING:
 Afternoon, around 17:10. Warm sunlight at a lowering angle from camera-right. Overcast sky, soft diffused light, no hard shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Kaan stands alone by the river holding his phone to his ear, eyes red. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:10 to 17:10, after the previous shot where: Kaan stands alone by the river holding his phone to his ear, eyes red. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9428,7 +10074,7 @@ CHARACTER ACTION:
 The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAR WASH OWNER [plain]: "Defne olmasın, köpürsün yeter. Kilosu belli, üç bin beş yüz lira."
+CAR WASH OWNER [practical, friendly]: "Defne olmasın, köpürsün yeter. Arabalar şikâyet etmez. Kilosu belli, üç bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 CAR WASH OWNER: real native Turkish male voice, plain, honest, sounds about 45 years old, natural standard Turkish pronunciation.
@@ -9447,8 +10093,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyonda Elif yatağın üstündeki paraları sayar: kasada 5.650 ₺ kalmıştır. Kaan özür diler. Elif suçu paylaşır: numuneyi o test etmiş, imzayı o görmüştür.
 
-- **KAAN** (barely audible): Hepsi benim suçum.
-- **ELİF** (tears, firm): Numuneyi ben test ettim. İmzayı ben gördüm. İkimiz batırdık Kaan.
+- **KAAN** (ashamed, not looking at her): Hepsi benim suçum. Ben acele etmeseydim...
+- **ELİF** (firm, gentle): Numuneyi ben test ettim. İmzayı ben gördüm ve sustum. İkimiz batırdık, Kaan.
+- **KAAN** (quiet): Kasa beş bin altı yüz elli lira. Baştan başlamak gibi.
+- **ELİF** (resolute, small smile): Baştan değil. Tecrübeyle başlıyoruz. O da kasaya yazılır.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADANA, UCUZ PANSİYON ODASI · 20:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -9466,11 +10116,14 @@ CAMERA MOVEMENT:
 static medium wide shot from the doorway. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [barely audible]: "Hepsi benim suçum."
-ELIF [tears, firm]: "Numuneyi ben test ettim. İmzayı ben gördüm. İkimiz batırdık Kaan."
+KAAN [ashamed, not looking at her]: "Hepsi benim suçum. Ben acele etmeseydim..."
+ELIF [firm, gentle]: "Numuneyi ben test ettim. İmzayı ben gördüm ve sustum. İkimiz batırdık, Kaan."
+KAAN [quiet]: "Kasa beş bin altı yüz elli lira. Baştan başlamak gibi."
+ELIF [resolute, small smile]: "Baştan değil. Tecrübeyle başlıyoruz. O da kasaya yazılır."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9484,7 +10137,7 @@ LIGHTING:
 Interior at night, around 20:30. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 17:10 to 20:30, after the previous shot where: the car wash owner rubs a white soap bar under the pressure hose until it foams, shrugs and counts 3,500 Turkish lira into Elif's hand beside the stacked boxes. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9511,7 +10164,7 @@ CHARACTER ACTION:
 Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest; Kaan sits on the floor against the wall opposite her. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [barely audible]: "Hepsi benim suçum."
+KAAN [ashamed, not looking at her]: "Hepsi benim suçum. Ben acele etmeseydim..."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9530,8 +10183,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Elif'in telefonuna Zehra Abla'dan sesli mesaj ve fotoğraf gelir: Sedat'ın deposunun kira sözleşmesi. Kiracı: Tuncay Ticaret.
 
-- **ZEHRA ABLA (telefon)** (low, serious): Deponun kira sözleşmesini buldum. Kiracıya bakın.
+- **ZEHRA ABLA (telefon)** (urgent, serious): Kızım, Sedat'ın deposunun kira sözleşmesini buldum. Fotoğrafını attım. Kiracıya bakın.
 - **ELİF** (stunned): Kiracı... Tuncay Ticaret.
+- **ZEHRA ABLA (telefon)** (protective): Kızım, bu iş bitmedi. Yarın erkenden konuşalım, sakin olun.
+- **ELİF** (cold, determined): Kaan. Uyan. Sedat'ın deposu Tuncay'ınmış.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -9550,11 +10206,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the glowing phone screen between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif's phone lights up on the blanket; she plays a voice message and opens a photo, zooms in with two fingers, and turns the bright screen toward Kaan, who rises to his knees. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif's phone lights up on the blanket; she plays a voice message and opens a photo, zooms in with two fingers, and turns the bright screen toward Kaan, who rises to his knees. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [low, serious]: "Deponun kira sözleşmesini buldum. Kiracıya bakın."
+ZEHRA ABLA (off-screen, from the phone speaker) [urgent, serious]: "Kızım, Sedat'ın deposunun kira sözleşmesini buldum. Fotoğrafını attım. Kiracıya bakın."
 ELIF [stunned]: "Kiracı... Tuncay Ticaret."
+ZEHRA ABLA (off-screen, from the phone speaker) [protective]: "Kızım, bu iş bitmedi. Yarın erkenden konuşalım, sakin olun."
+ELIF [cold, determined]: "Kaan. Uyan. Sedat'ın deposu Tuncay'ınmış."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -9568,7 +10227,7 @@ LIGHTING:
 Interior at night, around 22:50. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (20:30 to 22:50); the previous shot was: Elif sits on the bed with a few banknotes and coins spread on the blanket, closes the notebook and presses it to her chest. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9596,7 +10255,7 @@ CHARACTER ACTION:
 Elif's phone lights up on the blanket; she plays a voice message and opens a photo, zooms in with two fingers, and turns the bright screen toward Kaan, who rises to his knees. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [low, serious]: "Deponun kira sözleşmesini buldum. Kiracıya bakın."
+ZEHRA ABLA (off-screen, from the phone speaker) [urgent, serious]: "Kızım, Sedat'ın deposunun kira sözleşmesini buldum. Fotoğrafını attım. Kiracıya bakın."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -9684,9 +10343,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Şafakta yol kenarında Kaan, Tuncay'ın üstüne gitmek ister. Elif kanıtları dosyaya koymuştur: kavga değil dilekçe. Mersin'e yola çıkarlar, yol 250 ₺.
 
-- **KAAN** (furious): Gidip o adamın yakasına yapışacağım!
-- **ELİF** (calm, cold): Kavga kasaya para koymaz. Dilekçe koyar. Kanıtlar burada.
+- **KAAN** (furious): Gidip o adamın yakasına yapışacağım! Bu kadar da olmaz!
+- **ELİF** (calm, holding up a folder): Kavga kasaya para koymaz, Kaan. Dilekçe koyar. Kanıtlar bu dosyada.
+- **KAAN** (deflating): Peki, şimdi ne yapacağız? Satacak malımız bile yok.
+- **ELİF** (practical): Zehra Abla Mersin'de iş ayarladı. Bugün çalışıyoruz.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): MERSİN · BÖLÜM 14 · 06:40
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 5.650 ₺ → 5.400 ₺ (−250 ₺) · yol (mazot) −250 ₺
 
 ```
@@ -9705,11 +10367,14 @@ CAMERA MOVEMENT:
 static medium shot across the hood. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan paces beside the pickup, fists clenched; Elif opens a paper folder on the hood and lays out the receipt, the business card and a printed photo one by one. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan paces beside the pickup, fists clenched; Elif opens a paper folder on the hood and lays out the receipt, the business card and a printed photo one by one. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [furious]: "Gidip o adamın yakasına yapışacağım!"
-ELIF [calm, cold]: "Kavga kasaya para koymaz. Dilekçe koyar. Kanıtlar burada."
+KAAN [furious]: "Gidip o adamın yakasına yapışacağım! Bu kadar da olmaz!"
+ELIF [calm, holding up a folder]: "Kavga kasaya para koymaz, Kaan. Dilekçe koyar. Kanıtlar bu dosyada."
+KAAN [deflating]: "Peki, şimdi ne yapacağız? Satacak malımız bile yok."
+ELIF [practical]: "Zehra Abla Mersin'de iş ayarladı. Bugün çalışıyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9723,7 +10388,7 @@ LIGHTING:
 Dawn, around 06:40. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9750,7 +10415,7 @@ CHARACTER ACTION:
 Kaan paces beside the pickup, fists clenched; Elif opens a paper folder on the hood and lays out the receipt, the business card and a printed photo one by one. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [furious]: "Gidip o adamın yakasına yapışacağım!"
+KAAN [furious]: "Gidip o adamın yakasına yapışacağım! Bu kadar da olmaz!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -9769,8 +10434,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Satacak malları yoktur. Zehra Abla'nın ayarladığı Erdemli'deki limon paketleme tesisinde yarım gün işe başlarlar. Kaan banda hemen ısınır.
 
-- **USTABAŞI YETER** (loud, fair): Çürükleri ayır, sağlamları kasaya. Hızlı!
-- **KAAN** (joking, motivated): Usta, ben makine mühendisiyim. Bu bant benim alanım!
+- **USTABAŞI YETER** (brisk, commanding): Çürükleri ayır, sağlamları kasaya. Hızlı ama dikkatli! Bant durmaz.
+- **KAAN** (enthusiastic): Usta, ben makine mühendisiyim. Bu bant benim alanım! Bak, hızı bile ayarlarım.
+- **USTABAŞI YETER** (amused, strict): Mühendis bey, önce limonu ayır. Bandı sonra konuşuruz.
+- **KAAN** (laughing, sorting fast): Emredersiniz! Çürük, sağlam, sağlam, çürük...
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ERDEMLİ, LİMON PAKETLEME TESİSİ · 08:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -9789,11 +10458,14 @@ CAMERA MOVEMENT:
 slow tracking shot along the conveyor belt. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif in borrowed green aprons sort lemons on a moving conveyor belt; the foreman blows her whistle and points, and Kaan speeds up his hands, grinning. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif in borrowed green aprons sort lemons on a moving conveyor belt; the foreman blows her whistle and points, and Kaan speeds up his hands, grinning. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PACKING HOUSE FOREMAN [loud, fair]: "Çürükleri ayır, sağlamları kasaya. Hızlı!"
-KAAN [joking, motivated]: "Usta, ben makine mühendisiyim. Bu bant benim alanım!"
+PACKING HOUSE FOREMAN [brisk, commanding]: "Çürükleri ayır, sağlamları kasaya. Hızlı ama dikkatli! Bant durmaz."
+KAAN [enthusiastic]: "Usta, ben makine mühendisiyim. Bu bant benim alanım! Bak, hızı bile ayarlarım."
+PACKING HOUSE FOREMAN [amused, strict]: "Mühendis bey, önce limonu ayır. Bandı sonra konuşuruz."
+KAAN [laughing, sorting fast]: "Emredersiniz! Çürük, sağlam, sağlam, çürük..."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 PACKING HOUSE FOREMAN: real native Turkish female voice, loud, fair, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -9807,7 +10479,7 @@ LIGHTING:
 Morning, around 08:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan paces beside the pickup, fists clenched. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 06:40 to 08:10, after the previous shot where: Kaan paces beside the pickup, fists clenched. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9834,7 +10506,7 @@ CHARACTER ACTION:
 Kaan and Elif in borrowed green aprons sort lemons on a moving conveyor belt; the foreman blows her whistle and points, and Kaan speeds up his hands, grinning. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PACKING HOUSE FOREMAN [loud, fair]: "Çürükleri ayır, sağlamları kasaya. Hızlı!"
+PACKING HOUSE FOREMAN [brisk, commanding]: "Çürükleri ayır, sağlamları kasaya. Hızlı ama dikkatli! Bant durmaz."
 
 VOICE AND LIP SYNC:
 PACKING HOUSE FOREMAN: real native Turkish female voice, loud, fair, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -9853,8 +10525,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğlen ustabaşı yarım günlük gündeliklerini elden öder: 2.400 ₺. Kaan hayatının en temiz parası olduğunu söyler.
 
-- **USTABAŞI YETER** (fair): Yarım gün, iki kişi. İki bin dört yüz lira. Elinize sağlık.
-- **KAAN** (moved): Hayatımın en temiz parası bu.
+- **USTABAŞI YETER** (fair, pleased): Yarım gün, iki kişi. İki bin dört yüz lira. Elinize sağlık, iyi çalıştınız.
+- **KAAN** (proud, moved): Hayatımın en temiz parası bu. Elif, tut şunu, alnımın teri var üstünde.
+- **USTABAŞI YETER** (smiling): Yarın da gelin isterseniz. Mühendis bandı hızlandırdı, beğendim.
+- **KAAN** (grinning): Gelirsek gelirim usta, gelirsek!
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 5.400 ₺ → 7.800 ₺ (+2.400 ₺) · gündelik +2.400 ₺
 
 ```
@@ -9874,11 +10549,14 @@ CAMERA MOVEMENT:
 static medium shot at the packing house door. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The foreman counts 2,400 Turkish lira from a cash pouch into Kaan's open palm; Kaan passes the notes straight to Elif, who smooths them flat and tucks them into her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The foreman counts 2,400 Turkish lira from a cash pouch into Kaan's open palm; Kaan passes the notes straight to Elif, who smooths them flat and tucks them into her small brown notebook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PACKING HOUSE FOREMAN [fair]: "Yarım gün, iki kişi. İki bin dört yüz lira. Elinize sağlık."
-KAAN [moved]: "Hayatımın en temiz parası bu."
+PACKING HOUSE FOREMAN [fair, pleased]: "Yarım gün, iki kişi. İki bin dört yüz lira. Elinize sağlık, iyi çalıştınız."
+KAAN [proud, moved]: "Hayatımın en temiz parası bu. Elif, tut şunu, alnımın teri var üstünde."
+PACKING HOUSE FOREMAN [smiling]: "Yarın da gelin isterseniz. Mühendis bandı hızlandırdı, beğendim."
+KAAN [grinning]: "Gelirsek gelirim usta, gelirsek!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 PACKING HOUSE FOREMAN: real native Turkish female voice, loud, fair, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -9892,7 +10570,7 @@ LIGHTING:
 Midday, around 12:10. High sun, bright even light, short crisp shadows. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: Kaan and Elif in borrowed green aprons sort lemons on a moving conveyor belt. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. Same location as the previous shot, a little later (08:10 to 12:10); the previous shot was: Kaan and Elif in borrowed green aprons sort lemons on a moving conveyor belt. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -9919,7 +10597,7 @@ CHARACTER ACTION:
 The foreman counts 2,400 Turkish lira from a cash pouch into Kaan's open palm; Kaan passes the notes straight to Elif, who smooths them flat and tucks them into her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PACKING HOUSE FOREMAN [fair]: "Yarım gün, iki kişi. İki bin dört yüz lira. Elinize sağlık."
+PACKING HOUSE FOREMAN [fair, pleased]: "Yarım gün, iki kişi. İki bin dört yüz lira. Elinize sağlık, iyi çalıştınız."
 
 VOICE AND LIP SYNC:
 PACKING HOUSE FOREMAN: real native Turkish female voice, loud, fair, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -9938,8 +10616,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Mersin'in tantunisini yerler. Tantunici sacda eti doğrar, dürümü sarar. Hesap 200 ₺.
 
-- **TANTUNİCİ ERDEM** (joking): Tantuni sacda pişer, limonla yenir. Limon sizden mi?
-- **ELİF** (small smile): Bugün limon bizim sponsorumuz.
+- **TANTUNİCİ ERDEM** (teasing, slicing meat): Tantuni sacda pişer, pamuk yağında, limonla yenir. Limon sizden mi bugün?
+- **ELİF** (dry, amused): Bugün limon bizim sponsorumuz. Sabahtan beri limon ayıklıyoruz.
+- **TANTUNİCİ ERDEM** (laughing): O zaman limon bedava, tantuni iki yüz lira. Afiyet olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): MERSİN, TANTUNİ BÜFESİ · 13:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 7.800 ₺ → 7.600 ₺ (−200 ₺) · masraf (öğle yemeği) −200 ₺
 
 ```
@@ -9959,11 +10640,13 @@ CAMERA MOVEMENT:
 static medium shot at counter height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook chops sizzling meat on the big flat pan, wraps it in thin bread and hands two tantuni wraps across the counter; Kaan bites, Elif pays with small notes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook chops sizzling meat on the big flat pan, wraps it in thin bread and hands two tantuni wraps across the counter; Kaan bites, Elif pays with small notes. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TANTUNI COOK [joking]: "Tantuni sacda pişer, limonla yenir. Limon sizden mi?"
-ELIF [small smile]: "Bugün limon bizim sponsorumuz."
+TANTUNI COOK [teasing, slicing meat]: "Tantuni sacda pişer, pamuk yağında, limonla yenir. Limon sizden mi bugün?"
+ELIF [dry, amused]: "Bugün limon bizim sponsorumuz. Sabahtan beri limon ayıklıyoruz."
+TANTUNI COOK [laughing]: "O zaman limon bedava, tantuni iki yüz lira. Afiyet olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TANTUNI COOK: real native Turkish male voice, fast, joking, sounds about 30 years old, natural standard Turkish pronunciation.
@@ -9977,7 +10660,7 @@ LIGHTING:
 Interior during the day, around 13:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: The foreman counts 2,400 Turkish lira from a cash pouch into Kaan's open palm. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 12:10 to 13:10, after the previous shot where: the foreman counts 2,400 Turkish lira from a cash pouch into Kaan's open palm. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10004,7 +10687,7 @@ CHARACTER ACTION:
 The cook chops sizzling meat on the big flat pan, wraps it in thin bread and hands two tantuni wraps across the counter; Kaan bites, Elif pays with small notes. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TANTUNI COOK [joking]: "Tantuni sacda pişer, limonla yenir. Limon sizden mi?"
+TANTUNI COOK [teasing, slicing meat]: "Tantuni sacda pişer, pamuk yağında, limonla yenir. Limon sizden mi bugün?"
 
 VOICE AND LIP SYNC:
 TANTUNI COOK: real native Turkish male voice, fast, joking, sounds about 30 years old, natural standard Turkish pronunciation.
@@ -10023,8 +10706,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kızkalesi sahilinde denizin içindeki kaleye bakarlar. Bilgi: Kızkalesi kıyıdan yaklaşık 200 metre açıkta, küçük bir adadadır.
 
-- **ELİF** (reflective): Kıyıdan iki yüz metre açıkta, yüzyıllardır dalganın ortasında ayakta.
-- **KAAN** (small joke): Biz de ayaktayız. Biraz ıslak ama ayaktayız.
+- **ELİF** (quiet, looking at the sea): Kızkalesi kıyıdan iki yüz metre açıkta. Yüzyıllardır dalganın ortasında ayakta.
+- **KAAN** (small smile): Biz de ayaktayız. Biraz ıslak, biraz yorgun ama ayaktayız.
+- **ELİF** (noticing, soft): Bugün güldün, Kaan. Batıştan beri ilk kez.
+- **KAAN** (warm): Sen de. Limonun ekşisi işe yaradı demek.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIZKALESİ SAHİLİ · 15:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -10042,11 +10729,14 @@ CAMERA MOVEMENT:
 slow dolly-in from the sea toward the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif sit side by side on the sand looking at the small stone castle on its island offshore; Elif hugs her knees, Kaan tosses a pebble into the water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif sit side by side on the sand looking at the small stone castle on its island offshore; Elif hugs her knees, Kaan tosses a pebble into the water. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [reflective]: "Kıyıdan iki yüz metre açıkta, yüzyıllardır dalganın ortasında ayakta."
-KAAN [small joke]: "Biz de ayaktayız. Biraz ıslak ama ayaktayız."
+ELIF [quiet, looking at the sea]: "Kızkalesi kıyıdan iki yüz metre açıkta. Yüzyıllardır dalganın ortasında ayakta."
+KAAN [small smile]: "Biz de ayaktayız. Biraz ıslak, biraz yorgun ama ayaktayız."
+ELIF [noticing, soft]: "Bugün güldün, Kaan. Batıştan beri ilk kez."
+KAAN [warm]: "Sen de. Limonun ekşisi işe yaradı demek."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10060,7 +10750,7 @@ LIGHTING:
 Afternoon, around 15:20. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook chops sizzling meat on the big flat pan, wraps it in thin bread and hands two tantuni wraps across the counter. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:10 to 15:20, after the previous shot where: the cook chops sizzling meat on the big flat pan, wraps it in thin bread and hands two tantuni wraps across the counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10087,7 +10777,7 @@ CHARACTER ACTION:
 Kaan and Elif sit side by side on the sand looking at the small stone castle on its island offshore; Elif hugs her knees, Kaan tosses a pebble into the water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [reflective]: "Kıyıdan iki yüz metre açıkta, yüzyıllardır dalganın ortasında ayakta."
+ELIF [quiet, looking at the sea]: "Kızkalesi kıyıdan iki yüz metre açıkta. Yüzyıllardır dalganın ortasında ayakta."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10106,8 +10796,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gündelikle kasadaki parayı birleştirip küçük bir parti Mersin limonu alırlar. Bu kez ikisi de kasaları tek tek açar. Kasadan 3.500 ₺ çıkar.
 
-- **LİMON ÜRETİCİSİ SABRİ** (easygoing): Mersin limonu, altı da üstü de aynı. Üç bin beş yüz lira.
-- **ELİF** (careful, steady): Altına da baktık. İkimiz de onaylıyoruz.
+- **LİMON ÜRETİCİSİ SABRİ** (honest): Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Üç bin beş yüz lira.
+- **ELİF** (careful): Altına da baktık, ortasına da. İkimiz de onaylıyoruz.
+- **LİMON ÜRETİCİSİ SABRİ** (approving): Akıllısınız. Bu işte dikkatli olan kazanır.
+- **ELİF** (dry, counting): Dikkati pahalıya öğrendik. Üç bin beş yüz lira, buyurun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ERDEMLİ, LİMON BAHÇESİ · 16:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 7.600 ₺ → 4.100 ₺ (−3.500 ₺) · alış (mal) −3.500 ₺
 
 ```
@@ -10127,11 +10821,14 @@ CAMERA MOVEMENT:
 static medium shot beside the crates. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 3,500 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 3,500 Turkish lira to the grower. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-LEMON GROWER [easygoing]: "Mersin limonu, altı da üstü de aynı. Üç bin beş yüz lira."
-ELIF [careful, steady]: "Altına da baktık. İkimiz de onaylıyoruz."
+LEMON GROWER [honest]: "Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Üç bin beş yüz lira."
+ELIF [careful]: "Altına da baktık, ortasına da. İkimiz de onaylıyoruz."
+LEMON GROWER [approving]: "Akıllısınız. Bu işte dikkatli olan kazanır."
+ELIF [dry, counting]: "Dikkati pahalıya öğrendik. Üç bin beş yüz lira, buyurun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 LEMON GROWER: real native Turkish male voice, easygoing, sounds about 62 years old, natural standard Turkish pronunciation.
@@ -10145,7 +10842,7 @@ LIGHTING:
 Afternoon, around 16:50. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Kaan and Elif sit side by side on the sand looking at the small stone castle on its island offshore. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:20 to 16:50, after the previous shot where: Kaan and Elif sit side by side on the sand looking at the small stone castle on its island offshore. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10172,7 +10869,7 @@ CHARACTER ACTION:
 Kaan and Elif each open a different crate of lemons and check deep to the bottom; they nod to each other, and Elif hands 3,500 Turkish lira to the grower. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-LEMON GROWER [easygoing]: "Mersin limonu, altı da üstü de aynı. Üç bin beş yüz lira."
+LEMON GROWER [honest]: "Mersin limonu, altı da üstü de aynı. Kasaların hepsini aç, bak. Üç bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 LEMON GROWER: real native Turkish male voice, easygoing, sounds about 62 years old, natural standard Turkish pronunciation.
@@ -10191,8 +10888,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Akşam sahilde Zehra Abla arar ve tek bir tavsiye verir: küçük al, çok sat. Elif yeni kuralı deftere yazar.
 
-- **ZEHRA ABLA (telefon)** (motherly, blunt): Küçük al, çok sat. Sermaye yavaş büyür ama düşmez.
-- **ELİF** (grateful): Yazdım abla. Kural bir.
+- **ZEHRA ABLA (telefon)** (warm, wise): Kızım, tek bir tavsiye: küçük al, çok sat. Sermaye yavaş büyür ama düşmez.
+- **ELİF** (writing in her notebook): Yazdım abla. Kural bir: küçük al, çok sat.
+- **ZEHRA ABLA (telefon)** (motherly): Bir de birbirinizi kollayın. Kasa ikinci, ortaklık birinci.
+- **ELİF** (grateful): Onu da yazdım. Teşekkürler abla, her şey için.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIZKALESİ SAHİLİ · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -10211,11 +10912,14 @@ CAMERA MOVEMENT:
 slow pan from the castle on the sea to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif lean against the pickup on the beach road at blue hour with the phone on speaker; Elif writes a short line in her small brown notebook as she listens. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif lean against the pickup on the beach road at blue hour with the phone on speaker; Elif writes a short line in her small brown notebook as she listens. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [motherly, blunt]: "Küçük al, çok sat. Sermaye yavaş büyür ama düşmez."
-ELIF [grateful]: "Yazdım abla. Kural bir."
+ZEHRA ABLA (off-screen, from the phone speaker) [warm, wise]: "Kızım, tek bir tavsiye: küçük al, çok sat. Sermaye yavaş büyür ama düşmez."
+ELIF [writing in her notebook]: "Yazdım abla. Kural bir: küçük al, çok sat."
+ZEHRA ABLA (off-screen, from the phone speaker) [motherly]: "Bir de birbirinizi kollayın. Kasa ikinci, ortaklık birinci."
+ELIF [grateful]: "Onu da yazdım. Teşekkürler abla, her şey için."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -10229,7 +10933,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Kaan and Elif each open a different crate of lemons and check deep to the bottom. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:50 to 19:30, after the previous shot where: Kaan and Elif each open a different crate of lemons and check deep to the bottom. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10257,7 +10961,7 @@ CHARACTER ACTION:
 Kaan and Elif lean against the pickup on the beach road at blue hour with the phone on speaker; Elif writes a short line in her small brown notebook as she listens. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [motherly, blunt]: "Küçük al, çok sat. Sermaye yavaş büyür ama düşmez."
+ZEHRA ABLA (off-screen, from the phone speaker) [warm, wise]: "Kızım, tek bir tavsiye: küçük al, çok sat. Sermaye yavaş büyür ama düşmez."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -10276,8 +10980,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Toros yolunda arkadaki bir araç selektör yapar ve yanlarına yanaşır. Kaan aracı tanır: Tuncay'ın kamyoneti.
 
-- **ELİF** (tense): Arkadaki araç selektör yapıyor.
-- **KAAN** (cold, gripping the wheel): O kamyoneti tanıyorum. Tuncay.
+- **ELİF** (tense, looking in the mirror): Arkadaki araç selektör yapıyor. Kaan, yavaşla, bırak geçsin.
+- **KAAN** (grim): O kamyoneti tanıyorum. Siyah, krom... Tuncay.
+- **ELİF** (firm, quiet): Durma. Sakın durma. Sabit sür.
+- **KAAN** (gripping the wheel): Durmuyorum. Ama bak, yanımıza yanaşıyor, camını indiriyor.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): TOROS YOLU · 22:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -10295,11 +11003,14 @@ CAMERA MOVEMENT:
 static shot from the dashboard toward both of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Bright headlights flash in the rear-view mirror of the dark cab; Elif turns to look back, and a shiny black pickup truck slides up alongside Kaan's window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Bright headlights flash in the rear-view mirror of the dark cab; Elif turns to look back, and a shiny black pickup truck slides up alongside Kaan's window. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [tense]: "Arkadaki araç selektör yapıyor."
-KAAN [cold, gripping the wheel]: "O kamyoneti tanıyorum. Tuncay."
+ELIF [tense, looking in the mirror]: "Arkadaki araç selektör yapıyor. Kaan, yavaşla, bırak geçsin."
+KAAN [grim]: "O kamyoneti tanıyorum. Siyah, krom... Tuncay."
+ELIF [firm, quiet]: "Durma. Sakın durma. Sabit sür."
+KAAN [gripping the wheel]: "Durmuyorum. Ama bak, yanımıza yanaşıyor, camını indiriyor."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10313,7 +11024,7 @@ LIGHTING:
 Night, around 22:30. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Kaan and Elif lean against the pickup on the beach road at blue hour with the phone on speaker. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. New location: time has moved on from 19:30 to 22:30, after the previous shot where: Kaan and Elif lean against the pickup on the beach road at blue hour with the phone on speaker. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10340,7 +11051,7 @@ CHARACTER ACTION:
 Bright headlights flash in the rear-view mirror of the dark cab; Elif turns to look back, and a shiny black pickup truck slides up alongside Kaan's window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [tense]: "Arkadaki araç selektör yapıyor."
+ELIF [tense, looking in the mirror]: "Arkadaki araç selektör yapıyor. Kaan, yavaşla, bırak geçsin."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10426,9 +11137,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Tuncay bütün gece peşlerinden gelmiştir. Şafakta geçitte camdan 'Sabun nasıldı?' diye bağırıp hızla uzaklaşır. Kaan peşine düşmek ister; Elif plakanın fotoğrafını çekip onu durdurur. Yol 400 ₺.
 
-- **TUNCAY** (mocking laugh): Sabun nasıldı gençler? Köpürdü mü?
-- **ELİF** (icy, controlled): Plakayı çektim. Arabaya bin, kovalamıyoruz.
+- **TUNCAY** (laughing, mocking): Sabun nasıldı gençler? Köpürdü mü? Güle güle kullanın, bol köpüklü olsun!
+- **ELİF** (cold, lowering her phone): Plakayı çektim. Kaan, arabaya bin, kovalamıyoruz. Bize lazım olan kanıt.
+- **TUNCAY** (shouting, driving off): Kayseri'de de görüşürüz belki!
+- **ELİF** (quiet, steely): Görüşeceğiz. Ama mahkemede.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ · BÖLÜM 15 · 05:40
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 4.100 ₺ → 3.700 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
@@ -10448,11 +11162,14 @@ CAMERA MOVEMENT:
 static medium wide shot from the lay-by. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Tuncay leans out of the window of a shiny black pickup as it slows beside them, shouts and speeds off; Kaan lunges for his driver's door, Elif raises her phone to photograph the plate with her free hand on Kaan's chest. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Tuncay leans out of the window of a shiny black pickup as it slows beside them, shouts and speeds off; Kaan lunges for his driver's door, Elif raises her phone to photograph the plate with her free hand on Kaan's chest. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [mocking laugh]: "Sabun nasıldı gençler? Köpürdü mü?"
-ELIF [icy, controlled]: "Plakayı çektim. Arabaya bin, kovalamıyoruz."
+TUNCAY [laughing, mocking]: "Sabun nasıldı gençler? Köpürdü mü? Güle güle kullanın, bol köpüklü olsun!"
+ELIF [cold, lowering her phone]: "Plakayı çektim. Kaan, arabaya bin, kovalamıyoruz. Bize lazım olan kanıt."
+TUNCAY [shouting, driving off]: "Kayseri'de de görüşürüz belki!"
+ELIF [quiet, steely]: "Görüşeceğiz. Ama mahkemede."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -10466,7 +11183,7 @@ LIGHTING:
 Dawn, around 05:40. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10493,7 +11210,7 @@ CHARACTER ACTION:
 Tuncay leans out of the window of a shiny black pickup as it slows beside them, shouts and speeds off; Kaan lunges for his driver's door, Elif raises her phone to photograph the plate with her free hand on Kaan's chest. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [mocking laugh]: "Sabun nasıldı gençler? Köpürdü mü?"
+TUNCAY [laughing, mocking]: "Sabun nasıldı gençler? Köpürdü mü? Güle güle kullanın, bol köpüklü olsun!"
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -10512,8 +11229,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kayseri'de bir lokantaya Mersin limonu satarlar. Necdet Bey limonu çorbaya sıkıp tadar, hepsini alır. Kasaya 6.500 ₺ girer.
 
-- **LOKANTACI NECDET** (formal, kind): Mersin limonu çorbanın ruhudur. Altı bin beş yüz lira.
-- **ELİF** (relieved): Kural bir işe yaradı: küçük al, çok sat.
+- **LOKANTACI NECDET** (tasting, pleased): Mersin limonu çorbanın ruhudur. Bak, bir tane sıktım, çorba güldü. Hepsini alıyorum.
+- **ELİF** (businesslike): Toplam altı bin beş yüz lira. Taze, bugün sabah toplandı.
+- **LOKANTACI NECDET** (decisive): Altı bin beş yüz lira, buyurun. Haftaya yine getirin.
+- **ELİF** (quietly satisfied): Kural bir işe yaradı: küçük al, çok sat.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ, LOKANTA · 09:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 3.700 ₺ → 10.200 ₺ (+6.500 ₺) · satış +6.500 ₺
 
 ```
@@ -10532,11 +11253,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [formal, kind]: "Mersin limonu çorbanın ruhudur. Altı bin beş yüz lira."
-ELIF [relieved]: "Kural bir işe yaradı: küçük al, çok sat."
+RESTAURANT OWNER [tasting, pleased]: "Mersin limonu çorbanın ruhudur. Bak, bir tane sıktım, çorba güldü. Hepsini alıyorum."
+ELIF [businesslike]: "Toplam altı bin beş yüz lira. Taze, bugün sabah toplandı."
+RESTAURANT OWNER [decisive]: "Altı bin beş yüz lira, buyurun. Haftaya yine getirin."
+ELIF [quietly satisfied]: "Kural bir işe yaradı: küçük al, çok sat."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish male voice, formal, kind, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -10550,7 +11274,7 @@ LIGHTING:
 Interior during the day, around 09:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Tuncay leans out of the window of a shiny black pickup as it slows beside them, shouts and speeds off. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 05:40 to 09:40, after the previous shot where: Tuncay leans out of the window of a shiny black pickup as it slows beside them, shouts and speeds off. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10577,7 +11301,7 @@ CHARACTER ACTION:
 The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [formal, kind]: "Mersin limonu çorbanın ruhudur. Altı bin beş yüz lira."
+RESTAURANT OWNER [tasting, pleased]: "Mersin limonu çorbanın ruhudur. Bak, bir tane sıktım, çorba güldü. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish male voice, formal, kind, sounds about 57 years old, natural standard Turkish pronunciation.
@@ -10596,8 +11320,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Erciyes Dağı'na karşı dururlar. Bilgi: Erciyes 3917 metreyle İç Anadolu'nun en yüksek dağıdır.
 
-- **ELİF** (informative): Erciyes, üç bin dokuz yüz on yedi metre. İç Anadolu'nun en yükseği.
-- **KAAN** (determined): Bizim kasa da dipten zirveye. Yavaş yavaş.
+- **ELİF** (informative, breath visible): Erciyes, üç bin dokuz yüz on yedi metre. İç Anadolu'nun en yüksek dağı.
+- **KAAN** (determined): Bizim kasa da dipten zirveye. Yavaş yavaş, kayıp düşmeden.
+- **ELİF** (calm): Zirve şart değil. Düşmemek yeter.
+- **KAAN** (smiling): Önce mantı. Zirveye aç çıkılmaz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ERCİYES DAĞI MANZARASI · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -10615,11 +11343,14 @@ CAMERA MOVEMENT:
 slow pan from the peak down to the two of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stand by the pickup facing the huge snow-capped peak; Kaan puts his hands in his jacket pockets and breathes out a cloud in the cold air. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stand by the pickup facing the huge snow-capped peak; Kaan puts his hands in his jacket pockets and breathes out a cloud in the cold air. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Erciyes, üç bin dokuz yüz on yedi metre. İç Anadolu'nun en yükseği."
-KAAN [determined]: "Bizim kasa da dipten zirveye. Yavaş yavaş."
+ELIF [informative, breath visible]: "Erciyes, üç bin dokuz yüz on yedi metre. İç Anadolu'nun en yüksek dağı."
+KAAN [determined]: "Bizim kasa da dipten zirveye. Yavaş yavaş, kayıp düşmeden."
+ELIF [calm]: "Zirve şart değil. Düşmemek yeter."
+KAAN [smiling]: "Önce mantı. Zirveye aç çıkılmaz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10633,7 +11364,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the restaurant owner squeezes half a lemon into a bowl of soup, tastes, nods and counts 6,500 Turkish lira onto a white tablecloth for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10660,7 +11391,7 @@ CHARACTER ACTION:
 Kaan and Elif stand by the pickup facing the huge snow-capped peak; Kaan puts his hands in his jacket pockets and breathes out a cloud in the cold air. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Erciyes, üç bin dokuz yüz on yedi metre. İç Anadolu'nun en yükseği."
+ELIF [informative, breath visible]: "Erciyes, üç bin dokuz yüz on yedi metre. İç Anadolu'nun en yüksek dağı."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10679,8 +11410,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Kayseri mantısı yerler. Gülsüm Hanım bir kaşığa kırk mantı sığması gerektiğini söyler. Hesap 300 ₺.
 
-- **MANTICI GÜLSÜM** (proud): Kayseri mantısı küçük olur. Kaşığa kırk tane sığmalı.
-- **KAAN** (triumphant joke): Otuz sekiz... otuz dokuz... kırk! Gelin olabilirim.
+- **MANTICI GÜLSÜM** (proud, teasing): Kayseri mantısı küçük olur. Gelinlik kızın mantısı, bir kaşığa kırk tane sığmalı.
+- **KAAN** (counting, triumphant): Otuz sekiz... otuz dokuz... kırk! Gelin olabilirim!
+- **MANTICI GÜLSÜM** (laughing): Ohoo, damat olursun ancak. Hesap üç yüz lira, afiyet olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ, MANTICI · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 10.200 ₺ → 9.900 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
 
 ```
@@ -10700,11 +11434,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook spoons tiny dumplings into a bowl, pours yogurt and red pepper butter over them; Kaan tries to fit as many as he can on one spoon and counts them, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook spoons tiny dumplings into a bowl, pours yogurt and red pepper butter over them; Kaan tries to fit as many as he can on one spoon and counts them, Elif pays. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-DUMPLING COOK [proud]: "Kayseri mantısı küçük olur. Kaşığa kırk tane sığmalı."
-KAAN [triumphant joke]: "Otuz sekiz... otuz dokuz... kırk! Gelin olabilirim."
+DUMPLING COOK [proud, teasing]: "Kayseri mantısı küçük olur. Gelinlik kızın mantısı, bir kaşığa kırk tane sığmalı."
+KAAN [counting, triumphant]: "Otuz sekiz... otuz dokuz... kırk! Gelin olabilirim!"
+DUMPLING COOK [laughing]: "Ohoo, damat olursun ancak. Hesap üç yüz lira, afiyet olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 DUMPLING COOK: real native Turkish female voice, sweet, proud, sounds about 64 years old, natural standard Turkish pronunciation.
@@ -10718,7 +11454,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif stand by the pickup facing the huge snow-capped peak. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:00, after the previous shot where: Kaan and Elif stand by the pickup facing the huge snow-capped peak. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10745,7 +11481,7 @@ CHARACTER ACTION:
 The cook spoons tiny dumplings into a bowl, pours yogurt and red pepper butter over them; Kaan tries to fit as many as he can on one spoon and counts them, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-DUMPLING COOK [proud]: "Kayseri mantısı küçük olur. Kaşığa kırk tane sığmalı."
+DUMPLING COOK [proud, teasing]: "Kayseri mantısı küçük olur. Gelinlik kızın mantısı, bir kaşığa kırk tane sığmalı."
 
 VOICE AND LIP SYNC:
 DUMPLING COOK: real native Turkish female voice, sweet, proud, sounds about 64 years old, natural standard Turkish pronunciation.
@@ -10764,8 +11500,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pastırmacı Ahmet Usta pastırmanın çemenle kaplanıp nasıl kurutulduğunu anlatır, ince bir dilim keser.
 
-- **PASTIRMACI AHMET** (precise): Pastırma haftalarca kurur. Aceleyle pastırma olmaz.
-- **KAAN** (rueful smile): Bu ara bana herkes acele etme diyor.
+- **PASTIRMACI AHMET** (wise, slicing thin): Pastırma haftalarca kurur, sonra çemene bulanır. Aceleyle pastırma olmaz.
+- **KAAN** (rueful laugh): Bu ara bana herkes acele etme diyor, usta. Herhalde bir mesaj var.
+- **PASTIRMACI AHMET** (amused): Mesaj belli evlat. Acele eden pastırma yerine kuru et yer.
+- **KAAN** (self-mocking): Kuru eti yedim, sabun kılığında. Artık sabırlıyım.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ, PASTIRMACI · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -10783,11 +11523,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the glowing slice in the light. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The pastırma maker slices a paper-thin piece of cured beef with a long knife and holds it up to the light so it glows; Kaan leans in and takes it carefully. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The pastırma maker slices a paper-thin piece of cured beef with a long knife and holds it up to the light so it glows; Kaan leans in and takes it carefully. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTIRMA MAKER [precise]: "Pastırma haftalarca kurur. Aceleyle pastırma olmaz."
-KAAN [rueful smile]: "Bu ara bana herkes acele etme diyor."
+PASTIRMA MAKER [wise, slicing thin]: "Pastırma haftalarca kurur, sonra çemene bulanır. Aceleyle pastırma olmaz."
+KAAN [rueful laugh]: "Bu ara bana herkes acele etme diyor, usta. Herhalde bir mesaj var."
+PASTIRMA MAKER [amused]: "Mesaj belli evlat. Acele eden pastırma yerine kuru et yer."
+KAAN [self-mocking]: "Kuru eti yedim, sabun kılığında. Artık sabırlıyım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 PASTIRMA MAKER: real native Turkish male voice, precise, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -10801,7 +11544,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook spoons tiny dumplings into a bowl, pours yogurt and red pepper butter over them. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:00, after the previous shot where: the cook spoons tiny dumplings into a bowl, pours yogurt and red pepper butter over them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10828,7 +11571,7 @@ CHARACTER ACTION:
 The pastırma maker slices a paper-thin piece of cured beef with a long knife and holds it up to the light so it glows; Kaan leans in and takes it carefully. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTIRMA MAKER [precise]: "Pastırma haftalarca kurur. Aceleyle pastırma olmaz."
+PASTIRMA MAKER [wise, slicing thin]: "Pastırma haftalarca kurur, sonra çemene bulanır. Aceleyle pastırma olmaz."
 
 VOICE AND LIP SYNC:
 PASTIRMA MAKER: real native Turkish male voice, precise, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -10847,8 +11590,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Küçük bir parti pastırma alırlar. Elif paketleri tek tek açtırıp bakar. Kasadan 5.000 ₺ çıkar.
 
-- **PASTIRMACI AHMET** (respectful): Hangisini isterseniz açarım. Beş bin lira.
-- **ELİF** (satisfied): Hepsi temiz. Alıyoruz. Küçük al, çok sat.
+- **PASTIRMACI AHMET** (open, honest): Hangisini isterseniz açarım, içine bakın. Küçük parti, beş bin lira.
+- **ELİF** (precise): Şunu, şunu ve en alttakini açın lütfen.
+- **PASTIRMACI AHMET** (patient, opening packages): Buyur kızım. Hepsi aynı, hepsi helal.
+- **ELİF** (satisfied): Hepsi temiz. Alıyoruz, beş bin lira. Küçük al, çok sat.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 9.900 ₺ → 4.900 ₺ (−5.000 ₺) · alış (mal) −5.000 ₺
 
 ```
@@ -10867,11 +11613,14 @@ CAMERA MOVEMENT:
 static medium shot across the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 5,000 Turkish lira onto the marble counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 5,000 Turkish lira onto the marble counter. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTIRMA MAKER [respectful]: "Hangisini isterseniz açarım. Beş bin lira."
-ELIF [satisfied]: "Hepsi temiz. Alıyoruz. Küçük al, çok sat."
+PASTIRMA MAKER [open, honest]: "Hangisini isterseniz açarım, içine bakın. Küçük parti, beş bin lira."
+ELIF [precise]: "Şunu, şunu ve en alttakini açın lütfen."
+PASTIRMA MAKER [patient, opening packages]: "Buyur kızım. Hepsi aynı, hepsi helal."
+ELIF [satisfied]: "Hepsi temiz. Alıyoruz, beş bin lira. Küçük al, çok sat."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 PASTIRMA MAKER: real native Turkish male voice, precise, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -10885,7 +11634,7 @@ LIGHTING:
 Interior during the day, around 16:30. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The pastırma maker slices a paper-thin piece of cured beef with a long knife and holds it up to the light so it glows. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:00 to 16:30); the previous shot was: the pastırma maker slices a paper-thin piece of cured beef with a long knife and holds it up to the light so it glows. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10912,7 +11661,7 @@ CHARACTER ACTION:
 Elif points at three random vacuum packs on the counter; the maker opens each for her to check, then she counts 5,000 Turkish lira onto the marble counter. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-PASTIRMA MAKER [respectful]: "Hangisini isterseniz açarım. Beş bin lira."
+PASTIRMA MAKER [open, honest]: "Hangisini isterseniz açarım, içine bakın. Küçük parti, beş bin lira."
 
 VOICE AND LIP SYNC:
 PASTIRMA MAKER: real native Turkish male voice, precise, sounds about 48 years old, natural standard Turkish pronunciation.
@@ -10931,8 +11680,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Otel odasında Elif defterin ilk sayfasına kuralları yazar. Kaan bir kural ekletir: Tuncay'a cevap yok.
 
-- **ELİF** (steady): Kural iki: mal açılmadan para yok.
-- **KAAN** (calm, grown-up): Kural üç: Tuncay'a cevap yok. Sadece fatura.
+- **ELİF** (writing): Kural iki: mal açılmadan para yok. Alttaki dahil.
+- **KAAN** (firm): Kural üç: Tuncay'a cevap yok. Sadece fatura, sadece kanıt.
+- **ELİF** (looking up): Kural dört?
+- **KAAN** (sincere): Kural dört: Elif bir şeye bakmak isterse, bakılır. Tartışmasız.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAYSERİ, OTEL ODASI · 19:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -10950,11 +11703,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif onto the notebook. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif writes a numbered list on the first page of her small brown notebook at the desk; Kaan leans over her shoulder, points at the page and she adds one more line. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif writes a numbered list on the first page of her small brown notebook at the desk; Kaan leans over her shoulder, points at the page and she adds one more line. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [steady]: "Kural iki: mal açılmadan para yok."
-KAAN [calm, grown-up]: "Kural üç: Tuncay'a cevap yok. Sadece fatura."
+ELIF [writing]: "Kural iki: mal açılmadan para yok. Alttaki dahil."
+KAAN [firm]: "Kural üç: Tuncay'a cevap yok. Sadece fatura, sadece kanıt."
+ELIF [looking up]: "Kural dört?"
+KAAN [sincere]: "Kural dört: Elif bir şeye bakmak isterse, bakılır. Tartışmasız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -10968,7 +11724,7 @@ LIGHTING:
 Interior at night, around 19:40. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif points at three random vacuum packs on the counter. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:30 to 19:40, after the previous shot where: Elif points at three random vacuum packs on the counter. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -10995,7 +11751,7 @@ CHARACTER ACTION:
 Elif writes a numbered list on the first page of her small brown notebook at the desk; Kaan leans over her shoulder, points at the page and she adds one more line. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [steady]: "Kural iki: mal açılmadan para yok."
+ELIF [writing]: "Kural iki: mal açılmadan para yok. Alttaki dahil."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11014,8 +11770,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Elif defterin arka kapağının kabardığını fark eder. Astarı açınca Hamdi Amca'nın el yazısıyla bir zarf çıkar; ilk gün garajda gizlice koymuştur: 'İlk büyük batışta açın.'
 
-- **ELİF** (surprised, soft): Defterin astarında bir zarf var. Amcanın yazısı.
-- **KAAN** (reading slowly): İlk büyük batışta açın.
+- **ELİF** (surprised, peeling the lining): Defterin astarında bir şey var. Kabarmış... Bir zarf. Amcanın yazısı.
+- **KAAN** (stunned): Amcam mı koymuş? Ne zaman? Ne yazıyor?
+- **ELİF** (reading slowly): 'İlk büyük batışta açın.' İlk gün garajda koymuş olmalı.
+- **KAAN** (emotional, quiet): İlk büyük batış... Biz zaten battık. Aç.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -11033,11 +11792,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the envelope in Elif's hands. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif runs her thumb over the bulging back cover of the notebook, peels the lining open and slides out an old sealed envelope; Kaan sits up, and she turns it so he can see the handwriting. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif runs her thumb over the bulging back cover of the notebook, peels the lining open and slides out an old sealed envelope; Kaan sits up, and she turns it so he can see the handwriting. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [surprised, soft]: "Defterin astarında bir zarf var. Amcanın yazısı."
-KAAN [reading slowly]: "İlk büyük batışta açın."
+ELIF [surprised, peeling the lining]: "Defterin astarında bir şey var. Kabarmış... Bir zarf. Amcanın yazısı."
+KAAN [stunned]: "Amcam mı koymuş? Ne zaman? Ne yazıyor?"
+ELIF [reading slowly]: "'İlk büyük batışta açın.' İlk gün garajda koymuş olmalı."
+KAAN [emotional, quiet]: "İlk büyük batış... Biz zaten battık. Aç."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11051,7 +11813,7 @@ LIGHTING:
 Interior at night, around 22:20. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Elif writes a numbered list on the first page of her small brown notebook at the desk. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:40 to 22:20); the previous shot was: Elif writes a numbered list on the first page of her small brown notebook at the desk. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11078,7 +11840,7 @@ CHARACTER ACTION:
 Elif runs her thumb over the bulging back cover of the notebook, peels the lining open and slides out an old sealed envelope; Kaan sits up, and she turns it so he can see the handwriting. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [surprised, soft]: "Defterin astarında bir zarf var. Amcanın yazısı."
+ELIF [surprised, peeling the lining]: "Defterin astarında bir şey var. Kabarmış... Bir zarf. Amcanın yazısı."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11165,9 +11927,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Kayseri'den gece yola çıkıp Göreme'ye varırlar, yol 300 ₺. Balonların altında zarfı açarlar: para yoktur. 1987'de yanan TIR'ının önünde genç Hamdi'nin fotoğrafı ve bir not vardır.
 
-- **ELİF** (reading, moved): Seksen yedide TIR'ım yandı, her şeyim gitti. Ertesi gün yine yola çıktım.
-- **KAAN** (tearful smile): Bize para değil, yol bırakmış.
+- **ELİF** (reading softly, moved): 'Seksen yedide TIR'ım yandı, her şeyim gitti. Ertesi gün yine yola çıktım.' Altında amcanın imzası var.
+- **KAAN** (stunned, quiet): Para yok. Sadece bu fotoğraf. Genç hâli, yanan TIR'ın önünde.
+- **ELİF** (gentle): Bize para değil, yol bırakmış.
+- **KAAN** (teary, smiling): Yol bırakmış. O zaman yola devam.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): NEVŞEHİR · BÖLÜM 16 · 05:50
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 4.900 ₺ → 4.600 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
@@ -11186,11 +11951,14 @@ CAMERA MOVEMENT:
 slow dolly-in from the balloons to the photo in Kaan's hands. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif sit on the pickup's tailgate as balloons rise behind them; Elif unfolds a short handwritten note while Kaan holds an old faded photo of a young man in front of a burnt truck. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif sit on the pickup's tailgate as balloons rise behind them; Elif unfolds a short handwritten note while Kaan holds an old faded photo of a young man in front of a burnt truck. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [reading, moved]: "Seksen yedide TIR'ım yandı, her şeyim gitti. Ertesi gün yine yola çıktım."
-KAAN [tearful smile]: "Bize para değil, yol bırakmış."
+ELIF [reading softly, moved]: "'Seksen yedide TIR'ım yandı, her şeyim gitti. Ertesi gün yine yola çıktım.' Altında amcanın imzası var."
+KAAN [stunned, quiet]: "Para yok. Sadece bu fotoğraf. Genç hâli, yanan TIR'ın önünde."
+ELIF [gentle]: "Bize para değil, yol bırakmış."
+KAAN [teary, smiling]: "Yol bırakmış. O zaman yola devam."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11204,7 +11972,7 @@ LIGHTING:
 Dawn, around 05:50. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11231,7 +11999,7 @@ CHARACTER ACTION:
 Kaan and Elif sit on the pickup's tailgate as balloons rise behind them; Elif unfolds a short handwritten note while Kaan holds an old faded photo of a young man in front of a burnt truck. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [reading, moved]: "Seksen yedide TIR'ım yandı, her şeyim gitti. Ertesi gün yine yola çıktım."
+ELIF [reading softly, moved]: "'Seksen yedide TIR'ım yandı, her şeyim gitti. Ertesi gün yine yola çıktım.' Altında amcanın imzası var."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11250,8 +12018,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Göreme'de bir mağara otelin kahvaltısına pastırma satarlar. Zeynep Hanım ince dilimleri tadar, hepsini alır. Kasaya 8.000 ₺ girer.
 
-- **MAĞARA OTELCİSİ ZEYNEP** (welcoming): Misafirlerim kahvaltıda Kayseri pastırması ister. Sekiz bin lira.
-- **ELİF** (small proud smile): Kural bir yine çalıştı. Teşekkürler.
+- **MAĞARA OTELCİSİ ZEYNEP** (tasting, pleased): Misafirlerim kahvaltıda Kayseri pastırması ister. İnce dilim, tam kıvamında. Hepsini alıyorum.
+- **ELİF** (businesslike): Toplam sekiz bin lira. Paketleri isterseniz tek tek açarım.
+- **MAĞARA OTELCİSİ ZEYNEP** (warm): Gerek yok, tadı belli. Sekiz bin lira, buyurun.
+- **ELİF** (quietly proud): Kural bir yine çalıştı. Teşekkürler, Zeynep Hanım.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): GÖREME, MAĞARA OTEL · 09:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 4.600 ₺ → 12.600 ₺ (+8.000 ₺) · satış +8.000 ₺
 
 ```
@@ -11270,11 +12042,14 @@ CAMERA MOVEMENT:
 static medium shot on the terrace. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAVE HOTEL OWNER [welcoming]: "Misafirlerim kahvaltıda Kayseri pastırması ister. Sekiz bin lira."
-ELIF [small proud smile]: "Kural bir yine çalıştı. Teşekkürler."
+CAVE HOTEL OWNER [tasting, pleased]: "Misafirlerim kahvaltıda Kayseri pastırması ister. İnce dilim, tam kıvamında. Hepsini alıyorum."
+ELIF [businesslike]: "Toplam sekiz bin lira. Paketleri isterseniz tek tek açarım."
+CAVE HOTEL OWNER [warm]: "Gerek yok, tadı belli. Sekiz bin lira, buyurun."
+ELIF [quietly proud]: "Kural bir yine çalıştı. Teşekkürler, Zeynep Hanım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 CAVE HOTEL OWNER: real native Turkish female voice, soft, welcoming, sounds about 39 years old, natural standard Turkish pronunciation.
@@ -11288,7 +12063,7 @@ LIGHTING:
 Morning, around 09:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan and Elif sit on the pickup's tailgate as balloons rise behind them. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 05:50 to 09:30, after the previous shot where: Kaan and Elif sit on the pickup's tailgate as balloons rise behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11315,7 +12090,7 @@ CHARACTER ACTION:
 The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-CAVE HOTEL OWNER [welcoming]: "Misafirlerim kahvaltıda Kayseri pastırması ister. Sekiz bin lira."
+CAVE HOTEL OWNER [tasting, pleased]: "Misafirlerim kahvaltıda Kayseri pastırması ister. İnce dilim, tam kıvamında. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 CAVE HOTEL OWNER: real native Turkish female voice, soft, welcoming, sounds about 39 years old, natural standard Turkish pronunciation.
@@ -11334,8 +12109,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Derinkuyu Yeraltı Şehri'nin dar tünellerinde eğilerek yürürler. Bilgi: şehir yaklaşık 85 metre derinliğe iner, binlerce kişiyi barındırabilir.
 
-- **ELİF** (awed, quiet): Seksen beş metre derin. Binlerce insan burada saklanmış.
+- **ELİF** (echoing, informative): Seksen beş metre derin. Binlerce insan burada aylarca saklanmış, yaşamış.
 - **KAAN** (thoughtful): Biz de dipteydik. Ama dipte bile şehir kurulabiliyormuş.
+- **ELİF** (admiring): Havalandırması, ahırı, mutfağı var. Dipte bile plan yapmışlar.
+- **KAAN** (grinning, ducking under a beam): O zaman bizim de planımız var. Önce testi kebabı!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): DERİNKUYU YERALTI ŞEHRİ · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -11353,11 +12132,14 @@ CAMERA MOVEMENT:
 slow tracking shot following them through the tunnel. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan ducks under a low carved ceiling and almost hits his head, then stops beside a huge round stone door; Elif runs her hand along the rough tunnel wall behind him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan ducks under a low carved ceiling and almost hits his head, then stops beside a huge round stone door; Elif runs her hand along the rough tunnel wall behind him. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [awed, quiet]: "Seksen beş metre derin. Binlerce insan burada saklanmış."
+ELIF [echoing, informative]: "Seksen beş metre derin. Binlerce insan burada aylarca saklanmış, yaşamış."
 KAAN [thoughtful]: "Biz de dipteydik. Ama dipte bile şehir kurulabiliyormuş."
+ELIF [admiring]: "Havalandırması, ahırı, mutfağı var. Dipte bile plan yapmışlar."
+KAAN [grinning, ducking under a beam]: "O zaman bizim de planımız var. Önce testi kebabı!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11371,7 +12153,7 @@ LIGHTING:
 Interior during the day, around 11:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: the hotel owner tastes a paper-thin slice of pastırma on the terrace, smiles and counts 8,000 Turkish lira into Elif's hand with the valley behind them. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11398,7 +12180,7 @@ CHARACTER ACTION:
 Kaan ducks under a low carved ceiling and almost hits his head, then stops beside a huge round stone door; Elif runs her hand along the rough tunnel wall behind him. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [awed, quiet]: "Seksen beş metre derin. Binlerce insan burada saklanmış."
+ELIF [echoing, informative]: "Seksen beş metre derin. Binlerce insan burada aylarca saklanmış, yaşamış."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -11417,8 +12199,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde testi kebabı yerler. Garson testiyi çekiçle kırar. Kaan ilk kez bir şey kırılınca sevinir. Hesap 350 ₺.
 
-- **GARSON EMRE** (theatrical): Testi kebabı! Kırılınca pişmiş demektir.
-- **KAAN** (laughing): İlk kez bir şey kırılınca seviniyorum.
+- **GARSON EMRE** (theatrical, tapping the jug): Testi kebabı! Dikkat, kırıyorum... Kırılınca pişmiş demektir!
+- **KAAN** (delighted): İlk kez bir şey kırılınca seviniyorum. Çini değil, sabun değil, kebap!
+- **GARSON EMRE** (laughing): Afiyet olsun. Hesap üç yüz elli lira, testinin parçası hatıra.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): NEVŞEHİR, TESTİ KEBAPÇISI · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 12.600 ₺ → 12.250 ₺ (−350 ₺) · masraf (öğle yemeği) −350 ₺
 
 ```
@@ -11438,11 +12223,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The waiter taps a sealed clay pot with a small hammer and it cracks open neatly, releasing steam; Kaan laughs and claps, Elif lays banknotes on the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The waiter taps a sealed clay pot with a small hammer and it cracks open neatly, releasing steam; Kaan laughs and claps, Elif lays banknotes on the table. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WAITER [theatrical]: "Testi kebabı! Kırılınca pişmiş demektir."
-KAAN [laughing]: "İlk kez bir şey kırılınca seviniyorum."
+WAITER [theatrical, tapping the jug]: "Testi kebabı! Dikkat, kırıyorum... Kırılınca pişmiş demektir!"
+KAAN [delighted]: "İlk kez bir şey kırılınca seviniyorum. Çini değil, sabun değil, kebap!"
+WAITER [laughing]: "Afiyet olsun. Hesap üç yüz elli lira, testinin parçası hatıra."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WAITER: real native Turkish male voice, theatrical, sounds about 26 years old, natural standard Turkish pronunciation.
@@ -11456,7 +12243,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan ducks under a low carved ceiling and almost hits his head, then stops beside a huge round stone door. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:00, after the previous shot where: Kaan ducks under a low carved ceiling and almost hits his head, then stops beside a huge round stone door. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11483,7 +12270,7 @@ CHARACTER ACTION:
 The waiter taps a sealed clay pot with a small hammer and it cracks open neatly, releasing steam; Kaan laughs and claps, Elif lays banknotes on the table. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WAITER [theatrical]: "Testi kebabı! Kırılınca pişmiş demektir."
+WAITER [theatrical, tapping the jug]: "Testi kebabı! Dikkat, kırıyorum... Kırılınca pişmiş demektir!"
 
 VOICE AND LIP SYNC:
 WAITER: real native Turkish male voice, theatrical, sounds about 26 years old, natural standard Turkish pronunciation.
@@ -11502,8 +12289,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Avanos'ta İsmail Usta Kızılırmak'ın kırmızı kiliyle çömlek yapar. Kaan çarkta dener, çömlek çöker. Elif ellerini Kaan'ın ellerinin üstüne koyar; ikinci deneme tutar.
 
-- **ÇÖMLEKÇİ İSMAİL USTA** (humorous, wise): Çamur acele sevmez. İki el yetmezse dört el.
-- **KAAN** (soft, surprised): Bak Elif, bu sefer çökmedi.
+- **ÇÖMLEKÇİ İSMAİL USTA** (patient, guiding): Çamur acele sevmez. Avanos'un kırmızı kili Kızılırmak'tan gelir. İki el yetmezse dört el.
+- **KAAN** (amazed, hands in clay): Bak Elif, bu sefer çökmedi. Senin ellerin mi tuttu, benimkiler mi?
+- **ÇÖMLEKÇİ İSMAİL USTA** (wise, smiling): İkinizinki. Çark da ortaklık gibidir, biri hızlanırsa öbürü yavaşlar.
+- **KAAN** (laughing): Not edildi usta. Elif zaten yazıyordur.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): AVANOS, ÇÖMLEK ATÖLYESİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -11522,11 +12313,14 @@ CAMERA MOVEMENT:
 slow dolly-in to their four hands on the clay. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan's clay pot collapses on the spinning wheel; Elif places her hands over his on the wet red clay and together they raise a small wobbly pot, while the old potter laughs. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan's clay pot collapses on the spinning wheel; Elif places her hands over his on the wet red clay and together they raise a small wobbly pot, while the old potter laughs. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-POTTER [humorous, wise]: "Çamur acele sevmez. İki el yetmezse dört el."
-KAAN [soft, surprised]: "Bak Elif, bu sefer çökmedi."
+POTTER [patient, guiding]: "Çamur acele sevmez. Avanos'un kırmızı kili Kızılırmak'tan gelir. İki el yetmezse dört el."
+KAAN [amazed, hands in clay]: "Bak Elif, bu sefer çökmedi. Senin ellerin mi tuttu, benimkiler mi?"
+POTTER [wise, smiling]: "İkinizinki. Çark da ortaklık gibidir, biri hızlanırsa öbürü yavaşlar."
+KAAN [laughing]: "Not edildi usta. Elif zaten yazıyordur."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 POTTER: real native Turkish male voice, patient, humorous, sounds about 69 years old, natural standard Turkish pronunciation.
@@ -11540,7 +12334,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The waiter taps a sealed clay pot with a small hammer and it cracks open neatly, releasing steam. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:00, after the previous shot where: the waiter taps a sealed clay pot with a small hammer and it cracks open neatly, releasing steam. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11567,7 +12361,7 @@ CHARACTER ACTION:
 Kaan's clay pot collapses on the spinning wheel; Elif places her hands over his on the wet red clay and together they raise a small wobbly pot, while the old potter laughs. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-POTTER [humorous, wise]: "Çamur acele sevmez. İki el yetmezse dört el."
+POTTER [patient, guiding]: "Çamur acele sevmez. Avanos'un kırmızı kili Kızılırmak'tan gelir. İki el yetmezse dört el."
 
 VOICE AND LIP SYNC:
 POTTER: real native Turkish male voice, patient, humorous, sounds about 69 years old, natural standard Turkish pronunciation.
@@ -11586,8 +12380,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 İsmail Usta'dan Avanos çömleği alırlar. Elif her birini parmağıyla tıklatıp sesini dinler. Kasadan 5.500 ₺ çıkar.
 
-- **ÇÖMLEKÇİ İSMAİL USTA** (patient): Sağlam çömlek çın diye öter. Beş bin beş yüz lira.
-- **ELİF** (warm): Hepsi çın dedi. Alıyoruz usta.
+- **ÇÖMLEKÇİ İSMAİL USTA** (instructive): Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Otuz çömlek, beş bin beş yüz lira.
+- **ELİF** (satisfied, tapping a pot): Hepsini tıklattım. Hepsi çın dedi. Beş bin beş yüz lira, alıyoruz usta.
+- **ÇÖMLEKÇİ İSMAİL USTA** (advising): Kırşehir'e götürün, orada Avanos çömleği aranır.
+- **ELİF** (smiling): Yarın Kırşehir. Çın çın satarız.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 - _Kasa videosu:_ 12.250 ₺ → 6.750 ₺ (−5.500 ₺) · alış (mal) −5.500 ₺
 
 ```
@@ -11606,11 +12403,14 @@ CAMERA MOVEMENT:
 static medium shot beside the shelves. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-POTTER [patient]: "Sağlam çömlek çın diye öter. Beş bin beş yüz lira."
-ELIF [warm]: "Hepsi çın dedi. Alıyoruz usta."
+POTTER [instructive]: "Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Otuz çömlek, beş bin beş yüz lira."
+ELIF [satisfied, tapping a pot]: "Hepsini tıklattım. Hepsi çın dedi. Beş bin beş yüz lira, alıyoruz usta."
+POTTER [advising]: "Kırşehir'e götürün, orada Avanos çömleği aranır."
+ELIF [smiling]: "Yarın Kırşehir. Çın çın satarız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 POTTER: real native Turkish male voice, patient, humorous, sounds about 69 years old, natural standard Turkish pronunciation.
@@ -11624,7 +12424,7 @@ LIGHTING:
 Interior during the day, around 16:40. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Kaan's clay pot collapses on the spinning wheel. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. Same location as the previous shot, a little later (15:00 to 16:40); the previous shot was: Kaan's clay pot collapses on the spinning wheel. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11651,7 +12451,7 @@ CHARACTER ACTION:
 Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-POTTER [patient]: "Sağlam çömlek çın diye öter. Beş bin beş yüz lira."
+POTTER [instructive]: "Sağlam çömlek çın diye öter, çatlak olan boğuk öter. Otuz çömlek, beş bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 POTTER: real native Turkish male voice, patient, humorous, sounds about 69 years old, natural standard Turkish pronunciation.
@@ -11670,8 +12470,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Akşam vadi kenarında Hamdi Amca'nın fotoğrafını kamyonetin ön paneline sıkıştırırlar.
 
-- **KAAN** (gentle): Amca artık ön koltukta. Her yolda bizimle.
-- **ELİF** (quiet promise): Ertesi gün yine yola çıkıyoruz.
+- **KAAN** (tender, fixing the photo): Amca artık ön koltukta. Her yolda bizimle. Fotoğrafı düşmez buradan.
+- **ELİF** (soft): Ertesi gün yine yola çıkıyoruz. Onun gibi.
+- **KAAN** (sincere): Elif, sen olmasan o gece köprüden kalkmazdım.
+- **ELİF** (warm, dry): Sen olmasan ben de defteri kapatırdım. Ödeştik.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): GÖREME, VADİ KENARI · 19:20
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -11689,11 +12493,14 @@ CAMERA MOVEMENT:
 static shot from inside the cab toward the dashboard. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the blue evening light Kaan tucks the faded photo into the edge of the pickup's dashboard; Elif leans in the open passenger door and looks at it. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the blue evening light Kaan tucks the faded photo into the edge of the pickup's dashboard; Elif leans in the open passenger door and looks at it. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [gentle]: "Amca artık ön koltukta. Her yolda bizimle."
-ELIF [quiet promise]: "Ertesi gün yine yola çıkıyoruz."
+KAAN [tender, fixing the photo]: "Amca artık ön koltukta. Her yolda bizimle. Fotoğrafı düşmez buradan."
+ELIF [soft]: "Ertesi gün yine yola çıkıyoruz. Onun gibi."
+KAAN [sincere]: "Elif, sen olmasan o gece köprüden kalkmazdım."
+ELIF [warm, dry]: "Sen olmasan ben de defteri kapatırdım. Ödeştik."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -11707,7 +12514,7 @@ LIGHTING:
 Early evening, around 19:20. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:20, after the previous shot where: Elif flicks a red clay pot with her fingernail and listens to the ring, then counts 5,500 Turkish lira into the potter's clay-stained hand. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11734,7 +12541,7 @@ CHARACTER ACTION:
 In the blue evening light Kaan tucks the faded photo into the edge of the pickup's dashboard; Elif leans in the open passenger door and looks at it. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [gentle]: "Amca artık ön koltukta. Her yolda bizimle."
+KAAN [tender, fixing the photo]: "Amca artık ön koltukta. Her yolda bizimle. Fotoğrafı düşmez buradan."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -11753,8 +12560,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Göreme'de yürürken parlak siyah bir kamyonet görürler: Tuncay'ın. Kasasında Hakiki Hatay Defne Sabunu diye satılan, kendi kolilerinin aynısı vardır. Elif fotoğraf çeker.
 
-- **KAAN** (whisper, furious): Bunlar bizim kolilerin aynısı.
-- **ELİF** (whisper, focused): Sus. Fotoğrafını çekiyorum. Kanıt.
+- **KAAN** (furious whisper): Bunlar bizim kolilerin aynısı. 'Hakiki Hatay Defne Sabunu'... Hâlâ satıyor!
+- **ELİF** (calm, phone raised): Sus. Fotoğrafını çekiyorum. Plakayı da, kolileri de. Kanıt.
+- **KAAN** (angry, protective): Bu adam başkalarını da kandırıyor, Elif.
+- **ELİF** (determined): Artık kandıramayacak. Zehra Abla'ya hepsini yolluyorum.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): GÖREME, SOKAK · 22:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -11772,11 +12583,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the boxes in the cargo bed. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stop in the dark street beside a shiny black pickup whose cargo cover is open; inside are cardboard boxes identical to the ones they bought, and Elif silently raises her phone to photograph them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stop in the dark street beside a shiny black pickup whose cargo cover is open; inside are cardboard boxes identical to the ones they bought, and Elif silently raises her phone to photograph them. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [whisper, furious]: "Bunlar bizim kolilerin aynısı."
-ELIF [whisper, focused]: "Sus. Fotoğrafını çekiyorum. Kanıt."
+KAAN [furious whisper]: "Bunlar bizim kolilerin aynısı. 'Hakiki Hatay Defne Sabunu'... Hâlâ satıyor!"
+ELIF [calm, phone raised]: "Sus. Fotoğrafını çekiyorum. Plakayı da, kolileri de. Kanıt."
+KAAN [angry, protective]: "Bu adam başkalarını da kandırıyor, Elif."
+ELIF [determined]: "Artık kandıramayacak. Zehra Abla'ya hepsini yolluyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -11790,7 +12604,7 @@ LIGHTING:
 Night, around 22:00. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: In the blue evening light Kaan tucks the faded photo into the edge of the pickup's dashboard. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. New location: time has moved on from 19:20 to 22:00, after the previous shot where: In the blue evening light Kaan tucks the faded photo into the edge of the pickup's dashboard. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11817,7 +12631,7 @@ CHARACTER ACTION:
 Kaan and Elif stop in the dark street beside a shiny black pickup whose cargo cover is open; inside are cardboard boxes identical to the ones they bought, and Elif silently raises her phone to photograph them. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [whisper, furious]: "Bunlar bizim kolilerin aynısı."
+KAAN [furious whisper]: "Bunlar bizim kolilerin aynısı. 'Hakiki Hatay Defne Sabunu'... Hâlâ satıyor!"
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -11903,9 +12717,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Yolda Elif Göreme fotoğraflarını Zehra Abla'ya yollar. Zehra Abla arar: kanıt toplasınlar, savcılığa beraber gideceklerdir. Yol 300 ₺.
 
-- **ZEHRA ABLA (telefon)** (blunt, protective): Kanıt topla kızım. Savcılığa beraber gideriz.
-- **ELİF** (determined): Topluyoruz abla. Her şeyin fotoğrafı var.
+- **ZEHRA ABLA (telefon)** (serious, protective): Kızım, fotoğrafları gördüm. Kanıt topla, hiçbirini silme. Savcılığa beraber gideriz.
+- **ELİF** (focused): Topluyoruz abla. Her şeyin fotoğrafı var: makbuz, plaka, koliler.
+- **ZEHRA ABLA (telefon)** (proud): Aferin size. Dürüst kalan sonunda kazanır.
+- **ELİF** (quiet, resolute): Kazanmasak da dürüst kalacağız. Söz.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR · BÖLÜM 17 · 07:30
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 6.750 ₺ → 6.450 ₺ (−300 ₺) · yol (mazot) −300 ₺
 
 ```
@@ -11925,11 +12742,14 @@ CAMERA MOVEMENT:
 static shot from the back seat between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif sends photos from her phone in the passenger seat, then puts the call on speaker; Kaan drives with both hands on the wheel and nods firmly. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif sends photos from her phone in the passenger seat, then puts the call on speaker; Kaan drives with both hands on the wheel and nods firmly. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [blunt, protective]: "Kanıt topla kızım. Savcılığa beraber gideriz."
-ELIF [determined]: "Topluyoruz abla. Her şeyin fotoğrafı var."
+ZEHRA ABLA (off-screen, from the phone speaker) [serious, protective]: "Kızım, fotoğrafları gördüm. Kanıt topla, hiçbirini silme. Savcılığa beraber gideriz."
+ELIF [focused]: "Topluyoruz abla. Her şeyin fotoğrafı var: makbuz, plaka, koliler."
+ZEHRA ABLA (off-screen, from the phone speaker) [proud]: "Aferin size. Dürüst kalan sonunda kazanır."
+ELIF [quiet, resolute]: "Kazanmasak da dürüst kalacağız. Söz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -11943,7 +12763,7 @@ LIGHTING:
 Morning, around 07:30. Bright clean sunlight at a low angle from camera-left. Windy, coats and hair moving gently in the breeze. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -11971,7 +12791,7 @@ CHARACTER ACTION:
 Elif sends photos from her phone in the passenger seat, then puts the call on speaker; Kaan drives with both hands on the wheel and nods firmly. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [blunt, protective]: "Kanıt topla kızım. Savcılığa beraber gideriz."
+ZEHRA ABLA (off-screen, from the phone speaker) [serious, protective]: "Kızım, fotoğrafları gördüm. Kanıt topla, hiçbirini silme. Savcılığa beraber gideriz."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -11990,8 +12810,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kırşehir'de bir hediyelik eşya dükkânına Avanos çömleği satarlar. Serkan Bey çömleği tıklatıp sesini dinler. Kasaya 8.000 ₺ girer.
 
-- **HEDİYELİKÇİ SERKAN** (cheerful): Avanos'un çömleği sağlam öter. Sekiz bin lira.
-- **ELİF** (dry, warm): Biz de sağlam öğrendik: tıklat, sonra al.
+- **HEDİYELİKÇİ SERKAN** (tapping, pleased): Avanos'un çömleği sağlam öter. Bakın, çın çın. Hepsini alıyorum.
+- **ELİF** (businesslike): Otuz çömlek, toplam sekiz bin lira.
+- **HEDİYELİKÇİ SERKAN** (impressed): Sekiz bin lira, buyurun. Siz bu işi biliyorsunuz.
+- **ELİF** (dry, smiling): Sağlam öğrendik: önce tıklat, sonra al.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR, HEDİYELİK EŞYA DÜKKÂNI · 09:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 6.450 ₺ → 14.450 ₺ (+8.000 ₺) · satış +8.000 ₺
 
 ```
@@ -12010,11 +12834,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GIFT SHOP OWNER [cheerful]: "Avanos'un çömleği sağlam öter. Sekiz bin lira."
-ELIF [dry, warm]: "Biz de sağlam öğrendik: tıklat, sonra al."
+GIFT SHOP OWNER [tapping, pleased]: "Avanos'un çömleği sağlam öter. Bakın, çın çın. Hepsini alıyorum."
+ELIF [businesslike]: "Otuz çömlek, toplam sekiz bin lira."
+GIFT SHOP OWNER [impressed]: "Sekiz bin lira, buyurun. Siz bu işi biliyorsunuz."
+ELIF [dry, smiling]: "Sağlam öğrendik: önce tıklat, sonra al."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 GIFT SHOP OWNER: real native Turkish male voice, mild, cheerful, sounds about 41 years old, natural standard Turkish pronunciation.
@@ -12028,7 +12855,7 @@ LIGHTING:
 Morning, around 09:40. Bright clean sunlight at a low angle from camera-left. Windy, coats and hair moving gently in the breeze. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Elif sends photos from her phone in the passenger seat, then puts the call on speaker. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:30 to 09:40, after the previous shot where: Elif sends photos from her phone in the passenger seat, then puts the call on speaker. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12055,7 +12882,7 @@ CHARACTER ACTION:
 The shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-GIFT SHOP OWNER [cheerful]: "Avanos'un çömleği sağlam öter. Sekiz bin lira."
+GIFT SHOP OWNER [tapping, pleased]: "Avanos'un çömleği sağlam öter. Bakın, çın çın. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 GIFT SHOP OWNER: real native Turkish male voice, mild, cheerful, sounds about 41 years old, natural standard Turkish pronunciation.
@@ -12074,8 +12901,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Cacabey Medresesi'nin önündedirler. Bilgi: medrese 1272'de gökbilim eğitimi için kurulmuş, Anadolu'nun ilk gözlemevlerinden biridir.
 
-- **ELİF** (informative): Bin iki yüz yetmiş ikide gökbilim için kurulmuş. İlk gözlemevlerinden.
-- **KAAN** (wry): Yıldızları saymışlar. Biz bozuklukları sayıyoruz.
+- **ELİF** (informative, looking up): Bin iki yüz yetmiş ikide gökbilim için kurulmuş. Anadolu'nun ilk gözlemevlerinden biri.
+- **KAAN** (joking): Yıldızları saymışlar. Biz bozuklukları sayıyoruz.
+- **ELİF** (thoughtful): Onlar da sabırla saymış. Bir gecede değil.
+- **KAAN** (rolling his eyes, smiling): Sabır yine. Bugün kaçıncı kez duyuyorum?
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): CACABEY MEDRESESİ · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -12093,11 +12924,14 @@ CAMERA MOVEMENT:
 slow dolly-in toward the carved portal. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif stand before the carved stone portal of the old madrasa; Kaan tilts his head back toward the slim minaret, Elif reads from her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif stand before the carved stone portal of the old madrasa; Kaan tilts his head back toward the slim minaret, Elif reads from her small brown notebook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Bin iki yüz yetmiş ikide gökbilim için kurulmuş. İlk gözlemevlerinden."
-KAAN [wry]: "Yıldızları saymışlar. Biz bozuklukları sayıyoruz."
+ELIF [informative, looking up]: "Bin iki yüz yetmiş ikide gökbilim için kurulmuş. Anadolu'nun ilk gözlemevlerinden biri."
+KAAN [joking]: "Yıldızları saymışlar. Biz bozuklukları sayıyoruz."
+ELIF [thoughtful]: "Onlar da sabırla saymış. Bir gecede değil."
+KAAN [rolling his eyes, smiling]: "Sabır yine. Bugün kaçıncı kez duyuyorum?"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -12111,7 +12945,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Windy, coats and hair moving gently in the breeze. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:40 to 11:10, after the previous shot where: the shop owner flicks a red clay pot, listens, smiles and counts 8,000 Turkish lira into Elif's hand at the front window. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12138,7 +12972,7 @@ CHARACTER ACTION:
 Kaan and Elif stand before the carved stone portal of the old madrasa; Kaan tilts his head back toward the slim minaret, Elif reads from her small brown notebook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Bin iki yüz yetmiş ikide gökbilim için kurulmuş. İlk gözlemevlerinden."
+ELIF [informative, looking up]: "Bin iki yüz yetmiş ikide gökbilim için kurulmuş. Anadolu'nun ilk gözlemevlerinden biri."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -12157,8 +12991,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Kırşehir'in çullamasını yerler: ince yufka katları arasında tavuk. Hesap 300 ₺.
 
-- **AŞÇI MÜZEYYEN** (chatty): Çullama, yufka yufka sabırla dizilir.
-- **KAAN** (laughing): Sabır yine. Herkes aynı şeyi söylüyor.
+- **AŞÇI MÜZEYYEN** (warm, serving): Çullama, yufka yufka sabırla dizilir. Arasına tavuk, üstüne tereyağı. Acele eden yanar.
+- **KAAN** (laughing): Sabır yine! Herkes aynı şeyi söylüyor. Bu bir komplo.
+- **AŞÇI MÜZEYYEN** (amused): Komplo değil evlat, tecrübe. Hesap üç yüz lira, afiyet olsun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR, EV YEMEKLERİ LOKANTASI · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 14.450 ₺ → 14.150 ₺ (−300 ₺) · masraf (öğle yemeği) −300 ₺
 
 ```
@@ -12178,11 +13015,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook sets a round tray of thin layered pastry with shredded chicken on the table and cuts a wedge for each; Kaan lifts his piece, Elif pays the cook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook sets a round tray of thin layered pastry with shredded chicken on the table and cuts a wedge for each; Kaan lifts his piece, Elif pays the cook. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [chatty]: "Çullama, yufka yufka sabırla dizilir."
-KAAN [laughing]: "Sabır yine. Herkes aynı şeyi söylüyor."
+COOK [warm, serving]: "Çullama, yufka yufka sabırla dizilir. Arasına tavuk, üstüne tereyağı. Acele eden yanar."
+KAAN [laughing]: "Sabır yine! Herkes aynı şeyi söylüyor. Bu bir komplo."
+COOK [amused]: "Komplo değil evlat, tecrübe. Hesap üç yüz lira, afiyet olsun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish female voice, warm, chatty, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -12196,7 +13035,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif stand before the carved stone portal of the old madrasa. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:00, after the previous shot where: Kaan and Elif stand before the carved stone portal of the old madrasa. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12223,7 +13062,7 @@ CHARACTER ACTION:
 The cook sets a round tray of thin layered pastry with shredded chicken on the table and cuts a wedge for each; Kaan lifts his piece, Elif pays the cook. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK [chatty]: "Çullama, yufka yufka sabırla dizilir."
+COOK [warm, serving]: "Çullama, yufka yufka sabırla dizilir. Arasına tavuk, üstüne tereyağı. Acele eden yanar."
 
 VOICE AND LIP SYNC:
 COOK: real native Turkish female voice, warm, chatty, sounds about 60 years old, natural standard Turkish pronunciation.
@@ -12242,8 +13081,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Bağlama atölyesinde Veysel Usta, Kırşehirli ozan Neşet Ertaş'ın bir türküsünü çalar. Kaan sessizce dinler, gözleri dolar.
 
-- **BAĞLAMA USTASI VEYSEL** (deep, gentle): Neşet Ertaş bu topraklardan. Bozkırın sesi onun sesidir.
-- **KAAN** (moved): Bu ses insanın içini bir kasa gibi açıyor.
+- **BAĞLAMA USTASI VEYSEL** (reverent, tuning the bağlama): Neşet Ertaş bu topraklardan. Bozkırın sesi onun sesidir. Dinle, acele etme.
+- **KAAN** (moved, eyes glistening): Bu ses insanın içini bir kasa gibi açıyor. Ne varsa dökülüyor.
+- **BAĞLAMA USTASI VEYSEL** (gentle): Türkü öyledir. Saklayamazsın.
+- **KAAN** (quiet, emotional): Amcamı düşündüm. Yanan TIR'ı. Ertesi gün yola çıkmasını.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR, BAĞLAMA ATÖLYESİ · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -12261,11 +13104,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the hands on the bağlama. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old saz maker sits on a stool and plays a slow melody on a long-necked bağlama; Kaan stands still among the hanging instruments, listening, and wipes one eye. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old saz maker sits on a stool and plays a slow melody on a long-necked bağlama; Kaan stands still among the hanging instruments, listening, and wipes one eye. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-SAZ MAKER [deep, gentle]: "Neşet Ertaş bu topraklardan. Bozkırın sesi onun sesidir."
-KAAN [moved]: "Bu ses insanın içini bir kasa gibi açıyor."
+SAZ MAKER [reverent, tuning the bağlama]: "Neşet Ertaş bu topraklardan. Bozkırın sesi onun sesidir. Dinle, acele etme."
+KAAN [moved, eyes glistening]: "Bu ses insanın içini bir kasa gibi açıyor. Ne varsa dökülüyor."
+SAZ MAKER [gentle]: "Türkü öyledir. Saklayamazsın."
+KAAN [quiet, emotional]: "Amcamı düşündüm. Yanan TIR'ı. Ertesi gün yola çıkmasını."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 SAZ MAKER: real native Turkish male voice, deep, gentle, sounds about 66 years old, natural standard Turkish pronunciation.
@@ -12279,7 +13125,7 @@ LIGHTING:
 Interior during the day, around 15:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook sets a round tray of thin layered pastry with shredded chicken on the table and cuts a wedge for each. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:00, after the previous shot where: the cook sets a round tray of thin layered pastry with shredded chicken on the table and cuts a wedge for each. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12306,7 +13152,7 @@ CHARACTER ACTION:
 The old saz maker sits on a stool and plays a slow melody on a long-necked bağlama; Kaan stands still among the hanging instruments, listening, and wipes one eye. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-SAZ MAKER [deep, gentle]: "Neşet Ertaş bu topraklardan. Bozkırın sesi onun sesidir."
+SAZ MAKER [reverent, tuning the bağlama]: "Neşet Ertaş bu topraklardan. Bozkırın sesi onun sesidir. Dinle, acele etme."
 
 VOICE AND LIP SYNC:
 SAZ MAKER: real native Turkish male voice, deep, gentle, sounds about 66 years old, natural standard Turkish pronunciation.
@@ -12325,8 +13171,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Kaman'da Hasan Bey'den Kaman cevizi alırlar. Elif çuvalın en dibinden avuçla ceviz çıkarıp kırar. Kasadan 6.000 ₺ çıkar.
 
-- **KAMANLI CEVİZCİ HASAN** (friendly): Kaman cevizi, dibi de üstü de dolu. Altı bin lira.
-- **ELİF** (satisfied): Dibine baktım. Dolu. Alıyoruz.
+- **KAMANLI CEVİZCİ HASAN** (proud, confident): Kaman cevizi, dibi de üstü de dolu. Çuvalın neresinden istersen al, kır. Altı bin lira.
+- **ELİF** (careful, cracking walnuts): En dibinden alıyorum. Kırdım... Dolu. Bir tane daha... O da dolu.
+- **KAMANLI CEVİZCİ HASAN** (laughing): Kırk yıllık ceviz işi kızım. Sahtesi bende olmaz.
+- **ELİF** (satisfied): Biliyorum. Altı bin lira, alıyoruz.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KAMAN, CEVİZ DEPOSU · 16:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 14.150 ₺ → 8.150 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
 
 ```
@@ -12345,11 +13195,14 @@ CAMERA MOVEMENT:
 static medium shot beside the sacks. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT FARMER [friendly]: "Kaman cevizi, dibi de üstü de dolu. Altı bin lira."
-ELIF [satisfied]: "Dibine baktım. Dolu. Alıyoruz."
+WALNUT FARMER [proud, confident]: "Kaman cevizi, dibi de üstü de dolu. Çuvalın neresinden istersen al, kır. Altı bin lira."
+ELIF [careful, cracking walnuts]: "En dibinden alıyorum. Kırdım... Dolu. Bir tane daha... O da dolu."
+WALNUT FARMER [laughing]: "Kırk yıllık ceviz işi kızım. Sahtesi bende olmaz."
+ELIF [satisfied]: "Biliyorum. Altı bin lira, alıyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 WALNUT FARMER: real native Turkish male voice, plain, friendly, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -12363,7 +13216,7 @@ LIGHTING:
 Afternoon, around 16:40. Warm sunlight at a lowering angle from camera-right. Windy, coats and hair moving gently in the breeze. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: The old saz maker sits on a stool and plays a slow melody on a long-necked bağlama. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:00 to 16:40, after the previous shot where: the old saz maker sits on a stool and plays a slow melody on a long-necked bağlama. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12390,7 +13243,7 @@ CHARACTER ACTION:
 Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-WALNUT FARMER [friendly]: "Kaman cevizi, dibi de üstü de dolu. Altı bin lira."
+WALNUT FARMER [proud, confident]: "Kaman cevizi, dibi de üstü de dolu. Çuvalın neresinden istersen al, kır. Altı bin lira."
 
 VOICE AND LIP SYNC:
 WALNUT FARMER: real native Turkish male voice, plain, friendly, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -12409,8 +13262,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Otel odasında Elif kanıt dosyasını düzenler: makbuz, kira sözleşmesi, plaka ve Göreme fotoğrafları. Kaan dosyayı kaldırıp tartar.
 
-- **KAAN** (serious): Bu dosya bütün sabunlardan ağır.
-- **ELİF** (quiet): Ağır olsun. Hakikat ağır gelir.
+- **KAAN** (weighing it in his hands): Bu dosya bütün sabunlardan ağır. Makbuz, sözleşme, plaka, fotoğraflar...
+- **ELİF** (calm): Ağır olsun. Hakikat ağır gelir. Ama taşınır.
+- **KAAN** (uncertain): Yarın ne olacak sence?
+- **ELİF** (steady): Bilmiyorum. Ama dosya hazır, biz de hazırız.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): KIRŞEHİR, OTEL ODASI · 19:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -12428,11 +13285,14 @@ CAMERA MOVEMENT:
 static medium shot from the foot of the bed. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif arranges printed photos and the receipt into a neat folder on the bed; Kaan picks up the thick folder and weighs it in his hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif arranges printed photos and the receipt into a neat folder on the bed; Kaan picks up the thick folder and weighs it in his hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [serious]: "Bu dosya bütün sabunlardan ağır."
-ELIF [quiet]: "Ağır olsun. Hakikat ağır gelir."
+KAAN [weighing it in his hands]: "Bu dosya bütün sabunlardan ağır. Makbuz, sözleşme, plaka, fotoğraflar..."
+ELIF [calm]: "Ağır olsun. Hakikat ağır gelir. Ama taşınır."
+KAAN [uncertain]: "Yarın ne olacak sence?"
+ELIF [steady]: "Bilmiyorum. Ama dosya hazır, biz de hazırız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -12446,7 +13306,7 @@ LIGHTING:
 Interior at night, around 19:40. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:40, after the previous shot where: Elif plunges her arm deep into a burlap sack, pulls out a handful of walnuts from the bottom, cracks one in her palm, nods and counts 6,000 Turkish lira onto the wooden scale. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12473,7 +13333,7 @@ CHARACTER ACTION:
 Elif arranges printed photos and the receipt into a neat folder on the bed; Kaan picks up the thick folder and weighs it in his hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [serious]: "Bu dosya bütün sabunlardan ağır."
+KAAN [weighing it in his hands]: "Bu dosya bütün sabunlardan ağır. Makbuz, sözleşme, plaka, fotoğraflar..."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -12492,8 +13352,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Zehra Abla arar: Sedat yakalanmıştır ve ifadesinde bir isim vermiştir. Yarın Ankara'da olmaları gerekir.
 
-- **ZEHRA ABLA (telefon)** (serious): Sedat yakalandı. İfadesinde bir isim verdi. Yarın Ankara'dasınız.
-- **ELİF** (breathless): Hangi isim abla?
+- **ZEHRA ABLA (telefon)** (urgent): Kızım, Sedat yakalandı. İfadesinde bir isim verdi. Yarın Ankara'dasınız.
+- **ELİF** (breathless): Hangi isim abla? Söyle lütfen.
+- **ZEHRA ABLA (telefon)** (firm, careful): Telefonda olmaz. Yarın sabah ararım. Erken yatın.
+- **ELİF** (tense, turning to him): Kaan, kalk. Yarın Ankara'ya gidiyoruz.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -12512,11 +13375,14 @@ CAMERA MOVEMENT:
 slow dolly-in to the phone between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif answers her phone on speaker; she and Kaan freeze and stare at each other across the papers on the bed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif answers her phone on speaker; she and Kaan freeze and stare at each other across the papers on the bed. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [serious]: "Sedat yakalandı. İfadesinde bir isim verdi. Yarın Ankara'dasınız."
-ELIF [breathless]: "Hangi isim abla?"
+ZEHRA ABLA (off-screen, from the phone speaker) [urgent]: "Kızım, Sedat yakalandı. İfadesinde bir isim verdi. Yarın Ankara'dasınız."
+ELIF [breathless]: "Hangi isim abla? Söyle lütfen."
+ZEHRA ABLA (off-screen, from the phone speaker) [firm, careful]: "Telefonda olmaz. Yarın sabah ararım. Erken yatın."
+ELIF [tense, turning to him]: "Kaan, kalk. Yarın Ankara'ya gidiyoruz."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -12530,7 +13396,7 @@ LIGHTING:
 Interior at night, around 22:10. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Elif arranges printed photos and the receipt into a neat folder on the bed. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:40 to 22:10); the previous shot was: Elif arranges printed photos and the receipt into a neat folder on the bed. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12558,7 +13424,7 @@ CHARACTER ACTION:
 Elif answers her phone on speaker; she and Kaan freeze and stare at each other across the papers on the bed. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [serious]: "Sedat yakalandı. İfadesinde bir isim verdi. Yarın Ankara'dasınız."
+ZEHRA ABLA (off-screen, from the phone speaker) [urgent]: "Kızım, Sedat yakalandı. İfadesinde bir isim verdi. Yarın Ankara'dasınız."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -12645,9 +13511,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Ankara yolunda Zehra Abla arar ve ismi söyler: Tuncay. Kaan'ın elleri direksiyonu sıkar. Yol 350 ₺.
 
-- **ZEHRA ABLA (telefon)** (low, grave): İsim Tuncay. Sedat her şeyi anlattı.
-- **KAAN** (jaw clenched): Biliyorduk. Ama duymak başka.
+- **ZEHRA ABLA (telefon)** (grave): İsim Tuncay. Sedat her şeyi anlattı: depo, sahte sabun, makbuz.
+- **KAAN** (hands tightening on the wheel): Biliyorduk. Ama duymak başka.
+- **ZEHRA ABLA (telefon)** (steady): Bugün öğleden sonra adliyede buluşuyoruz. Sakin olun.
+- **KAAN** (tight-lipped, calm): Sakiniz abla. Dosya Elif'in kucağında, her şey hazır.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA · BÖLÜM 18 · 06:30
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 8.150 ₺ → 7.800 ₺ (−350 ₺) · yol (mazot) −350 ₺
 
 ```
@@ -12667,11 +13536,14 @@ CAMERA MOVEMENT:
 static shot from the back seat between them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-In the cab at dawn Kaan's knuckles whiten on the steering wheel; Elif, holding the phone on speaker, closes her eyes for a second. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+In the cab at dawn Kaan's knuckles whiten on the steering wheel; Elif, holding the phone on speaker, closes her eyes for a second. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [low, grave]: "İsim Tuncay. Sedat her şeyi anlattı."
-KAAN [jaw clenched]: "Biliyorduk. Ama duymak başka."
+ZEHRA ABLA (off-screen, from the phone speaker) [grave]: "İsim Tuncay. Sedat her şeyi anlattı: depo, sahte sabun, makbuz."
+KAAN [hands tightening on the wheel]: "Biliyorduk. Ama duymak başka."
+ZEHRA ABLA (off-screen, from the phone speaker) [steady]: "Bugün öğleden sonra adliyede buluşuyoruz. Sakin olun."
+KAAN [tight-lipped, calm]: "Sakiniz abla. Dosya Elif'in kucağında, her şey hazır."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -12685,7 +13557,7 @@ LIGHTING:
 Dawn, around 06:30. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12713,7 +13585,7 @@ CHARACTER ACTION:
 In the cab at dawn Kaan's knuckles whiten on the steering wheel; Elif, holding the phone on speaker, closes her eyes for a second. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [low, grave]: "İsim Tuncay. Sedat her şeyi anlattı."
+ZEHRA ABLA (off-screen, from the phone speaker) [grave]: "İsim Tuncay. Sedat her şeyi anlattı: depo, sahte sabun, makbuz."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -12732,8 +13604,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Ulus'ta eski bir kuruyemişçiye Kaman cevizi satarlar. Tahsin Bey bir cevizi kırıp tadar, hepsini alır. Kasaya 9.500 ₺ girer.
 
-- **ULUSLU KURUYEMİŞÇİ TAHSİN** (courteous): Kaman cevizi, içi dolu. Elli yıllık dükkânıma layık. Dokuz bin beş yüz lira.
-- **ELİF** (grateful): Bugün zor bir gün. Bu iyi başladı.
+- **ULUSLU KURUYEMİŞÇİ TAHSİN** (cracking a walnut, pleased): Kaman cevizi, içi dolu, yağlı. Elli yıllık dükkânıma layık. Hepsini alıyorum.
+- **ELİF** (businesslike): Kırk kilo, toplam dokuz bin beş yüz lira.
+- **ULUSLU KURUYEMİŞÇİ TAHSİN** (kind, noticing): Dokuz bin beş yüz lira, buyurun. Yüzünüz gergin, hayırdır gençler?
+- **ELİF** (small smile): Bugün zor bir gün. Ama bu iyi başladı.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ULUS, KURUYEMİŞÇİ · 09:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 7.800 ₺ → 17.300 ₺ (+9.500 ₺) · satış +9.500 ₺
 
 ```
@@ -12752,11 +13628,14 @@ CAMERA MOVEMENT:
 over-the-shoulder shot from behind Elif toward the shop owner. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NUT SHOP OWNER [courteous]: "Kaman cevizi, içi dolu. Elli yıllık dükkânıma layık. Dokuz bin beş yüz lira."
-ELIF [grateful]: "Bugün zor bir gün. Bu iyi başladı."
+NUT SHOP OWNER [cracking a walnut, pleased]: "Kaman cevizi, içi dolu, yağlı. Elli yıllık dükkânıma layık. Hepsini alıyorum."
+ELIF [businesslike]: "Kırk kilo, toplam dokuz bin beş yüz lira."
+NUT SHOP OWNER [kind, noticing]: "Dokuz bin beş yüz lira, buyurun. Yüzünüz gergin, hayırdır gençler?"
+ELIF [small smile]: "Bugün zor bir gün. Ama bu iyi başladı."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 NUT SHOP OWNER: real native Turkish male voice, courteous, sounds about 68 years old, natural standard Turkish pronunciation.
@@ -12770,7 +13649,7 @@ LIGHTING:
 Morning, around 09:00. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: In the cab at dawn Kaan's knuckles whiten on the steering wheel. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 06:30 to 09:00, after the previous shot where: In the cab at dawn Kaan's knuckles whiten on the steering wheel. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12797,7 +13676,7 @@ CHARACTER ACTION:
 The old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NUT SHOP OWNER [courteous]: "Kaman cevizi, içi dolu. Elli yıllık dükkânıma layık. Dokuz bin beş yüz lira."
+NUT SHOP OWNER [cracking a walnut, pleased]: "Kaman cevizi, içi dolu, yağlı. Elli yıllık dükkânıma layık. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 NUT SHOP OWNER: real native Turkish male voice, courteous, sounds about 68 years old, natural standard Turkish pronunciation.
@@ -12816,8 +13695,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Anıtkabir'i ziyaret ederler, Aslanlı Yol'da sessizce yürürler. Bilgi: Ankara 13 Ekim 1923'te Türkiye'nin başkenti oldu.
 
-- **ELİF** (quiet, respectful): Ankara on üç Ekim bin dokuz yüz yirmi üçte başkent oldu.
-- **KAAN** (resolved): Bugün doğru olanı yapacağız.
+- **ELİF** (hushed, respectful): Ankara on üç Ekim bin dokuz yüz yirmi üçte başkent oldu. Burası da en sessiz yeri.
+- **KAAN** (quiet, determined): Bugün doğru olanı yapacağız. Ne olursa olsun.
+- **ELİF** (soft): Doğru olan bazen pahalıdır.
+- **KAAN** (firm): Biz pahalıyı da gördük, ucuzu da. Bu sefer doğrusu.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANITKABİR · 10:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -12835,11 +13718,14 @@ CAMERA MOVEMENT:
 slow tracking shot behind them along the lion road. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk slowly and silently side by side down the long stone road lined with lion statues toward the mausoleum. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk slowly and silently side by side down the long stone road lined with lion statues toward the mausoleum. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet, respectful]: "Ankara on üç Ekim bin dokuz yüz yirmi üçte başkent oldu."
-KAAN [resolved]: "Bugün doğru olanı yapacağız."
+ELIF [hushed, respectful]: "Ankara on üç Ekim bin dokuz yüz yirmi üçte başkent oldu. Burası da en sessiz yeri."
+KAAN [quiet, determined]: "Bugün doğru olanı yapacağız. Ne olursa olsun."
+ELIF [soft]: "Doğru olan bazen pahalıdır."
+KAAN [firm]: "Biz pahalıyı da gördük, ucuzu da. Bu sefer doğrusu."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -12853,7 +13739,7 @@ LIGHTING:
 Morning, around 10:40. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:00 to 10:40, after the previous shot where: the old shop owner cracks a walnut in his palm, tastes it, nods and counts 9,500 Turkish lira onto the brass scale for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12880,7 +13766,7 @@ CHARACTER ACTION:
 Kaan and Elif walk slowly and silently side by side down the long stone road lined with lion statues toward the mausoleum. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [quiet, respectful]: "Ankara on üç Ekim bin dokuz yüz yirmi üçte başkent oldu."
+ELIF [hushed, respectful]: "Ankara on üç Ekim bin dokuz yüz yirmi üçte başkent oldu. Burası da en sessiz yeri."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -12899,8 +13785,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Ankara tava yerler: pirinç, et ve arpa şehriye. Hesap 400 ₺. Kaan ifadeden önce gergindir.
 
-- **LOKANTACI SEVDA** (friendly): Ankara tava. Sıcak sıcak, sinire iyi gelir.
-- **ELİF** (caring, firm): Ye Kaan. İfadeyi aç karnına vermeyiz.
+- **LOKANTACI SEVDA** (motherly): Ankara tava. Pirinç, et, arpa şehriye. Sıcak sıcak, sinire iyi gelir.
+- **ELİF** (concerned): Ye, Kaan. İfadeyi aç karnına vermeyiz. Elin titriyor.
+- **LOKANTACI SEVDA** (kind): Hesap dört yüz lira. Bir çay da benden, sakinleştirir.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA, LOKANTA · 12:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 17.300 ₺ → 16.900 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
@@ -12920,11 +13809,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The restaurant owner scoops rice with meat from a copper pan onto two plates; Kaan pushes the food around nervously, Elif slides his plate closer and pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The restaurant owner scoops rice with meat from a copper pan onto two plates; Kaan pushes the food around nervously, Elif slides his plate closer and pays. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [friendly]: "Ankara tava. Sıcak sıcak, sinire iyi gelir."
-ELIF [caring, firm]: "Ye Kaan. İfadeyi aç karnına vermeyiz."
+RESTAURANT OWNER [motherly]: "Ankara tava. Pirinç, et, arpa şehriye. Sıcak sıcak, sinire iyi gelir."
+ELIF [concerned]: "Ye, Kaan. İfadeyi aç karnına vermeyiz. Elin titriyor."
+RESTAURANT OWNER [kind]: "Hesap dört yüz lira. Bir çay da benden, sakinleştirir."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish female voice, quick, friendly, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -12938,7 +13829,7 @@ LIGHTING:
 Interior during the day, around 12:30. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk slowly and silently side by side down the long stone road lined with lion statues toward the mausoleum. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 10:40 to 12:30, after the previous shot where: Kaan and Elif walk slowly and silently side by side down the long stone road lined with lion statues toward the mausoleum. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -12965,7 +13856,7 @@ CHARACTER ACTION:
 The restaurant owner scoops rice with meat from a copper pan onto two plates; Kaan pushes the food around nervously, Elif slides his plate closer and pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-RESTAURANT OWNER [friendly]: "Ankara tava. Sıcak sıcak, sinire iyi gelir."
+RESTAURANT OWNER [motherly]: "Ankara tava. Pirinç, et, arpa şehriye. Sıcak sıcak, sinire iyi gelir."
 
 VOICE AND LIP SYNC:
 RESTAURANT OWNER: real native Turkish female voice, quick, friendly, sounds about 50 years old, natural standard Turkish pronunciation.
@@ -12984,8 +13875,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Adliye önünde Zehra Abla'yla buluşurlar. Zehra Abla tanık olarak gelmiştir. Elif kanıt dosyasını teslim etmeye hazırdır.
 
-- **ZEHRA ABLA** (strong, motherly): Ben tanığım. Siz dürüst kaldınız, gerisini hakikat söyler.
-- **ELİF** (steady): Dosya hazır abla. Her kuruşun belgesi var.
+- **ZEHRA ABLA** (strong, reassuring): Ben tanığım. Siz dürüst kaldınız, gerisini hakikat söyler. Korkmayın.
+- **ELİF** (composed): Dosya hazır abla. Her kuruşun belgesi var, her fotoğrafın saati.
+- **ZEHRA ABLA** (approving): Aferin kızım. İçeride sadece doğruyu anlatın, süslemeden.
+- **ELİF** (steady): Süslemeyiz. Rakamlar kendini anlatır.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA ADLİYESİ ÖNÜ · 14:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -13004,11 +13899,14 @@ CAMERA MOVEMENT:
 slow dolly-in up the steps toward the three of them. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-On the courthouse steps Zehra Abla squeezes Elif's shoulder and taps the thick folder under Elif's arm; Kaan stands beside them, straightening his olive green bomber jacket. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+On the courthouse steps Zehra Abla squeezes Elif's shoulder and taps the thick folder under Elif's arm; Kaan stands beside them, straightening his olive green bomber jacket. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA [strong, motherly]: "Ben tanığım. Siz dürüst kaldınız, gerisini hakikat söyler."
-ELIF [steady]: "Dosya hazır abla. Her kuruşun belgesi var."
+ZEHRA ABLA [strong, reassuring]: "Ben tanığım. Siz dürüst kaldınız, gerisini hakikat söyler. Korkmayın."
+ELIF [composed]: "Dosya hazır abla. Her kuruşun belgesi var, her fotoğrafın saati."
+ZEHRA ABLA [approving]: "Aferin kızım. İçeride sadece doğruyu anlatın, süslemeden."
+ELIF [steady]: "Süslemeyiz. Rakamlar kendini anlatır."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly.
@@ -13022,7 +13920,7 @@ LIGHTING:
 Afternoon, around 14:30. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The restaurant owner scoops rice with meat from a copper pan onto two plates. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 12:30 to 14:30, after the previous shot where: the restaurant owner scoops rice with meat from a copper pan onto two plates. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13049,7 +13947,7 @@ CHARACTER ACTION:
 On the courthouse steps Zehra Abla squeezes Elif's shoulder and taps the thick folder under Elif's arm; Kaan stands beside them, straightening his olive green bomber jacket. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA [strong, motherly]: "Ben tanığım. Siz dürüst kaldınız, gerisini hakikat söyler."
+ZEHRA ABLA [strong, reassuring]: "Ben tanığım. Siz dürüst kaldınız, gerisini hakikat söyler. Korkmayın."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly.
@@ -13068,8 +13966,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 İfadeden sonra bir dükkândan Beypazarı kurusu alırlar. Kaan çuvalın dibinden bir paket çekip açtırır. Kasadan 6.500 ₺ çıkar.
 
-- **BEYPAZARILI FIRINCI ORHAN** (proud): Beypazarı kurusu, odun fırınından. Altı bin beş yüz lira.
-- **KAAN** (small grin): Dibinden açtım, çıtır. Kural iki.
+- **BEYPAZARILI FIRINCI ORHAN** (proud): Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. Altı bin beş yüz lira.
+- **KAAN** (checking, relieved): Dibinden bir paket çektim, açtım... Çıtır. Kural iki.
+- **BEYPAZARILI FIRINCI ORHAN** (amused): Kural mı? Siz kurallı tüccarsınız desene.
+- **KAAN** (wry smile): Pahalıya öğrendik usta. Altı bin beş yüz lira, buyurun.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ANKARA, BEYPAZARI KURUSU DÜKKÂNI · 17:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 16.900 ₺ → 10.400 ₺ (−6.500 ₺) · alış (mal) −6.500 ₺
 
 ```
@@ -13088,11 +13990,14 @@ CAMERA MOVEMENT:
 static medium shot across the counter. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından. Altı bin beş yüz lira."
-KAAN [small grin]: "Dibinden açtım, çıtır. Kural iki."
+BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. Altı bin beş yüz lira."
+KAAN [checking, relieved]: "Dibinden bir paket çektim, açtım... Çıtır. Kural iki."
+BAKER FROM BEYPAZARI [amused]: "Kural mı? Siz kurallı tüccarsınız desene."
+KAAN [wry smile]: "Pahalıya öğrendik usta. Altı bin beş yüz lira, buyurun."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 BAKER FROM BEYPAZARI: real native Turkish male voice, proud, sounds about 46 years old, natural standard Turkish pronunciation.
@@ -13106,7 +14011,7 @@ LIGHTING:
 Interior during the day, around 17:10. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: On the courthouse steps Zehra Abla squeezes Elif's shoulder and taps the thick folder under Elif's arm. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 14:30 to 17:10, after the previous shot where: On the courthouse steps Zehra Abla squeezes Elif's shoulder and taps the thick folder under Elif's arm. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13133,7 +14038,7 @@ CHARACTER ACTION:
 Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından. Altı bin beş yüz lira."
+BAKER FROM BEYPAZARI [proud]: "Beypazarı kurusu, odun fırınından, bugün çıktı. Çıtır çıtır. Altı bin beş yüz lira."
 
 VOICE AND LIP SYNC:
 BAKER FROM BEYPAZARI: real native Turkish male voice, proud, sounds about 46 years old, natural standard Turkish pronunciation.
@@ -13152,8 +14057,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Adliye otoparkında Tuncay kamyonetlerine yaslanmış bekler. Şikâyeti geri çekerlerse parayı ödeyeceğini söyler.
 
-- **TUNCAY** (smooth, smiling): Şikâyeti geri çekin, paranızı ödeyeyim. Herkes kazanır.
-- **ELİF** (icy): Herkes mi? Sen hangi tarafta kazanıyorsun?
+- **TUNCAY** (smooth, leaning on the truck): Şikâyeti geri çekin, paranızı ödeyeyim. Faiziyle. Herkes kazanır.
+- **ELİF** (cold): Herkes mi? Sen hangi tarafta kazanıyorsun?
+- **TUNCAY** (smiling): Ben her tarafta kazanırım kızım. Siz de bir kere kazanın.
+- **ELİF** (firm): Biz kazancımızı kendimiz sayarız.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADLİYE OTOPARKI · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -13172,11 +14081,14 @@ CAMERA MOVEMENT:
 static medium wide shot from behind Kaan and Elif. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Tuncay leans on the old white pickup with his arms crossed, mirrored sunglasses pushed up on his head; Kaan and Elif stop a few steps away. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Tuncay leans on the old white pickup with his arms crossed, mirrored sunglasses pushed up on his head; Kaan and Elif stop a few steps away. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [smooth, smiling]: "Şikâyeti geri çekin, paranızı ödeyeyim. Herkes kazanır."
-ELIF [icy]: "Herkes mi? Sen hangi tarafta kazanıyorsun?"
+TUNCAY [smooth, leaning on the truck]: "Şikâyeti geri çekin, paranızı ödeyeyim. Faiziyle. Herkes kazanır."
+ELIF [cold]: "Herkes mi? Sen hangi tarafta kazanıyorsun?"
+TUNCAY [smiling]: "Ben her tarafta kazanırım kızım. Siz de bir kere kazanın."
+ELIF [firm]: "Biz kazancımızı kendimiz sayarız."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -13190,7 +14102,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 17:10 to 19:30, after the previous shot where: Kaan pulls a paper bag from the bottom of the stack, opens it and bites a golden crunchy biscuit, nods, and hands 6,500 Turkish lira to the baker. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13217,7 +14129,7 @@ CHARACTER ACTION:
 Tuncay leans on the old white pickup with his arms crossed, mirrored sunglasses pushed up on his head; Kaan and Elif stop a few steps away. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [smooth, smiling]: "Şikâyeti geri çekin, paranızı ödeyeyim. Herkes kazanır."
+TUNCAY [smooth, leaning on the truck]: "Şikâyeti geri çekin, paranızı ödeyeyim. Faiziyle. Herkes kazanır."
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -13236,8 +14148,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Tuncay ceketinden kalın bir zarf çıkarır: içinde paralarının iki katı vardır. Kaan elini zarfa uzatır. Elif'in nefesi kesilir.
 
-- **TUNCAY** (tempting, low): İçinde paranızın iki katı var. Al, unut.
-- **ELİF** (breathless): Kaan...
+- **TUNCAY** (tempting, holding out an envelope): İçinde paranızın iki katı var. Say istersen. Al, unut. Hem kasanız dolar hem başınız ağrımaz.
+- **ELİF** (breathless, shocked): Kaan... Ne yapıyorsun?
+- **TUNCAY** (pleased): Akıllı çocuk. Hesabı bilen kazanır.
+- **ELİF** (pleading, frozen): Kaan, lütfen. Bunu yapma.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -13256,11 +14171,14 @@ CAMERA MOVEMENT:
 slow dolly-in to Kaan's hand reaching for the envelope. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Under a lamp post Tuncay pulls a thick envelope from his leather jacket and holds it out; Kaan slowly reaches his hand toward it while Elif stares at Kaan. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Under a lamp post Tuncay pulls a thick envelope from his leather jacket and holds it out; Kaan slowly reaches his hand toward it while Elif stares at Kaan. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [tempting, low]: "İçinde paranızın iki katı var. Al, unut."
-ELIF [breathless]: "Kaan..."
+TUNCAY [tempting, holding out an envelope]: "İçinde paranızın iki katı var. Say istersen. Al, unut. Hem kasanız dolar hem başınız ağrımaz."
+ELIF [breathless, shocked]: "Kaan... Ne yapıyorsun?"
+TUNCAY [pleased]: "Akıllı çocuk. Hesabı bilen kazanır."
+ELIF [pleading, frozen]: "Kaan, lütfen. Bunu yapma."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -13274,7 +14192,7 @@ LIGHTING:
 Night, around 20:40. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Tuncay leans on the old white pickup with his arms crossed, mirrored sunglasses pushed up on his head. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:30 to 20:40); the previous shot was: Tuncay leans on the old white pickup with his arms crossed, mirrored sunglasses pushed up on his head. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13301,7 +14219,7 @@ CHARACTER ACTION:
 Under a lamp post Tuncay pulls a thick envelope from his leather jacket and holds it out; Kaan slowly reaches his hand toward it while Elif stares at Kaan. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-TUNCAY [tempting, low]: "İçinde paranızın iki katı var. Al, unut."
+TUNCAY [tempting, holding out an envelope]: "İçinde paranızın iki katı var. Say istersen. Al, unut. Hem kasanız dolar hem başınız ağrımaz."
 
 VOICE AND LIP SYNC:
 TUNCAY: real Turkish man's voice, sounds 36, smooth confident baritone, native fluent Istanbul Turkish, relaxed and quietly mocking.
@@ -13389,9 +14307,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Sabah savcılığın önünde gerçek ortaya çıkar: Kaan dün gece zarfı alıp doğrudan savcılığa teslim etmiştir; rüşvet teklifi tutanağa geçmiştir. Sonra Bolu'ya yola çıkarlar, yol 400 ₺.
 
-- **ELİF** (shaky laugh): Dün gece elini uzattığında kalbim durdu.
-- **KAAN** (calm, proud): Zarfı savcıya götürmek için aldım. Rüşvet teklifi tutanakta.
+- **ELİF** (still shaken): Dün gece elini uzattığında kalbim durdu. Zarfı aldın sanmıştım.
+- **KAAN** (calm, serious): Aldım. Ama savcıya götürmek için. Rüşvet teklifi tutanakta, Elif.
+- **ELİF** (hurt, relieved): Bana neden söylemedin?
+- **KAAN** (sincere): Tuncay yüzümden anlamasın diye. Kural dört: senden bir daha bir şey saklamayacağım, bu son.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU · BÖLÜM 19 · 07:10
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 10.400 ₺ → 10.000 ₺ (−400 ₺) · yol (mazot) −400 ₺
 
 ```
@@ -13410,11 +14331,14 @@ CAMERA MOVEMENT:
 static medium shot from the bottom of the steps. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan walks down the courthouse steps holding up an official stamped paper; Elif, waiting on the bench, stands, takes the paper, reads it and lets out a long breath. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan walks down the courthouse steps holding up an official stamped paper; Elif, waiting on the bench, stands, takes the paper, reads it and lets out a long breath. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [shaky laugh]: "Dün gece elini uzattığında kalbim durdu."
-KAAN [calm, proud]: "Zarfı savcıya götürmek için aldım. Rüşvet teklifi tutanakta."
+ELIF [still shaken]: "Dün gece elini uzattığında kalbim durdu. Zarfı aldın sanmıştım."
+KAAN [calm, serious]: "Aldım. Ama savcıya götürmek için. Rüşvet teklifi tutanakta, Elif."
+ELIF [hurt, relieved]: "Bana neden söylemedin?"
+KAAN [sincere]: "Tuncay yüzümden anlamasın diye. Kural dört: senden bir daha bir şey saklamayacağım, bu son."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -13428,7 +14352,7 @@ LIGHTING:
 Morning, around 07:10. Bright clean sunlight at a low angle from camera-left. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13455,7 +14379,7 @@ CHARACTER ACTION:
 Kaan walks down the courthouse steps holding up an official stamped paper; Elif, waiting on the bench, stands, takes the paper, reads it and lets out a long breath. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [shaky laugh]: "Dün gece elini uzattığında kalbim durdu."
+ELIF [still shaken]: "Dün gece elini uzattığında kalbim durdu. Zarfı aldın sanmıştım."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -13474,8 +14398,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Bolu Dağı'ndaki yol üstü kafeye Beypazarı kurusu satarlar. Metin Bey bir kuruyu çaya batırıp tadar. Kasaya 9.000 ₺ girer.
 
-- **YOL ÜSTÜ KAFECİ METİN** (hearty): Çayın yanına Beypazarı kurusu, yolcu bayılır. Dokuz bin lira.
-- **ELİF** (light): Yolcu biziz. Biz de bayıldık.
+- **YOL ÜSTÜ KAFECİ METİN** (tasting, happy): Çayın yanına Beypazarı kurusu, yolcu bayılır. Hepsini alıyorum.
+- **ELİF** (businesslike): Toplam dokuz bin lira. Odun fırınından, dün çıktı.
+- **YOL ÜSTÜ KAFECİ METİN** (warm): Dokuz bin lira, buyurun. Siz de yolcusunuz, bir çay için.
+- **ELİF** (relaxed, smiling): Yolcu biziz, biz de bayıldık. Teşekkürler.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU DAĞI, YOL ÜSTÜ KAFE · 10:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 10.000 ₺ → 19.000 ₺ (+9.000 ₺) · satış +9.000 ₺
 
 ```
@@ -13494,11 +14422,14 @@ CAMERA MOVEMENT:
 static medium shot on the terrace. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROADSIDE CAFE OWNER [hearty]: "Çayın yanına Beypazarı kurusu, yolcu bayılır. Dokuz bin lira."
-ELIF [light]: "Yolcu biziz. Biz de bayıldık."
+ROADSIDE CAFE OWNER [tasting, happy]: "Çayın yanına Beypazarı kurusu, yolcu bayılır. Hepsini alıyorum."
+ELIF [businesslike]: "Toplam dokuz bin lira. Odun fırınından, dün çıktı."
+ROADSIDE CAFE OWNER [warm]: "Dokuz bin lira, buyurun. Siz de yolcusunuz, bir çay için."
+ELIF [relaxed, smiling]: "Yolcu biziz, biz de bayıldık. Teşekkürler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ROADSIDE CAFE OWNER: real native Turkish male voice, hearty, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -13512,7 +14443,7 @@ LIGHTING:
 Morning, around 10:00. Bright clean sunlight at a low angle from camera-left. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Kaan walks down the courthouse steps holding up an official stamped paper. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 07:10 to 10:00, after the previous shot where: Kaan walks down the courthouse steps holding up an official stamped paper. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13539,7 +14470,7 @@ CHARACTER ACTION:
 The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ROADSIDE CAFE OWNER [hearty]: "Çayın yanına Beypazarı kurusu, yolcu bayılır. Dokuz bin lira."
+ROADSIDE CAFE OWNER [tasting, happy]: "Çayın yanına Beypazarı kurusu, yolcu bayılır. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 ROADSIDE CAFE OWNER: real native Turkish male voice, hearty, sounds about 52 years old, natural standard Turkish pronunciation.
@@ -13558,8 +14489,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Abant Gölü'nde sisin içinde iskeleye yürürler. Haftalardır ilk kez rahat nefes alırlar.
 
-- **KAAN** (relieved): Haftalardır ilk kez nefes alıyorum.
-- **ELİF** (soft): Ben de. Sis bile güzel geliyor.
+- **KAAN** (breathing deeply): Haftalardır ilk kez nefes alıyorum. Göğsüm açıldı sanki.
+- **ELİF** (peaceful): Ben de. Sis bile güzel geliyor. Hiçbir şey görünmüyor ama korkmuyorum.
+- **KAAN** (soft): Çünkü yanımda kim var biliyorum.
+- **ELİF** (smiling, nudging him): Ben de. Hadi, pilav soğumasın.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ABANT GÖLÜ · 11:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -13577,11 +14512,14 @@ CAMERA MOVEMENT:
 slow tracking shot following them along the pier. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk to the end of a wooden pier in the mist over the still lake; they stand side by side and both take a deep breath at the same time. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk to the end of a wooden pier in the mist over the still lake; they stand side by side and both take a deep breath at the same time. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [relieved]: "Haftalardır ilk kez nefes alıyorum."
-ELIF [soft]: "Ben de. Sis bile güzel geliyor."
+KAAN [breathing deeply]: "Haftalardır ilk kez nefes alıyorum. Göğsüm açıldı sanki."
+ELIF [peaceful]: "Ben de. Sis bile güzel geliyor. Hiçbir şey görünmüyor ama korkmuyorum."
+KAAN [soft]: "Çünkü yanımda kim var biliyorum."
+ELIF [smiling, nudging him]: "Ben de. Hadi, pilav soğumasın."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -13595,7 +14533,7 @@ LIGHTING:
 Morning, around 11:30. Bright clean sunlight at a low angle from camera-left. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 10:00 to 11:30, after the previous shot where: the cafe owner dips a crunchy biscuit into a glass of tea, bites, laughs and counts 9,000 Turkish lira onto the tray for Elif on the misty terrace. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13622,7 +14560,7 @@ CHARACTER ACTION:
 Kaan and Elif walk to the end of a wooden pier in the mist over the still lake; they stand side by side and both take a deep breath at the same time. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-KAAN [relieved]: "Haftalardır ilk kez nefes alıyorum."
+KAAN [breathing deeply]: "Haftalardır ilk kez nefes alıyorum. Göğsüm açıldı sanki."
 
 VOICE AND LIP SYNC:
 KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
@@ -13641,8 +14579,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Mengen pilavı yerler. Bilgi: Bolu'nun Mengen ilçesi yüzyıllardır aşçılarıyla ünlüdür, her yıl Aşçılar Festivali yapılır. Hesap 400 ₺.
 
-- **MENGENLİ AŞÇI KADİR USTA** (proud, formal): Mengen'in aşçıları saraylara yemek pişirdi. Her yıl festivalimiz var.
-- **KAAN** (impressed): Usta, bu pilav festivalden ödül almıştır.
+- **MENGENLİ AŞÇI KADİR USTA** (proud): Mengen'in aşçıları saraylara yemek pişirdi. Her yıl Aşçılar Festivalimiz var. Bu pilav ustadan ustaya geçti.
+- **KAAN** (delighted): Usta, bu pilav festivalden ödül almıştır. Bence iki ödül.
+- **MENGENLİ AŞÇI KADİR USTA** (laughing): Ödülümüz sizin tabağınızın boş gelmesi. Hesap dört yüz lira.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, LOKANTA · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 19.000 ₺ → 18.600 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
@@ -13662,11 +14603,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook in a tall white hat spoons pilaf from a copper pot onto two plates with a flourish; Kaan tastes and raises his eyebrows, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook in a tall white hat spoons pilaf from a copper pot onto two plates with a flourish; Kaan tastes and raises his eyebrows, Elif pays. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK FROM MENGEN [proud, formal]: "Mengen'in aşçıları saraylara yemek pişirdi. Her yıl festivalimiz var."
-KAAN [impressed]: "Usta, bu pilav festivalden ödül almıştır."
+COOK FROM MENGEN [proud]: "Mengen'in aşçıları saraylara yemek pişirdi. Her yıl Aşçılar Festivalimiz var. Bu pilav ustadan ustaya geçti."
+KAAN [delighted]: "Usta, bu pilav festivalden ödül almıştır. Bence iki ödül."
+COOK FROM MENGEN [laughing]: "Ödülümüz sizin tabağınızın boş gelmesi. Hesap dört yüz lira."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 COOK FROM MENGEN: real native Turkish male voice, proud, formal, sounds about 63 years old, natural standard Turkish pronunciation.
@@ -13680,7 +14623,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk to the end of a wooden pier in the mist over the still lake. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:30 to 13:00, after the previous shot where: Kaan and Elif walk to the end of a wooden pier in the mist over the still lake. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13707,7 +14650,7 @@ CHARACTER ACTION:
 The cook in a tall white hat spoons pilaf from a copper pot onto two plates with a flourish; Kaan tastes and raises his eyebrows, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-COOK FROM MENGEN [proud, formal]: "Mengen'in aşçıları saraylara yemek pişirdi. Her yıl festivalimiz var."
+COOK FROM MENGEN [proud]: "Mengen'in aşçıları saraylara yemek pişirdi. Her yıl Aşçılar Festivalimiz var. Bu pilav ustadan ustaya geçti."
 
 VOICE AND LIP SYNC:
 COOK FROM MENGEN: real native Turkish male voice, proud, formal, sounds about 63 years old, natural standard Turkish pronunciation.
@@ -13726,8 +14669,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Hamdi Amca'nın gönderdiği Nuri Usta Eskişehir'den gelir, kamyonetin frenini onarır. İşçilik almaz, sadece balata parasını alır: 1.200 ₺.
 
-- **NURİ USTA** (dry, kind): Balata bin iki yüz lira. İşçilik yok, Hamdi'nin selamı var.
-- **KAAN** (grateful): Usta, sen olmasan bu kamyonet çoktan emekliydi.
+- **NURİ USTA** (dry, wiping his hands): Balata bitmiş. Değiştirdim. Parça bin iki yüz lira. İşçilik yok, Hamdi'nin selamı var.
+- **KAAN** (grateful): Usta, sen olmasan bu kamyonet çoktan emekliydi. Eskişehir'den buraya geldin!
+- **NURİ USTA** (calm): Kamyonet emekli olmaz. Şoförü yorulur.
+- **KAAN** (smiling): Şoför yorulmadı usta. Yeni başlıyor.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, YOL KENARI TAMİR · 15:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 18.600 ₺ → 17.400 ₺ (−1.200 ₺) · parça −1.200 ₺
 
 ```
@@ -13747,11 +14694,14 @@ CAMERA MOVEMENT:
 static medium shot beside the wheel. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Nuri Usta tightens the last bolt on the front wheel and wipes his hands on a rag; Elif counts 1,200 Turkish lira into his oily palm, he takes it and pushes the rest of her offered notes back. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Nuri Usta tightens the last bolt on the front wheel and wipes his hands on a rag; Elif counts 1,200 Turkish lira into his oily palm, he takes it and pushes the rest of her offered notes back. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURİ USTA [dry, kind]: "Balata bin iki yüz lira. İşçilik yok, Hamdi'nin selamı var."
-KAAN [grateful]: "Usta, sen olmasan bu kamyonet çoktan emekliydi."
+NURİ USTA [dry, wiping his hands]: "Balata bitmiş. Değiştirdim. Parça bin iki yüz lira. İşçilik yok, Hamdi'nin selamı var."
+KAAN [grateful]: "Usta, sen olmasan bu kamyonet çoktan emekliydi. Eskişehir'den buraya geldin!"
+NURİ USTA [calm]: "Kamyonet emekli olmaz. Şoförü yorulur."
+KAAN [smiling]: "Şoför yorulmadı usta. Yeni başlıyor."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 NURİ USTA: real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried.
@@ -13765,7 +14715,7 @@ LIGHTING:
 Afternoon, around 15:10. Warm sunlight at a lowering angle from camera-right. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook in a tall white hat spoons pilaf from a copper pot onto two plates with a flourish. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:10, after the previous shot where: the cook in a tall white hat spoons pilaf from a copper pot onto two plates with a flourish. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13792,7 +14742,7 @@ CHARACTER ACTION:
 Nuri Usta tightens the last bolt on the front wheel and wipes his hands on a rag; Elif counts 1,200 Turkish lira into his oily palm, he takes it and pushes the rest of her offered notes back. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURİ USTA [dry, kind]: "Balata bin iki yüz lira. İşçilik yok, Hamdi'nin selamı var."
+NURİ USTA [dry, wiping his hands]: "Balata bitmiş. Değiştirdim. Parça bin iki yüz lira. İşçilik yok, Hamdi'nin selamı var."
 
 VOICE AND LIP SYNC:
 NURİ USTA: real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried.
@@ -13811,8 +14761,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Dağ köyünde Nazife Hanım'dan Bolu ıhlamuru alırlar. Elif kurumuş çiçekleri koklar. Kasadan 6.000 ₺ çıkar.
 
-- **IHLAMURCU NAZİFE** (kind, quiet): Dağ ıhlamuru, kendi ağaçlarımızdan. Altı bin lira.
-- **ELİF** (warm): Kokusu yalan söylemiyor. Alıyoruz.
+- **IHLAMURCU NAZİFE** (warm): Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Altı bin lira.
+- **ELİF** (satisfied, smelling flowers): Kokusu yalan söylemiyor. Altı bin lira, alıyoruz.
+- **IHLAMURCU NAZİFE** (curious): Kışın için ısıtır kızım. Sakarya'ya mı götürüyorsunuz?
+- **ELİF** (thoughtful): Sapanca'ya. Sezonun son satışı orada.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, DAĞ KÖYÜ · 16:50
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 17.400 ₺ → 11.400 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
 
 ```
@@ -13831,11 +14785,14 @@ CAMERA MOVEMENT:
 static medium shot beside the cloth of flowers. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 6,000 Turkish lira into her hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 6,000 Turkish lira into her hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-VILLAGE WOMAN [kind, quiet]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Altı bin lira."
-ELIF [warm]: "Kokusu yalan söylemiyor. Alıyoruz."
+VILLAGE WOMAN [warm]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Altı bin lira."
+ELIF [satisfied, smelling flowers]: "Kokusu yalan söylemiyor. Altı bin lira, alıyoruz."
+VILLAGE WOMAN [curious]: "Kışın için ısıtır kızım. Sakarya'ya mı götürüyorsunuz?"
+ELIF [thoughtful]: "Sapanca'ya. Sezonun son satışı orada."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 VILLAGE WOMAN: real native Turkish female voice, kind, quiet, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -13849,7 +14806,7 @@ LIGHTING:
 Afternoon, around 16:50. Warm sunlight at a lowering angle from camera-right. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: Nuri Usta tightens the last bolt on the front wheel and wipes his hands on a rag. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:10 to 16:50, after the previous shot where: Nuri Usta tightens the last bolt on the front wheel and wipes his hands on a rag. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13876,7 +14833,7 @@ CHARACTER ACTION:
 The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell; Elif breathes in, smiles and counts 6,000 Turkish lira into her hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-VILLAGE WOMAN [kind, quiet]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Altı bin lira."
+VILLAGE WOMAN [warm]: "Dağ ıhlamuru, kendi ağaçlarımızdan. Gölgede kuruttum. Koklayın. Altı bin lira."
 
 VOICE AND LIP SYNC:
 VILLAGE WOMAN: real native Turkish female voice, kind, quiet, sounds about 58 years old, natural standard Turkish pronunciation.
@@ -13895,8 +14852,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Pansiyonun verandasında üçü ıhlamur içer. Nuri Usta tek cümlelik dersini verir.
 
-- **NURİ USTA** (dry): Fren, gaz kadar önemlidir. Bunu Kaan'a söyle.
-- **ELİF** (teasing): Söyledim usta. Yeni yeni dinliyor.
+- **NURİ USTA** (dry, sipping tea): Fren, gaz kadar önemlidir. Bunu Kaan'a söyle.
+- **ELİF** (amused): Söyledim usta. Yeni yeni dinliyor.
+- **NURİ USTA** (small smile): Dinliyorsa iyi. Hamdi de geç dinlemişti, ama dinledi.
+- **ELİF** (laughing quietly): Demek ailede var. Not ettim, usta.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): BOLU, PANSİYON · 19:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -13915,11 +14876,14 @@ CAMERA MOVEMENT:
 slow pan across the three of them on the porch. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-On the wooden porch Nuri Usta, Kaan and Elif hold steaming glasses of linden tea; Nuri points his glass at Kaan, and Elif laughs into hers. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+On the wooden porch Nuri Usta, Kaan and Elif hold steaming glasses of linden tea; Nuri points his glass at Kaan, and Elif laughs into hers. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURİ USTA [dry]: "Fren, gaz kadar önemlidir. Bunu Kaan'a söyle."
-ELIF [teasing]: "Söyledim usta. Yeni yeni dinliyor."
+NURİ USTA [dry, sipping tea]: "Fren, gaz kadar önemlidir. Bunu Kaan'a söyle."
+ELIF [amused]: "Söyledim usta. Yeni yeni dinliyor."
+NURİ USTA [small smile]: "Dinliyorsa iyi. Hamdi de geç dinlemişti, ama dinledi."
+ELIF [laughing quietly]: "Demek ailede var. Not ettim, usta."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 NURİ USTA: real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried.
@@ -13933,7 +14897,7 @@ LIGHTING:
 Early evening, around 19:30. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Low mist drifting through the scene, soft diffused light. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: The village woman lifts a handful of dried linden flowers from a cloth for Elif to smell. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:50 to 19:30, after the previous shot where: the village woman lifts a handful of dried linden flowers from a cloth for Elif to smell. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line; the next shot continues in this same place, so keep the characters where they are. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -13960,7 +14924,7 @@ CHARACTER ACTION:
 On the wooden porch Nuri Usta, Kaan and Elif hold steaming glasses of linden tea; Nuri points his glass at Kaan, and Elif laughs into hers. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-NURİ USTA [dry]: "Fren, gaz kadar önemlidir. Bunu Kaan'a söyle."
+NURİ USTA [dry, sipping tea]: "Fren, gaz kadar önemlidir. Bunu Kaan'a söyle."
 
 VOICE AND LIP SYNC:
 NURİ USTA: real older Turkish man's voice, sounds 60, low calm baritone, native Turkish, few words, dry and unhurried.
@@ -13979,7 +14943,10 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Elif'in telefonuna İstanbul'daki bir bankadan e-posta gelir: 'İş teklifimiz ektedir.' Kaan uyumaktadır.
 
-- **ELİF** (whispering, stunned): İstanbul... İş teklifimiz ektedir.
+- **ELİF** (whispering, stunned): İstanbul... 'İş teklifimiz ektedir.' Maaş, sigorta, masa başı. Annem duysa sevinçten ağlardı.
+- **KAAN** (mumbling in his sleep): Kural dört... Elif bakmak isterse bakılır... tartışmasız...
+- **ELİF** (soft, torn): Bakıyorum, Kaan. Ama bu sefer neye bakacağımı bilmiyorum.
+- _Kurgu notu:_ Geçiş: düz kesme, aynı mekân. Flow'da önceki klibin son karesini bu sahnenin başlangıç karesi yap (Frames to Video ya da Extend); yüz, ışık ve yer kopmaz.
 
 ```
 VISUAL STYLE:
@@ -13997,13 +14964,17 @@ CAMERA MOVEMENT:
 slow dolly-in to Elif's face lit by the phone. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif sits up in bed as her phone lights her face; she reads, puts her hand over her mouth and looks across the dark room at Kaan sleeping. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif sits up in bed as her phone lights her face; she reads, puts her hand over her mouth and looks across the dark room at Kaan sleeping. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [whispering, stunned]: "İstanbul... İş teklifimiz ektedir."
+ELIF [whispering, stunned]: "İstanbul... 'İş teklifimiz ektedir.' Maaş, sigorta, masa başı. Annem duysa sevinçten ağlardı."
+KAAN [mumbling in his sleep]: "Kural dört... Elif bakmak isterse bakılır... tartışmasız..."
+ELIF [soft, torn]: "Bakıyorum, Kaan. Ama bu sefer neye bakacağımı bilmiyorum."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
+KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 SOUND DESIGN:
@@ -14013,7 +14984,7 @@ LIGHTING:
 Interior at night, around 22:00. Warm lamp light, dark windows, soft shadows. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: On the wooden porch Nuri Usta, Kaan and Elif hold steaming glasses of linden tea. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. Same location as the previous shot, a little later (19:30 to 22:00); the previous shot was: On the wooden porch Nuri Usta, Kaan and Elif hold steaming glasses of linden tea. Start from the same place, the same lighting direction and the same character positions where the previous shot ended, so the cut feels seamless. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14040,7 +15011,7 @@ CHARACTER ACTION:
 Elif sits up in bed as her phone lights her face; she reads, puts her hand over her mouth and looks across the dark room at Kaan sleeping. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [whispering, stunned]: "İstanbul... İş teklifimiz ektedir."
+ELIF [whispering, stunned]: "İstanbul... 'İş teklifimiz ektedir.' Maaş, sigorta, masa başı. Annem duysa sevinçten ağlardı."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14126,9 +15097,12 @@ All Turkish characters must be written correctly, especially Ö, Ü, İ and Ş. 
 
 Bolu'dan Sapanca'ya varırlar, yol 450 ₺. Şafakta göl kıyısında Elif teklifi Kaan'a söyler. Kaan şakayla karşılar ama kırılmıştır.
 
-- **ELİF** (careful): Bankadan teklif geldi. İstanbul. Pazartesi.
-- **KAAN** (joking, hurt): Hesaplı insan teklif reddetmez. Tebrikler ortak.
+- **ELİF** (careful, not looking at him): Bankadan teklif geldi. İstanbul. Pazartesi başlıyorum, kabul edersem.
+- **KAAN** (joking, voice too bright): Hesaplı insan teklif reddetmez. Tebrikler, ortak.
+- **ELİF** (searching his face): Kaan... Kızmadın mı?
+- **KAAN** (forced smile, looking at the lake): Kızmak mı? Gurur duydum. Biraz da üşüdüm, o kadar.
 - _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAKARYA · BÖLÜM 20 · 06:30
+- _Kurgu notu:_ Geçiş: bölüm açılışı. İlk karede 1 saniye sadece mekân ve ortam sesi; önceki bölümün son sahnesinden sonra kısa bir kararma (0,5 sn) yeterli.
 - _Kasa videosu:_ 11.400 ₺ → 10.950 ₺ (−450 ₺) · yol (mazot) −450 ₺
 
 ```
@@ -14147,11 +15121,14 @@ CAMERA MOVEMENT:
 slow dolly-in from the lake to the bench. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif and Kaan sit on a lakeside bench at dawn; Elif holds out her phone, Kaan reads the screen, smiles too wide and looks away at the water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif and Kaan sit on a lakeside bench at dawn; Elif holds out her phone, Kaan reads the screen, smiles too wide and looks away at the water. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [careful]: "Bankadan teklif geldi. İstanbul. Pazartesi."
-KAAN [joking, hurt]: "Hesaplı insan teklif reddetmez. Tebrikler ortak."
+ELIF [careful, not looking at him]: "Bankadan teklif geldi. İstanbul. Pazartesi başlıyorum, kabul edersem."
+KAAN [joking, voice too bright]: "Hesaplı insan teklif reddetmez. Tebrikler, ortak."
+ELIF [searching his face]: "Kaan... Kızmadın mı?"
+KAAN [forced smile, looking at the lake]: "Kızmak mı? Gurur duydum. Biraz da üşüdüm, o kadar."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14165,7 +15142,7 @@ LIGHTING:
 Dawn, around 06:30. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Opening shot of the episode; it picks up the story right after the previous episode's ending. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 1 of 8, the opening shot of the episode; it picks up right after the previous episode's ending. Open on a clear establishing frame of the place with the characters already in position, no fade-in. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14192,7 +15169,7 @@ CHARACTER ACTION:
 Elif and Kaan sit on a lakeside bench at dawn; Elif holds out her phone, Kaan reads the screen, smiles too wide and looks away at the water. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [careful]: "Bankadan teklif geldi. İstanbul. Pazartesi."
+ELIF [careful, not looking at him]: "Bankadan teklif geldi. İstanbul. Pazartesi başlıyorum, kabul edersem."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14211,8 +15188,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Sapanca'da göl kenarındaki bir kafeye Bolu ıhlamuru satarlar. Derya Hanım ıhlamuru demleyip tadar. Kasaya 9.500 ₺ girer.
 
-- **SAPANCALI KAFECİ DERYA** (bright): Bolu ıhlamuru, gölün havasına çok yakışır. Dokuz bin beş yüz lira.
-- **ELİF** (wistful): Son satış gibi gelmesin. Teşekkürler.
+- **SAPANCALI KAFECİ DERYA** (tasting, pleased): Bolu ıhlamuru, gölün havasına çok yakışır. Hepsini alıyorum.
+- **ELİF** (businesslike): Kırk paket, toplam dokuz bin beş yüz lira.
+- **SAPANCALI KAFECİ DERYA** (friendly): Dokuz bin beş yüz lira, buyurun. Haftaya yine gelir misiniz?
+- **ELİF** (hesitant, quiet): Bilmiyorum. Son satış gibi gelmesin. Teşekkürler.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAPANCA, GÖL KENARI KAFE · 09:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 10.950 ₺ → 20.450 ₺ (+9.500 ₺) · satış +9.500 ₺
 
 ```
@@ -14231,11 +15212,14 @@ CAMERA MOVEMENT:
 static medium shot on the deck. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-LAKESIDE CAFE OWNER [bright]: "Bolu ıhlamuru, gölün havasına çok yakışır. Dokuz bin beş yüz lira."
-ELIF [wistful]: "Son satış gibi gelmesin. Teşekkürler."
+LAKESIDE CAFE OWNER [tasting, pleased]: "Bolu ıhlamuru, gölün havasına çok yakışır. Hepsini alıyorum."
+ELIF [businesslike]: "Kırk paket, toplam dokuz bin beş yüz lira."
+LAKESIDE CAFE OWNER [friendly]: "Dokuz bin beş yüz lira, buyurun. Haftaya yine gelir misiniz?"
+ELIF [hesitant, quiet]: "Bilmiyorum. Son satış gibi gelmesin. Teşekkürler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 LAKESIDE CAFE OWNER: real native Turkish female voice, bright, sounds about 37 years old, natural standard Turkish pronunciation.
@@ -14249,7 +15233,7 @@ LIGHTING:
 Morning, around 09:30. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 2 of 8 in the same day; it follows the previous shot where: Elif and Kaan sit on a lakeside bench at dawn. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 2 of 8. New location: time has moved on from 06:30 to 09:30, after the previous shot where: Elif and Kaan sit on a lakeside bench at dawn. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14276,7 +15260,7 @@ CHARACTER ACTION:
 The cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-LAKESIDE CAFE OWNER [bright]: "Bolu ıhlamuru, gölün havasına çok yakışır. Dokuz bin beş yüz lira."
+LAKESIDE CAFE OWNER [tasting, pleased]: "Bolu ıhlamuru, gölün havasına çok yakışır. Hepsini alıyorum."
 
 VOICE AND LIP SYNC:
 LAKESIDE CAFE OWNER: real native Turkish female voice, bright, sounds about 37 years old, natural standard Turkish pronunciation.
@@ -14295,8 +15279,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Justinianus Köprüsü'nün kemerleri altında yürürler. Bilgi: köprü yaklaşık 1500 yıl önce, 6. yüzyılda yapıldı. Kaan ciddileşir.
 
-- **ELİF** (informative): Bin beş yüz yıllık. Altıncı yüzyılda yapılmış.
-- **KAAN** (serious, quiet): Köprü iki yakayı bağlamış. Bizi de bir kasa bağladı.
+- **ELİF** (informative, quiet): Bin beş yüz yıllık. Altıncı yüzyılda yapılmış. Hâlâ ayakta.
+- **KAAN** (serious): Köprü iki yakayı bağlamış. Bizi de bir kasa bağladı.
+- **ELİF** (soft): Kasa mı bağladı, yol mu?
+- **KAAN** (looking away): Bence ikisi de değil. Ama bunu sonra konuşalım.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): JUSTİNİANUS KÖPRÜSÜ · 11:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -14314,11 +15302,14 @@ CAMERA MOVEMENT:
 slow tracking shot under the arches. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan and Elif walk under one of the huge stone arches of the ancient bridge; Kaan stops, puts his palm on the old stones and turns to Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan and Elif walk under one of the huge stone arches of the ancient bridge; Kaan stops, puts his palm on the old stones and turns to Elif. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Bin beş yüz yıllık. Altıncı yüzyılda yapılmış."
-KAAN [serious, quiet]: "Köprü iki yakayı bağlamış. Bizi de bir kasa bağladı."
+ELIF [informative, quiet]: "Bin beş yüz yıllık. Altıncı yüzyılda yapılmış. Hâlâ ayakta."
+KAAN [serious]: "Köprü iki yakayı bağlamış. Bizi de bir kasa bağladı."
+ELIF [soft]: "Kasa mı bağladı, yol mu?"
+KAAN [looking away]: "Bence ikisi de değil. Ama bunu sonra konuşalım."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14332,7 +15323,7 @@ LIGHTING:
 Morning, around 11:10. Bright clean sunlight at a low angle from camera-left. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 3 of 8 in the same day; it follows the previous shot where: The cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 3 of 8. New location: time has moved on from 09:30 to 11:10, after the previous shot where: the cafe owner pours linden tea from a teapot, sips, smiles and counts 9,500 Turkish lira onto the deck table for Elif. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14359,7 +15350,7 @@ CHARACTER ACTION:
 Kaan and Elif walk under one of the huge stone arches of the ancient bridge; Kaan stops, puts his palm on the old stones and turns to Elif. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [informative]: "Bin beş yüz yıllık. Altıncı yüzyılda yapılmış."
+ELIF [informative, quiet]: "Bin beş yüz yıllık. Altıncı yüzyılda yapılmış. Hâlâ ayakta."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14378,8 +15369,11 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Öğle yemeğinde Adapazarı'nın ıslama köftesini yerler: et suyuna batırılmış ekmeğin üstünde köfte. Hesap 400 ₺.
 
-- **ISLAMA KÖFTECİ ŞÜKRÜ** (jolly): Islama köfte: ekmek et suyuna batar, köfte üstüne oturur.
-- **KAAN** (forcing cheer): Ekmek bile ıslanınca güzelleşiyor. Moral bozmayalım.
+- **ISLAMA KÖFTECİ ŞÜKRÜ** (proud): Islama köfte: ekmek et suyuna batar, köfte üstüne oturur. Sakarya'nın meşhuru.
+- **KAAN** (trying to cheer up): Ekmek bile ıslanınca güzelleşiyor. Moral bozmayalım, değil mi Elif?
+- **ISLAMA KÖFTECİ ŞÜKRÜ** (laughing): Hesap dört yüz lira. Moral bozan köfteyi yemez, gençler.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): ADAPAZARI, KÖFTECİ · 13:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 20.450 ₺ → 20.050 ₺ (−400 ₺) · masraf (öğle yemeği) −400 ₺
 
 ```
@@ -14399,11 +15393,13 @@ CAMERA MOVEMENT:
 static medium shot at table height. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-The cook dips bread into hot broth, lays it on a plate and tops it with grilled meatballs; Kaan and Elif eat quietly, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+The cook dips bread into hot broth, lays it on a plate and tops it with grilled meatballs; Kaan and Elif eat quietly, Elif pays. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEATBALL COOK [jolly]: "Islama köfte: ekmek et suyuna batar, köfte üstüne oturur."
-KAAN [forcing cheer]: "Ekmek bile ıslanınca güzelleşiyor. Moral bozmayalım."
+MEATBALL COOK [proud]: "Islama köfte: ekmek et suyuna batar, köfte üstüne oturur. Sakarya'nın meşhuru."
+KAAN [trying to cheer up]: "Ekmek bile ıslanınca güzelleşiyor. Moral bozmayalım, değil mi Elif?"
+MEATBALL COOK [laughing]: "Hesap dört yüz lira. Moral bozan köfteyi yemez, gençler."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 MEATBALL COOK: real native Turkish male voice, jolly, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -14417,7 +15413,7 @@ LIGHTING:
 Interior during the day, around 13:00. Soft daylight coming through a window, warm ambient interior tones. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 4 of 8 in the same day; it follows the previous shot where: Kaan and Elif walk under one of the huge stone arches of the ancient bridge. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 4 of 8. New location: time has moved on from 11:10 to 13:00, after the previous shot where: Kaan and Elif walk under one of the huge stone arches of the ancient bridge. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14444,7 +15440,7 @@ CHARACTER ACTION:
 The cook dips bread into hot broth, lays it on a plate and tops it with grilled meatballs; Kaan and Elif eat quietly, Elif pays. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-MEATBALL COOK [jolly]: "Islama köfte: ekmek et suyuna batar, köfte üstüne oturur."
+MEATBALL COOK [proud]: "Islama köfte: ekmek et suyuna batar, köfte üstüne oturur. Sakarya'nın meşhuru."
 
 VOICE AND LIP SYNC:
 MEATBALL COOK: real native Turkish male voice, jolly, sounds about 55 years old, natural standard Turkish pronunciation.
@@ -14463,8 +15459,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Zehra Abla arar: savcılık Tuncay hakkında dava açmıştır. İkisi aynı anda sevinçle bağırır.
 
-- **ZEHRA ABLA (telefon)** (proud): Savcılık Tuncay hakkında dava açtı. Hakikat yerini buldu.
-- **KAAN** (overjoyed): Abla, seni Adana'ya gelip öpeceğim!
+- **ZEHRA ABLA (telefon)** (joyful): Müjde! Savcılık Tuncay hakkında dava açtı. Hakikat yerini buldu, çocuklar.
+- **KAAN** (shouting with joy): Abla, seni Adana'ya gelip öpeceğim! Duydun mu Elif?
+- **ZEHRA ABLA (telefon)** (emotional): Asıl ben sizi öperim. Dürüst kaldınız, kazandınız.
+- **KAAN** (laughing, hugging Elif): Kazandık! Kasa değil, adımızı kazandık!
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAPANCA, GÖL KENARI KAFE · 15:00
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -14483,11 +15483,14 @@ CAMERA MOVEMENT:
 static medium wide shot across the deck. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-On the cafe deck Elif listens on speaker, grabs Kaan's arm, and both jump up from their chairs shouting with joy. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+On the cafe deck Elif listens on speaker, grabs Kaan's arm, and both jump up from their chairs shouting with joy. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [proud]: "Savcılık Tuncay hakkında dava açtı. Hakikat yerini buldu."
-KAAN [overjoyed]: "Abla, seni Adana'ya gelip öpeceğim!"
+ZEHRA ABLA (off-screen, from the phone speaker) [joyful]: "Müjde! Savcılık Tuncay hakkında dava açtı. Hakikat yerini buldu, çocuklar."
+KAAN [shouting with joy]: "Abla, seni Adana'ya gelip öpeceğim! Duydun mu Elif?"
+ZEHRA ABLA (off-screen, from the phone speaker) [emotional]: "Asıl ben sizi öperim. Dürüst kaldınız, kazandınız."
+KAAN [laughing, hugging Elif]: "Kazandık! Kasa değil, adımızı kazandık!"
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -14501,7 +15504,7 @@ LIGHTING:
 Afternoon, around 15:00. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 5 of 8 in the same day; it follows the previous shot where: The cook dips bread into hot broth, lays it on a plate and tops it with grilled meatballs. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 5 of 8. New location: time has moved on from 13:00 to 15:00, after the previous shot where: the cook dips bread into hot broth, lays it on a plate and tops it with grilled meatballs. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14529,7 +15532,7 @@ CHARACTER ACTION:
 On the cafe deck Elif listens on speaker, grabs Kaan's arm, and both jump up from their chairs shouting with joy. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ZEHRA ABLA (off-screen, from the phone speaker) [proud]: "Savcılık Tuncay hakkında dava açtı. Hakikat yerini buldu."
+ZEHRA ABLA (off-screen, from the phone speaker) [joyful]: "Müjde! Savcılık Tuncay hakkında dava açtı. Hakikat yerini buldu, çocuklar."
 
 VOICE AND LIP SYNC:
 ZEHRA ABLA: real middle-aged Turkish woman's voice, sounds 48, strong slightly husky alto, native Turkish with a light natural Adana accent, blunt but motherly, heard through a phone speaker with a slightly thin phone-line sound, the listener's lips stay closed.
@@ -14548,8 +15551,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Fındık bahçesinde Aynur Hanım'dan Sakarya fındığı alırlar. İkisi de çuvalın dibine bakar, başını sallar. Kasadan 6.000 ₺ çıkar.
 
-- **FINDIK ÜRETİCİSİ AYNUR** (cheerful): Sakarya fındığı, bu yılın. Altı bin lira.
-- **KAAN** (steady): Dibine baktık. İkimiz de onaylıyoruz.
+- **FINDIK ÜRETİCİSİ AYNUR** (proud): Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Altı bin lira.
+- **KAAN** (calm, together with Elif): Dibine baktık. İkimiz de onaylıyoruz. Altı bin lira, buyurun.
+- **FINDIK ÜRETİCİSİ AYNUR** (approving): İkiniz de bakıyorsunuz, ne güzel. İyi ortaksınız.
+- **KAAN** (bittersweet, glancing at Elif): Öyleyiz. Galiba.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAKARYA, FINDIK BAHÇESİ · 16:40
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 - _Kasa videosu:_ 20.050 ₺ → 14.050 ₺ (−6.000 ₺) · alış (mal) −6.000 ₺
 
 ```
@@ -14569,11 +15576,14 @@ CAMERA MOVEMENT:
 static medium shot beside the tarps. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 6,000 Turkish lira to the farmer. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 6,000 Turkish lira to the farmer. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAZELNUT FARMER [cheerful]: "Sakarya fındığı, bu yılın. Altı bin lira."
-KAAN [steady]: "Dibine baktık. İkimiz de onaylıyoruz."
+HAZELNUT FARMER [proud]: "Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Altı bin lira."
+KAAN [calm, together with Elif]: "Dibine baktık. İkimiz de onaylıyoruz. Altı bin lira, buyurun."
+HAZELNUT FARMER [approving]: "İkiniz de bakıyorsunuz, ne güzel. İyi ortaksınız."
+KAAN [bittersweet, glancing at Elif]: "Öyleyiz. Galiba."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 HAZELNUT FARMER: real native Turkish female voice, cheerful, sounds about 49 years old, natural standard Turkish pronunciation.
@@ -14587,7 +15597,7 @@ LIGHTING:
 Afternoon, around 16:40. Warm sunlight at a lowering angle from camera-right. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 6 of 8 in the same day; it follows the previous shot where: On the cafe deck Elif listens on speaker, grabs Kaan's arm, and both jump up from their chairs shouting with joy. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 6 of 8. New location: time has moved on from 15:00 to 16:40, after the previous shot where: On the cafe deck Elif listens on speaker, grabs Kaan's arm, and both jump up from their chairs shouting with joy. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14614,7 +15624,7 @@ CHARACTER ACTION:
 Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones; they nod to each other and Kaan hands 6,000 Turkish lira to the farmer. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-HAZELNUT FARMER [cheerful]: "Sakarya fındığı, bu yılın. Altı bin lira."
+HAZELNUT FARMER [proud]: "Sakarya fındığı, bu yılın. Çuvalın dibine de bakın. Altı bin lira."
 
 VOICE AND LIP SYNC:
 HAZELNUT FARMER: real native Turkish female voice, cheerful, sounds about 49 years old, natural standard Turkish pronunciation.
@@ -14633,8 +15643,12 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Akşam Hamdi Amca ve Nuri Usta Sapanca'ya gelir. Sezon sonu kasası sayılır: yirmi bin girdiler, 14.050 ₺ çıkıyorlar. Hamdi Amca kamyonetin anahtarını geri almaz.
 
-- **ELİF** (honest, nervous): Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz.
-- **HAMDİ AMCA** (gruff, proud): Kasa sıfıra düşmedi. Kamyonet sizde kalıyor.
+- **ELİF** (honest, steady): Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz. Sermayenin altındayız, ama ayaktayız.
+- **HAMDİ AMCA** (gruff, proud): Kasa sıfıra düşmedi. Kamyonet sizde kalıyor. Anahtarı geri almıyorum.
+- **ELİF** (protesting): Ama amca, Hatay'da...
+- **HAMDİ AMCA** (warm, firm): Hatay'da yolu öğrendiniz kızım. Ben seksen yedide TIR'ımı kaybedip öğrenmiştim.
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAPANCA GÖLÜ KIYISI · 19:10
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -14653,11 +15667,14 @@ CAMERA MOVEMENT:
 static medium shot beside the truck. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Hamdi Amca stands by the old white pickup in the blue evening light; Elif shows him the open notebook, and he pushes the truck key she offers back into Kaan's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Hamdi Amca stands by the old white pickup in the blue evening light; Elif shows him the open notebook, and he pushes the truck key she offers back into Kaan's hand. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [honest, nervous]: "Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz."
-HAMDİ AMCA [gruff, proud]: "Kasa sıfıra düşmedi. Kamyonet sizde kalıyor."
+ELIF [honest, steady]: "Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz. Sermayenin altındayız, ama ayaktayız."
+HAMDİ AMCA [gruff, proud]: "Kasa sıfıra düşmedi. Kamyonet sizde kalıyor. Anahtarı geri almıyorum."
+ELIF [protesting]: "Ama amca, Hatay'da..."
+HAMDİ AMCA [warm, firm]: "Hatay'da yolu öğrendiniz kızım. Ben seksen yedide TIR'ımı kaybedip öğrenmiştim."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14671,7 +15688,7 @@ LIGHTING:
 Early evening, around 19:10. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 7 of 8 in the same day; it follows the previous shot where: Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 7 of 8. New location: time has moved on from 16:40 to 19:10, after the previous shot where: Kaan reaches to the bottom of a sack and pulls out hazelnuts, Elif cracks one between two stones. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a calm held frame for about one second after the last line, with the characters' attention turning toward where they go next, so the next scene can cut in cleanly. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14698,7 +15715,7 @@ CHARACTER ACTION:
 Hamdi Amca stands by the old white pickup in the blue evening light; Elif shows him the open notebook, and he pushes the truck key she offers back into Kaan's hand. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [honest, nervous]: "Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz."
+ELIF [honest, steady]: "Yirmi bin girdik amca. On dört bin elli lira çıkıyoruz. Sermayenin altındayız, ama ayaktayız."
 
 VOICE AND LIP SYNC:
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
@@ -14717,7 +15734,10 @@ distorted or morphing faces, extra or missing fingers, deformed hands, floating 
 
 Gece Elif göl kıyısında yalnız durur, telefonu kulağına götürür. Uzakta Kaan onu izler. Ekran kararır.
 
-- **ELİF** (calm, decided): Alo, insan kaynakları mı? Kararımı verdim...
+- **KAAN** (quietly to himself, far away): Hangi kararı verirsen ver, ortak. Defter senin yazınla kalacak.
+- **ELİF** (calm, phone at her ear): Alo, iyi akşamlar. Elif ben. Teklifiniz için çok teşekkür ederim. Bu yolda çok şey öğrendim. Uzun düşündüm. Kararımı verdim...
+- _Kurgu notu:_ Ekrana yazı ekle (kurguda): SAPANCA, GECE GÖL KIYISI · 21:30
+- _Kurgu notu:_ Geçiş: yeni mekân. Önceki klibin son 1 saniyesinin sesini bu sahnenin başına 0,5 sn taşı (ses köprüsü), görüntüde yumuşak kesme ya da 6-8 karelik çapraz geçiş kullan; kamyonet motoru ya da yol sesi iyi bağlar.
 
 ```
 VISUAL STYLE:
@@ -14735,12 +15755,15 @@ CAMERA MOVEMENT:
 slow dolly-in to Elif's profile until the frame fades to black. One single continuous 15-second shot, smooth and stable.
 
 CHARACTER ACTION:
-Elif stands alone under the lamp post by the dark lake and raises her phone to her ear; far behind her, Kaan watches from beside the truck, and the light fades to black. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
+Elif stands alone under the lamp post by the dark lake and raises her phone to her ear; far behind her, Kaan watches from beside the truck, and the light fades to black. They play this action while they talk, with natural gestures, glances and small reactions between the lines; listeners react with their faces. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [calm, decided]: "Alo, insan kaynakları mı? Kararımı verdim..."
+KAAN [quietly to himself, far away]: "Hangi kararı verirsen ver, ortak. Defter senin yazınla kalacak."
+ELIF [calm, phone at her ear]: "Alo, iyi akşamlar. Elif ben. Teklifiniz için çok teşekkür ederim. Bu yolda çok şey öğrendim. Uzun düşündüm. Kararımı verdim..."
+Timing: the first line starts at about 1 second, the lines follow each other naturally with short, realistic pauses and reactions in between, and the last line ends by about 14 seconds.
 
 VOICE AND LIP SYNC:
+KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
@@ -14751,7 +15774,7 @@ LIGHTING:
 Night, around 21:30. Dark sky, warm pools of light from lamps and windows, soft cool moonlight. Clear sky, crisp air. The light stays exactly the same for the whole shot, with no flicker.
 
 SCENE CONTINUITY:
-Scene 8 of 8 in the same day; it follows the previous shot where: Hamdi Amca stands by the old white pickup in the blue evening light. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.
+Scene 8 of 8. New location: time has moved on from 19:10 to 21:30, after the previous shot where: Hamdi Amca stands by the old white pickup in the blue evening light. Open on a clear establishing frame of this new place with the characters already settled in position, no walking in from black, no fade. End on a held, tense final frame for about one second after the last line: the episode's cliffhanger. Same outfits, same hair and same props as in every other shot of the series. Same weather as the rest of the day.
 
 NEGATIVE PROMPT:
 distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, cartoon exaggeration, crowds of identical people, cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots, robotic or synthetic voices, English or foreign accent, mispronounced Turkish words, cartoon or squeaky voices, sped-up or pitched-up speech, voices that do not match the character, speaking the stage directions aloud, extra spoken words, background music, echo.
@@ -14778,10 +15801,10 @@ CHARACTER ACTION:
 Elif stands alone under the lamp post by the dark lake and raises her phone to her ear; far behind her, Kaan watches from beside the truck, and the light fades to black. Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, no sudden speed changes.
 
 TURKISH DIALOGUE:
-ELIF [calm, decided]: "Alo, insan kaynakları mı? Kararımı verdim..."
+KAAN [quietly to himself, far away]: "Hangi kararı verirsen ver, ortak. Defter senin yazınla kalacak."
 
 VOICE AND LIP SYNC:
-ELIF: real young Turkish woman's voice, sounds 22, clear warm mid-range voice, native fluent standard Turkish with clear pronunciation, calm measured delivery with a dry, understated sarcasm, never shrill or cartoonish.
+KAAN: real young Turkish man's voice, sounds 23, warm natural tenor, native fluent standard Turkish with clear pronunciation, quick playful delivery with natural laughs in his voice, never cartoonish or squeaky.
 All characters are native Turkish speakers. They speak natural, fluent, standard Turkish with correct pronunciation of ç, ş, ğ, ı, ö and ü and natural Turkish stress and intonation; no English or foreign accent. Real human voices recorded on a film set: natural breathing, small pauses, realistic conversational speed, each voice matches the character's age and gender. No robotic, synthetic, sped-up, pitched-up, chipmunk or cartoon voices, no over-acting. Only the Turkish words inside the quotation marks are spoken; the words in square brackets are acting directions and are never said aloud. Lips sync exactly to the spoken words and only the speaking character's mouth moves; listeners keep their mouths closed. Each line is short and clear.
 
 LIGHTING:

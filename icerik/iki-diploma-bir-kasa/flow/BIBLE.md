@@ -42,11 +42,21 @@ sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı sahne prompt'una girmez,
 
 ## Replik
 
-- Sahne başına en çok 2 konuşma, toplam en çok **28 kelime**. Türkçe; tonu İngilizce yazılır:
+- 15 saniyelik sahne konuşmayla dolar: sahne başına **3-4 replik**, en çok **2 konuşan**, toplam **26-40 kelime**
+  (doğal Türkçe konuşmada yaklaşık 13 saniye). Aynı kişi üst üste konuşmaz. Türkçe; tonu İngilizce yazılır:
   `("elif", "Replik.", "dry, amused")`.
+- Sahnenin ilk repliği bir önceki sahneden devam eder (yeni yere gelindiğini, zamanın geçtiğini hissettirir),
+  son repliği bir sonraki sahneye kapı açar ("Önce yemek.", "Yarın Kütahya!"). Böylece sahne geçişleri kopmaz.
 - Telefondaki kişi `~hamdi` diye yazılır: sesi duyulur, kendisi görünmez. Konuşan herkes `kim` listesinde olur.
 - Repliklerde **rakam yazılmaz**. Para geçen yerde etiket kullanılır: `"{satis} lira"`, `"{alis} lira"`,
   `"{kapanis} lira"`. Etiket sesli okunurken yazıya çevrilir ("dokuz bin beş yüz lira").
+
+## Sahne geçişleri
+
+- Prompt'taki SCENE CONTINUITY her sahnenin nasıl açılıp kapanacağını söyler: aynı mekânda önceki sahnenin bittiği
+  yerden devam, yeni mekânda net bir açılış karesi; her sahne son replikten sonra 1 saniyelik sakin bir karede biter.
+- Kurgu notu geçişi tarif eder: aynı mekânda düz kesme ve önceki klibin son karesinden başlatma; yeni mekânda yer-saat
+  yazısı, ses köprüsü ve kısa çapraz geçiş.
 
 ## Kasa
 

@@ -261,7 +261,7 @@ const RULES = [
   ["Arka planı sadeleştir", "Gereksiz kalabalık sahneyi yapay gösterir.", "BACKGROUND satırı: en çok 2-3 uzak, bulanık kişi."],
   ["Kısa planlarla başla", "Tek eylemli net sahneler daha iyi sonuç verir.", "15 saniye, tek çekim, tek eylem. Bir bölüm 8 sahne, toplam 2 dakika."],
   ["Yüz ve el detaylarını kontrol et", "Bozulmaları fark edip yeniden üret.", "Eller tek nesne tutar. NEGATIVE PROMPT bozulmaları ve karikatür görünümünü yasaklar. Üretince aşağıdaki kontrol listesine bak."],
-  ["Ses ve dudak uyumunu düşün", "Konuşma varsa lip sync ve ton önemli.", "Sahne başına en çok 2 replik, en çok 28 kelime, rakam yok (para yazıyla söylenir). Ton köşeli parantezde. Telefondaki ses görünmez, dinleyenin dudağı kapalı."],
+  ["Ses ve dudak uyumunu düşün", "Konuşma varsa lip sync ve ton önemli.", "15 saniyeyi dolduran konuşma: sahne başına 3-4 replik, en çok 2 konuşan, 26-40 kelime (yaklaşık 13 saniye), rakam yok (para yazıyla söylenir). Ton köşeli parantezde. Telefondaki ses görünmez, dinleyenin dudağı kapalı."],
   ["İlk çıktıyla yetinme", "İyileştir, yeniden dene, en iyi versiyonu seç.", "Her sahnede \"Yeniden dene\" için sadeleştirilmiş bir prompt var: tek karakter, sabit kamera, tek eylem."],
 ];
 
@@ -327,7 +327,7 @@ function renderChars(){
         <li><b>VOICE AND LIP SYNC:</b> konuşanların sesi ve dudak uyumu.</li>
         <li><b>SOUND DESIGN:</b> ortam sesi, müzik yok; son sahnede tek gerilim notası.</li>
         <li><b>LIGHTING:</b> saat, günün evresi ve hava; ışık sahne boyunca sabit.</li>
-        <li><b>SCENE CONTINUITY:</b> sahnenin bölümdeki yeri ve bir önceki sahne.</li>
+        <li><b>SCENE CONTINUITY:</b> sahnenin bölümdeki yeri, bir önceki sahne, nasıl açılıp nasıl kapanacağı (aynı mekân: kaldığı yerden; yeni mekân: net bir açılış karesi). Her sahnenin kurgu notunda geçiş tarifi var.</li>
         <li><b>NEGATIVE PROMPT:</b> bozulmalar ve karikatür görünümü yasak.</li>
       </ol>
       <p class="muted">Ekrandaki "KASA: … ₺" ve yer-zaman yazısı (örn. NEVŞEHİR · BÖLÜM 16 · 07:10) prompt'a konmaz, yapay zekâ yazıyı bozduğu için kurguda eklenir. Her sahnenin altındaki "Kurgu notu" neyin ne zaman yazılacağını söyler.</p>
