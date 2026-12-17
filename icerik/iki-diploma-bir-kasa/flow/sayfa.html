@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İki Diploma Bir Kasa</title>
+<meta name="claude:search" content="İki Diploma Bir Kasa dizisinin Sezon 1 çalışma sayfası. Bölüm bölüm sahneleri, replikleri ve kopyalanabilir video prompt'larını okursun; kasanın bölüm bölüm seyrini çubuklarla görürsün; Instagram ve TikTok profil sayfası da bir sekmede. Hardal sarısı ve defter yeşili renkler. Senaryo defteri, çekim planı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffdf6,#12140f);--ink:light-dark(#16180f,#f2efe2);--soft:light-dark(#5d5f52,#b4b2a3);
+ --mus:#f2b705;--musd:light-dark(#b88600,#f2b705);--grn:light-dark(#1f5f45,#5fbf93);--grnb:light-dark(#e4f0ea,#18281f);
+ --red:light-dark(#c4321d,#ff7a62);--org:#ef6a1f;--card:light-dark(#ffffff,#1b1e17);--rule:light-dark(#e6e1cf,#2d3127);
+ --code:light-dark(#f4f1e4,#191c15);--f:"Archivo",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:120px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip}
+h1,h2,h3{font-stretch:112%;font-weight:850;line-height:1.05;margin:0}
+p{margin:0}
+.in{max-width:1180px;margin:0 auto;padding-left:max(4vw,16px);padding-right:max(4vw,16px)}
+header{background:var(--mus);color:#16180f}
+header .in{padding-block:clamp(22px,3vw,40px) 0;display:grid;gap:8px}
+header h1{font-size:clamp(34px,6vw,52px)}
+header p{max-width:60ch}
+nav.tabs{display:flex;gap:4px;margin-top:14px;overflow-x:auto}
+nav.tabs a{flex:none;text-decoration:none;color:#16180f;font-weight:750;padding:12px 18px;border-radius:14px 14px 0 0;min-height:44px}
+nav.tabs a[aria-current=page]{background:var(--bg);color:var(--ink)}
+a:focus-visible,button:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+main{padding-block:24px 64px}
+[hidden]{display:none!important}
+/* bölüm seçici */
+.eps{position:sticky;top:0;z-index:3;background:var(--bg);border-bottom:1px solid var(--rule);margin-inline:calc(-1*max(4vw,16px));padding:10px max(4vw,16px);display:flex;gap:6px;overflow-x:auto}
+.eps button{flex:none;font:700 15px var(--f);min-width:44px;min-height:44px;padding:0 12px;border-radius:12px;border:1.5px solid var(--rule);background:var(--card);color:var(--ink);cursor:pointer}
+.eps button[aria-pressed=true]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.eps button.dip{border-color:var(--red)}
+.ep{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,340px);gap:clamp(20px,3vw,40px);margin-top:24px}
+.ep h2{font-size:clamp(28px,4.4vw,44px)}
+.meta{display:flex;flex-wrap:wrap;gap:8px 18px;color:var(--soft);margin-top:8px}
+.meta b{color:var(--ink)}
+.story{margin-top:16px;max-width:70ch}
+.side{display:grid;gap:14px;align-content:start}
+.box{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:16px;display:grid;gap:8px}
+.box h3{font-size:17px}
+.box.k{background:var(--grnb);border-color:transparent}
+.kasa{display:flex;align-items:baseline;gap:8px;flex-wrap:wrap}
+.kasa b{font-size:30px;font-stretch:118%;font-weight:900;font-variant-numeric:tabular-nums}
+.small{font-size:14px;color:var(--soft)}
+.scenes{display:grid;gap:14px;margin-top:22px}
+.sc{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:16px 16px 12px;display:grid;grid-template-columns:64px minmax(0,1fr);gap:4px 14px}
+.sc .n{grid-row:span 4;font-size:40px;font-weight:900;font-stretch:125%;line-height:1;color:var(--musd)}
+.sc .t{font-size:14px;color:var(--soft)}
+.sc .t b{color:var(--ink)}
+.dl{display:grid;gap:4px;margin:4px 0;padding-left:12px;border-left:3px solid var(--mus)}
+.dl i{color:var(--soft);font-size:14px}
+details summary{cursor:pointer;font-weight:700;min-height:44px;display:flex;align-items:center;gap:10px;flex-wrap:wrap}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--code);border-radius:12px;padding:12px;margin:6px 0 0;font:13px/1.5 ui-monospace,Menlo,monospace;max-height:340px;overflow:auto}
+.cp{font:700 15px var(--f);min-height:44px;padding:0 16px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);cursor:pointer}
+.cp.done{background:var(--grn);color:#fff}
+/* kasa sekmesi */
+.chart{display:grid;gap:6px;margin-top:20px}
+.row{display:grid;grid-template-columns:150px minmax(0,1fr) 92px;gap:10px;align-items:center;font-size:15px}
+.row .bar{height:22px;border-radius:6px;background:var(--grn)}
+.row.dip .bar{background:var(--red)}
+.row .v{text-align:end;font-variant-numeric:tabular-nums;font-weight:700}
+.row button{all:unset;cursor:pointer;text-decoration:underline;text-underline-offset:3px}
+.row button:focus-visible{outline:3px solid var(--org)}
+.big3{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:14px;margin-top:20px}
+.big3 div{border-top:6px solid var(--mus);padding-top:10px}
+.big3 b{display:block;font-size:clamp(26px,4vw,40px);font-stretch:118%;font-weight:900;font-variant-numeric:tabular-nums}
+.big3 .r b{color:var(--red)}
+iframe{width:100%;height:calc(100vh - 40px);min-height:900px;border:0;border-radius:18px;background:var(--bg)}
+@media(max-width:860px){.ep{grid-template-columns:1fr}}
+@media(max-width:600px){.row{grid-template-columns:96px minmax(0,1fr) 78px;font-size:14px}.big3{grid-template-columns:1fr}.sc{grid-template-columns:1fr}.sc .n{grid-row:auto;font-size:28px}}
+</style>
+</head>
+<body>
+<header>
+ <div class="in">
+  <h1>İki Diploma Bir Kasa</h1>
+  <p>Sezon 1 · 20 il · 160 sahne. Sahneleri oku, Flow prompt'larını kopyala, kasanın seyrini izle, profil metinlerini al.</p>
+  <nav class="tabs" aria-label="Sekmeler">
+   <a href="#bolumler" id="tBolumler">Bölümler</a>
+   <a href="#kasa" id="tKasa">Kasa</a>
+   <a href="#profil" id="tProfil">Profil</a>
+  </nav>
+ </div>
+</header>
+<main class="in">
+ <section id="vBolumler">
+  <div class="eps" id="eps" role="group" aria-label="Bölüm seç"></div>
+  <div id="ep"></div>
+ </section>
+ <section id="vKasa" hidden>
+  <h2 style="font-size:clamp(28px,4.4vw,44px)">Kasa sezonu 20.000 ₺ ile açtı, Hatay'da 2.650 ₺'ye düştü</h2>
+  <div class="big3" id="big3"></div>
+  <p class="small" style="margin-top:18px">Her çubuk bölümün kapanış kasası. Kırmızılar sahte sabun batışı. Bir bölüme dokununca o bölüm açılır.</p>
+  <div class="chart" id="chart"></div>
+ </section>
+ <section id="vProfil" hidden>
+  <p class="small" style="margin-bottom:12px">Profil sayfası ayrıca <a href="profil/index.html">profil/index.html</a> olarak da açılabilir.</p>
+  <iframe id="pf" title="Instagram ve TikTok profili" allow="clipboard-write"></iframe>
+ </section>
+</main>
+<script id="veri" type="application/json">@@VERI@@</script>
+<script>
+{
+const $=i=>document.getElementById(i);
+const D=JSON.parse($("veri").textContent);
+const esc=s=>String(s).replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
+const tl=n=>n.toLocaleString("tr-TR")+" ₺";
+const DIP=new Set([11,12,13]);
+let cur=1;
+try{cur=+localStorage.getItem("idbk-bolum")||1}catch(e){}
+$("eps").innerHTML=D.map(e=>`<button data-no="${e.no}" class="${DIP.has(e.no)?"dip":""}" aria-label="Bölüm ${e.no}, ${esc(e.il)}">${e.no}</button>`).join("");
+function ep(no){
+ const e=D.find(x=>x.no==no)||D[0];cur=e.no;
+ try{localStorage.setItem("idbk-bolum",cur)}catch(x){}
+ document.querySelectorAll("#eps button").forEach(b=>b.setAttribute("aria-pressed",b.dataset.no==cur));
+ $("ep").innerHTML=`<div class="ep"><div>
+  <h2>Bölüm ${e.no} · ${esc(e.il)}: ${esc(e.baslik)}</h2>
+  <div class="meta"><span>Satılan <b>${esc(e.satilan)}</b></span><span>Alınan <b>${esc(e.alinan)}</b></span><span>Mekân <b>${esc(e.mekan)}</b></span><span>Yemek <b>${esc(e.yemek)}</b></span></div>
+  <p class="story">${esc(e.hikaye)}</p>
+  <div class="scenes">${e.sahneler.map((s,i)=>`<article class="sc">
+   <div class="n">${i+1}</div>
+   <div class="t"><b>${esc(s.z)}</b> · ${esc(s.yer)} · ${esc(s.kam)}</div>
+   <p>${esc(s.tr)}</p>
+   ${s.dlg.length?`<div class="dl">${s.dlg.map(d=>`<div><b>${esc(d[0])}</b>: ${esc(d[1])} <i>(${esc(d[2])})</i></div>`).join("")}</div>`:""}
+   <details><summary>Flow prompt <button class="cp" data-k="${e.no}-${i}">Kopyala</button></summary><pre>${esc(s.prompt)}</pre></details>
+  </article>`).join("")}</div>
+ </div><aside class="side">
+  <div class="box k"><h3>Kasa</h3><div class="kasa"><span class="small">${tl(e.acilis)} →</span><b>${tl(e.kapanis)}</b></div>
+   <div class="small">${e.olaylar.map(esc).join("<br>")}</div></div>
+  <div class="box"><h3>Bilgi</h3><p>${esc(e.bilgi)}</p></div>
+  <div class="box"><h3>Cliffhanger</h3><p>${esc(e.son)}</p></div>
+  <div class="box"><h3>Kapak</h3><p class="small">${esc(e.kapak_tr)}</p><details><summary>Kapak prompt'u <button class="cp" data-k="${e.no}-k">Kopyala</button></summary><pre>${esc(e.kapak)}</pre></details></div>
+  <div class="box"><h3>Instagram açıklaması</h3><pre>${esc(e.aciklama)}</pre><button class="cp" data-k="${e.no}-a">Kopyala</button></div>
+ </aside></div>`;
+}
+function metin(k){const [no,i]=k.split("-"),e=D.find(x=>x.no==no);return i=="k"?e.kapak:i=="a"?e.aciklama:e.sahneler[+i].prompt}
+document.addEventListener("click",async ev=>{
+ const b=ev.target.closest(".cp");
+ if(b){ev.preventDefault();const old=b.textContent;
+  try{await navigator.clipboard.writeText(metin(b.dataset.k));b.textContent="Kopyalandı";b.classList.add("done")}
+  catch(x){b.textContent="Elle seçip kopyala"}
+  setTimeout(()=>{b.textContent=old;b.classList.remove("done")},1600);return}
+ const n=ev.target.closest("#eps button,.row button");
+ if(n){ep(n.dataset.no);if(n.closest(".row"))location.hash="bolumler";window.scrollTo(0,0)}
+});
+const mx=Math.max(...D.map(e=>e.kapanis));
+$("chart").innerHTML=D.map(e=>`<div class="row ${DIP.has(e.no)?"dip":""}"><button data-no="${e.no}">${e.no}. ${esc(e.il)}</button><div><div class="bar" style="width:${Math.max(1,e.kapanis/mx*100).toFixed(1)}%"></div></div><span class="v">${tl(e.kapanis)}</span></div>`).join("");
+const dip=D.reduce((a,e)=>e.kapanis<a.kapanis?e:a);
+$("big3").innerHTML=`<div><span class="small">Sermaye</span><b>${tl(20000)}</b></div><div class="r"><span class="small">En dip · Bölüm ${dip.no} ${esc(dip.il)}</span><b>${tl(dip.kapanis)}</b></div><div><span class="small">Sezon sonu · Bölüm ${D.length}</span><b>${tl(D[D.length-1].kapanis)}</b></div>`;
+const V={bolumler:["vBolumler","tBolumler"],kasa:["vKasa","tKasa"],profil:["vProfil","tProfil"]};
+function route(){
+ const h=location.hash.slice(1),k=V[h]?h:"bolumler";
+ for(const [n,[v,t]] of Object.entries(V)){$(v).hidden=n!=k;$(t).toggleAttribute("aria-current",n==k);if(n==k)$(t).setAttribute("aria-current","page")}
+ if(k=="profil"&&!$("pf").src)$("pf").src="profil/index.html";
+}
+addEventListener("hashchange",route);
+ep(cur);route();
+}
+</script>
+</body>
+</html>

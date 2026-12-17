@@ -6,7 +6,8 @@ Kullanım: python3 icerik/iki-diploma-bir-kasa/uret.py
 Denetler (BIBLE.md): 8 sahne, artan saat, evre, tek kamera hareketi, replik sınırları, rakamsız replik,
 karakter sayıları, kasa olaylarının doğru sahnede görünmesi, plan.py ile uyum, açıklama hashtag'leri.
 HATA varsa çıkış kodu 1 olur. UYARI'lar da düzeltilmelidir.
-Çıktı: cikti/sezon-1.md (bölüm bölüm kasa, kapak, sahne prompt'ları, açıklama).
+Çıktı: cikti/sezon-1.md (bölüm bölüm kasa, kapak, sahne prompt'ları, açıklama) ve
+index.html (klasörün ana sayfası: Bölümler, Kasa, Profil sekmeleri; çift tıklayınca açılır).
 """
 import glob
 import importlib
@@ -364,6 +365,57 @@ def prompt(no, ep, s):
     return "\n".join(sat)
 
 
+def kapak_prompt(ep):
+    kp = ep["kapak"]
+    return "%s\nCHARACTERS: %s\nLOCATION: %s\nCOMPOSITION: %s\nVertical 9:16 still image." % (
+        STIL.split(". ")[0].replace("video, 15 seconds, one continuous shot, ", ""),
+        " | ".join(karakter_tarifi(c, ep)[0] for c in kp[1]), ep["yerler"][kp[0]][1], kp[2])
+
+
+def aciklama_metni(no):
+    metin, et = ACIKLAMA[no]
+    return metin.replace("{kasa}", nokta(KASA[no]["kapanis"]) + " ₺") + "\n\n" + " ".join(et)
+
+
+def kasa_olaylari(no):
+    """Ekranda gösterilecek kasa hareketleri, sahne sırasıyla."""
+    ep, p = EPS[no], PLAN[no]
+    ad = dict(y="yol", s="satış", m="öğle yemeği", a="alış")
+    olay = []
+    for tur, et in TUR_ETIKET.items():
+        if p[et]:
+            olay.append((ep["kasa"][tur], (1 if tur == "s" else -1) * p[et], ad[tur]))
+    for e in p["ekstra"]:
+        olay.append((e["i"], e["tutar"], e["ad"].replace("gundelik", "gündelik").replace("parca", "parça")))
+    return ["Sahne %d · %s %s%s ₺" % (i + 1, a, "+" if t > 0 else "−", nokta(t))
+            for i, t, a in sorted(olay, key=lambda x: (x[0], -x[1]))]
+
+
+def yaz_sayfa():
+    """Klasörün ana sayfası: index.html (Bölümler, Kasa, Profil sekmeleri)."""
+    import json
+    veri = []
+    for no in sorted(EPS):
+        ep, p, k = EPS[no], PLAN[no], KASA[no]
+        deg = etiket_degerleri(no)
+        sahneler = []
+        for s in ep["sahneler"]:
+            dlg = [(karakter_tarifi(kim.lstrip("~"), ep)[2] + (" (telefon)" if kim.startswith("~") else ""),
+                    bicim(r, deg, "tr"), ton) for kim, r, ton in s["dlg"]]
+            sahneler.append(dict(z=s["z"], yer=ep["yerler"][s["yer"]][0], kam=s["kam"],
+                                 tr=bicim(s["tr"], deg, "tr"), dlg=dlg, prompt=prompt(no, ep, s)))
+        veri.append(dict(no=no, il=p["il"], baslik=p["baslik"], hikaye=p["hikaye"], satilan=p["satilan"],
+                         alinan=p["alinan"], mekan=p["mekan"], yemek=p["yemek"], bilgi=p["bilgi"], son=p["son"],
+                         acilis=k["acilis"], kapanis=k["kapanis"], olaylar=kasa_olaylari(no),
+                         kapak=kapak_prompt(ep), kapak_tr=ep["kapak"][3],
+                         aciklama=aciklama_metni(no) if no in ACIKLAMA else "", sahneler=sahneler))
+    with open(os.path.join(FLOW, "sayfa.html"), encoding="utf-8") as f:
+        sablon = f.read()
+    js = json.dumps(veri, ensure_ascii=False).replace("</", "<\\/")
+    with open(os.path.join(KOK, "index.html"), "w", encoding="utf-8") as f:
+        f.write(sablon.replace("@@VERI@@", js))
+
+
 def yaz_cikti():
     os.makedirs(os.path.join(KOK, "cikti"), exist_ok=True)
     out = ["# İki Diploma Bir Kasa · Sezon 1", "",
@@ -378,10 +430,7 @@ def yaz_cikti():
                     p["satilan"], p["alinan"], p["mekan"], p["yemek"]), "",
                 "**Bilgi:** " + p["bilgi"], "",
                 "**Kapak (%s):** %s" % (ep["yerler"][ep["kapak"][0]][0], ep["kapak"][3]), "",
-                "```", "%s\nCHARACTERS: %s\nLOCATION: %s\nCOMPOSITION: %s\nVertical 9:16 still image." % (
-                    STIL.split(". ")[0].replace("video, 15 seconds, one continuous shot, ", ""),
-                    " | ".join(karakter_tarifi(c, ep)[0] for c in ep["kapak"][1]),
-                    ep["yerler"][ep["kapak"][0]][1], ep["kapak"][2]), "```", ""]
+                "```", kapak_prompt(ep), "```", ""]
         for i, s in enumerate(ep["sahneler"]):
             out += ["### Sahne %d · %s · %s" % (i + 1, s["z"], ep["yerler"][s["yer"]][0]), "",
                     bicim(s["tr"], deg, "tr"), ""]
@@ -391,15 +440,14 @@ def yaz_cikti():
                                                      bicim(r, deg, "tr")))
             out += ["", "```", prompt(no, ep, s), "```", ""]
         if no in ACIKLAMA:
-            metin, et = ACIKLAMA[no]
-            out += ["### Instagram açıklaması", "", "```",
-                    metin.replace("{kasa}", nokta(k["kapanis"]) + " ₺") + "\n\n" + " ".join(et), "```", ""]
+            out += ["### Instagram açıklaması", "", "```", aciklama_metni(no), "```", ""]
     with open(os.path.join(KOK, "cikti", "sezon-1.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(out))
 
 
 if not HATALAR:
     yaz_cikti()
+    yaz_sayfa()
 
 for satir in HATALAR + UYARILAR:
     print(satir)
