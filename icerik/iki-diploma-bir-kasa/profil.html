@@ -1,0 +1,225 @@
+<!DOCTYPE html>
+<html lang="tr">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>İki Diploma Bir Kasa profili</title>
+<meta name="claude:search" content="Instagram ve TikTok hesabı için profil hazırlama sayfası. Kullanıcı adı, profil adı ve biyografiyi düzenleyip karakter sınırını görür, tek dokunuşla kopyalarsın; yanda profilin telefonda nasıl görüneceğinin canlı önizlemesi var. Hardal sarısı ve defter yeşili, eski beyaz kamyonet çizimli profil fotoğrafı. Sosyal medya bio oluşturucu, profil kurulum kartı.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..900&display=swap">
+<style>
+:root{color-scheme:light dark;
+ --bg:light-dark(#fffdf6,#12140f);--ink:light-dark(#16180f,#f2efe2);--soft:light-dark(#5d5f52,#b4b2a3);
+ --mus:#f2b705;--musd:light-dark(#d99f00,#f2b705);--grn:light-dark(#1f5f45,#5fbf93);--grnb:light-dark(#e4f0ea,#18281f);
+ --org:#ef6a1f;--card:light-dark(#ffffff,#1b1e17);--rule:light-dark(#e6e1cf,#2d3127);--phone:#0d0d0d;
+ --f:"Archivo",system-ui,sans-serif}
+:root[data-theme=light]{color-scheme:light}:root[data-theme=dark]{color-scheme:dark}
+*{box-sizing:border-box;min-width:0}
+html{scroll-padding-top:72px}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.55 var(--f);overflow-x:clip}
+.band{padding-block:clamp(28px,4vw,56px);padding-left:max(5vw,16px);padding-right:max(5vw,16px)}
+.in{max-width:1180px;margin:0 auto}
+h1,h2{font-stretch:112%;font-weight:850;line-height:1.05;margin:0}
+h1{font-size:clamp(34px,6vw,52px)}
+h2{font-size:clamp(24px,3.4vw,34px);margin-bottom:18px}
+p{margin:0}
+.hero{background:var(--mus);color:#16180f}
+.hero .in{display:grid;grid-template-columns:minmax(0,1fr) minmax(0,380px);gap:clamp(24px,4vw,56px);align-items:center}
+.hero p.l{font-size:18px;max-width:46ch;margin-top:14px}
+.seg{display:inline-flex;margin-top:22px;background:#16180f;border-radius:999px;padding:4px;gap:4px}
+.seg button{font:700 16px var(--f);border:0;border-radius:999px;padding:10px 18px;min-height:44px;background:transparent;color:#fffdf6;cursor:pointer}
+.seg button[aria-pressed=true]{background:#fffdf6;color:#16180f}
+button:focus-visible,textarea:focus-visible,input:focus-visible,a:focus-visible{outline:3px solid var(--org);outline-offset:2px}
+/* telefon */
+.ph{background:var(--phone);border-radius:42px;padding:12px;box-shadow:0 26px 0 -14px rgba(0,0,0,.25)}
+.sc{background:#fff;color:#111;border-radius:32px;overflow:hidden;font-size:14px;line-height:1.4}
+.sc.tt{background:#fff}
+.bar{display:flex;justify-content:space-between;align-items:center;padding:14px 18px 6px;font-weight:700}
+.bar b{font-size:16px}
+.pr{display:grid;grid-template-columns:86px minmax(0,1fr);gap:16px;align-items:center;padding:8px 18px}
+.av{width:86px;height:86px;border-radius:50%;overflow:hidden;border:3px solid #fff;box-shadow:0 0 0 2px var(--org)}
+.av svg{display:block;width:100%;height:100%}
+.st{display:flex;justify-content:space-around;text-align:center}
+.st b{display:block;font-size:16px}
+.nm{padding:6px 18px 0;font-weight:700}
+.bio{padding:2px 18px 10px;white-space:pre-wrap;overflow-wrap:anywhere}
+.btns{display:flex;gap:6px;padding:0 18px 12px}
+.btns span{flex:1;text-align:center;background:#efefef;border-radius:8px;padding:7px 0;font-weight:700}
+.btns span.f{background:#0095f6;color:#fff}
+.tt .btns span.f{background:#fe2c55}
+.tt .pr{grid-template-columns:1fr;justify-items:center;text-align:center}
+.tt .nm,.tt .bio{text-align:center}
+.tt .st{gap:22px;justify-content:center}
+.gr{display:grid;grid-template-columns:repeat(3,minmax(0,1fr));gap:2px}
+.gr div{aspect-ratio:4/5;display:grid;place-items:end start;padding:8px;color:#fff;font-weight:800;font-stretch:112%;font-size:13px;line-height:1.1;overflow-wrap:anywhere;hyphens:auto}
+.note{font-size:13px;color:#3a3a2a;margin-top:10px}
+/* alanlar */
+.flds{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px}
+.f{background:var(--card);border:1px solid var(--rule);border-radius:18px;padding:18px;display:grid;gap:10px;align-content:start}
+.f.w{grid-column:1/-1}
+.f h3{margin:0;font-size:17px;font-weight:800}
+.f .h{display:flex;justify-content:space-between;gap:10px;align-items:baseline;flex-wrap:wrap}
+.cnt{font-size:14px;color:var(--soft);font-variant-numeric:tabular-nums}
+.cnt.ok{color:var(--grn)}.cnt.x{color:#d1301f;font-weight:700}
+textarea,input{width:100%;font:16px/1.5 var(--f);color:var(--ink);background:var(--bg);border:1.5px solid var(--rule);border-radius:12px;padding:10px 12px;resize:vertical}
+.cp{font:700 16px var(--f);min-height:44px;padding:0 18px;border-radius:12px;border:0;background:var(--ink);color:var(--bg);cursor:pointer;justify-self:start}
+.cp.done{background:var(--grn);color:#fff}
+.alt{display:flex;flex-wrap:wrap;gap:8px}
+.alt button{font:600 15px var(--f);min-height:44px;padding:0 14px;border-radius:999px;border:1.5px solid var(--rule);background:transparent;color:var(--ink);cursor:pointer}
+.alt button.done{border-color:var(--grn);color:var(--grn)}
+.hint{font-size:14px;color:var(--soft)}
+/* foto */
+.pic{background:var(--grnb)}
+.pic .in{display:grid;grid-template-columns:minmax(0,260px) minmax(0,1fr);gap:clamp(20px,4vw,48px);align-items:center}
+.big{width:100%;max-width:260px;aspect-ratio:1;border-radius:50%;overflow:hidden;box-shadow:0 0 0 6px var(--org)}
+.big svg{display:block;width:100%;height:100%}
+pre{white-space:pre-wrap;overflow-wrap:anywhere;background:var(--card);border:1px solid var(--rule);border-radius:12px;padding:14px;margin:0;font:14px/1.5 ui-monospace,Menlo,monospace}
+/* adımlar */
+.steps{display:grid;grid-template-columns:repeat(4,minmax(0,1fr));gap:18px;counter-reset:s;list-style:none;padding:0;margin:0}
+.steps li{border-top:6px solid var(--mus);padding-top:12px;counter-increment:s}
+.steps li::before{content:counter(s);display:block;font-weight:900;font-stretch:125%;font-size:44px;line-height:1;color:var(--musd);margin-bottom:6px}
+.steps b{display:block}
+.two{display:grid;grid-template-columns:repeat(2,minmax(0,1fr));gap:18px;margin-top:28px}
+.two ul{margin:0;padding-left:20px}
+@media(max-width:860px){.hero .in,.pic .in{grid-template-columns:1fr}.ph{max-width:380px;justify-self:center;width:100%}.steps{grid-template-columns:repeat(2,minmax(0,1fr))}}
+@media(max-width:600px){.flds,.two{grid-template-columns:1fr}.steps{grid-template-columns:1fr}.big{justify-self:center}}
+@media(prefers-reduced-motion:no-preference){.cp,.alt button{transition:background .2s,color .2s}}
+</style>
+</head>
+<body>
+
+<section class="band hero">
+ <div class="in">
+  <div>
+   <h1>İki Diploma Bir Kasa: hesap profili</h1>
+   <p class="l">Instagram ve TikTok'ta aynı adla aç. Aşağıdaki metinleri değiştirirsen önizleme hemen güncellenir. Her alanın yanında karakter sınırı ve kopyala düğmesi var.</p>
+   <div class="seg" role="group" aria-label="Platform">
+    <button id="pIg" aria-pressed="true">Instagram</button>
+    <button id="pTt" aria-pressed="false">TikTok</button>
+   </div>
+  </div>
+  <div class="ph">
+   <div class="sc" id="sc">
+    <div class="bar"><b id="vUser"></b><span aria-hidden="true">≡</span></div>
+    <div class="pr">
+     <div class="av" id="av1"></div>
+     <div class="st" id="stats"></div>
+    </div>
+    <div class="nm" id="vName"></div>
+    <div class="bio" id="vBio"></div>
+    <div class="btns"><span class="f" id="vFollow">Takip et</span><span>Mesaj</span></div>
+    <div class="gr" id="grid"></div>
+   </div>
+   <p class="note" style="color:#fffdf6;text-align:center">Önizleme: ilk altı bölüm paylaşılmış gibi; takipçiler yeni hesap için sıfır.</p>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>Kopyala, yapıştır</h2>
+  <div class="flds">
+   <div class="f">
+    <div class="h"><h3>Kullanıcı adı</h3><span class="cnt" id="cUser"></span></div>
+    <input id="iUser" value="ikidiplomabirkasa" autocomplete="off" spellcheck="false" aria-label="Kullanıcı adı">
+    <button class="cp" data-src="iUser" data-at="1">Kopyala</button>
+    <p class="hint">Alınmışsa yedeklerden birine dokun, kopyalanır ve önizlemeye geçer:</p>
+    <div class="alt" id="alts"></div>
+   </div>
+   <div class="f">
+    <div class="h"><h3>Profil adı</h3><span class="cnt" id="cName"></span></div>
+    <input id="iName" value="İki Diploma Bir Kasa | 81 İl" aria-label="Profil adı">
+    <button class="cp" data-src="iName">Kopyala</button>
+    <p class="hint">Profil adı aramada da çıkar; "81 İl" eki gezi aramalarında öne çıkarır.</p>
+   </div>
+   <div class="f">
+    <div class="h"><h3>Instagram biyografisi</h3><span class="cnt" id="cIg"></span></div>
+    <textarea id="iIg" rows="5" aria-label="Instagram biyografisi">🎓 İki diploma, sıfır iş
+🛻 Bir kamyonet, tek kasa, 81 il
+💸 Kasa sıfırlanırsa kamyonet geri gider
+👇 Bölüm 1'den başla</textarea>
+    <button class="cp" data-src="iIg">Kopyala</button>
+   </div>
+   <div class="f">
+    <div class="h"><h3>TikTok biyografisi</h3><span class="cnt" id="cTt"></span></div>
+    <textarea id="iTt" rows="5" aria-label="TikTok biyografisi">İki diploma, bir kamyonet, tek kasa 🛻
+81 il ticaret dizisi · Bölüm 1 👇</textarea>
+    <button class="cp" data-src="iTt">Kopyala</button>
+   </div>
+  </div>
+  <p class="hint" style="margin-top:14px">Sınırlar: kullanıcı adı Instagram 30, TikTok 24; profil adı 30; biyografi Instagram 150, TikTok 80 karakter. Emojiler uygulamaya göre bir ya da iki karakter sayılabilir, sayaç yaklaşık değer verir.</p>
+ </div>
+</section>
+
+<section class="band pic">
+ <div class="in">
+  <div class="big" id="av2"></div>
+  <div style="display:grid;gap:14px">
+   <h2 style="margin:0">Profil fotoğrafı</h2>
+   <p>Küçük dairede tek şey okunmalı: hardal sarısı zemin üstünde eski beyaz kamyonet. Soldaki çizim fikir için; asıl fotoğrafı Flow ya da başka bir görsel aracıyla aşağıdaki tarifle üret, sonra kare kırp.</p>
+   <pre id="iPic">Square 1:1 profile picture, semi-realistic stylized 3D animation, Pixar-like. Kaan (24, curly dark hair, mustard-yellow hoodie, open light-blue denim jacket) and Elif (24, black bob with bangs, thin black glasses, camel trench coat, holding a green ledger) sitting side by side on the lowered tailgate of an old faded white 1990s pickup truck with a hand-painted orange stripe. Flat mustard-yellow background, soft morning light, both smiling at the camera, subjects centered and filling the middle of the frame so they read in a small circle. No text, no logos.</pre>
+   <button class="cp" data-src="iPic">Tarifi kopyala</button>
+  </div>
+ </div>
+</section>
+
+<section class="band">
+ <div class="in">
+  <h2>Hesabı açarken</h2>
+  <ol class="steps">
+   <li><b>Hesabı aç</b>Instagram'da Profesyonel hesap, Kategori: Dijital içerik üreticisi. TikTok'ta İçerik üreticisi hesabı.</li>
+   <li><b>Adları gir</b>Kullanıcı adı ve profil adını yukarıdan kopyala. İki platformda aynı olsun.</li>
+   <li><b>Biyografi ve fotoğraf</b>Her platformun kendi biyografisini yapıştır, profil fotoğrafını yükle.</li>
+   <li><b>İlk üç gönderi</b>Bölüm 1, 2 ve 3'ü ilk gün paylaş ki profil boş görünmesin; Bölüm 1'i sabitle.</li>
+  </ol>
+  <div class="two">
+   <div class="f"><h3>Sabitlenecek gönderiler</h3><ul><li>Bölüm 1: başlangıç</li><li>Bölüm 13: batış</li><li>Bölüm 20: final</li></ul><p class="hint">Bölüm 13 ve 20 yayınlanınca sabitleri onlarla değiştir.</p></div>
+   <div class="f"><h3>Instagram öne çıkanlar</h3><ul><li>Kasa Defteri: her bölümün kasası</li><li>İller: her ilin gerçek bilgisi</li><li>Kamera Arkası</li></ul></div>
+  </div>
+ </div>
+</section>
+
+<script>
+{
+const $=i=>document.getElementById(i);
+const ALTS=["ikidiplomabirkasa","ikidiploma.birkasa","ikidiplomabirkasa.tv","iki.diploma.bir.kasa"];
+const TILES=[["Bölüm 1","Eskişehir","#d99f00"],["Bölüm 2","Kütahya","#1d5fa8"],["Bölüm 3","Afyon","#7a3e2b"],["Bölüm 4","Uşak","#a8322d"],["Bölüm 5","Denizli","#4a9bb5"],["Bölüm 6","Aydın","#5b6b2f"]];
+const LIM={user:{ig:30,tt:24},name:30,ig:150,tt:80};
+let plat="ig";
+const len=s=>[...s].length;
+const truck=`<svg viewBox="0 0 200 200" role="img" aria-label="Hardal sarısı zemin üstünde eski beyaz kamyonet"><rect width="200" height="200" fill="#f2b705"/><circle cx="160" cy="44" r="18" fill="#fff4c2"/><rect y="138" width="200" height="62" fill="#e0a400"/><ellipse cx="100" cy="146" rx="78" ry="8" fill="#16180f" opacity=".25"/><path d="M28 120V96q0-6 6-6h58l6-22q2-6 8-6h34q6 0 9 5l17 25q4 4 4 10v18z" fill="#f7f5ee"/><path d="M28 120h142v6H28z" fill="#d9d5c6"/><path d="M106 70h30q4 0 6 3l13 19h-55z" fill="#8fc3d6"/><path d="M106 70h12l-6 22h-12z" fill="#b8dcea"/><rect x="28" y="104" width="142" height="6" fill="#ef6a1f"/><rect x="34" y="90" width="56" height="4" rx="2" fill="#d9d5c6"/><circle cx="58" cy="128" r="15" fill="#16180f"/><circle cx="58" cy="128" r="6" fill="#bdbab0"/><circle cx="146" cy="128" r="15" fill="#16180f"/><circle cx="146" cy="128" r="6" fill="#bdbab0"/><rect x="164" y="98" width="8" height="6" rx="2" fill="#ffd35c"/><rect x="40" y="80" width="40" height="10" rx="3" fill="#1f5f45"/></svg>`;
+$("av1").innerHTML=truck;$("av2").innerHTML=truck;
+$("grid").innerHTML=TILES.map(([b,il,c])=>`<div style="background:${c}">${b}<br>${il}</div>`).join("");
+$("alts").innerHTML=ALTS.map(a=>`<button data-alt="${a}">@${a}</button>`).join("");
+function cnt(el,n,max){el.textContent=n+" / "+max;el.className="cnt "+(n>max?"x":"ok")}
+function draw(){
+ const u=$("iUser").value.trim(),n=$("iName").value,ig=$("iIg").value,tt=$("iTt").value;
+ cnt($("cUser"),len(u),plat=="ig"?LIM.user.ig:LIM.user.tt);
+ if(plat=="ig")$("cUser").textContent+=" (Instagram)";else $("cUser").textContent+=" (TikTok)";
+ cnt($("cName"),len(n),LIM.name);cnt($("cIg"),len(ig),LIM.ig);cnt($("cTt"),len(tt),LIM.tt);
+ $("vUser").textContent=(plat=="tt"?"@":"")+u;$("vName").textContent=n;
+ $("vBio").textContent=plat=="ig"?ig:tt;
+ const g=String(TILES.length),s=plat=="ig"?[[g,"gönderi"],["0","takipçi"],["0","takip"]]:[["0","Takip"],["0","Takipçi"],["0","Beğeni"]];
+ $("stats").innerHTML=s.map(([a,b])=>`<div><b>${a}</b>${b}</div>`).join("");
+ $("sc").classList.toggle("tt",plat=="tt");
+ try{localStorage.setItem("idbk-profil",JSON.stringify({u,n,ig,tt}))}catch(e){}
+}
+function setPlat(p){plat=p;$("pIg").setAttribute("aria-pressed",p=="ig");$("pTt").setAttribute("aria-pressed",p=="tt");draw()}
+$("pIg").addEventListener("click",()=>setPlat("ig"));$("pTt").addEventListener("click",()=>setPlat("tt"));
+async function copy(text,btn){
+ const old=btn.textContent;
+ try{await navigator.clipboard.writeText(text);btn.textContent="Kopyalandı";btn.classList.add("done")}
+ catch(e){btn.textContent="Seçip elle kopyala"}
+ setTimeout(()=>{btn.textContent=old;btn.classList.remove("done")},1600);
+}
+document.querySelectorAll(".cp").forEach(b=>b.addEventListener("click",()=>{const el=$(b.dataset.src);copy((el.value??el.textContent).trim(),b)}));
+$("alts").addEventListener("click",e=>{const b=e.target.closest("button");if(!b)return;$("iUser").value=b.dataset.alt;draw();copy(b.dataset.alt,b)});
+["iUser","iName","iIg","iTt"].forEach(i=>$(i).addEventListener("input",draw));
+try{const d=JSON.parse(localStorage.getItem("idbk-profil")||"null");if(d){$("iUser").value=d.u;$("iName").value=d.n;$("iIg").value=d.ig;$("iTt").value=d.tt}}catch(e){}
+draw();
+}
+</script>
+<script type="module">const h=self.claude?.hot,$=i=>document.getElementById(i),v=e=>/checkbox|radio/.test(e.type)?e.checked:e.value,was={},t={},L=new Promise(r=>addEventListener('DOMContentLoaded',r)).then(()=>document.querySelectorAll('input,textarea,select').forEach(e=>{if(/^[cr]|-o/.test(e.type)||!/[^a-z](file|select-m.*|pass(wd|words?|code|phrase|port)?|pwd|[a-z]*(secret|token)|(api|private)[\W_]*keys?|cc(n.*)?|(credit|debit)?card(n.*)?|cv[vc]|security[\W_]*(code|num.*)|ssn|iban|pin(code)?|t?otp|(account|routing)[\W_]*n(um(ber)?|o)|one-time)[^a-z]/i.test(['',e.type,e.id,e.name,e.autocomplete,e.ariaLabel,e.placeholder,e.labels?.[0]?.textContent,''].join().replace(/[A-Z]+/g,c=>' '+c)))was[e.id]=v(e)}));let n=0;for(const x of['keydown','pointerdown'])addEventListener(x,e=>e.isTrusted&&(n=0),true);addEventListener('input',e=>{t[e.target.id]=1;h?.snapshot(()=>({_:Object.keys(t).filter(i=>i in was&&$(i)).map(i=>[i,was[i],v($(i))]),n:n+1}))},true);h?.ready(async d=>{await L;if((n=d.n|0)<9)d._?.forEach(([i,a,b])=>{const e=$(i),c=e&&v(e);if(e&&was[i]===a&&c!==b)if(b===!!b)e.click();else if(e.value=b,e.value!==b)e.value=c;else for(const x of['input','change'])e.dispatchEvent(new Event(x,{bubbles:true}))})})</script>
+</body>
+</html>
