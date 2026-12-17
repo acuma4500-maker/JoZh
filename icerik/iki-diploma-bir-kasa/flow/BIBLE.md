@@ -17,15 +17,17 @@ Yeni bir bölüm yazmadan önce bu dosyayı, `plan.py`'yi ve `flow/karakterler.p
   Önce bu kartlar Flow'da görsel olarak üretilir, her sahneye malzeme (Ingredients) olarak eklenir.
 - Sahne metinlerinde bu kıyafetler dışında bir şey yazılmaz (ceket çıkarılmaz, başka giysi giyilmez).
 
-## Prompt kalıbı (dedemin-defteri ile aynı)
+## Prompt kalıbı
 
-Her sahne prompt'u `uret.py` tarafından şu sırayla kurulur: STIL, CHARACTERS (görünenlerin sabit tarifi + ses;
-telefondakiler "off-screen voice only"), LOCATION (kamyonet geçiyorsa sabit kamyonet tarifi), TIME AND LIGHT
-(evre + saat + bölüm havası, "ışık sabit"), BACKGROUND, ACTION (one continuous 15-second shot), CAMERA,
-DIALOGUE + LIP SYNC, PHYSICS, AUDIO (son sahnede tek gerilim notası), AVOID. Her sahneye bir de
-"Yeniden dene" (sade) prompt'u üretilir: en çok 2 karakter, sabit kamera, ilk replik.
-Kapak prompt'u `flow/kapak.py`'deki KAPAK_STIL ile kurulur. Kasa videosu prompt'u sayfada `kasa/kasa-motor.js` ile
-üretilir (15 sn, siyah zemin, sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı prompt'a girmez, kurguda eklenir.
+Her sahne prompt'u `uret.py` tarafından şu başlıklarla kurulur:
+VISUAL STYLE, CHARACTER CONSISTENCY, SETTING, CAMERA MOVEMENT, CHARACTER ACTION, TURKISH DIALOGUE,
+VOICE AND LIP SYNC, SOUND DESIGN, LIGHTING, SCENE CONTINUITY, NEGATIVE PROMPT.
+Görünüm canlı ve gerçekçi sinematik 3D'dir: gerçek insan oranları, doğal ten, gözler, nefes ve mimik; karikatür,
+büyük kafa, plastik ten yasak. Her sahneye bir de "Yeniden dene" (sade) prompt'u üretilir: en çok 2 karakter,
+sabit kamera, ilk replik.
+Kapak prompt'u (`flow/kapak.py`) "BÖLÜM n" ile bölüm başlığını kapağın üst ortasına büyük harfle yazdırır
+(TITLE AND TYPOGRAPHY). Kasa videosu prompt'u sayfada `kasa/kasa-motor.js` ile üretilir (15 sn, siyah zemin,
+sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı sahne prompt'una girmez, kurguda eklenir.
 
 ## Biçim
 

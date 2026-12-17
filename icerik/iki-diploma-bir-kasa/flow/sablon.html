@@ -253,14 +253,14 @@ let kcAcik = false;
 const DAT = {1:"e", 2:"ye", 3:"e", 4:"e", 5:"e", 6:"ya", 7:"ye", 8:"e"}, LOK = {1:"deki", 2:"deki", 3:"teki", 4:"teki", 5:"teki", 6:"daki", 7:"deki", 8:"deki"};
 
 const RULES = [
-  ["Sahneyi net tanımla", "Mekânı, zamanı ve ana eylemi açık yaz.", "Her prompt'ta LOCATION, TIME AND LIGHT ve ACTION ayrı satırlar. Sahne kartında saat ve yer en üstte."],
+  ["Sahneyi net tanımla", "Mekânı, zamanı ve ana eylemi açık yaz.", "Her prompt'ta SETTING, LIGHTING ve CHARACTER ACTION ayrı başlıklar. Sahne kartında saat ve yer en üstte."],
   ["Kamera hareketini belirt", "Pan, tilt, dolly veya close-up gibi detay ver.", "Her sahnede tek bir kamera hareketi yazılı."],
   ["Işığı sabit tut", "Gün batımı, stüdyo ya da doğal ışığı netleştir.", "Her sahnede saat ve evre var (örn. 07:10 şafak). Aynı evre aynı ışık cümlesini alır, hava bölüm başında sabittir."],
   ["Karakteri tutarlı anlat", "Kıyafet, yaş, saç ve yüz detaylarını koru.", "Sabit karakter tarifleri her prompt'a aynen girer, kıyafet hiç değişmez."],
-  ["Fizik kurallarını unutma", "Hareketler doğal ve ağırlık hissi taşısın.", "Eylemler tek ve gerçekçi (taşımak, uzatmak, oturmak). Prompt'ta sabit PHYSICS satırı var."],
+  ["Fizik kurallarını unutma", "Hareketler doğal ve ağırlık hissi taşısın.", "Eylemler tek ve gerçekçi (taşımak, uzatmak, oturmak). CHARACTER ACTION başlığının sonunda sabit fizik cümlesi var."],
   ["Arka planı sadeleştir", "Gereksiz kalabalık sahneyi yapay gösterir.", "BACKGROUND satırı: en çok 2-3 uzak, bulanık kişi."],
   ["Kısa planlarla başla", "Tek eylemli net sahneler daha iyi sonuç verir.", "15 saniye, tek çekim, tek eylem. Bir bölüm 8 sahne, toplam 2 dakika."],
-  ["Yüz ve el detaylarını kontrol et", "Bozulmaları fark edip yeniden üret.", "Eller tek nesne tutar. AVOID satırı bozulmaları yasaklar. Üretince aşağıdaki kontrol listesine bak."],
+  ["Yüz ve el detaylarını kontrol et", "Bozulmaları fark edip yeniden üret.", "Eller tek nesne tutar. NEGATIVE PROMPT bozulmaları ve karikatür görünümünü yasaklar. Üretince aşağıdaki kontrol listesine bak."],
   ["Ses ve dudak uyumunu düşün", "Konuşma varsa lip sync ve ton önemli.", "Sahne başına en çok 2 replik, en çok 28 kelime, rakam yok (para yazıyla söylenir). Ton köşeli parantezde. Telefondaki ses görünmez, dinleyenin dudağı kapalı."],
   ["İlk çıktıyla yetinme", "İyileştir, yeniden dene, en iyi versiyonu seç.", "Her sahnede \"Yeniden dene\" için sadeleştirilmiş bir prompt var: tek karakter, sabit kamera, tek eylem."],
 ];
@@ -318,22 +318,25 @@ function renderChars(){
     <div class="recipe">
       <h3>Bir sahne prompt'u nasıl kurulur?</h3>
       <ol>
-        <li><b>Stil:</b> dikey 9:16, 15 saniye, tek çekim, semi-realistic stylized 3D.</li>
-        <li><b>Karakterler:</b> görünen herkesin sabit tarifi ve sesi. Telefondaki kişi "görünmez" diye işaretlenir.</li>
-        <li><b>Mekân, zaman ve ışık:</b> yer, saat, günün evresi ve hava.</li>
-        <li><b>Arka plan:</b> sade, en çok 2-3 uzak figür.</li>
-        <li><b>Eylem:</b> tek çekimde tek eylem.</li>
-        <li><b>Kamera:</b> tek hareket.</li>
-        <li><b>Diyalog:</b> Türkçe, kısa, tonlu.</li>
-        <li><b>Fizik, ses, kaçınılacaklar:</b> sabit satırlar.</li>
+        <li><b>VISUAL STYLE:</b> dikey 9:16, 15 saniye, tek çekim, canlı ve gerçekçi sinematik 3D (karikatür değil).</li>
+        <li><b>CHARACTER CONSISTENCY:</b> görünen herkesin sabit tarifi; Kaan ve Elif karakter kartlarına birebir uyar. Telefondaki kişi "görünmez" diye işaretlenir.</li>
+        <li><b>SETTING:</b> mekân, kamyonet ve sade arka plan.</li>
+        <li><b>CAMERA MOVEMENT:</b> tek hareket.</li>
+        <li><b>CHARACTER ACTION:</b> tek çekimde tek eylem, doğal fizik.</li>
+        <li><b>TURKISH DIALOGUE:</b> Türkçe, kısa, tonlu.</li>
+        <li><b>VOICE AND LIP SYNC:</b> konuşanların sesi ve dudak uyumu.</li>
+        <li><b>SOUND DESIGN:</b> ortam sesi, müzik yok; son sahnede tek gerilim notası.</li>
+        <li><b>LIGHTING:</b> saat, günün evresi ve hava; ışık sahne boyunca sabit.</li>
+        <li><b>SCENE CONTINUITY:</b> sahnenin bölümdeki yeri ve bir önceki sahne.</li>
+        <li><b>NEGATIVE PROMPT:</b> bozulmalar ve karikatür görünümü yasak.</li>
       </ol>
       <p class="muted">Ekrandaki "KASA: … ₺" ve yer-zaman yazısı (örn. NEVŞEHİR · BÖLÜM 16 · 07:10) prompt'a konmaz, yapay zekâ yazıyı bozduğu için kurguda eklenir. Her sahnenin altındaki "Kurgu notu" neyin ne zaman yazılacağını söyler.</p>
       <pre class="prompt">${esc(DATA.stil)}</pre>
-      <div class="copyrow">${copyBtn("stil", "Stil satırını kopyala")}</div>
+      <div class="copyrow">${copyBtn("stil", "VISUAL STYLE kopyala")}</div>
     </div>
     <div class="recipe">
       <h3>Kapak fotoğrafı prompt'u</h3>
-      <p class="muted">Her bölümün başında bir kapak prompt'u var. Dikey 9:16, karakterler sabit tariflerle. Ana unsur ortada kalır ki profil ızgarasında 1:1 ya da 4:5 kırpılınca da görünsün. Üstteki %20'lik alan başlık için boştur. Başlık kapağa tasarım programında yazılır.</p>
+      <p class="muted">Her bölümün başında bir kapak prompt'u var. Dikey 9:16, karakterler sabit tariflerle. Ana unsur ortada kalır ki profil ızgarasında 1:1 ya da 4:5 kırpılınca da görünsün. "BÖLÜM n" ve bölüm başlığı prompt'un TITLE AND TYPOGRAPHY kısmında yazılı: yapay zekâ kapağın üst ortasına kendisi yazar. Türkçe harfler (Ö, Ü, İ, Ş) bozuk çıkarsa yeniden üret.</p>
       <pre class="prompt">${esc(DATA.kapak_stil)}</pre>
     </div>
     <div class="recipe">
@@ -414,7 +417,7 @@ function cover(b){
     <div class="body">
       <span class="lbl">Kapak fotoğrafı · ${esc(c.yer)}</span>
       <p>${esc(c.tr)}</p>
-      <p class="yazi"><b>Kapağa yazılacak:</b> ${c.yazi.map(esc).join(" · ")}</p>
+      <p class="yazi"><b>Kapakta yazacak:</b> ${c.yazi.map(esc).join(" · ")}</p>
       <div class="copyrow">${copyBtn(pid, "Kapak prompt'unu kopyala")}
         <label class="made"><input type="checkbox" id="m-${pid}" data-made="${pid}" ${made.has(pid)?"checked":""}> Kapak üretildi</label></div>
       <details class="pr" data-pid="${pid}"><summary>Prompt'u göster</summary><pre class="prompt"></pre></details>

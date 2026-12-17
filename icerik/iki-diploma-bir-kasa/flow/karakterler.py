@@ -13,9 +13,11 @@ Her karakter için:
   ses  : Flow'a giden SABİT İngilizce ses tarifi
 """
 
-STIL = ("Vertical 9:16 video, 15 seconds, one continuous shot, semi-realistic stylized 3D animation, "
-        "Pixar-like proportions with realistic skin, fabric and stone textures, consistent character design, "
-        "natural cinematic lighting exactly as described under TIME AND LIGHT. "
+STIL = ("Vertical 9:16 video, 15 seconds, one continuous shot. High-end cinematic 3D animated film look with "
+        "lifelike, realistic human proportions (not cartoon, not caricature): natural skin with pores and subtle color "
+        "variation, realistic eyes with moisture and reflections, individual hair strands, real fabric folds and textures, "
+        "photorealistic environment and props, shallow cinematic depth of field, natural film color grading. "
+        "The characters feel like real living people: they breathe, blink naturally and show subtle micro-expressions. "
         "No subtitles, no captions, no on-screen text, no logos.")
 
 K = {}

@@ -25,7 +25,7 @@ sys.dont_write_bytecode = True
 
 import ortak  # noqa: E402
 from karakterler import ARAC, ARAC_TUNCAY, K, STIL  # noqa: E402
-from kapak import KAPAK_STIL  # noqa: E402
+from kapak import KAPAK_SON, KAPAK_STIL, KAPAK_TIPO  # noqa: E402
 from plan import PLAN, kasa_hesap  # noqa: E402
 
 for yol in sorted(glob.glob(os.path.join(FLOW, "sahne_*.py"))):
@@ -396,11 +396,14 @@ def parcalar(no, ep, s):
     sat_gor, sat_ses = [], []
     for c in gor:
         look, v, _ = karakter_tarifi(c, ep)
-        sat_gor.append("- %s Voice: %s." % (nok(look), v.rstrip(".")))
+        sat_gor.append("- " + nok(look))
     for c in ses:
         look, v, _ = karakter_tarifi(c, ep)
         sat_ses.append("- %s: off-screen voice only, NOT visible in the shot (heard from a phone speaker or from outside "
                        "the frame). Voice: %s." % (etiket_ad(look), v.rstrip(".")))
+    sesler = {}
+    for c in gor + ses:
+        sesler[c] = karakter_tarifi(c, ep)[1]
     dlg = []
     for kim, r, ton in s["dlg"]:
         c = kim.lstrip("~")
@@ -417,17 +420,54 @@ def parcalar(no, ep, s):
     arac = arac_cumlesi(ep, s)
     return dict(gor=gor, ses=ses, satirlar=sat_gor + sat_ses, sat_gor=sat_gor, sat_ses=sat_ses, dlg=dlg, isik=isik,
                 yer_en=yer_en + (" " + arac if arac else ""), en=bicim(s["en"], deg, "en"), kam=s["kam"],
-                saat=saat, faz=faz, deg=deg)
+                saat=saat, faz=faz, deg=deg, sesler=sesler)
 
 
-def dlg_blok(dlg):
-    if not dlg:
-        return "DIALOGUE: none. Nobody speaks."
+def canli(gor):
+    ana = [K[c]["ad"].replace("İ", "I").title() for c in gor if c in ("kaan", "elif")]
+    ref = ""
+    if ana:
+        ref = (" %s must match %s fixed character reference sheet%s exactly"
+               % (" and ".join(ana), "their" if len(ana) > 1 else ("his" if ana[0] == "Kaan" else "her"),
+                  "s" if len(ana) > 1 else ""))
+        ref = ref.strip() + "."
+    return (("Every visible character looks exactly as described above in every shot: same face, same hair, same body, "
+             "same outfit, no costume changes. " + (ref + " " if ref else "") +
+             "They look like real living people, not cartoons: realistic proportions, natural skin texture, believable eyes, "
+             "natural blinking and breathing, subtle micro-expressions."))
+
+
+NEGATIVE = (AVOID + ", cartoon or caricature look, exaggerated big heads or big eyes, chibi proportions, plastic or waxy skin, "
+            "rubbery limbs, dead or doll-like eyes, uncanny frozen faces, inconsistent character design between shots")
+
+
+def dlg_satirlari(dlg):
     satir = []
     for _, ad, ton, text, off, _t in dlg:
         e = ad + (" (off-screen, from the phone speaker)" if off else "") + (" [" + ton + "]" if ton else "")
         satir.append('%s: "%s"' % (e, text))
-    return "DIALOGUE (spoken in Turkish):\n" + "\n".join(satir) + "\nLIP SYNC: " + nok(LIPSYNC)
+    return "\n".join(satir)
+
+
+def ses_satirlari(p):
+    sat = []
+    for d in p["dlg"]:
+        if d[0] in [x[0] for x in sat]:
+            continue
+        sat.append((d[0], "%s: %s%s." % (d[1], p["sesler"][d[0]].rstrip("."), ", heard from a phone speaker, the listener's lips stay closed" if d[4] else "")))
+    return [x[1] for x in sat]
+
+
+def sure_akisi(i, no):
+    ep = EPS[no]
+    if i == 0:
+        sur = "Opening shot of the episode; it picks up the story right after the previous episode's ending."
+    else:
+        once = ep["sahneler"][i - 1]
+        ilk = re.split(r"(?<=[.!?;])\s+", bicim(once["en"], etiket_degerleri(no), "en"))[0].rstrip(";.")
+        sur = "Scene %d of 8 in the same day; it follows the previous shot where: %s." % (i + 1, ilk)
+    return sur + (" Same outfits, same hair and same props as in every other shot of the series. "
+                  "Same weather as the rest of the day. Start and end on a stable frame so shots cut together smoothly.")
 
 
 def prompt_kur(no, ep, s, i):
@@ -436,45 +476,70 @@ def prompt_kur(no, ep, s, i):
            if p["dlg"] else "No speech. Natural ambient sound of the location only, no background music")
     if i == SON_SAHNE:
         ses += ", and one single low suspense note in the final second"
-    txt = (STIL + "\n\n"
-           "CHARACTERS (identical appearance in every shot, same outfit every time):\n" + "\n".join(p["satirlar"]) + "\n\n"
-           "LOCATION: " + p["yer_en"] + "\n"
-           "TIME AND LIGHT: " + p["isik"] + "\n"
-           "BACKGROUND: " + nok(BACKGROUND) + "\n\n"
-           "ACTION (one continuous %d-second shot): " % SURE + nok(p["en"]) + "\n"
-           "CAMERA: " + nok(p["kam"]) + "\n\n"
-           + dlg_blok(p["dlg"]) + "\n\n"
-           "PHYSICS: " + nok(PHYSICS) + "\n"
-           "AUDIO: " + nok(ses) + "\n"
-           "AVOID: " + nok(AVOID))
-    return txt, p
+    bolum = [
+        "VISUAL STYLE:\n" + STIL,
+        "CHARACTER CONSISTENCY:\n" + "\n".join(p["satirlar"]) + "\n" + canli(p["gor"]),
+        "SETTING:\n" + p["yer_en"] + " " + nok(BACKGROUND),
+        "CAMERA MOVEMENT:\n" + nok(p["kam"]) + " One single continuous %d-second shot, smooth and stable." % SURE,
+        "CHARACTER ACTION:\n" + nok(p["en"]) + " " + nok(PHYSICS),
+        "TURKISH DIALOGUE:\n" + (dlg_satirlari(p["dlg"]) if p["dlg"] else "None. Nobody speaks."),
+        "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(p)) + "\n" + nok(LIPSYNC) if p["dlg"]
+                                   else "No speech; mouths stay closed or move only naturally while breathing."),
+        "SOUND DESIGN:\n" + nok(ses),
+        "LIGHTING:\n" + p["isik"],
+        "SCENE CONTINUITY:\n" + sure_akisi(i, no),
+        "NEGATIVE PROMPT:\n" + nok(NEGATIVE),
+    ]
+    return "\n\n".join(bolum), p
 
 
 def basit_kur(s, p):
     eylem = bicim(s["basit"], p["deg"], "en") if s["basit"] else re.split(r"(?<=[.!?])\s+", p["en"])[0]
     ilk = p["dlg"][:1]
     satirlar = p["sat_gor"][:2] + (p["sat_ses"] if ilk and ilk[0][4] else [])
-    return "\n".join([STIL, "",
-                      "CHARACTERS (at most two visible, identical appearance in every shot):\n" + "\n".join(satirlar),
-                      "LOCATION: " + p["yer_en"],
-                      "TIME AND LIGHT: " + p["isik"],
-                      "BACKGROUND: empty and simple, no other people",
-                      "ACTION (one simple action): " + nok(eylem),
-                      "CAMERA: static locked-off medium shot at eye level on a tripod, no camera movement", "",
-                      dlg_blok(ilk), "",
-                      "PHYSICS: " + nok(PHYSICS),
-                      "AVOID: " + nok(AVOID)])
+    q = dict(p, dlg=ilk)
+    return "\n\n".join([
+        "VISUAL STYLE:\n" + STIL,
+        "CHARACTER CONSISTENCY (at most two visible):\n" + "\n".join(satirlar) + "\n" + canli(p["gor"][:2]),
+        "SETTING:\n" + p["yer_en"] + " Empty and simple background, no other people.",
+        "CAMERA MOVEMENT:\nStatic locked-off medium shot at eye level on a tripod, no camera movement.",
+        "CHARACTER ACTION:\n" + nok(eylem) + " " + nok(PHYSICS),
+        "TURKISH DIALOGUE:\n" + (dlg_satirlari(ilk) if ilk else "None. Nobody speaks."),
+        "VOICE AND LIP SYNC:\n" + ("\n".join(ses_satirlari(q)) + "\n" + nok(LIPSYNC) if ilk else "No speech."),
+        "LIGHTING:\n" + p["isik"],
+        "NEGATIVE PROMPT:\n" + nok(NEGATIVE)])
+
+
+def baslik_satirlari(baslik):
+    b = buyuk(baslik)
+    if ", " in b:
+        i = b.index(", ")
+        return [b[:i + 1], b[i + 2:]]
+    w = b.split()
+    if len(w) >= 3:
+        k = (len(w) + 1) // 2
+        return [" ".join(w[:k]), " ".join(w[k:])]
+    return [b]
 
 
 def kapak_kur(no, ep):
     yer, kim, en, tr = ep["kapak"]
-    satir = ["- " + nok(karakter_tarifi(c, ep)[0]) for c in kim]
+    satir = ["* " + nok(karakter_tarifi(c, ep)[0]) for c in kim]
+    bas = baslik_satirlari(PLAN[no]["baslik"])
+    if len(bas) == 2:
+        tipo = ("Directly underneath, display a large, powerful cinematic title arranged across two balanced lines, "
+                "reading exactly:\n\n\u201c%s\n%s\u201d" % tuple(bas))
+    else:
+        tipo = "Directly underneath, display a large, powerful cinematic title on one line, reading exactly:\n\n\u201c%s\u201d" % bas[0]
     p = (KAPAK_STIL + "\n\n"
-         "CHARACTERS (same fixed design as in the episode):\n" + "\n".join(satir) + "\n\n"
-         "SETTING: " + nok(ep["yerler"][yer][1]) + "\n\n"
-         "COMPOSITION: " + nok(bicim(en, etiket_degerleri(no), "en")) + " Expressive faces, strong depth, dramatic rim light, "
-         "the scene feels like a frozen moment just before something big happens.")
-    yz = ["BÖLÜM %d" % no, PLAN[no]["baslik"], PLAN[no]["il"], "KASA: " + tl(KASA[no]["kapanis"])]
+         "CHARACTERS (maintain the exact same fixed character designs throughout the series):\n\n" + "\n".join(satir) + "\n\n"
+         "SETTING:\n\n" + nok(ep["yerler"][yer][1]) + " Authentic details, warm light and cinematic atmospheric depth.\n\n"
+         "COMPOSITION:\n\n" + nok(bicim(en, etiket_degerleri(no), "en")) + " Strong cinematic depth, dramatic golden rim "
+         "lighting, expressive body language and a frozen moment just before something big happens.\n\n"
+         "TITLE AND TYPOGRAPHY:\n\n"
+         "At the upper center of the composition, display a small, elegant, bold uppercase title reading exactly:\n\n"
+         "\u201cBÖLÜM %d\u201d\n\n" % no + tipo + "\n\n" + KAPAK_TIPO + "\n\n" + KAPAK_SON)
+    yz = ["BÖLÜM %d" % no, " ".join(bas)]
     return dict(tr=tr, yer=ep["yerler"][yer][0], prompt=p, yazi=yz)
 
 

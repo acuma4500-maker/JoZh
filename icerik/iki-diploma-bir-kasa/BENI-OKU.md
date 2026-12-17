@@ -4,7 +4,7 @@
 
 ## Açmak için
 
-**`index.html` dosyasına çift tıkla.** Sayfa, dedemin-defteri sayfasıyla aynı kalıptadır:
+**`index.html` dosyasına çift tıkla.** Sayfanın sekmeleri:
 
 - **Karakterler:** Flow için 10 madde, kontrol listesi, prompt kuruluşu, Kaan ve Elif'in SABİT karakter kartı
   prompt'ları (önce bunları üret, her sahneye malzeme olarak ekle), yan karakterler.
