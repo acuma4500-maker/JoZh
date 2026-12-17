@@ -34,19 +34,19 @@ EP(1, {
       "static medium wide shot at workbench height"),
     S("11:10 sabah", "C", ["kaan", "elif"],
       "Odunpazarı'nın renkli Osmanlı evleri arasında yürürken plan yaparlar. Kaan'ın planı basit, Elif'in yorumu daha da basit.",
-      "Kaan and Elif walk side by side up the cobblestone street between colorful old houses; Kaan gestures big with both hands while Elif writes in her green ledger as she walks.",
+      "Kaan and Elif walk side by side up the cobblestone street between colorful old houses; Kaan gestures big with both hands while Elif writes in her small brown notebook as she walks.",
       [("kaan", "Plan şu: ucuza al, pahalıya sat, zengin ol.", "excited, fast"),
        ("elif", "Bu plan değil Kaan. Bu bir dilek.", "deadpan")],
       "slow tracking shot moving backward in front of them"),
     S("13:00 iç-gündüz", "D", ["kaan", "elif", "garson"],
       "Öğle yemeğinde Eskişehir'in meşhur yemeği çibörek yerler. Kaan ilk ısırıkta suyunu üstüne fışkırtır. Hesap {masraf} ₺.",
-      "Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his hoodie; Elif hands him a napkin without looking up, and the cook sets the bill on the table smiling.",
+      "Kaan bites into a large crescent-shaped fried ciborek and juice squirts onto his white t-shirt; Elif hands him a napkin without looking up, and the cook sets the bill on the table smiling.",
       [("kaan", "Suyu fışkırır demişlerdi. Kimse yüzüne fışkırır demedi!", "surprised, laughing"),
        ("elif", "Hesap {masraf} lira. Peçete bedava, kullan.", "dry")],
       "static medium shot across the table"),
     S("14:40 iç-gündüz", "E", ["kaan", "elif", "erdal"],
       "Odunpazarı'ndaki lületaşı atölyesinde Erdal Usta ham taşı gösterir: dünyada çıkarılan lületaşının neredeyse tamamı Eskişehir'den çıkar.",
-      "The carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly; Kaan leans in close, Elif writes in her ledger.",
+      "The carver lifts a rough white chunk of meerschaum stone into the light and turns it slowly; Kaan leans in close, Elif writes in her small brown notebook.",
       [("erdal", "Dünyadaki lületaşının neredeyse tamamı buradan, Eskişehir'in toprağından çıkar.", "proud, soft"),
        ("kaan", "Yani bu taşın dünyada başka adresi yok.", "amazed")],
       "slow dolly-in to the stone in the carver's hand"),
@@ -57,8 +57,8 @@ EP(1, {
        ("elif", "Anlaştık. İlk fiyatınızın yarısı, ama sizin de hakkınız.", "polite, satisfied")],
       "static medium shot over the workbench"),
     S("19:10 akşam", "B", ["kaan", "elif"],
-      "Garajda biblo kolisini kamyonete yüklerler. Elif yeşil kasa defterinin ilk sayfasına yazar: kasa {kapanis} ₺.",
-      "Kaan slides a box into the cargo bed of the old white pickup truck; Elif sits on the tailgate, opens her green ledger and writes a single number on the first page.",
+      "Garajda biblo kolisini kamyonete yüklerler. Elif küçük kahverengi defterinin ilk sayfasına yazar: kasa {kapanis} ₺.",
+      "Kaan slides a box into the cargo bed of the old white pickup truck; Elif sits on the tailgate, opens her small brown notebook and writes a single number on the first page.",
       [("elif", "Birinci sayfa. Kasa: {kapanis} lira. Bunu büyüteceğiz.", "serious"),
        ("kaan", "Büyüteceğiz! Yanına bir kalp çizeyim mi?", "teasing")],
       "slow pan from Kaan at the truck to Elif on the tailgate"),
@@ -68,7 +68,7 @@ EP(1, {
       [("kaan", "Yola çıkmadan batan ilk şirket olabiliriz.", "nervous joke"),
        ("elif", "Tebrikler. Tarihe geçtik.", "flat")],
       "static shot through the windshield, smoke rising in the foreground"),
-], kapak=("C", ["kaan", "elif"], "Kaan and Elif standing in the middle of the colorful Odunpazarı street, Kaan grinning with a truck key raised, Elif hugging her green ledger with a skeptical half-smile.",
+], kapak=("C", ["kaan", "elif"], "Kaan and Elif standing in the middle of the colorful Odunpazarı street, Kaan grinning with a truck key raised, Elif hugging her small brown notebook with a skeptical half-smile.",
           "Odunpazarı'nda Kaan anahtarı havaya kaldırmış, Elif defterine sarılmış, şüpheyle gülümsüyor."))
 
 # ------------------------------------------------------------------ B2 KÜTAHYA
@@ -93,7 +93,7 @@ EP(2, {
 }, [
     S("06:20 şafak", "A", ["nuri", "kaan", "elif"],
       "Şafakta Hamdi Amca'nın eski muavini Nuri Usta radyatör hortumunu değiştirir; motor çalışır. Depoyu doldurup Kütahya'ya çıkarlar, yol {yol} ₺.",
-      "Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it; Kaan, inside the cab, turns the key and the engine starts, Elif writes in her ledger by the door.",
+      "Nuri Usta tightens a clamp on a new radiator hose under the open hood, closes the hood with one push and pats it; Kaan, inside the cab, turns the key and the engine starts, Elif writes in her small brown notebook by the door.",
       [("nuri", "Hortum çürümüş. Kamyonet değil, siz yorulmayın.", "dry, calm"),
        ("kaan", "Usta, ellerine sağlık! Ödeme ne kadar?", "relieved")],
       "static medium wide shot from the garage door"),
@@ -164,7 +164,7 @@ EP(3, {
 }, [
     S("07:20 sabah", "A", ["kaan", "elif"],
       "Sabah yol kenarında koliyi açarlar: otuz tabaktan yalnızca biri kırık. Kaan şaka yapar, Elif zararı deftere yazar. Yakıt ve yol {yol} ₺.",
-      "On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin; Elif writes in her green ledger without smiling.",
+      "On the tailgate Kaan opens a box and lifts out a plate broken cleanly in two, holding the halves together with a grin; Elif writes in her small brown notebook without smiling.",
       [("kaan", "Bir tabak gitti. Kırık tabak indirimi yaparız!", "joking"),
        ("elif", "Zarar hanesine yazıldı. Senin adınla.", "dry")],
       "slow dolly-in to the broken plate in Kaan's hands"),
@@ -268,7 +268,7 @@ EP(4, {
       "static medium shot across the bench"),
     S("19:20 akşam", "F", ["kaan", "elif"],
       "Pansiyonun önünde Kaan, Tuncay'ı yendiklerini söyleyip sevinir. Elif onu yere indirir: yenmediler, sadece kaçtılar.",
-      "Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her ledger, then looks up at him over her glasses.",
+      "Kaan does a small victory dance beside the pickup while Elif sits on the tailgate writing in her small brown notebook, then looks up at him over her glasses.",
       [("kaan", "Tuncay'ı yendik! Pastane hamlesi efsaneydi!", "triumphant"),
        ("elif", "Yenmedik. Ondan kaçtık. Fark büyük.", "sharp")],
       "static medium wide shot from the guesthouse door"),
@@ -278,7 +278,7 @@ EP(4, {
       [("~hamdi", "Pamukkale'de bir tanıdığım var. Ama sakın Hamdi'nin yeğeniyim deme.", "mysterious, gruff"),
        ("kaan", "Neden ki? Amca? Alo?", "confused")],
       "slow dolly-in to Kaan's puzzled face"),
-], kapak=("C", ["kaan", "elif"], "Kaan and Elif's faces lit gold by an ancient Lydian treasure in a glass case, Kaan wide-eyed, Elif calm with her ledger.",
+], kapak=("C", ["kaan", "elif"], "Kaan and Elif's faces lit gold by an ancient Lydian treasure in a glass case, Kaan wide-eyed, Elif calm with her small brown notebook.",
           "Karun Hazinesi'nin altın ışığında Kaan'ın gözleri parlıyor, Elif sakin."))
 
 # ------------------------------------------------------------------ B5 DENİZLİ
@@ -336,7 +336,7 @@ EP(5, {
       "static medium shot beside the loom"),
     S("19:40 akşam", "B", ["kaan", "elif"],
       "Pansiyon bahçesinde Kaan videoyu paylaşır. Elif kasayı sayar: kasa ilk sermayeye yaklaşmıştır.",
-      "Under the vine arbor Kaan taps 'share' on his phone with a flourish; across the table Elif counts banknotes into neat piles and writes in her ledger.",
+      "Under the vine arbor Kaan taps 'share' on his phone with a flourish; across the table Elif counts banknotes into neat piles and writes in her small brown notebook.",
       [("kaan", "Paylaştım! Yarın ünlüyüz.", "excited"),
        ("elif", "Ünlü olmak kasaya girmiyor. Kasa {kapanis} lira.", "dry")],
       "static medium shot across the garden table"),
@@ -369,7 +369,7 @@ EP(6, {
 }, [
     S("07:50 sabah", "A", ["kaan", "elif"],
       "Yolda Kaan yoruma kavgayla cevap yazmak ister. Elif telefonu alır, faturaların fotoğrafını paylaşır. Yol {yol} ₺.",
-      "In the moving cab Kaan types furiously on his phone at a red light; Elif calmly takes the phone from his hand, deletes his text and attaches photos of receipts from her ledger.",
+      "In the moving cab Kaan types furiously on his phone at a red light; Elif calmly takes the phone from his hand, deletes his text and attaches photos of receipts from her small brown notebook.",
       [("kaan", "Cevap yazıyorum: 'Asıl dolandırıcı sensin!'", "furious"),
        ("elif", "Kavga değil, fatura paylaşıyoruz. Rakamla kavga edilmez.", "calm, firm")],
       "static shot from the back seat between them"),
@@ -405,7 +405,7 @@ EP(6, {
       "static medium shot beside the shed"),
     S("19:30 akşam", "F", ["kaan", "elif"],
       "Pansiyon odasında Elif kasayı sayar: kasa ilk kez Hamdi Amca'nın verdiği sermayeyi geçmiştir. Kaan amcasına müjde vermek ister.",
-      "Elif finishes counting a stack of banknotes on the desk and taps her ledger; Kaan jumps up from the bed and grabs his phone.",
+      "Elif finishes counting a stack of banknotes on the desk and taps her small brown notebook; Kaan jumps up from the bed and grabs his phone.",
       [("elif", "Kasa {kapanis} lira. İlk kez sermayeyi geçtik.", "quietly proud"),
        ("kaan", "Amcamı arıyorum! Bu müjde bekletilmez!", "thrilled")],
       "static medium shot from the doorway"),
@@ -415,7 +415,7 @@ EP(6, {
       [("~hemsire", "Hamdi Bey şu an serviste. Tansiyonu yükseldi.", "calm, professional"),
        ("kaan", "Serviste mi? Hangi hastane? Alo?", "panicked")],
       "slow dolly-in to Kaan's face"),
-], kapak=("E", ["kaan", "elif"], "Kaan and Elif kneeling by reed mats of drying figs in a sunny orchard, Kaan biting a fig with eyes closed, Elif writing in her ledger.",
+], kapak=("E", ["kaan", "elif"], "Kaan and Elif kneeling by reed mats of drying figs in a sunny orchard, Kaan biting a fig with eyes closed, Elif writing in her small brown notebook.",
           "İncir bahçesinde Kaan gözlerini kapatıp incir yiyor, Elif deftere yazıyor."))
 
 # ------------------------------------------------------------------ B7 MUĞLA
@@ -472,7 +472,7 @@ EP(7, {
       "static medium shot beside the crate"),
     S("19:40 akşam", "F", ["kaan", "elif"],
       "Marmaris limanında kamyonetin kasasına oturup simit yerler. Kaan günü özetler, Elif kasayı.",
-      "Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel; Kaan swings his legs, Elif holds the ledger on her knee.",
+      "Kaan and Elif sit on the lowered tailgate by the quay sharing a sesame bagel; Kaan swings his legs, Elif holds the notebook on her knee.",
       [("kaan", "Amcam iyi, bal aldık. Bal gibi bir gün.", "content"),
        ("elif", "Kasa da bal gibi. {kapanis} lira.", "warm")],
       "slow pan from the moored boats to the two of them"),
@@ -505,7 +505,7 @@ EP(8, {
 }, [
     S("07:40 sabah", "A", ["kaan", "elif"],
       "Yolda Elif planını anlatır: balı pazara değil, butik otellerin kahvaltısına satacaklar. Tuncay'ın indirimi otelde işlemez. Yol {yol} ₺.",
-      "Kaan drives along the coast while Elif opens her ledger on her knees and taps a handwritten list of hotel names with her pen.",
+      "Kaan drives along the coast while Elif opens her small brown notebook on her knees and taps a handwritten list of hotel names with her pen.",
       [("elif", "Balı pazara değil, butik otellerin kahvaltısına satacağız.", "decisive"),
        ("kaan", "Tuncay pazarda fiyat kırsın, biz otelde kahvaltı ederiz!", "grinning")],
       "static shot from the back seat between them"),
@@ -551,7 +551,7 @@ EP(8, {
       [("kaan", "Isparta'da büyük iş var. Büyük para. T.", "reading slowly, intrigued"),
        ("elif", "T. Tuncay. Büyük para, büyük tuzak demek.", "cold")],
       "slow dolly-in to the note in Kaan's hands"),
-], kapak=("C", ["kaan", "elif"], "Kaan and Elif walking through the white marble Hadrian's Gate in warm sunlight, Kaan carrying a crate of bright oranges, Elif with her ledger.",
+], kapak=("C", ["kaan", "elif"], "Kaan and Elif walking through the white marble Hadrian's Gate in warm sunlight, Kaan carrying a crate of bright oranges, Elif with her small brown notebook.",
           "Hadrian Kapısı'ndan geçiyorlar: Kaan portakal kasasıyla, Elif defteriyle."))
 
 # ------------------------------------------------------------------ B9 ISPARTA
@@ -568,11 +568,11 @@ EP(9, {
     "C": ("Eğirdir Gölü, Yeşilada yolu", "the narrow causeway to Yeşilada island on Lake Eğirdir: calm turquoise water, mountains, a low stone wall"),
     "D": ("Isparta, fırın kebapçısı", "a small restaurant with a stone oven: trays of slow-roasted lamb, plain wooden tables"),
     "E": ("Isparta, gül kooperatifi", "a rose cooperative's distillery: copper stills, baskets of pink rose petals, glass bottles of rose water"),
-    "F": ("Isparta, pansiyon odası", "a plain small guesthouse room: two beds, a chair with a denim jacket hanging on it, a lamp"),
+    "F": ("Isparta, pansiyon odası", "a plain small guesthouse room: two beds, a chair with a olive green bomber jacket hanging on it, a lamp"),
 }, [
     S("07:30 sabah", "A", ["kaan", "elif"],
       "Benzinlikte Elif notu buruşturup çöpe atar ve yol parasını ödemeye gider: {yol} ₺. Kaan, Elif görmeden notu çöpten alıp cebine koyar.",
-      "Elif crumples the note and drops it into the trash bin, then walks toward the station shop; Kaan glances after her, fishes the crumpled note out and slips it into his denim jacket pocket.",
+      "Elif crumples the note and drops it into the trash bin, then walks toward the station shop; Kaan glances after her, fishes the crumpled note out and slips it into his olive green bomber jacket pocket.",
       [("elif", "Tuncay'ın büyük işi, bizim büyük derdimiz olur.", "firm"),
        ("kaan", "Haklısın. Tamamen haklısın.", "too quickly")],
       "static medium shot from beside the fuel pump"),
@@ -596,7 +596,7 @@ EP(9, {
       "static medium shot at table height"),
     S("15:00 iç-gündüz", "E", ["elif", "gulcu"],
       "Gül kooperatifinde Sultan Hanım bakır imbikleri gösterir. Bilgi: bir kilo gül yağı için yaklaşık üç-dört ton gül yaprağı gerekir.",
-      "The cooperative head scoops a basket of pink rose petals and pours them into a copper still; Elif breathes in the scent and writes in her ledger.",
+      "The cooperative head scoops a basket of pink rose petals and pours them into a copper still; Elif breathes in the scent and writes in her small brown notebook.",
       [("gulcu", "Bir kilo gül yağı için üç dört ton yaprak gider.", "proud"),
        ("elif", "Dünyanın en pahalı hesabı bu olabilir.", "impressed")],
       "slow dolly-in to the petals pouring into the still"),
@@ -614,11 +614,11 @@ EP(9, {
       "slow pan along the lake to the two of them"),
     S("22:10 iç-gece", "F", ["elif", "kaan"],
       "Pansiyon odasında Kaan'ın sandalyeye astığı ceket düşer; cebinden buruşuk not çıkar. Elif notu açar. Kaan kapıda donup kalır.",
-      "The denim jacket slips off the chair and a crumpled note falls out; Elif picks it up, smooths it open, and slowly looks up at Kaan, who has just stepped into the doorway.",
+      "The olive green bomber jacket slips off the chair and a crumpled note falls out; Elif picks it up, smooths it open, and slowly looks up at Kaan, who has just stepped into the doorway.",
       [("elif", "Kaan. Bu not neden senin cebinde?", "quiet, hurt"),
        ("kaan", "Elif, dur. Açıklayabilirim.", "caught")],
       "slow dolly-in to Elif holding the crumpled note"),
-], kapak=("E", ["elif", "kaan"], "In a rose distillery, Elif holding a bottle of rose water to the light, while behind her Kaan secretly touches the pocket of his denim jacket.",
+], kapak=("E", ["elif", "kaan"], "In a rose distillery, Elif holding a bottle of rose water to the light, while behind her Kaan secretly touches the pocket of his olive green bomber jacket.",
           "Gül kooperatifinde Elif gül suyunu ışığa tutuyor, arkada Kaan gizlice cebine dokunuyor."))
 
 # ------------------------------------------------------------------ B10 BURDUR
@@ -675,7 +675,7 @@ EP(10, {
       "static medium shot across the worktable"),
     S("19:40 akşam", "F", ["kaan", "elif"],
       "Pansiyon terasında ayranla kadeh kaldırırlar. Elif kasayı söyler: sermayenin bir buçuk katı.",
-      "Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her ledger and turns it toward Kaan.",
+      "Kaan and Elif clink two glasses of ayran on the terrace under warm string lights; Elif opens her small brown notebook and turns it toward Kaan.",
       [("elif", "Kasa {kapanis} lira. Sermayenin bir buçuk katı.", "quietly proud"),
        ("kaan", "Söz tuttu, kasa büyüdü. Ayranla şerefe!", "toasting")],
       "static medium two-shot across the table"),

@@ -28,7 +28,8 @@ Alınmışsa sırayla: @ikidiploma.birkasa · @ikidiplomabirkasa.tv · @iki.dipl
 
 ## Profil fotoğrafı
 
-Kaan ile Elif kamyonetin arka kapağında oturuyor, Elif'in elinde yeşil kasa defteri.
+Kaan ile Elif kamyonetin arka kapağında oturuyor, Kaan zeytin yeşili bomber ceketiyle, Elif vişne kırmızısı hırkası ve elinde küçük kahverengi defteriyle.
+Tarifler karakter kartlarıyla aynıdır (Karakterler sekmesi).
 Ya da Bölüm 1 kapağı (Odunpazarı) kırpılarak kullanılır.
 
 ## Sabitlenecek gönderiler

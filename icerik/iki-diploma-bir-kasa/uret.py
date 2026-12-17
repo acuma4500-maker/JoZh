@@ -6,8 +6,10 @@ Kullanım: python3 icerik/iki-diploma-bir-kasa/uret.py
 Denetler (BIBLE.md): 8 sahne, artan saat, evre, tek kamera hareketi, replik sınırları, rakamsız replik,
 karakter sayıları, kasa olaylarının doğru sahnede görünmesi, plan.py ile uyum, açıklama hashtag'leri.
 HATA varsa çıkış kodu 1 olur. UYARI'lar da düzeltilmelidir.
-Çıktı: cikti/sezon-1.md (bölüm bölüm kasa, kapak, sahne prompt'ları, açıklama) ve
-index.html (klasörün ana sayfası: Bölümler, Kasa, Profil sekmeleri; çift tıklayınca açılır).
+Prompt kalıbı dedemin-defteri/flow/build.py ile aynıdır (STIL, CHARACTERS, LOCATION, TIME AND LIGHT, BACKGROUND,
+ACTION, CAMERA, DIALOGUE, PHYSICS, AUDIO, AVOID) ve her sahne için bir "Yeniden dene" (sade) prompt'u üretilir.
+Çıktı: cikti/sezon-1.md ve index.html (flow/sablon.html + kasa/kasa-motor.js; çift tıklayınca açılır:
+Karakterler, Takvim, Kasa aracı, Bölüm 1–10, Bölüm 11–20, Profil).
 """
 import glob
 import importlib
@@ -23,6 +25,7 @@ sys.dont_write_bytecode = True
 
 import ortak  # noqa: E402
 from karakterler import ARAC, ARAC_TUNCAY, K, STIL  # noqa: E402
+from kapak import KAPAK_STIL  # noqa: E402
 from plan import PLAN, kasa_hesap  # noqa: E402
 
 for yol in sorted(glob.glob(os.path.join(FLOW, "sahne_*.py"))):
@@ -295,22 +298,61 @@ for no in EPS:
         hata("Bölüm %d" % no, "plan.py'de yok")
 
 # ------------------------------------------------------------------ prompt
-ISIK = {
-    "şafak": "dawn, soft cold blue light with a thin warm line on the horizon, long faint shadows",
-    "sabah": "clear morning, fresh bright sunlight from a low angle, crisp shadows",
-    "öğle": "midday, high bright sun, short shadows, vivid natural colors",
-    "ikindi": "late afternoon, warm golden sunlight from the side, long soft shadows",
-    "gün batımı": "sunset, deep orange and pink sky, warm rim light on faces",
-    "akşam": "early evening blue hour, dim sky, warm street and window lights",
-    "gece": "night, dark sky, a few warm practical lights, soft moonlight",
-    "iç-gündüz": "interior by day, soft daylight through windows, warm practical lights",
-    "iç-gece": "interior at night, warm lamp light, deep soft shadows",
+# Kalıp: dedemin-defteri/flow/build.py ile birebir aynı bölümler ve sabit cümleler.
+# Sıra: STIL, CHARACTERS, LOCATION, TIME AND LIGHT, BACKGROUND, ACTION, CAMERA, DIALOGUE + LIP SYNC,
+# PHYSICS, AUDIO, AVOID. Tek fark: sahne 15 saniye, bölüm 8 sahne.
+FAZ = {
+    "şafak": "Dawn, around {c}. The sun is just rising at the horizon, soft pink-orange light, long soft shadows, cool blue shade",
+    "sabah": "Morning, around {c}. Bright clean sunlight at a low angle from camera-left",
+    "öğle": "Midday, around {c}. High sun, bright even light, short crisp shadows",
+    "ikindi": "Afternoon, around {c}. Warm sunlight at a lowering angle from camera-right",
+    "gün batımı": "Sunset, around {c}. Warm orange golden-hour light, long shadows, glowing sky",
+    "akşam": "Early evening, around {c}. Deep blue dusk sky, street lamps and shop windows just lit, warm practical lights",
+    "gece": "Night, around {c}. Dark sky, warm pools of light from lamps and windows, soft cool moonlight",
+    "iç-gündüz": "Interior during the day, around {c}. Soft daylight coming through a window, warm ambient interior tones",
+    "iç-gece": "Interior at night, around {c}. Warm lamp light, dark windows, soft shadows",
 }
-SABIT_ARKA = "BACKGROUND: simple and uncluttered; at most two or three distant, blurred figures; no crowds."
-SABIT_FIZIK = ("PHYSICS: realistic weight and motion; each hand holds at most one object; "
-               "banknotes, boxes and food behave naturally.")
-SABIT_KACIN = ("AVOID: extra fingers, merged hands, distorted faces, changing outfits, readable text, logos, "
-               "subtitles, sudden cuts, extra people speaking.")
+HAVA = {
+    "açık": "Clear sky, crisp air",
+    "ılık": "Mild sunny weather, gentle breeze",
+    "bulutlu": "Overcast sky, soft diffused light, no hard shadows",
+    "yağmur": "Light rain falling, wet ground reflecting the light, overcast",
+    "kar": "Light snow falling, snow covering the ground and rooftops, overcast soft light, visible breath in the cold air",
+    "tipi": "Heavy blowing snow, strong wind, low visibility",
+    "sis": "Low mist drifting through the scene, soft diffused light",
+    "rüzgar": "Windy, coats and hair moving gently in the breeze",
+}
+HAVA_TR = {"açık": "açık", "ılık": "ılık, güneşli", "bulutlu": "bulutlu", "yağmur": "yağmurlu", "kar": "karlı",
+           "tipi": "tipi", "sis": "sisli", "rüzgar": "rüzgârlı"}
+BACKGROUND = ("Simple and uncluttered, with a clear foreground subject. If other people appear behind, only two or three, "
+              "far away and softly out of focus")
+PHYSICS = ("Natural human motion with realistic weight and balance, feet stay on the ground, objects such as boxes, "
+           "money and tea glasses move with realistic weight and inertia, hands hold one simple object at a time, "
+           "no sudden speed changes")
+AVOID = ("distorted or morphing faces, extra or missing fingers, deformed hands, floating or duplicated objects, "
+         "characters changing clothes, flickering light, shaky camera, text, subtitles, watermarks, logos, "
+         "cartoon exaggeration, crowds of identical people")
+LIPSYNC = ("All speech is in Turkish with a natural accent. Lips sync exactly to the spoken words and only the speaking "
+           "character's mouth moves. Each line is short and clear")
+SURE = 15
+SON_SAHNE = ortak.SAHNE_SAYISI - 1
+EKSTRA_AD = dict(sermaye="sermaye", kaparo="kaparo", gundelik="gündelik", parca="parça")
+
+
+def tl(n):
+    return nokta(n) + " ₺"
+
+
+def isaretli(n):
+    return ("+" if n > 0 else "−") + tl(abs(n))
+
+
+def nok(s):
+    return s.rstrip().rstrip(".") + "."
+
+
+def etiket_ad(look):
+    return look.split(",")[0].strip()
 
 
 def bicim(metin, deg, tur):
@@ -319,7 +361,13 @@ def bicim(metin, deg, tur):
         if ad not in deg:
             return m.group(0)
         n = deg[ad]
-        return yazi(n) if tur == "dlg" else (nokta(n) if tur == "tr" else virgul(n))
+        if tur == "dlg":
+            w = yazi(n)
+            once = m.string[:m.start()].rstrip()
+            if (not once) or (once[-1] in ".!?" and not once.endswith("...")):
+                w = buyuk(w[0]) + w[1:]
+            return w
+        return nokta(n) if tur == "tr" else virgul(n)
     return ETIKET.sub(f, metin)
 
 
@@ -330,124 +378,238 @@ def karakter_tarifi(c, ep):
     return m[1], m[2], m[0]
 
 
-def prompt(no, ep, s):
-    deg = etiket_degerleri(no)
-    sat = [STIL]
-    gor = [c for c in s["kim"] if not c.startswith("~")]
-    if gor:
-        sat.append("CHARACTERS: " + " | ".join(karakter_tarifi(c, ep)[0] for c in gor))
-    sat.append("LOCATION: " + ep["yerler"][s["yer"]][1])
+def arac_cumlesi(ep, s):
     metin = (s["en"] + " " + ep["yerler"][s["yer"]][1]).lower()
     arac = []
     if "white pickup" in metin or "the pickup" in metin or "the truck" in metin or "cab" in metin:
-        arac.append("the old white pickup truck is " + ARAC)
+        arac.append("The old pickup truck is always " + ARAC)
     if "black pickup" in metin:
         arac.append("Tuncay's truck is " + ARAC_TUNCAY)
-    if arac:
-        sat.append("VEHICLE: " + "; ".join(arac))
-    saat, ev = s["z"].split(None, 1)
-    sat.append("TIME AND LIGHT: %s, %s" % (saat, ISIK[ev]))
-    sat.append("ACTION: " + bicim(s["en"], deg, "en"))
-    if s["dlg"]:
-        rep = []
-        for kim, r, ton in s["dlg"]:
-            _, ses, ad = karakter_tarifi(kim.lstrip("~"), ep)
-            if kim.startswith("~"):
-                rep.append('%s (heard through a phone speaker, not visible; %s; %s): "%s"'
-                           % (ad, ses, ton, bicim(r, deg, "dlg")))
-            else:
-                rep.append('%s (%s; %s): "%s"' % (ad, ses, ton, bicim(r, deg, "dlg")))
-        sat.append("DIALOGUE (Turkish, lip-synced, only the speaker's mouth moves): " + " / ".join(rep))
+    return " ".join(nok(x) for x in arac)
+
+
+def parcalar(no, ep, s):
+    deg = etiket_degerleri(no)
+    gor, ses = [], []
+    for c in s["kim"]:
+        (ses if c.startswith("~") else gor).append(c.lstrip("~"))
+    sat_gor, sat_ses = [], []
+    for c in gor:
+        look, v, _ = karakter_tarifi(c, ep)
+        sat_gor.append("- %s Voice: %s." % (nok(look), v.rstrip(".")))
+    for c in ses:
+        look, v, _ = karakter_tarifi(c, ep)
+        sat_ses.append("- %s: off-screen voice only, NOT visible in the shot (heard from a phone speaker or from outside "
+                       "the frame). Voice: %s." % (etiket_ad(look), v.rstrip(".")))
+    dlg = []
+    for kim, r, ton in s["dlg"]:
+        c = kim.lstrip("~")
+        look, _, ad_tr = karakter_tarifi(c, ep)
+        dlg.append((c, etiket_ad(look), ton, bicim(r, deg, "dlg"), c in ses, ad_tr))
+    saat, faz = s["z"].split(None, 1)
+    isik = FAZ[faz].replace("{c}", saat)
+    if faz.startswith("iç"):
+        hv = ("Through the window: " + HAVA[s["h"]]) if s["h"] else ""
     else:
-        sat.append("DIALOGUE: none, ambient sound only.")
-    sat.append("CAMERA: " + s["kam"])
-    sat += [SABIT_ARKA, SABIT_FIZIK, SABIT_KACIN]
-    return "\n".join(sat)
+        hv = HAVA[s["h"] or ep["hava"]]
+    isik = nok(isik) + (" " + nok(hv) if hv else "") + " The light stays exactly the same for the whole shot, with no flicker."
+    yer_en = nok(ep["yerler"][s["yer"]][1])
+    arac = arac_cumlesi(ep, s)
+    return dict(gor=gor, ses=ses, satirlar=sat_gor + sat_ses, sat_gor=sat_gor, sat_ses=sat_ses, dlg=dlg, isik=isik,
+                yer_en=yer_en + (" " + arac if arac else ""), en=bicim(s["en"], deg, "en"), kam=s["kam"],
+                saat=saat, faz=faz, deg=deg)
 
 
-def kapak_prompt(ep):
-    kp = ep["kapak"]
-    return "%s\nCHARACTERS: %s\nLOCATION: %s\nCOMPOSITION: %s\nVertical 9:16 still image." % (
-        STIL.split(". ")[0].replace("video, 15 seconds, one continuous shot, ", ""),
-        " | ".join(karakter_tarifi(c, ep)[0] for c in kp[1]), ep["yerler"][kp[0]][1], kp[2])
+def dlg_blok(dlg):
+    if not dlg:
+        return "DIALOGUE: none. Nobody speaks."
+    satir = []
+    for _, ad, ton, text, off, _t in dlg:
+        e = ad + (" (off-screen, from the phone speaker)" if off else "") + (" [" + ton + "]" if ton else "")
+        satir.append('%s: "%s"' % (e, text))
+    return "DIALOGUE (spoken in Turkish):\n" + "\n".join(satir) + "\nLIP SYNC: " + nok(LIPSYNC)
+
+
+def prompt_kur(no, ep, s, i):
+    p = parcalar(no, ep, s)
+    ses = ("Clear Turkish speech over the natural room tone and ambient sound of the location, no background music"
+           if p["dlg"] else "No speech. Natural ambient sound of the location only, no background music")
+    if i == SON_SAHNE:
+        ses += ", and one single low suspense note in the final second"
+    txt = (STIL + "\n\n"
+           "CHARACTERS (identical appearance in every shot, same outfit every time):\n" + "\n".join(p["satirlar"]) + "\n\n"
+           "LOCATION: " + p["yer_en"] + "\n"
+           "TIME AND LIGHT: " + p["isik"] + "\n"
+           "BACKGROUND: " + nok(BACKGROUND) + "\n\n"
+           "ACTION (one continuous %d-second shot): " % SURE + nok(p["en"]) + "\n"
+           "CAMERA: " + nok(p["kam"]) + "\n\n"
+           + dlg_blok(p["dlg"]) + "\n\n"
+           "PHYSICS: " + nok(PHYSICS) + "\n"
+           "AUDIO: " + nok(ses) + "\n"
+           "AVOID: " + nok(AVOID))
+    return txt, p
+
+
+def basit_kur(s, p):
+    eylem = bicim(s["basit"], p["deg"], "en") if s["basit"] else re.split(r"(?<=[.!?])\s+", p["en"])[0]
+    ilk = p["dlg"][:1]
+    satirlar = p["sat_gor"][:2] + (p["sat_ses"] if ilk and ilk[0][4] else [])
+    return "\n".join([STIL, "",
+                      "CHARACTERS (at most two visible, identical appearance in every shot):\n" + "\n".join(satirlar),
+                      "LOCATION: " + p["yer_en"],
+                      "TIME AND LIGHT: " + p["isik"],
+                      "BACKGROUND: empty and simple, no other people",
+                      "ACTION (one simple action): " + nok(eylem),
+                      "CAMERA: static locked-off medium shot at eye level on a tripod, no camera movement", "",
+                      dlg_blok(ilk), "",
+                      "PHYSICS: " + nok(PHYSICS),
+                      "AVOID: " + nok(AVOID)])
+
+
+def kapak_kur(no, ep):
+    yer, kim, en, tr = ep["kapak"]
+    satir = ["- " + nok(karakter_tarifi(c, ep)[0]) for c in kim]
+    p = (KAPAK_STIL + "\n\n"
+         "CHARACTERS (same fixed design as in the episode):\n" + "\n".join(satir) + "\n\n"
+         "SETTING: " + nok(ep["yerler"][yer][1]) + "\n\n"
+         "COMPOSITION: " + nok(bicim(en, etiket_degerleri(no), "en")) + " Expressive faces, strong depth, dramatic rim light, "
+         "the scene feels like a frozen moment just before something big happens.")
+    yz = ["BÖLÜM %d" % no, PLAN[no]["baslik"], PLAN[no]["il"], "KASA: " + tl(KASA[no]["kapanis"])]
+    return dict(tr=tr, yer=ep["yerler"][yer][0], prompt=p, yazi=yz)
 
 
 def aciklama_metni(no):
     metin, et = ACIKLAMA[no]
-    return metin.replace("{kasa}", nokta(KASA[no]["kapanis"]) + " ₺") + "\n\n" + " ".join(et)
+    return metin.replace("{kasa}", tl(KASA[no]["kapanis"])) + "\n\n" + " ".join(et)
 
 
-def kasa_olaylari(no):
-    """Ekranda gösterilecek kasa hareketleri, sahne sırasıyla."""
+def kasa_akisi(no):
+    """Sahne sahne kasa: her sahnenin sonundaki bakiye ve o sahnedeki hareketler."""
     ep, p = EPS[no], PLAN[no]
-    ad = dict(y="yol", s="satış", m="öğle yemeği", a="alış")
-    olay = []
+    olay = [[] for _ in ep["sahneler"]]
+    ad = dict(y="yol (mazot)", s="satış", m="masraf (öğle yemeği)", a="alış (mal)")
     for tur, et in TUR_ETIKET.items():
         if p[et]:
-            olay.append((ep["kasa"][tur], (1 if tur == "s" else -1) * p[et], ad[tur]))
+            olay[ep["kasa"][tur]].append((ad[tur], (1 if tur == "s" else -1) * p[et]))
     for e in p["ekstra"]:
-        olay.append((e["i"], e["tutar"], e["ad"].replace("gundelik", "gündelik").replace("parca", "parça")))
-    return ["Sahne %d · %s %s%s ₺" % (i + 1, a, "+" if t > 0 else "−", nokta(t))
-            for i, t, a in sorted(olay, key=lambda x: (x[0], -x[1]))]
+        olay[e["i"]].append((EKSTRA_AD.get(e["ad"], e["ad"]), e["tutar"]))
+    v = KASA[no]["acilis"]
+    out = []
+    for i, o in enumerate(olay):
+        o.sort(key=lambda x: -x[1])
+        once = v
+        v += sum(t for _, t in o)
+        fark = v - once
+        out.append(dict(bakiye=v, kv=dict(onceki=once, simdi=v, fark=fark,
+                                           tip="sabit" if fark == 0 else ("artis" if fark > 0 else "azalis"),
+                                           no=i + 1, neden=[a + " " + isaretli(t) for a, t in o])))
+    assert v == KASA[no]["kapanis"], "Bölüm %d: kasa akışı kapanışı tutmuyor" % no
+    return out
 
 
-def yaz_sayfa():
-    """Klasörün ana sayfası: index.html (Bölümler, Kasa, Profil sekmeleri)."""
-    import json
-    veri = []
+def kurgu_notlari(no, s, i):
+    n = []
+    saat = s["z"].split()[0]
+    if i == 0 or s["et"]:
+        ad = s["et"] or PLAN[no]["il"]
+        n.append("Ekrana yazı ekle (kurguda): " + buyuk(ad) + (" · BÖLÜM %d" % no if i == 0 else "") + " · " + saat)
+    if s["kurgu"]:
+        n.append(bicim(s["kurgu"], etiket_degerleri(no), "tr"))
+    return n
+
+
+def veri():
+    bolumler = []
     for no in sorted(EPS):
         ep, p, k = EPS[no], PLAN[no], KASA[no]
         deg = etiket_degerleri(no)
-        sahneler = []
-        for s in ep["sahneler"]:
-            dlg = [(karakter_tarifi(kim.lstrip("~"), ep)[2] + (" (telefon)" if kim.startswith("~") else ""),
-                    bicim(r, deg, "tr"), ton) for kim, r, ton in s["dlg"]]
-            sahneler.append(dict(z=s["z"], yer=ep["yerler"][s["yer"]][0], kam=s["kam"],
-                                 tr=bicim(s["tr"], deg, "tr"), dlg=dlg, prompt=prompt(no, ep, s)))
-        veri.append(dict(no=no, il=p["il"], baslik=p["baslik"], hikaye=p["hikaye"], satilan=p["satilan"],
-                         alinan=p["alinan"], mekan=p["mekan"], yemek=p["yemek"], bilgi=p["bilgi"], son=p["son"],
-                         acilis=k["acilis"], kapanis=k["kapanis"], olaylar=kasa_olaylari(no),
-                         kapak=kapak_prompt(ep), kapak_tr=ep["kapak"][3],
-                         aciklama=aciklama_metni(no) if no in ACIKLAMA else "", sahneler=sahneler))
-    with open(os.path.join(FLOW, "sayfa.html"), encoding="utf-8") as f:
-        sablon = f.read()
-    js = json.dumps(veri, ensure_ascii=False).replace("</", "<\\/")
+        akis = kasa_akisi(no)
+        sahneler, plan = [], []
+        for i, s in enumerate(ep["sahneler"]):
+            txt, pp = prompt_kur(no, ep, s, i)
+            yer_tr = ep["yerler"][s["yer"]][0]
+            sahneler.append(dict(n=i + 1, saat=pp["saat"], faz=pp["faz"], yer=yer_tr, tr=bicim(s["tr"], deg, "tr"),
+                                 dlg=[[d[5] + (" (telefon)" if d[4] else ""), d[3], d[2] or ""] for d in pp["dlg"]],
+                                 kasa=akis[i]["bakiye"], kv=akis[i]["kv"], kurgu=kurgu_notlari(no, s, i),
+                                 prompt=txt, basit=basit_kur(s, pp), fb=False))
+            plan.append(pp["saat"] + " " + yer_tr)
+        ekstra = [isaretli(e["tutar"]) + " " + EKSTRA_AD.get(e["ad"], e["ad"]) for e in p["ekstra"]]
+        bolumler.append(dict(
+            no=no, gun=no, konu=p["konu"].lstrip("#"), hava=HAVA_TR[ep["hava"]], il=p["il"], baslik=p["baslik"],
+            ozet=p["hikaye"], son=ep["son"] or p["son"], onceki_son=PLAN[no - 1]["son"] if no - 1 in PLAN else None,
+            satilan=p["satilan"], alinan=p["alinan"], mekan=p["mekan"], yemek=p["yemek"], bilgi=p["bilgi"],
+            kasa=dict(acilis=k["acilis"], yol=p["yol"], masraf=p["masraf"], satis=p["satis"], alis=p["alis"],
+                      ekstra=ekstra, kapanis=k["kapanis"]),
+            konuk=[dict(ad=v[0], en=v[1], ses=v[2]) for v in ep["misafir"].values()],
+            kapak=kapak_kur(no, ep), aciklama=dict(metin=ACIKLAMA[no][0].replace("{kasa}", tl(k["kapanis"])),
+                                                   etiketler=list(ACIKLAMA[no][1]), tam=aciklama_metni(no)),
+            plan=plan, sahneler=sahneler))
+    karakterler = [dict(id=c["id"], ad=c["ad"], yas=c["yas"], ilk=c["ilk"], rol=c["rol"], tr=c["tr"], en=c["en"],
+                        ses=c["ses"], ana=c["id"] in ("kaan", "elif"), ref=c.get("ref", "")) for c in K.values()]
+    sezonlar = [dict(id="b1-10", ad="Bölüm 1–10", ilk=1, son=10, alt="Eskişehir'den Burdur'a"),
+                dict(id="b11-20", ad="Bölüm 11–20", ilk=11, son=20, alt="Konya'dan Sakarya'ya, sezon finali")]
+    return dict(stil=STIL, kapak_stil=KAPAK_STIL, karakterler=karakterler, sezonlar=sezonlar, bolumler=bolumler)
+
+
+def yaz_sayfa(data):
+    """Klasörün ana sayfası index.html: flow/sablon.html + veri + kasa/kasa-motor.js."""
+    import json
+    with open(os.path.join(FLOW, "sablon.html"), encoding="utf-8") as f:
+        html = f.read()
+    js = json.dumps(data, ensure_ascii=False, separators=(",", ":")).replace("</", "<\\/")
+    assert "/*__DATA__*/null" in html and "/*__KASA_MOTOR__*/" in html
+    html = html.replace("/*__DATA__*/null", js)
+    with open(os.path.join(KOK, "kasa", "kasa-motor.js"), encoding="utf-8") as f:
+        html = html.replace("/*__KASA_MOTOR__*/", f.read().strip("\n"))
     with open(os.path.join(KOK, "index.html"), "w", encoding="utf-8") as f:
-        f.write(sablon.replace("@@VERI@@", js))
+        f.write(html)
 
 
-def yaz_cikti():
+def yaz_cikti(data):
     os.makedirs(os.path.join(KOK, "cikti"), exist_ok=True)
     out = ["# İki Diploma Bir Kasa · Sezon 1", "",
-           "Bu dosya `uret.py` tarafından üretilir; elle düzenleme.", ""]
-    for no in sorted(EPS):
-        ep, p, k = EPS[no], PLAN[no], KASA[no]
-        deg = etiket_degerleri(no)
-        out += ["---", "", "## Bölüm %d · %s · %s" % (no, p["il"], p["baslik"]), "",
-                "**Kasa:** açılış %s ₺ → kapanış %s ₺" % (nokta(k["acilis"]), nokta(k["kapanis"])), "",
-                "**Hikâye:** " + p["hikaye"], "",
+           "Bu dosya `uret.py` tarafından üretilir; elle düzenleme.", "",
+           "## Sabit karakter kartları", ""]
+    for c in data["karakterler"]:
+        if c["ref"]:
+            out += ["### %s (%d)" % (c["ad"], c["yas"]), "", "```", c["ref"], "```", ""]
+    for b in data["bolumler"]:
+        k = b["kasa"]
+        out += ["---", "", "## Bölüm %d · %s · %s" % (b["no"], b["il"], b["baslik"]), "",
+                "**Kasa:** açılış %s → kapanış %s · **Hava:** %s" % (tl(k["acilis"]), tl(k["kapanis"]), b["hava"]), "",
+                "**Hikâye:** " + b["ozet"], "",
                 "**Satılan / alınan:** %s / %s · **Mekân:** %s · **Yemek:** %s" % (
-                    p["satilan"], p["alinan"], p["mekan"], p["yemek"]), "",
-                "**Bilgi:** " + p["bilgi"], "",
-                "**Kapak (%s):** %s" % (ep["yerler"][ep["kapak"][0]][0], ep["kapak"][3]), "",
-                "```", kapak_prompt(ep), "```", ""]
-        for i, s in enumerate(ep["sahneler"]):
-            out += ["### Sahne %d · %s · %s" % (i + 1, s["z"], ep["yerler"][s["yer"]][0]), "",
-                    bicim(s["tr"], deg, "tr"), ""]
-            for kim, r, ton in s["dlg"]:
-                ad = karakter_tarifi(kim.lstrip("~"), ep)[2]
-                out.append("- **%s%s** (%s): %s" % (ad, " (telefon)" if kim.startswith("~") else "", ton,
-                                                     bicim(r, deg, "tr")))
-            out += ["", "```", prompt(no, ep, s), "```", ""]
-        if no in ACIKLAMA:
-            out += ["### Instagram açıklaması", "", "```", aciklama_metni(no), "```", ""]
+                    b["satilan"], b["alinan"], b["mekan"], b["yemek"]), "",
+                "**Bilgi:** " + b["bilgi"], "",
+                "**Kapak (%s):** %s · Kapağa yazılacak: %s" % (b["kapak"]["yer"], b["kapak"]["tr"], " · ".join(b["kapak"]["yazi"])), "",
+                "```", b["kapak"]["prompt"], "```", ""]
+        for sc in b["sahneler"]:
+            out += ["### Sahne %d · %s %s · %s · KASA: %s" % (sc["n"], sc["saat"], sc["faz"], sc["yer"], tl(sc["kasa"])), "",
+                    sc["tr"], ""]
+            for ad, r, ton in sc["dlg"]:
+                out.append("- **%s** (%s): %s" % (ad, ton, r))
+            for n in sc["kurgu"]:
+                out.append("- _Kurgu notu:_ " + n)
+            kv = sc["kv"]
+            if kv["fark"]:
+                out.append("- _Kasa videosu:_ %s → %s (%s) · %s" % (tl(kv["onceki"]), tl(kv["simdi"]), isaretli(kv["fark"]),
+                                                                  " · ".join(kv["neden"])))
+            out += ["", "```", sc["prompt"], "```", "",
+                    "<details><summary>Yeniden dene (sade prompt)</summary>", "", "```", sc["basit"], "```", "", "</details>", ""]
+        out += ["**Bölüm sonu:** " + b["son"], "", "### Instagram açıklaması", "", "```", b["aciklama"]["tam"], "```", ""]
     with open(os.path.join(KOK, "cikti", "sezon-1.md"), "w", encoding="utf-8") as f:
         f.write("\n".join(out))
 
 
 if not HATALAR:
-    yaz_cikti()
-    yaz_sayfa()
+    VERI = veri()
+    for b in VERI["bolumler"]:
+        for sc in b["sahneler"]:
+            if "{" in sc["prompt"] or "}" in sc["prompt"]:
+                hata("Bölüm %d Sahne %d" % (b["no"], sc["n"]), "prompt içinde çözülmemiş etiket")
+if not HATALAR:
+    yaz_cikti(VERI)
+    yaz_sayfa(VERI)
 
 for satir in HATALAR + UYARILAR:
     print(satir)

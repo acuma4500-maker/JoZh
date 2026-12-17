@@ -7,10 +7,32 @@ Sezon 1 = 20 bölüm = 20 il. Her bölüm bir gün.
 Yeni bir bölüm yazmadan önce bu dosyayı, `plan.py`'yi ve `flow/karakterler.py`'yi oku.
 `plan.py` ve `karakterler.py` sahne yazarken DEĞİŞMEZ.
 
+## Sabit karakterler (DEĞİŞMEZ)
+
+- **Kaan, 23**: 178 cm, ince atletik; kısa dalgalı koyu kahve saç, hafif sakal, iri kahverengi gözler, açık zeytin ten.
+  Zeytin yeşili bomber ceket, düz beyaz tişört, mavi kot, beyaz spor ayakkabı, küçük sırt çantası.
+- **Elif, 22**: 165 cm; yüksek at kuyruğu uzun dalgalı koyu kahve saç, ince yuvarlak gözlük, kahverengi gözler, açık ten.
+  Vişne kırmızısı hırka, krem tişört, siyah bol paça pantolon, krem spor ayakkabı; elinde hep küçük kahverengi defter ve kalem.
+- Karakter kartı (reference sheet) prompt'ları `flow/karakterler.py`'de `KAAN_REF` ve `ELIF_REF`: kelimesi bile değişmez.
+  Önce bu kartlar Flow'da görsel olarak üretilir, her sahneye malzeme (Ingredients) olarak eklenir.
+- Sahne metinlerinde bu kıyafetler dışında bir şey yazılmaz (ceket çıkarılmaz, başka giysi giyilmez).
+
+## Prompt kalıbı (dedemin-defteri ile aynı)
+
+Her sahne prompt'u `uret.py` tarafından şu sırayla kurulur: STIL, CHARACTERS (görünenlerin sabit tarifi + ses;
+telefondakiler "off-screen voice only"), LOCATION (kamyonet geçiyorsa sabit kamyonet tarifi), TIME AND LIGHT
+(evre + saat + bölüm havası, "ışık sabit"), BACKGROUND, ACTION (one continuous 15-second shot), CAMERA,
+DIALOGUE + LIP SYNC, PHYSICS, AUDIO (son sahnede tek gerilim notası), AVOID. Her sahneye bir de
+"Yeniden dene" (sade) prompt'u üretilir: en çok 2 karakter, sabit kamera, ilk replik.
+Kapak prompt'u `flow/kapak.py`'deki KAPAK_STIL ile kurulur. Kasa videosu prompt'u sayfada `kasa/kasa-motor.js` ile
+üretilir (8 sn, siyah zemin, sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı prompt'a girmez, kurguda eklenir.
+
 ## Biçim
 
 - Bir bölüm **tam 8 sahne**. Her sahne **15 saniyelik tek çekim**, bölüm toplam **2 dakika**.
 - Sahne: `S("SS:DD evre", yer, [karakterler], Türkçe özet, İngilizce tek eylem, [replikler], kamera)`.
+  İsteğe bağlı: `h=` sahne havası, `et=` kurguda yazılacak yer adı, `kurgu=` ek kurgu notu, `basit=` sade prompt eylemi.
+- Bölüm havası: `EP(..., hava="bulutlu")` (açık, ılık, bulutlu, yağmur, kar, tipi, sis, rüzgar). Varsayılan açık.
 - Evreler: şafak, sabah, öğle, ikindi, gün batımı, akşam, gece, iç-gündüz, iç-gece.
 - Saatler bölüm içinde hep artar.
 - Kamera: her sahnede **tek hareket**: dolly-in, pan, tracking, static ya da over-the-shoulder.
@@ -56,7 +78,7 @@ Yeni bir bölüm yazmadan önce bu dosyayı, `plan.py`'yi ve `flow/karakterler.p
 ## Karakter tonu
 
 - **Kaan**: aceleci, esprili; kötü anda bile şaka yapar, sonra pişman olur.
-- **Elif**: hesaplı, iğneleyici; az konuşur, rakamla vurur. Sevgisini kasa defterine yazdığı notlarla gösterir.
+- **Elif**: hesaplı, iğneleyici; az konuşur, rakamla vurur. Sevgisini küçük kahverengi defterine yazdığı notlarla gösterir.
 - **Hamdi Amca**: çoğunlukla telefonda (`~hamdi`). TIR şoförlüğünden kalma yol hikâyeleri, sert şefkat.
 - **Nuri Usta**: az konuşur, tamir eder, tek cümlelik ders verir. B2 ve B19-20'de görünür.
 - **Zehra Abla**: Adanalı toptancı. B13'te sahte sabunu ortaya çıkarır, sonra gençlere sahip çıkar.
