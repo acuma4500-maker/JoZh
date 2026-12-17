@@ -259,7 +259,7 @@ const RULES = [
   ["Karakteri tutarlı anlat", "Kıyafet, yaş, saç ve yüz detaylarını koru.", "Sabit karakter tarifleri her prompt'a aynen girer, kıyafet hiç değişmez."],
   ["Fizik kurallarını unutma", "Hareketler doğal ve ağırlık hissi taşısın.", "Eylemler tek ve gerçekçi (taşımak, uzatmak, oturmak). Prompt'ta sabit PHYSICS satırı var."],
   ["Arka planı sadeleştir", "Gereksiz kalabalık sahneyi yapay gösterir.", "BACKGROUND satırı: en çok 2-3 uzak, bulanık kişi."],
-  ["Kısa planlarla başla", "5–8 saniyelik net sahneler daha iyi sonuç verir.", "15 saniye, tek çekim, tek eylem. Bir bölüm 8 sahne, toplam 2 dakika."],
+  ["Kısa planlarla başla", "Tek eylemli net sahneler daha iyi sonuç verir.", "15 saniye, tek çekim, tek eylem. Bir bölüm 8 sahne, toplam 2 dakika."],
   ["Yüz ve el detaylarını kontrol et", "Bozulmaları fark edip yeniden üret.", "Eller tek nesne tutar. AVOID satırı bozulmaları yasaklar. Üretince aşağıdaki kontrol listesine bak."],
   ["Ses ve dudak uyumunu düşün", "Konuşma varsa lip sync ve ton önemli.", "Sahne başına en çok 2 replik, en çok 28 kelime, rakam yok (para yazıyla söylenir). Ton köşeli parantezde. Telefondaki ses görünmez, dinleyenin dudağı kapalı."],
   ["İlk çıktıyla yetinme", "İyileştir, yeniden dene, en iyi versiyonu seç.", "Her sahnede \"Yeniden dene\" için sadeleştirilmiş bir prompt var: tek karakter, sabit kamera, tek eylem."],
@@ -338,7 +338,7 @@ function renderChars(){
     </div>
     <div class="recipe">
       <h3>Kasa videosu</h3>
-      <p class="muted">Her sahnenin altında o sahneye eklenecek bir kasa videosu prompt'u var. Prompt sabittir, yalnızca sayılar değişir: arka plan siyah, kasa sağ üst köşede. Para girince altında yeşil "+" fark, çıkınca kırmızı "−" fark yazar ve bakiye yeni değere gider. Para efekti yoktur. Kasası değişmeyen sahnelerde "sabit kasa" prompt'u var: bakiye 8 saniye boyunca aynı kalır, altında yazı çıkmaz. Aynı bakiyeyi taşıyan sabit sahneler tek klibi paylaşır. Kasa klibi 8 saniyedir, sahne 15 saniye: klibi paranın el değiştirdiği ana hizala. Videoyu indirip sahnenin üstüne koy, karıştırma modunu "Ekran" (Screen) ya da "Aydınlat" (Lighten) yap. Para birimi, rakam geçişi ve KASA yazısı ayarları her bölüm listesinin en üstünde. Kendi rakamını yazmak istersen "Kasa aracı" sekmesi var. Yapay zekâ rakamları bazen bozar; sayıyı kontrol et, bozuksa "Anında değişir"i dene ya da yeniden üret.</p>
+      <p class="muted">Her sahnenin altında o sahneye eklenecek bir kasa videosu prompt'u var. Prompt sabittir, yalnızca sayılar değişir: arka plan siyah, kasa sağ üst köşede. Para girince altında yeşil "+" fark, çıkınca kırmızı "−" fark yazar ve bakiye yeni değere gider. Para efekti yoktur. Kasası değişmeyen sahnelerde "sabit kasa" prompt'u var: bakiye 15 saniye boyunca aynı kalır, altında yazı çıkmaz. Aynı bakiyeyi taşıyan sabit sahneler tek klibi paylaşır. Kasa klibi de sahne gibi 15 saniyedir: sahnenin başına hizala, ikisi birlikte biter. Videoyu indirip sahnenin üstüne koy, karıştırma modunu "Ekran" (Screen) ya da "Aydınlat" (Lighten) yap. Para birimi, rakam geçişi ve KASA yazısı ayarları her bölüm listesinin en üstünde. Kendi rakamını yazmak istersen "Kasa aracı" sekmesi var. Yapay zekâ rakamları bazen bozar; sayıyı kontrol et, bozuksa "Anında değişir"i dene ya da yeniden üret.</p>
     </div>
     <div class="season-head"><span class="eyebrow">Sabit karakter kartları</span><h2>Kaan ve Elif</h2>
       <p class="muted">Önce bu iki karakter kartını Flow'da görsel olarak üret ve "Ingredients" (malzeme) olarak kaydet. Her sahnede bu görselleri ekle; prompt'taki tarif kartla birebir aynıdır. Kart metni sabittir, kelimesi bile değişmez.</p></div>
@@ -524,7 +524,7 @@ function kaKart(no, i, o){
     ? `<div><dt>Bakiye</dt><dd>${esc(kaPara(o.neu))}</dd></div><div><dt>Altta yazacak</dt><dd><span class="ka-chip hold">Hiçbir şey</span><span class="dir">sabit kasa</span></dd></div>`
     : `<div><dt>Başlangıç</dt><dd>${esc(kaPara(o.old))}</dd></div><div><dt>Bitiş</dt><dd>${esc(kaPara(o.neu))}</dd></div><div><dt>Altta yazacak</dt><dd><span class="ka-chip ${cls}">${esc(chg)}</span><span class="dir">${o.up ? "artış" : "azalış"}</span></dd></div>`;
   return `<article class="ka-clip" data-ka="${i}">
-    <header class="ka-head"><h3>Klip ${no}</h3><span class="ka-meta">${sabit ? "sabit kasa · " : ""}8 sn · 9:16 · siyah zemin</span></header>
+    <header class="ka-head"><h3>Klip ${no}</h3><span class="ka-meta">${sabit ? "sabit kasa · " : ""}15 sn · 9:16 · siyah zemin</span></header>
     <div class="ka-main">
       <div class="ka-shot"><div class="ka-frame" role="img" aria-label="${esc(aria)}"><div class="ka-counter">${KC.etiket !== "yok" ? '<span class="k">KASA</span>' : ""}<span class="b">${esc(kaPara(o.neu))}</span>${sabit ? "" : `<span class="c ${cls}">${esc(chg)}</span>`}</div></div><span class="ka-cap">Önizleme</span></div>
       <dl class="ka-facts">${facts}</dl>

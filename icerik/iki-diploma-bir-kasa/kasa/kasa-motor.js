@@ -102,7 +102,7 @@ function buildPrompt(o, cfg){
 
   let tl;
   if (sabit) {
-    tl = ["0.0-8.0 s: " + (lab ? "\"KASA\" and the balance \"" + b0 + "\" are" : "the balance \"" + b0 + "\" is") + " visible and perfectly still for the entire video. Nothing changes, nothing moves and nothing else appears."];
+    tl = ["0.0-15.0 s: " + (lab ? "\"KASA\" and the balance \"" + b0 + "\" are" : "the balance \"" + b0 + "\" is") + " visible and perfectly still for the entire video. Nothing changes, nothing moves and nothing else appears."];
   } else {
     const first = lab ? "only \"KASA\" and the balance \"" + b0 + "\" are visible" : "only the balance \"" + b0 + "\" is visible";
     tl = [
@@ -111,10 +111,10 @@ function buildPrompt(o, cfg){
     ];
     if (anlik) {
       tl.push("1.4 s: the balance changes instantly, in a single frame, from \"" + b0 + "\" to \"" + b1 + "\". No counting, no rolling, no fade, no animation.");
-      tl.push("1.4-8.0 s: everything stays frozen. The final frame shows exactly \"" + b1 + "\" in white and \"" + chg + "\" in " + colorWord + ", unchanged until the end.");
+      tl.push("1.4-15.0 s: everything stays frozen. The final frame shows exactly \"" + b1 + "\" in white and \"" + chg + "\" in " + colorWord + ", unchanged until the end.");
     } else {
       tl.push("1.4-3.4 s: the balance counts smoothly " + dir + " from \"" + b0 + "\" to \"" + b1 + "\": the digits roll in place like a simple counter, in one direction only, without flicker and without overshooting.");
-      tl.push("3.4-8.0 s: everything freezes. The final frame shows exactly \"" + b1 + "\" in white and \"" + chg + "\" in " + colorWord + ", unchanged until the end.");
+      tl.push("3.4-15.0 s: everything freezes. The final frame shows exactly \"" + b1 + "\" in white and \"" + chg + "\" in " + colorWord + ", unchanged until the end.");
     }
   }
   const texts = sabit
@@ -122,7 +122,7 @@ function buildPrompt(o, cfg){
     : (lab ? "\"KASA\", " : "") + "\"" + b0 + "\", \"" + b1 + "\" and \"" + chg + "\"";
 
   return [
-    "Vertical 9:16 video, 8 seconds. Flat 2D motion-graphics overlay, not a cinematic scene. PURE SOLID BLACK background (#000000) filling the entire frame, made to be layered over another video with a Screen / Lighten blend mode. Locked static camera: no movement, no zoom, no cuts, no transitions. Silent: no sound, no music.",
+    "Vertical 9:16 video, 15 seconds. Flat 2D motion-graphics overlay, not a cinematic scene. PURE SOLID BLACK background (#000000) filling the entire frame, made to be layered over another video with a Screen / Lighten blend mode. Locked static camera: no movement, no zoom, no cuts, no transitions. Silent: no sound, no music.",
     "LAYOUT: one small cash counter in the TOP-RIGHT corner and nothing else. Its right edge is 5% from the right edge of the frame and its top edge is 6% from the top edge. All lines are right-aligned to the same right edge and stacked from top to bottom:\n" + layout + "\nThe counter stays within 45% of the frame width and 12% of the frame height. The rest of the frame stays pure black. Position, size and colors never change during the video.",
     "TIMELINE (exact):\n" + tl.join("\n"),
     "TEXT: the only text in the whole video is " + texts + ", written exactly like this. Digits are crisp, sharp and fully legible at all times.",

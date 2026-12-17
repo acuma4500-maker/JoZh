@@ -25,7 +25,7 @@ telefondakiler "off-screen voice only"), LOCATION (kamyonet geçiyorsa sabit kam
 DIALOGUE + LIP SYNC, PHYSICS, AUDIO (son sahnede tek gerilim notası), AVOID. Her sahneye bir de
 "Yeniden dene" (sade) prompt'u üretilir: en çok 2 karakter, sabit kamera, ilk replik.
 Kapak prompt'u `flow/kapak.py`'deki KAPAK_STIL ile kurulur. Kasa videosu prompt'u sayfada `kasa/kasa-motor.js` ile
-üretilir (8 sn, siyah zemin, sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı prompt'a girmez, kurguda eklenir.
+üretilir (15 sn, siyah zemin, sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı prompt'a girmez, kurguda eklenir.
 
 ## Biçim
 

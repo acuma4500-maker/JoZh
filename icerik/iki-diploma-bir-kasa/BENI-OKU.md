@@ -15,7 +15,7 @@
   "Üretildi" kutuları tarayıcıda saklanır.
 - **Profil:** Instagram ve TikTok kullanıcı adı, profil adı, biyografiler, profil fotoğrafı tarifi.
 
-Sahne 15 saniye, bölüm 8 sahne (2 dakika). Kasa klibi 8 saniyedir; paranın el değiştirdiği ana hizala.
+Sahne 15 saniye, bölüm 8 sahne (2 dakika). Kasa klibi de 15 saniyedir: sahneyle aynı uzunlukta, başına hizala.
 
 Kopyala düğmeleri çalışmazsa (bazı tarayıcılar dosyadan açılan sayfada panoya izin vermez)
 bu klasörde bir terminal aç:
