@@ -27,7 +27,7 @@ büyük kafa, plastik ten yasak. Her sahneye bir de "Yeniden dene" (sade) prompt
 sabit kamera, ilk replik.
 Kapak prompt'u (`flow/kapak.py`) "BÖLÜM n" ile bölüm başlığını kapağın üst ortasına büyük harfle yazdırır
 (TITLE AND TYPOGRAPHY). Kasa videosu prompt'u sayfada `kasa/kasa-motor.js` ile üretilir (15 sn, siyah zemin,
-sağ üstte sayaç). Yer-saat yazısı ve KASA yazısı sahne prompt'una girmez, kurguda eklenir.
+üstte tam ortada sayaç). Yer-saat yazısı ve KASA yazısı sahne prompt'una girmez, kurguda eklenir.
 
 ## Biçim
 

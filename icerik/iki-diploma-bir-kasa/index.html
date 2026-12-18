@@ -173,7 +173,7 @@ details.pr[open] summary::before{content:"▾ "}
 .ka-shot{display:grid;gap:6px;justify-items:center;flex:none;max-width:100%}
 .ka-cap{font-family:var(--f-mono);font-size:11px;letter-spacing:.06em;text-transform:uppercase;color:var(--ink-soft)}
 .ka-frame{--fw:170px;--fh:calc(var(--fw)*16/9);width:var(--fw);aspect-ratio:9/16;background:var(--screen);border:1px solid var(--rule);border-radius:10px;position:relative;overflow:hidden;max-width:100%}
-.ka-counter{position:absolute;top:6%;right:5%;display:grid;justify-items:end;gap:calc(var(--fh)*.004);font-family:var(--f-mono);color:var(--screen-ink);text-align:right}
+.ka-counter{position:absolute;top:6%;left:50%;transform:translateX(-50%);display:grid;justify-items:center;gap:calc(var(--fh)*.004);font-family:var(--f-mono);color:var(--screen-ink);text-align:center}
 .ka-counter .k{font-size:calc(var(--fh)*.02);letter-spacing:.14em;font-weight:600;line-height:1.1;color:var(--screen-label)}
 .ka-counter .b{font-size:calc(var(--fh)*.044);font-weight:700;line-height:1.1;font-variant-numeric:tabular-nums;white-space:nowrap}
 .ka-counter .c{font-size:calc(var(--fh)*.029);font-weight:700;line-height:1.15;font-variant-numeric:tabular-nums;white-space:nowrap}
@@ -358,7 +358,7 @@ function buildPrompt(o, cfg){
 
   return [
     "Vertical 9:16 video, 15 seconds. Flat 2D motion-graphics overlay, not a cinematic scene. PURE SOLID BLACK background (#000000) filling the entire frame, made to be layered over another video with a Screen / Lighten blend mode. Locked static camera: no movement, no zoom, no cuts, no transitions. Silent: no sound, no music.",
-    "LAYOUT: one small cash counter in the TOP-RIGHT corner and nothing else. Its right edge is 5% from the right edge of the frame and its top edge is 6% from the top edge. All lines are right-aligned to the same right edge and stacked from top to bottom:\n" + layout + "\nThe counter stays within 45% of the frame width and 12% of the frame height. The rest of the frame stays pure black. Position, size and colors never change during the video.",
+    "LAYOUT: one small cash counter at the TOP CENTER of the frame and nothing else. It is horizontally centered: its center sits exactly on the vertical center line of the frame, with equal empty space on its left and right, and its top edge is 6% from the top edge. All lines are center-aligned on that same vertical center line and stacked from top to bottom:\n" + layout + "\nThe counter stays within 45% of the frame width and 12% of the frame height. The rest of the frame stays pure black. Position, size and colors never change during the video.",
     "TIMELINE (exact):\n" + tl.join("\n"),
     "TEXT: the only text in the whole video is " + texts + ", written exactly like this. Digits are crisp, sharp and fully legible at all times.",
     "AVOID: money effects, banknotes, coins, particles, sparkles, glow, light rays, shine, bloom, confetti, arrows, icons, boxes, borders, shadows, gradients, vignette, film grain, textures, characters, hands, objects, scenery, extra text, subtitles, logos, watermarks."
@@ -474,7 +474,7 @@ function renderChars(){
     </div>
     <div class="recipe">
       <h3>Kasa videosu</h3>
-      <p class="muted">Her sahnenin altında o sahneye eklenecek bir kasa videosu prompt'u var. Prompt sabittir, yalnızca sayılar değişir: arka plan siyah, kasa sağ üst köşede. Para girince altında yeşil "+" fark, çıkınca kırmızı "−" fark yazar ve bakiye yeni değere gider. Para efekti yoktur. Kasası değişmeyen sahnelerde "sabit kasa" prompt'u var: bakiye 15 saniye boyunca aynı kalır, altında yazı çıkmaz. Aynı bakiyeyi taşıyan sabit sahneler tek klibi paylaşır. Kasa klibi de sahne gibi 15 saniyedir: sahnenin başına hizala, ikisi birlikte biter. Videoyu indirip sahnenin üstüne koy, karıştırma modunu "Ekran" (Screen) ya da "Aydınlat" (Lighten) yap. Para birimi, rakam geçişi ve KASA yazısı ayarları her bölüm listesinin en üstünde. Kendi rakamını yazmak istersen "Kasa aracı" sekmesi var. Yapay zekâ rakamları bazen bozar; sayıyı kontrol et, bozuksa "Anında değişir"i dene ya da yeniden üret.</p>
+      <p class="muted">Her sahnenin altında o sahneye eklenecek bir kasa videosu prompt'u var. Prompt sabittir, yalnızca sayılar değişir: arka plan siyah, kasa üstte tam ortada. Para girince altında yeşil "+" fark, çıkınca kırmızı "−" fark yazar ve bakiye yeni değere gider. Para efekti yoktur. Kasası değişmeyen sahnelerde "sabit kasa" prompt'u var: bakiye 15 saniye boyunca aynı kalır, altında yazı çıkmaz. Aynı bakiyeyi taşıyan sabit sahneler tek klibi paylaşır. Kasa klibi de sahne gibi 15 saniyedir: sahnenin başına hizala, ikisi birlikte biter. Videoyu indirip sahnenin üstüne koy, karıştırma modunu "Ekran" (Screen) ya da "Aydınlat" (Lighten) yap. Para birimi, rakam geçişi ve KASA yazısı ayarları her bölüm listesinin en üstünde. Kendi rakamını yazmak istersen "Kasa aracı" sekmesi var. Yapay zekâ rakamları bazen bozar; sayıyı kontrol et, bozuksa "Anında değişir"i dene ya da yeniden üret.</p>
     </div>
     <div class="season-head"><span class="eyebrow">Sabit karakter kartları</span><h2>Kaan ve Elif</h2>
       <p class="muted">Önce bu iki karakter kartını Flow'da görsel olarak üret ve "Ingredients" (malzeme) olarak kaydet. Her sahnede bu görselleri ekle; prompt'taki tarif kartla birebir aynıdır. Kart metni sabittir, kelimesi bile değişmez.</p></div>
@@ -534,7 +534,7 @@ function kvBox(b, sc){
     : `<p class="val ${k.fark>0?"up":"down"}">${fmt(k.onceki)} → ${fmt(k.simdi)} (${k.fark>0?"+":"−"}${fmt(Math.abs(k.fark))})</p>`;
   const why = k.neden.length ? `<p class="note">${esc(k.neden.join(" · "))}</p>` : "";
   return `<div class="kvb">
-    <div class="top"><span class="lbl">${sabit ? "Sabit kasa" : "Kasa videosu"} · sağ üst · siyah arka plan</span><span class="where">${esc(where)}</span></div>
+    <div class="top"><span class="lbl">${sabit ? "Sabit kasa" : "Kasa videosu"} · üst orta · siyah arka plan</span><span class="where">${esc(where)}</span></div>
     ${val}${why}${same}
     <div class="copyrow">${copyBtn(id, sabit ? "Sabit kasa prompt'unu kopyala" : "Kasa prompt'unu kopyala")}
       <label class="made"><input type="checkbox" id="m-${id}" data-made="${id}" ${made.has(id)?"checked":""}> Kasa üretildi</label></div>
@@ -655,7 +655,7 @@ const kaPara = n => KasaMotor.fmt(n) + " " + KC.birim;
 function kaKart(no, i, o){
   const sabit = !!o.sabit, cls = o.up ? "up" : "down";
   const chg = sabit ? "" : (o.up ? "+" : "−") + kaPara(o.abs);
-  const aria = "Önizleme: sağ üstte " + (KC.etiket !== "yok" ? "KASA " : "") + kaPara(o.neu) + (sabit ? ", altında yazı yok" : ", altında " + (o.up ? "yeşil " : "kırmızı ") + chg);
+  const aria = "Önizleme: üst ortada " + (KC.etiket !== "yok" ? "KASA " : "") + kaPara(o.neu) + (sabit ? ", altında yazı yok" : ", altında " + (o.up ? "yeşil " : "kırmızı ") + chg);
   const facts = sabit
     ? `<div><dt>Bakiye</dt><dd>${esc(kaPara(o.neu))}</dd></div><div><dt>Altta yazacak</dt><dd><span class="ka-chip hold">Hiçbir şey</span><span class="dir">sabit kasa</span></dd></div>`
     : `<div><dt>Başlangıç</dt><dd>${esc(kaPara(o.old))}</dd></div><div><dt>Bitiş</dt><dd>${esc(kaPara(o.neu))}</dd></div><div><dt>Altta yazacak</dt><dd><span class="ka-chip ${cls}">${esc(chg)}</span><span class="dir">${o.up ? "artış" : "azalış"}</span></dd></div>`;
